@@ -7,7 +7,7 @@
  Y888P  ~Y8888P' Y888888P      888888D      Y88888P ~Y8888P' YP   YP  CONVERTER 
 ]=]
 
--- Instances: 1249 | Scripts: 4 | Modules: 0 | Tags: 0
+-- Instances: 1814 | Scripts: 5 | Modules: 0 | Tags: 0
 local G2L = {};
 
 -- StarterGui.PastaCompleteUI
@@ -2477,8313 +2477,13057 @@ G2L["120"] = Instance.new("UICorner", G2L["11f"]);
 G2L["120"]["CornerRadius"] = UDim.new(0, 999);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2
-G2L["121"] = Instance.new("ScrollingFrame", G2L["9e"]);
-G2L["121"]["CanvasSize"] = UDim2.new(0, 0, 0, 0);
-G2L["121"]["Name"] = [[Col2]];
-G2L["121"]["AutomaticCanvasSize"] = Enum.AutomaticSize.Y;
-G2L["121"]["Size"] = UDim2.new(0.485, 0, 1, 0);
-G2L["121"]["Position"] = UDim2.new(0.515, 0, 0, 0);
-G2L["121"]["ScrollBarThickness"] = 0;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col1.Aim BotCard.Toggle_Aim Lock
+G2L["121"] = Instance.new("Frame", G2L["a1"]);
+G2L["121"]["Size"] = UDim2.new(1, 0, 0, 21);
+G2L["121"]["Name"] = [[Toggle_Aim Lock]];
+G2L["121"]["LayoutOrder"] = 12;
 G2L["121"]["BackgroundTransparency"] = 1;
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.UIListLayout
-G2L["122"] = Instance.new("UIListLayout", G2L["121"]);
-G2L["122"]["Padding"] = UDim.new(0, 12);
-G2L["122"]["SortOrder"] = Enum.SortOrder.LayoutOrder;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col1.Aim BotCard.Toggle_Aim Lock.AccentBar
+G2L["122"] = Instance.new("Frame", G2L["121"]);
+G2L["122"]["BorderSizePixel"] = 0;
+G2L["122"]["BackgroundColor3"] = Color3.fromRGB(247, 93, 83);
+G2L["122"]["Size"] = UDim2.new(0, 2, 1, -4);
+G2L["122"]["Position"] = UDim2.new(0, -12, 0, 2);
+G2L["122"]["Name"] = [[AccentBar]];
+G2L["122"]["BackgroundTransparency"] = 1;
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.TargetCard
-G2L["123"] = Instance.new("Frame", G2L["121"]);
-G2L["123"]["BorderSizePixel"] = 0;
-G2L["123"]["BackgroundColor3"] = Color3.fromRGB(19, 14, 17);
-G2L["123"]["AutomaticSize"] = Enum.AutomaticSize.Y;
-G2L["123"]["Size"] = UDim2.new(1, 0, 0, 0);
-G2L["123"]["Name"] = [[TargetCard]];
-G2L["123"]["LayoutOrder"] = 1;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col1.Aim BotCard.Toggle_Aim Lock.AccentBar.UICorner
+G2L["123"] = Instance.new("UICorner", G2L["122"]);
+G2L["123"]["CornerRadius"] = UDim.new(0, 999);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.TargetCard.UICorner
-G2L["124"] = Instance.new("UICorner", G2L["123"]);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col1.Aim BotCard.Toggle_Aim Lock.TextContainer
+G2L["124"] = Instance.new("Frame", G2L["121"]);
+G2L["124"]["Size"] = UDim2.new(1, -80, 1, 0);
+G2L["124"]["Name"] = [[TextContainer]];
+G2L["124"]["BackgroundTransparency"] = 1;
 
 
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.TargetCard.UIStroke
-G2L["125"] = Instance.new("UIStroke", G2L["123"]);
-G2L["125"]["Thickness"] = 0.8;
-G2L["125"]["Color"] = Color3.fromRGB(37, 25, 29);
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.TargetCard.UIPadding
-G2L["126"] = Instance.new("UIPadding", G2L["123"]);
-G2L["126"]["PaddingTop"] = UDim.new(0, 11);
-G2L["126"]["PaddingRight"] = UDim.new(0, 12);
-G2L["126"]["PaddingLeft"] = UDim.new(0, 12);
-G2L["126"]["PaddingBottom"] = UDim.new(0, 13);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col1.Aim BotCard.Toggle_Aim Lock.TextContainer.Title
+G2L["125"] = Instance.new("TextLabel", G2L["124"]);
+G2L["125"]["TextSize"] = 11;
+G2L["125"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["125"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
+G2L["125"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
+G2L["125"]["BackgroundTransparency"] = 1;
+G2L["125"]["Size"] = UDim2.new(1, 0, 1, 0);
+G2L["125"]["Text"] = [[Aim Lock]];
+G2L["125"]["Name"] = [[Title]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.TargetCard.UIListLayout
-G2L["127"] = Instance.new("UIListLayout", G2L["123"]);
-G2L["127"]["Padding"] = UDim.new(0, 10);
-G2L["127"]["SortOrder"] = Enum.SortOrder.LayoutOrder;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col1.Aim BotCard.Toggle_Aim Lock.KeyBadge
+G2L["126"] = Instance.new("TextButton", G2L["121"]);
+G2L["126"]["AutoButtonColor"] = false;
+G2L["126"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
+G2L["126"]["BackgroundColor3"] = Color3.fromRGB(26, 19, 23);
+G2L["126"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["126"]["Size"] = UDim2.new(0, 24, 0, 14);
+G2L["126"]["Text"] = [[]];
+G2L["126"]["Name"] = [[KeyBadge]];
+G2L["126"]["Position"] = UDim2.new(1, -92, 0.5, -7);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.TargetCard.Header
-G2L["128"] = Instance.new("Frame", G2L["123"]);
-G2L["128"]["Active"] = true;
-G2L["128"]["Size"] = UDim2.new(1, 0, 0, 18);
-G2L["128"]["Name"] = [[Header]];
-G2L["128"]["BackgroundTransparency"] = 1;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col1.Aim BotCard.Toggle_Aim Lock.KeyBadge.UICorner
+G2L["127"] = Instance.new("UICorner", G2L["126"]);
+G2L["127"]["CornerRadius"] = UDim.new(0, 3);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.TargetCard.Header.Title
-G2L["129"] = Instance.new("TextLabel", G2L["128"]);
-G2L["129"]["TextSize"] = 12;
-G2L["129"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col1.Aim BotCard.Toggle_Aim Lock.KeyBadge.UIStroke
+G2L["128"] = Instance.new("UIStroke", G2L["126"]);
+G2L["128"]["Thickness"] = 0.8;
+G2L["128"]["Color"] = Color3.fromRGB(37, 25, 29);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col1.Aim BotCard.Toggle_Aim Lock.FavBtn
+G2L["129"] = Instance.new("TextButton", G2L["121"]);
+G2L["129"]["TextSize"] = 14;
+G2L["129"]["AutoButtonColor"] = false;
+G2L["129"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
 G2L["129"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["129"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
 G2L["129"]["BackgroundTransparency"] = 1;
-G2L["129"]["Size"] = UDim2.new(1, -20, 1, 0);
-G2L["129"]["Text"] = [[Target]];
-G2L["129"]["Name"] = [[Title]];
+G2L["129"]["Size"] = UDim2.new(0, 14, 0, 14);
+G2L["129"]["Text"] = [[☆]];
+G2L["129"]["Name"] = [[FavBtn]];
+G2L["129"]["Position"] = UDim2.new(1, -64, 0.5, -7);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.TargetCard.Header.Chevron
-G2L["12a"] = Instance.new("TextLabel", G2L["128"]);
-G2L["12a"]["TextSize"] = 14;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col1.Aim BotCard.Toggle_Aim Lock.HelpBtn
+G2L["12a"] = Instance.new("TextButton", G2L["121"]);
+G2L["12a"]["TextSize"] = 11;
+G2L["12a"]["AutoButtonColor"] = false;
+G2L["12a"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
 G2L["12a"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["12a"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
 G2L["12a"]["BackgroundTransparency"] = 1;
-G2L["12a"]["Size"] = UDim2.new(0, 16, 0, 16);
-G2L["12a"]["Text"] = [[▼]];
-G2L["12a"]["Name"] = [[Chevron]];
-G2L["12a"]["Position"] = UDim2.new(1, -22, 0.5, -8);
+G2L["12a"]["Size"] = UDim2.new(0, 14, 0, 14);
+G2L["12a"]["Text"] = [[?]];
+G2L["12a"]["Name"] = [[HelpBtn]];
+G2L["12a"]["Position"] = UDim2.new(1, -46, 0.5, -7);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.TargetCard.Selector_Target Part
-G2L["12b"] = Instance.new("Frame", G2L["123"]);
-G2L["12b"]["Size"] = UDim2.new(1, 0, 0, 21);
-G2L["12b"]["Name"] = [[Selector_Target Part]];
-G2L["12b"]["LayoutOrder"] = 5;
-G2L["12b"]["BackgroundTransparency"] = 1;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col1.Aim BotCard.Toggle_Aim Lock.Switch
+G2L["12b"] = Instance.new("TextButton", G2L["121"]);
+G2L["12b"]["AutoButtonColor"] = false;
+G2L["12b"]["BackgroundColor3"] = Color3.fromRGB(37, 29, 33);
+G2L["12b"]["Size"] = UDim2.new(0, 32, 0, 16);
+G2L["12b"]["Text"] = [[]];
+G2L["12b"]["Name"] = [[Switch]];
+G2L["12b"]["Position"] = UDim2.new(1, -16, 0.5, -8);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.TargetCard.Selector_Target Part.Title
-G2L["12c"] = Instance.new("TextLabel", G2L["12b"]);
-G2L["12c"]["TextSize"] = 11;
-G2L["12c"]["TextXAlignment"] = Enum.TextXAlignment.Left;
-G2L["12c"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
-G2L["12c"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
-G2L["12c"]["BackgroundTransparency"] = 1;
-G2L["12c"]["Size"] = UDim2.new(1, -110, 1, 0);
-G2L["12c"]["Text"] = [[Target Part]];
-G2L["12c"]["Name"] = [[Title]];
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col1.Aim BotCard.Toggle_Aim Lock.Switch.UICorner
+G2L["12c"] = Instance.new("UICorner", G2L["12b"]);
+G2L["12c"]["CornerRadius"] = UDim.new(0, 999);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.TargetCard.Selector_Target Part.SelectBtn
-G2L["12d"] = Instance.new("TextButton", G2L["12b"]);
-G2L["12d"]["AutoButtonColor"] = false;
-G2L["12d"]["BackgroundColor3"] = Color3.fromRGB(26, 19, 23);
-G2L["12d"]["Size"] = UDim2.new(0, 100, 0, 17);
-G2L["12d"]["Text"] = [[]];
-G2L["12d"]["Name"] = [[SelectBtn]];
-G2L["12d"]["Position"] = UDim2.new(1, -100, 0.5, -8);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col1.Aim BotCard.Toggle_Aim Lock.Switch.Knob
+G2L["12d"] = Instance.new("Frame", G2L["12b"]);
+G2L["12d"]["BorderSizePixel"] = 0;
+G2L["12d"]["BackgroundColor3"] = Color3.fromRGB(79, 69, 74);
+G2L["12d"]["Size"] = UDim2.new(0, 12, 0, 12);
+G2L["12d"]["Position"] = UDim2.new(0, 2, 0.5, -6);
+G2L["12d"]["Name"] = [[Knob]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.TargetCard.Selector_Target Part.SelectBtn.UICorner
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col1.Aim BotCard.Toggle_Aim Lock.Switch.Knob.UICorner
 G2L["12e"] = Instance.new("UICorner", G2L["12d"]);
-G2L["12e"]["CornerRadius"] = UDim.new(0, 4);
+G2L["12e"]["CornerRadius"] = UDim.new(0, 999);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.TargetCard.Selector_Target Part.SelectBtn.UIStroke
-G2L["12f"] = Instance.new("UIStroke", G2L["12d"]);
-G2L["12f"]["Thickness"] = 0.8;
-G2L["12f"]["Color"] = Color3.fromRGB(37, 25, 29);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col1.Aim BotCard.Toggle_Silent Aim
+G2L["12f"] = Instance.new("Frame", G2L["a1"]);
+G2L["12f"]["Size"] = UDim2.new(1, 0, 0, 21);
+G2L["12f"]["Name"] = [[Toggle_Silent Aim]];
+G2L["12f"]["LayoutOrder"] = 13;
+G2L["12f"]["BackgroundTransparency"] = 1;
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.TargetCard.Selector_Target Part.SelectBtn.Label
-G2L["130"] = Instance.new("TextLabel", G2L["12d"]);
-G2L["130"]["TextSize"] = 9;
-G2L["130"]["TextXAlignment"] = Enum.TextXAlignment.Left;
-G2L["130"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["130"]["TextColor3"] = Color3.fromRGB(247, 93, 83);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col1.Aim BotCard.Toggle_Silent Aim.AccentBar
+G2L["130"] = Instance.new("Frame", G2L["12f"]);
+G2L["130"]["BorderSizePixel"] = 0;
+G2L["130"]["BackgroundColor3"] = Color3.fromRGB(247, 93, 83);
+G2L["130"]["Size"] = UDim2.new(0, 2, 1, -4);
+G2L["130"]["Position"] = UDim2.new(0, -12, 0, 2);
+G2L["130"]["Name"] = [[AccentBar]];
 G2L["130"]["BackgroundTransparency"] = 1;
-G2L["130"]["Size"] = UDim2.new(1, -16, 1, 0);
-G2L["130"]["Text"] = [[Head]];
-G2L["130"]["Name"] = [[Label]];
-G2L["130"]["Position"] = UDim2.new(0, 8, 0, 0);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.TargetCard.Selector_Team Check
-G2L["131"] = Instance.new("Frame", G2L["123"]);
-G2L["131"]["Size"] = UDim2.new(1, 0, 0, 21);
-G2L["131"]["Name"] = [[Selector_Team Check]];
-G2L["131"]["LayoutOrder"] = 6;
-G2L["131"]["BackgroundTransparency"] = 1;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col1.Aim BotCard.Toggle_Silent Aim.AccentBar.UICorner
+G2L["131"] = Instance.new("UICorner", G2L["130"]);
+G2L["131"]["CornerRadius"] = UDim.new(0, 999);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.TargetCard.Selector_Team Check.Title
-G2L["132"] = Instance.new("TextLabel", G2L["131"]);
-G2L["132"]["TextSize"] = 11;
-G2L["132"]["TextXAlignment"] = Enum.TextXAlignment.Left;
-G2L["132"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
-G2L["132"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col1.Aim BotCard.Toggle_Silent Aim.TextContainer
+G2L["132"] = Instance.new("Frame", G2L["12f"]);
+G2L["132"]["Size"] = UDim2.new(1, -80, 1, 0);
+G2L["132"]["Name"] = [[TextContainer]];
 G2L["132"]["BackgroundTransparency"] = 1;
-G2L["132"]["Size"] = UDim2.new(1, -110, 1, 0);
-G2L["132"]["Text"] = [[Team Check]];
-G2L["132"]["Name"] = [[Title]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.TargetCard.Selector_Team Check.SelectBtn
-G2L["133"] = Instance.new("TextButton", G2L["131"]);
-G2L["133"]["AutoButtonColor"] = false;
-G2L["133"]["BackgroundColor3"] = Color3.fromRGB(26, 19, 23);
-G2L["133"]["Size"] = UDim2.new(0, 100, 0, 17);
-G2L["133"]["Text"] = [[]];
-G2L["133"]["Name"] = [[SelectBtn]];
-G2L["133"]["Position"] = UDim2.new(1, -100, 0.5, -8);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col1.Aim BotCard.Toggle_Silent Aim.TextContainer.Title
+G2L["133"] = Instance.new("TextLabel", G2L["132"]);
+G2L["133"]["TextSize"] = 11;
+G2L["133"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["133"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
+G2L["133"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
+G2L["133"]["BackgroundTransparency"] = 1;
+G2L["133"]["Size"] = UDim2.new(1, 0, 1, 0);
+G2L["133"]["Text"] = [[Silent Aim]];
+G2L["133"]["Name"] = [[Title]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.TargetCard.Selector_Team Check.SelectBtn.UICorner
-G2L["134"] = Instance.new("UICorner", G2L["133"]);
-G2L["134"]["CornerRadius"] = UDim.new(0, 4);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col1.Aim BotCard.Toggle_Silent Aim.KeyBadge
+G2L["134"] = Instance.new("TextButton", G2L["12f"]);
+G2L["134"]["AutoButtonColor"] = false;
+G2L["134"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
+G2L["134"]["BackgroundColor3"] = Color3.fromRGB(26, 19, 23);
+G2L["134"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["134"]["Size"] = UDim2.new(0, 24, 0, 14);
+G2L["134"]["Text"] = [[]];
+G2L["134"]["Name"] = [[KeyBadge]];
+G2L["134"]["Position"] = UDim2.new(1, -92, 0.5, -7);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.TargetCard.Selector_Team Check.SelectBtn.UIStroke
-G2L["135"] = Instance.new("UIStroke", G2L["133"]);
-G2L["135"]["Thickness"] = 0.8;
-G2L["135"]["Color"] = Color3.fromRGB(37, 25, 29);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col1.Aim BotCard.Toggle_Silent Aim.KeyBadge.UICorner
+G2L["135"] = Instance.new("UICorner", G2L["134"]);
+G2L["135"]["CornerRadius"] = UDim.new(0, 3);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.TargetCard.Selector_Team Check.SelectBtn.Label
-G2L["136"] = Instance.new("TextLabel", G2L["133"]);
-G2L["136"]["TextSize"] = 9;
-G2L["136"]["TextXAlignment"] = Enum.TextXAlignment.Left;
-G2L["136"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["136"]["TextColor3"] = Color3.fromRGB(247, 93, 83);
-G2L["136"]["BackgroundTransparency"] = 1;
-G2L["136"]["Size"] = UDim2.new(1, -16, 1, 0);
-G2L["136"]["Text"] = [[Enemy]];
-G2L["136"]["Name"] = [[Label]];
-G2L["136"]["Position"] = UDim2.new(0, 8, 0, 0);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col1.Aim BotCard.Toggle_Silent Aim.KeyBadge.UIStroke
+G2L["136"] = Instance.new("UIStroke", G2L["134"]);
+G2L["136"]["Thickness"] = 0.8;
+G2L["136"]["Color"] = Color3.fromRGB(37, 25, 29);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.AimIgnoreCard
-G2L["137"] = Instance.new("Frame", G2L["121"]);
-G2L["137"]["BorderSizePixel"] = 0;
-G2L["137"]["BackgroundColor3"] = Color3.fromRGB(19, 14, 17);
-G2L["137"]["AutomaticSize"] = Enum.AutomaticSize.Y;
-G2L["137"]["Size"] = UDim2.new(1, 0, 0, 0);
-G2L["137"]["Name"] = [[AimIgnoreCard]];
-G2L["137"]["LayoutOrder"] = 2;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col1.Aim BotCard.Toggle_Silent Aim.FavBtn
+G2L["137"] = Instance.new("TextButton", G2L["12f"]);
+G2L["137"]["TextSize"] = 14;
+G2L["137"]["AutoButtonColor"] = false;
+G2L["137"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
+G2L["137"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["137"]["BackgroundTransparency"] = 1;
+G2L["137"]["Size"] = UDim2.new(0, 14, 0, 14);
+G2L["137"]["Text"] = [[☆]];
+G2L["137"]["Name"] = [[FavBtn]];
+G2L["137"]["Position"] = UDim2.new(1, -64, 0.5, -7);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.AimIgnoreCard.UICorner
-G2L["138"] = Instance.new("UICorner", G2L["137"]);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col1.Aim BotCard.Toggle_Silent Aim.HelpBtn
+G2L["138"] = Instance.new("TextButton", G2L["12f"]);
+G2L["138"]["TextSize"] = 11;
+G2L["138"]["AutoButtonColor"] = false;
+G2L["138"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
+G2L["138"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["138"]["BackgroundTransparency"] = 1;
+G2L["138"]["Size"] = UDim2.new(0, 14, 0, 14);
+G2L["138"]["Text"] = [[?]];
+G2L["138"]["Name"] = [[HelpBtn]];
+G2L["138"]["Position"] = UDim2.new(1, -46, 0.5, -7);
 
 
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.AimIgnoreCard.UIStroke
-G2L["139"] = Instance.new("UIStroke", G2L["137"]);
-G2L["139"]["Thickness"] = 0.8;
-G2L["139"]["Color"] = Color3.fromRGB(37, 25, 29);
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.AimIgnoreCard.UIPadding
-G2L["13a"] = Instance.new("UIPadding", G2L["137"]);
-G2L["13a"]["PaddingTop"] = UDim.new(0, 11);
-G2L["13a"]["PaddingRight"] = UDim.new(0, 12);
-G2L["13a"]["PaddingLeft"] = UDim.new(0, 12);
-G2L["13a"]["PaddingBottom"] = UDim.new(0, 13);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col1.Aim BotCard.Toggle_Silent Aim.Switch
+G2L["139"] = Instance.new("TextButton", G2L["12f"]);
+G2L["139"]["AutoButtonColor"] = false;
+G2L["139"]["BackgroundColor3"] = Color3.fromRGB(37, 29, 33);
+G2L["139"]["Size"] = UDim2.new(0, 32, 0, 16);
+G2L["139"]["Text"] = [[]];
+G2L["139"]["Name"] = [[Switch]];
+G2L["139"]["Position"] = UDim2.new(1, -16, 0.5, -8);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.AimIgnoreCard.UIListLayout
-G2L["13b"] = Instance.new("UIListLayout", G2L["137"]);
-G2L["13b"]["Padding"] = UDim.new(0, 10);
-G2L["13b"]["SortOrder"] = Enum.SortOrder.LayoutOrder;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col1.Aim BotCard.Toggle_Silent Aim.Switch.UICorner
+G2L["13a"] = Instance.new("UICorner", G2L["139"]);
+G2L["13a"]["CornerRadius"] = UDim.new(0, 999);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.AimIgnoreCard.Header
-G2L["13c"] = Instance.new("Frame", G2L["137"]);
-G2L["13c"]["Active"] = true;
-G2L["13c"]["Size"] = UDim2.new(1, 0, 0, 18);
-G2L["13c"]["Name"] = [[Header]];
-G2L["13c"]["BackgroundTransparency"] = 1;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col1.Aim BotCard.Toggle_Silent Aim.Switch.Knob
+G2L["13b"] = Instance.new("Frame", G2L["139"]);
+G2L["13b"]["BorderSizePixel"] = 0;
+G2L["13b"]["BackgroundColor3"] = Color3.fromRGB(79, 69, 74);
+G2L["13b"]["Size"] = UDim2.new(0, 12, 0, 12);
+G2L["13b"]["Position"] = UDim2.new(0, 2, 0.5, -6);
+G2L["13b"]["Name"] = [[Knob]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.AimIgnoreCard.Header.Title
-G2L["13d"] = Instance.new("TextLabel", G2L["13c"]);
-G2L["13d"]["TextSize"] = 12;
-G2L["13d"]["TextXAlignment"] = Enum.TextXAlignment.Left;
-G2L["13d"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["13d"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col1.Aim BotCard.Toggle_Silent Aim.Switch.Knob.UICorner
+G2L["13c"] = Instance.new("UICorner", G2L["13b"]);
+G2L["13c"]["CornerRadius"] = UDim.new(0, 999);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col1.Aim BotCard.Toggle_Aim Rage
+G2L["13d"] = Instance.new("Frame", G2L["a1"]);
+G2L["13d"]["Size"] = UDim2.new(1, 0, 0, 21);
+G2L["13d"]["Name"] = [[Toggle_Aim Rage]];
+G2L["13d"]["LayoutOrder"] = 14;
 G2L["13d"]["BackgroundTransparency"] = 1;
-G2L["13d"]["Size"] = UDim2.new(1, -20, 1, 0);
-G2L["13d"]["Text"] = [[Ignore]];
-G2L["13d"]["Name"] = [[Title]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.AimIgnoreCard.Header.Chevron
-G2L["13e"] = Instance.new("TextLabel", G2L["13c"]);
-G2L["13e"]["TextSize"] = 14;
-G2L["13e"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["13e"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col1.Aim BotCard.Toggle_Aim Rage.AccentBar
+G2L["13e"] = Instance.new("Frame", G2L["13d"]);
+G2L["13e"]["BorderSizePixel"] = 0;
+G2L["13e"]["BackgroundColor3"] = Color3.fromRGB(247, 93, 83);
+G2L["13e"]["Size"] = UDim2.new(0, 2, 1, -4);
+G2L["13e"]["Position"] = UDim2.new(0, -12, 0, 2);
+G2L["13e"]["Name"] = [[AccentBar]];
 G2L["13e"]["BackgroundTransparency"] = 1;
-G2L["13e"]["Size"] = UDim2.new(0, 16, 0, 16);
-G2L["13e"]["Text"] = [[▼]];
-G2L["13e"]["Name"] = [[Chevron]];
-G2L["13e"]["Position"] = UDim2.new(1, -22, 0.5, -8);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.AimIgnoreCard.Toggle_Aim Ignore Friends
-G2L["13f"] = Instance.new("Frame", G2L["137"]);
-G2L["13f"]["Size"] = UDim2.new(1, 0, 0, 21);
-G2L["13f"]["Name"] = [[Toggle_Aim Ignore Friends]];
-G2L["13f"]["LayoutOrder"] = 1;
-G2L["13f"]["BackgroundTransparency"] = 1;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col1.Aim BotCard.Toggle_Aim Rage.AccentBar.UICorner
+G2L["13f"] = Instance.new("UICorner", G2L["13e"]);
+G2L["13f"]["CornerRadius"] = UDim.new(0, 999);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.AimIgnoreCard.Toggle_Aim Ignore Friends.AccentBar
-G2L["140"] = Instance.new("Frame", G2L["13f"]);
-G2L["140"]["BorderSizePixel"] = 0;
-G2L["140"]["BackgroundColor3"] = Color3.fromRGB(247, 93, 83);
-G2L["140"]["Size"] = UDim2.new(0, 2, 1, -4);
-G2L["140"]["Position"] = UDim2.new(0, -12, 0, 2);
-G2L["140"]["Name"] = [[AccentBar]];
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col1.Aim BotCard.Toggle_Aim Rage.TextContainer
+G2L["140"] = Instance.new("Frame", G2L["13d"]);
+G2L["140"]["Size"] = UDim2.new(1, -80, 1, 0);
+G2L["140"]["Name"] = [[TextContainer]];
 G2L["140"]["BackgroundTransparency"] = 1;
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.AimIgnoreCard.Toggle_Aim Ignore Friends.AccentBar.UICorner
-G2L["141"] = Instance.new("UICorner", G2L["140"]);
-G2L["141"]["CornerRadius"] = UDim.new(0, 999);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col1.Aim BotCard.Toggle_Aim Rage.TextContainer.Title
+G2L["141"] = Instance.new("TextLabel", G2L["140"]);
+G2L["141"]["TextSize"] = 11;
+G2L["141"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["141"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
+G2L["141"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
+G2L["141"]["BackgroundTransparency"] = 1;
+G2L["141"]["Size"] = UDim2.new(1, 0, 1, 0);
+G2L["141"]["Text"] = [[Aim Rage]];
+G2L["141"]["Name"] = [[Title]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.AimIgnoreCard.Toggle_Aim Ignore Friends.TextContainer
-G2L["142"] = Instance.new("Frame", G2L["13f"]);
-G2L["142"]["Size"] = UDim2.new(1, -80, 1, 0);
-G2L["142"]["Name"] = [[TextContainer]];
-G2L["142"]["BackgroundTransparency"] = 1;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col1.Aim BotCard.Toggle_Aim Rage.KeyBadge
+G2L["142"] = Instance.new("TextButton", G2L["13d"]);
+G2L["142"]["AutoButtonColor"] = false;
+G2L["142"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
+G2L["142"]["BackgroundColor3"] = Color3.fromRGB(26, 19, 23);
+G2L["142"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["142"]["Size"] = UDim2.new(0, 24, 0, 14);
+G2L["142"]["Text"] = [[]];
+G2L["142"]["Name"] = [[KeyBadge]];
+G2L["142"]["Position"] = UDim2.new(1, -92, 0.5, -7);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.AimIgnoreCard.Toggle_Aim Ignore Friends.TextContainer.Title
-G2L["143"] = Instance.new("TextLabel", G2L["142"]);
-G2L["143"]["TextSize"] = 11;
-G2L["143"]["TextXAlignment"] = Enum.TextXAlignment.Left;
-G2L["143"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
-G2L["143"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
-G2L["143"]["BackgroundTransparency"] = 1;
-G2L["143"]["Size"] = UDim2.new(1, 0, 1, 0);
-G2L["143"]["Text"] = [[Ignore Friends]];
-G2L["143"]["Name"] = [[Title]];
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col1.Aim BotCard.Toggle_Aim Rage.KeyBadge.UICorner
+G2L["143"] = Instance.new("UICorner", G2L["142"]);
+G2L["143"]["CornerRadius"] = UDim.new(0, 3);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.AimIgnoreCard.Toggle_Aim Ignore Friends.KeyBadge
-G2L["144"] = Instance.new("TextButton", G2L["13f"]);
-G2L["144"]["AutoButtonColor"] = false;
-G2L["144"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
-G2L["144"]["BackgroundColor3"] = Color3.fromRGB(26, 19, 23);
-G2L["144"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["144"]["Size"] = UDim2.new(0, 24, 0, 14);
-G2L["144"]["Text"] = [[]];
-G2L["144"]["Name"] = [[KeyBadge]];
-G2L["144"]["Position"] = UDim2.new(1, -92, 0.5, -7);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col1.Aim BotCard.Toggle_Aim Rage.KeyBadge.UIStroke
+G2L["144"] = Instance.new("UIStroke", G2L["142"]);
+G2L["144"]["Thickness"] = 0.8;
+G2L["144"]["Color"] = Color3.fromRGB(37, 25, 29);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.AimIgnoreCard.Toggle_Aim Ignore Friends.KeyBadge.UICorner
-G2L["145"] = Instance.new("UICorner", G2L["144"]);
-G2L["145"]["CornerRadius"] = UDim.new(0, 3);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col1.Aim BotCard.Toggle_Aim Rage.FavBtn
+G2L["145"] = Instance.new("TextButton", G2L["13d"]);
+G2L["145"]["TextSize"] = 14;
+G2L["145"]["AutoButtonColor"] = false;
+G2L["145"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
+G2L["145"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["145"]["BackgroundTransparency"] = 1;
+G2L["145"]["Size"] = UDim2.new(0, 14, 0, 14);
+G2L["145"]["Text"] = [[☆]];
+G2L["145"]["Name"] = [[FavBtn]];
+G2L["145"]["Position"] = UDim2.new(1, -64, 0.5, -7);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.AimIgnoreCard.Toggle_Aim Ignore Friends.KeyBadge.UIStroke
-G2L["146"] = Instance.new("UIStroke", G2L["144"]);
-G2L["146"]["Thickness"] = 0.8;
-G2L["146"]["Color"] = Color3.fromRGB(37, 25, 29);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col1.Aim BotCard.Toggle_Aim Rage.HelpBtn
+G2L["146"] = Instance.new("TextButton", G2L["13d"]);
+G2L["146"]["TextSize"] = 11;
+G2L["146"]["AutoButtonColor"] = false;
+G2L["146"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
+G2L["146"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["146"]["BackgroundTransparency"] = 1;
+G2L["146"]["Size"] = UDim2.new(0, 14, 0, 14);
+G2L["146"]["Text"] = [[?]];
+G2L["146"]["Name"] = [[HelpBtn]];
+G2L["146"]["Position"] = UDim2.new(1, -46, 0.5, -7);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.AimIgnoreCard.Toggle_Aim Ignore Friends.FavBtn
-G2L["147"] = Instance.new("TextButton", G2L["13f"]);
-G2L["147"]["TextSize"] = 14;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col1.Aim BotCard.Toggle_Aim Rage.Switch
+G2L["147"] = Instance.new("TextButton", G2L["13d"]);
 G2L["147"]["AutoButtonColor"] = false;
-G2L["147"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
-G2L["147"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["147"]["BackgroundTransparency"] = 1;
-G2L["147"]["Size"] = UDim2.new(0, 14, 0, 14);
-G2L["147"]["Text"] = [[☆]];
-G2L["147"]["Name"] = [[FavBtn]];
-G2L["147"]["Position"] = UDim2.new(1, -64, 0.5, -7);
+G2L["147"]["BackgroundColor3"] = Color3.fromRGB(37, 29, 33);
+G2L["147"]["Size"] = UDim2.new(0, 32, 0, 16);
+G2L["147"]["Text"] = [[]];
+G2L["147"]["Name"] = [[Switch]];
+G2L["147"]["Position"] = UDim2.new(1, -16, 0.5, -8);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.AimIgnoreCard.Toggle_Aim Ignore Friends.HelpBtn
-G2L["148"] = Instance.new("TextButton", G2L["13f"]);
-G2L["148"]["TextSize"] = 11;
-G2L["148"]["AutoButtonColor"] = false;
-G2L["148"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
-G2L["148"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["148"]["BackgroundTransparency"] = 1;
-G2L["148"]["Size"] = UDim2.new(0, 14, 0, 14);
-G2L["148"]["Text"] = [[?]];
-G2L["148"]["Name"] = [[HelpBtn]];
-G2L["148"]["Position"] = UDim2.new(1, -46, 0.5, -7);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col1.Aim BotCard.Toggle_Aim Rage.Switch.UICorner
+G2L["148"] = Instance.new("UICorner", G2L["147"]);
+G2L["148"]["CornerRadius"] = UDim.new(0, 999);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.AimIgnoreCard.Toggle_Aim Ignore Friends.Switch
-G2L["149"] = Instance.new("TextButton", G2L["13f"]);
-G2L["149"]["AutoButtonColor"] = false;
-G2L["149"]["BackgroundColor3"] = Color3.fromRGB(37, 29, 33);
-G2L["149"]["Size"] = UDim2.new(0, 32, 0, 16);
-G2L["149"]["Text"] = [[]];
-G2L["149"]["Name"] = [[Switch]];
-G2L["149"]["Position"] = UDim2.new(1, -16, 0.5, -8);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col1.Aim BotCard.Toggle_Aim Rage.Switch.Knob
+G2L["149"] = Instance.new("Frame", G2L["147"]);
+G2L["149"]["BorderSizePixel"] = 0;
+G2L["149"]["BackgroundColor3"] = Color3.fromRGB(79, 69, 74);
+G2L["149"]["Size"] = UDim2.new(0, 12, 0, 12);
+G2L["149"]["Position"] = UDim2.new(0, 2, 0.5, -6);
+G2L["149"]["Name"] = [[Knob]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.AimIgnoreCard.Toggle_Aim Ignore Friends.Switch.UICorner
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col1.Aim BotCard.Toggle_Aim Rage.Switch.Knob.UICorner
 G2L["14a"] = Instance.new("UICorner", G2L["149"]);
 G2L["14a"]["CornerRadius"] = UDim.new(0, 999);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.AimIgnoreCard.Toggle_Aim Ignore Friends.Switch.Knob
-G2L["14b"] = Instance.new("Frame", G2L["149"]);
-G2L["14b"]["BorderSizePixel"] = 0;
-G2L["14b"]["BackgroundColor3"] = Color3.fromRGB(79, 69, 74);
-G2L["14b"]["Size"] = UDim2.new(0, 12, 0, 12);
-G2L["14b"]["Position"] = UDim2.new(0, 2, 0.5, -6);
-G2L["14b"]["Name"] = [[Knob]];
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col1.Aim BotCard.Toggle_Trigger Bot
+G2L["14b"] = Instance.new("Frame", G2L["a1"]);
+G2L["14b"]["Size"] = UDim2.new(1, 0, 0, 21);
+G2L["14b"]["Name"] = [[Toggle_Trigger Bot]];
+G2L["14b"]["LayoutOrder"] = 15;
+G2L["14b"]["BackgroundTransparency"] = 1;
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.AimIgnoreCard.Toggle_Aim Ignore Friends.Switch.Knob.UICorner
-G2L["14c"] = Instance.new("UICorner", G2L["14b"]);
-G2L["14c"]["CornerRadius"] = UDim.new(0, 999);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col1.Aim BotCard.Toggle_Trigger Bot.AccentBar
+G2L["14c"] = Instance.new("Frame", G2L["14b"]);
+G2L["14c"]["BorderSizePixel"] = 0;
+G2L["14c"]["BackgroundColor3"] = Color3.fromRGB(247, 93, 83);
+G2L["14c"]["Size"] = UDim2.new(0, 2, 1, -4);
+G2L["14c"]["Position"] = UDim2.new(0, -12, 0, 2);
+G2L["14c"]["Name"] = [[AccentBar]];
+G2L["14c"]["BackgroundTransparency"] = 1;
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.AimIgnoreCard.Toggle_Aim Ignore Dead
-G2L["14d"] = Instance.new("Frame", G2L["137"]);
-G2L["14d"]["Size"] = UDim2.new(1, 0, 0, 21);
-G2L["14d"]["Name"] = [[Toggle_Aim Ignore Dead]];
-G2L["14d"]["LayoutOrder"] = 2;
-G2L["14d"]["BackgroundTransparency"] = 1;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col1.Aim BotCard.Toggle_Trigger Bot.AccentBar.UICorner
+G2L["14d"] = Instance.new("UICorner", G2L["14c"]);
+G2L["14d"]["CornerRadius"] = UDim.new(0, 999);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.AimIgnoreCard.Toggle_Aim Ignore Dead.AccentBar
-G2L["14e"] = Instance.new("Frame", G2L["14d"]);
-G2L["14e"]["BorderSizePixel"] = 0;
-G2L["14e"]["BackgroundColor3"] = Color3.fromRGB(247, 93, 83);
-G2L["14e"]["Size"] = UDim2.new(0, 2, 1, -4);
-G2L["14e"]["Position"] = UDim2.new(0, -12, 0, 2);
-G2L["14e"]["Name"] = [[AccentBar]];
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col1.Aim BotCard.Toggle_Trigger Bot.TextContainer
+G2L["14e"] = Instance.new("Frame", G2L["14b"]);
+G2L["14e"]["Size"] = UDim2.new(1, -80, 1, 0);
+G2L["14e"]["Name"] = [[TextContainer]];
 G2L["14e"]["BackgroundTransparency"] = 1;
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.AimIgnoreCard.Toggle_Aim Ignore Dead.AccentBar.UICorner
-G2L["14f"] = Instance.new("UICorner", G2L["14e"]);
-G2L["14f"]["CornerRadius"] = UDim.new(0, 999);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col1.Aim BotCard.Toggle_Trigger Bot.TextContainer.Title
+G2L["14f"] = Instance.new("TextLabel", G2L["14e"]);
+G2L["14f"]["TextSize"] = 11;
+G2L["14f"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["14f"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
+G2L["14f"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
+G2L["14f"]["BackgroundTransparency"] = 1;
+G2L["14f"]["Size"] = UDim2.new(1, 0, 1, 0);
+G2L["14f"]["Text"] = [[Trigger Bot]];
+G2L["14f"]["Name"] = [[Title]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.AimIgnoreCard.Toggle_Aim Ignore Dead.TextContainer
-G2L["150"] = Instance.new("Frame", G2L["14d"]);
-G2L["150"]["Size"] = UDim2.new(1, -80, 1, 0);
-G2L["150"]["Name"] = [[TextContainer]];
-G2L["150"]["BackgroundTransparency"] = 1;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col1.Aim BotCard.Toggle_Trigger Bot.KeyBadge
+G2L["150"] = Instance.new("TextButton", G2L["14b"]);
+G2L["150"]["AutoButtonColor"] = false;
+G2L["150"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
+G2L["150"]["BackgroundColor3"] = Color3.fromRGB(26, 19, 23);
+G2L["150"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["150"]["Size"] = UDim2.new(0, 24, 0, 14);
+G2L["150"]["Text"] = [[]];
+G2L["150"]["Name"] = [[KeyBadge]];
+G2L["150"]["Position"] = UDim2.new(1, -92, 0.5, -7);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.AimIgnoreCard.Toggle_Aim Ignore Dead.TextContainer.Title
-G2L["151"] = Instance.new("TextLabel", G2L["150"]);
-G2L["151"]["TextSize"] = 11;
-G2L["151"]["TextXAlignment"] = Enum.TextXAlignment.Left;
-G2L["151"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
-G2L["151"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
-G2L["151"]["BackgroundTransparency"] = 1;
-G2L["151"]["Size"] = UDim2.new(1, 0, 1, 0);
-G2L["151"]["Text"] = [[Ignore Dead]];
-G2L["151"]["Name"] = [[Title]];
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col1.Aim BotCard.Toggle_Trigger Bot.KeyBadge.UICorner
+G2L["151"] = Instance.new("UICorner", G2L["150"]);
+G2L["151"]["CornerRadius"] = UDim.new(0, 3);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.AimIgnoreCard.Toggle_Aim Ignore Dead.KeyBadge
-G2L["152"] = Instance.new("TextButton", G2L["14d"]);
-G2L["152"]["AutoButtonColor"] = false;
-G2L["152"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
-G2L["152"]["BackgroundColor3"] = Color3.fromRGB(26, 19, 23);
-G2L["152"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["152"]["Size"] = UDim2.new(0, 24, 0, 14);
-G2L["152"]["Text"] = [[]];
-G2L["152"]["Name"] = [[KeyBadge]];
-G2L["152"]["Position"] = UDim2.new(1, -92, 0.5, -7);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col1.Aim BotCard.Toggle_Trigger Bot.KeyBadge.UIStroke
+G2L["152"] = Instance.new("UIStroke", G2L["150"]);
+G2L["152"]["Thickness"] = 0.8;
+G2L["152"]["Color"] = Color3.fromRGB(37, 25, 29);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.AimIgnoreCard.Toggle_Aim Ignore Dead.KeyBadge.UICorner
-G2L["153"] = Instance.new("UICorner", G2L["152"]);
-G2L["153"]["CornerRadius"] = UDim.new(0, 3);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col1.Aim BotCard.Toggle_Trigger Bot.FavBtn
+G2L["153"] = Instance.new("TextButton", G2L["14b"]);
+G2L["153"]["TextSize"] = 14;
+G2L["153"]["AutoButtonColor"] = false;
+G2L["153"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
+G2L["153"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["153"]["BackgroundTransparency"] = 1;
+G2L["153"]["Size"] = UDim2.new(0, 14, 0, 14);
+G2L["153"]["Text"] = [[☆]];
+G2L["153"]["Name"] = [[FavBtn]];
+G2L["153"]["Position"] = UDim2.new(1, -64, 0.5, -7);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.AimIgnoreCard.Toggle_Aim Ignore Dead.KeyBadge.UIStroke
-G2L["154"] = Instance.new("UIStroke", G2L["152"]);
-G2L["154"]["Thickness"] = 0.8;
-G2L["154"]["Color"] = Color3.fromRGB(37, 25, 29);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col1.Aim BotCard.Toggle_Trigger Bot.HelpBtn
+G2L["154"] = Instance.new("TextButton", G2L["14b"]);
+G2L["154"]["TextSize"] = 11;
+G2L["154"]["AutoButtonColor"] = false;
+G2L["154"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
+G2L["154"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["154"]["BackgroundTransparency"] = 1;
+G2L["154"]["Size"] = UDim2.new(0, 14, 0, 14);
+G2L["154"]["Text"] = [[?]];
+G2L["154"]["Name"] = [[HelpBtn]];
+G2L["154"]["Position"] = UDim2.new(1, -46, 0.5, -7);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.AimIgnoreCard.Toggle_Aim Ignore Dead.FavBtn
-G2L["155"] = Instance.new("TextButton", G2L["14d"]);
-G2L["155"]["TextSize"] = 14;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col1.Aim BotCard.Toggle_Trigger Bot.Switch
+G2L["155"] = Instance.new("TextButton", G2L["14b"]);
 G2L["155"]["AutoButtonColor"] = false;
-G2L["155"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
-G2L["155"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["155"]["BackgroundTransparency"] = 1;
-G2L["155"]["Size"] = UDim2.new(0, 14, 0, 14);
-G2L["155"]["Text"] = [[☆]];
-G2L["155"]["Name"] = [[FavBtn]];
-G2L["155"]["Position"] = UDim2.new(1, -64, 0.5, -7);
+G2L["155"]["BackgroundColor3"] = Color3.fromRGB(37, 29, 33);
+G2L["155"]["Size"] = UDim2.new(0, 32, 0, 16);
+G2L["155"]["Text"] = [[]];
+G2L["155"]["Name"] = [[Switch]];
+G2L["155"]["Position"] = UDim2.new(1, -16, 0.5, -8);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.AimIgnoreCard.Toggle_Aim Ignore Dead.HelpBtn
-G2L["156"] = Instance.new("TextButton", G2L["14d"]);
-G2L["156"]["TextSize"] = 11;
-G2L["156"]["AutoButtonColor"] = false;
-G2L["156"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
-G2L["156"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["156"]["BackgroundTransparency"] = 1;
-G2L["156"]["Size"] = UDim2.new(0, 14, 0, 14);
-G2L["156"]["Text"] = [[?]];
-G2L["156"]["Name"] = [[HelpBtn]];
-G2L["156"]["Position"] = UDim2.new(1, -46, 0.5, -7);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col1.Aim BotCard.Toggle_Trigger Bot.Switch.UICorner
+G2L["156"] = Instance.new("UICorner", G2L["155"]);
+G2L["156"]["CornerRadius"] = UDim.new(0, 999);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.AimIgnoreCard.Toggle_Aim Ignore Dead.Switch
-G2L["157"] = Instance.new("TextButton", G2L["14d"]);
-G2L["157"]["AutoButtonColor"] = false;
-G2L["157"]["BackgroundColor3"] = Color3.fromRGB(37, 29, 33);
-G2L["157"]["Size"] = UDim2.new(0, 32, 0, 16);
-G2L["157"]["Text"] = [[]];
-G2L["157"]["Name"] = [[Switch]];
-G2L["157"]["Position"] = UDim2.new(1, -16, 0.5, -8);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col1.Aim BotCard.Toggle_Trigger Bot.Switch.Knob
+G2L["157"] = Instance.new("Frame", G2L["155"]);
+G2L["157"]["BorderSizePixel"] = 0;
+G2L["157"]["BackgroundColor3"] = Color3.fromRGB(79, 69, 74);
+G2L["157"]["Size"] = UDim2.new(0, 12, 0, 12);
+G2L["157"]["Position"] = UDim2.new(0, 2, 0.5, -6);
+G2L["157"]["Name"] = [[Knob]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.AimIgnoreCard.Toggle_Aim Ignore Dead.Switch.UICorner
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col1.Aim BotCard.Toggle_Trigger Bot.Switch.Knob.UICorner
 G2L["158"] = Instance.new("UICorner", G2L["157"]);
 G2L["158"]["CornerRadius"] = UDim.new(0, 999);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.AimIgnoreCard.Toggle_Aim Ignore Dead.Switch.Knob
-G2L["159"] = Instance.new("Frame", G2L["157"]);
-G2L["159"]["BorderSizePixel"] = 0;
-G2L["159"]["BackgroundColor3"] = Color3.fromRGB(79, 69, 74);
-G2L["159"]["Size"] = UDim2.new(0, 12, 0, 12);
-G2L["159"]["Position"] = UDim2.new(0, 2, 0.5, -6);
-G2L["159"]["Name"] = [[Knob]];
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col1.Aim BotCard.Slider_Trigger FOV
+G2L["159"] = Instance.new("Frame", G2L["a1"]);
+G2L["159"]["Size"] = UDim2.new(1, 0, 0, 34);
+G2L["159"]["Name"] = [[Slider_Trigger FOV]];
+G2L["159"]["LayoutOrder"] = 16;
+G2L["159"]["BackgroundTransparency"] = 1;
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.AimIgnoreCard.Toggle_Aim Ignore Dead.Switch.Knob.UICorner
-G2L["15a"] = Instance.new("UICorner", G2L["159"]);
-G2L["15a"]["CornerRadius"] = UDim.new(0, 999);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col1.Aim BotCard.Slider_Trigger FOV.Title
+G2L["15a"] = Instance.new("TextLabel", G2L["159"]);
+G2L["15a"]["TextSize"] = 11;
+G2L["15a"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["15a"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
+G2L["15a"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
+G2L["15a"]["BackgroundTransparency"] = 1;
+G2L["15a"]["Size"] = UDim2.new(1, -50, 0, 14);
+G2L["15a"]["Text"] = [[Trigger FOV]];
+G2L["15a"]["Name"] = [[Title]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.AimIgnoreCard.Toggle_Aim Ignore NPC
-G2L["15b"] = Instance.new("Frame", G2L["137"]);
-G2L["15b"]["Size"] = UDim2.new(1, 0, 0, 21);
-G2L["15b"]["Name"] = [[Toggle_Aim Ignore NPC]];
-G2L["15b"]["LayoutOrder"] = 3;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col1.Aim BotCard.Slider_Trigger FOV.ValueLabel
+G2L["15b"] = Instance.new("TextLabel", G2L["159"]);
+G2L["15b"]["TextSize"] = 10;
+G2L["15b"]["TextXAlignment"] = Enum.TextXAlignment.Right;
+G2L["15b"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["15b"]["TextColor3"] = Color3.fromRGB(247, 93, 83);
 G2L["15b"]["BackgroundTransparency"] = 1;
+G2L["15b"]["Size"] = UDim2.new(0, 46, 0, 14);
+G2L["15b"]["Text"] = [[]];
+G2L["15b"]["Name"] = [[ValueLabel]];
+G2L["15b"]["Position"] = UDim2.new(1, -46, 0, 0);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.AimIgnoreCard.Toggle_Aim Ignore NPC.AccentBar
-G2L["15c"] = Instance.new("Frame", G2L["15b"]);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col1.Aim BotCard.Slider_Trigger FOV.Track
+G2L["15c"] = Instance.new("Frame", G2L["159"]);
 G2L["15c"]["BorderSizePixel"] = 0;
-G2L["15c"]["BackgroundColor3"] = Color3.fromRGB(247, 93, 83);
-G2L["15c"]["Size"] = UDim2.new(0, 2, 1, -4);
-G2L["15c"]["Position"] = UDim2.new(0, -12, 0, 2);
-G2L["15c"]["Name"] = [[AccentBar]];
-G2L["15c"]["BackgroundTransparency"] = 1;
+G2L["15c"]["BackgroundColor3"] = Color3.fromRGB(37, 29, 33);
+G2L["15c"]["Size"] = UDim2.new(1, 0, 0, 6);
+G2L["15c"]["Position"] = UDim2.new(0, 0, 0, 20);
+G2L["15c"]["Name"] = [[Track]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.AimIgnoreCard.Toggle_Aim Ignore NPC.AccentBar.UICorner
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col1.Aim BotCard.Slider_Trigger FOV.Track.UICorner
 G2L["15d"] = Instance.new("UICorner", G2L["15c"]);
 G2L["15d"]["CornerRadius"] = UDim.new(0, 999);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.AimIgnoreCard.Toggle_Aim Ignore NPC.TextContainer
-G2L["15e"] = Instance.new("Frame", G2L["15b"]);
-G2L["15e"]["Size"] = UDim2.new(1, -80, 1, 0);
-G2L["15e"]["Name"] = [[TextContainer]];
-G2L["15e"]["BackgroundTransparency"] = 1;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col1.Aim BotCard.Slider_Trigger FOV.Track.Fill
+G2L["15e"] = Instance.new("Frame", G2L["15c"]);
+G2L["15e"]["BorderSizePixel"] = 0;
+G2L["15e"]["BackgroundColor3"] = Color3.fromRGB(247, 93, 83);
+G2L["15e"]["Size"] = UDim2.new(0, 0, 1, 0);
+G2L["15e"]["Name"] = [[Fill]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.AimIgnoreCard.Toggle_Aim Ignore NPC.TextContainer.Title
-G2L["15f"] = Instance.new("TextLabel", G2L["15e"]);
-G2L["15f"]["TextSize"] = 11;
-G2L["15f"]["TextXAlignment"] = Enum.TextXAlignment.Left;
-G2L["15f"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
-G2L["15f"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
-G2L["15f"]["BackgroundTransparency"] = 1;
-G2L["15f"]["Size"] = UDim2.new(1, 0, 1, 0);
-G2L["15f"]["Text"] = [[Ignore NPC]];
-G2L["15f"]["Name"] = [[Title]];
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col1.Aim BotCard.Slider_Trigger FOV.Track.Fill.UICorner
+G2L["15f"] = Instance.new("UICorner", G2L["15e"]);
+G2L["15f"]["CornerRadius"] = UDim.new(0, 999);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.AimIgnoreCard.Toggle_Aim Ignore NPC.KeyBadge
-G2L["160"] = Instance.new("TextButton", G2L["15b"]);
-G2L["160"]["AutoButtonColor"] = false;
-G2L["160"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
-G2L["160"]["BackgroundColor3"] = Color3.fromRGB(26, 19, 23);
-G2L["160"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["160"]["Size"] = UDim2.new(0, 24, 0, 14);
-G2L["160"]["Text"] = [[]];
-G2L["160"]["Name"] = [[KeyBadge]];
-G2L["160"]["Position"] = UDim2.new(1, -92, 0.5, -7);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col1.Aim BotCard.Slider_Trigger FOV.Track.Knob
+G2L["160"] = Instance.new("Frame", G2L["15c"]);
+G2L["160"]["BorderSizePixel"] = 0;
+G2L["160"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["160"]["AnchorPoint"] = Vector2.new(0.5, 0.5);
+G2L["160"]["Size"] = UDim2.new(0, 14, 0, 14);
+G2L["160"]["Position"] = UDim2.new(0, 0, 0.5, 0);
+G2L["160"]["Name"] = [[Knob]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.AimIgnoreCard.Toggle_Aim Ignore NPC.KeyBadge.UICorner
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col1.Aim BotCard.Slider_Trigger FOV.Track.Knob.UICorner
 G2L["161"] = Instance.new("UICorner", G2L["160"]);
-G2L["161"]["CornerRadius"] = UDim.new(0, 3);
+G2L["161"]["CornerRadius"] = UDim.new(0, 999);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.AimIgnoreCard.Toggle_Aim Ignore NPC.KeyBadge.UIStroke
-G2L["162"] = Instance.new("UIStroke", G2L["160"]);
-G2L["162"]["Thickness"] = 0.8;
-G2L["162"]["Color"] = Color3.fromRGB(37, 25, 29);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col1.Aim BotCard.Slider_Trigger Delay
+G2L["162"] = Instance.new("Frame", G2L["a1"]);
+G2L["162"]["Size"] = UDim2.new(1, 0, 0, 34);
+G2L["162"]["Name"] = [[Slider_Trigger Delay]];
+G2L["162"]["LayoutOrder"] = 17;
+G2L["162"]["BackgroundTransparency"] = 1;
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.AimIgnoreCard.Toggle_Aim Ignore NPC.FavBtn
-G2L["163"] = Instance.new("TextButton", G2L["15b"]);
-G2L["163"]["TextSize"] = 14;
-G2L["163"]["AutoButtonColor"] = false;
-G2L["163"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
-G2L["163"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col1.Aim BotCard.Slider_Trigger Delay.Title
+G2L["163"] = Instance.new("TextLabel", G2L["162"]);
+G2L["163"]["TextSize"] = 11;
+G2L["163"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["163"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
+G2L["163"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
 G2L["163"]["BackgroundTransparency"] = 1;
-G2L["163"]["Size"] = UDim2.new(0, 14, 0, 14);
-G2L["163"]["Text"] = [[☆]];
-G2L["163"]["Name"] = [[FavBtn]];
-G2L["163"]["Position"] = UDim2.new(1, -64, 0.5, -7);
+G2L["163"]["Size"] = UDim2.new(1, -50, 0, 14);
+G2L["163"]["Text"] = [[Trigger Delay]];
+G2L["163"]["Name"] = [[Title]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.AimIgnoreCard.Toggle_Aim Ignore NPC.HelpBtn
-G2L["164"] = Instance.new("TextButton", G2L["15b"]);
-G2L["164"]["TextSize"] = 11;
-G2L["164"]["AutoButtonColor"] = false;
-G2L["164"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col1.Aim BotCard.Slider_Trigger Delay.ValueLabel
+G2L["164"] = Instance.new("TextLabel", G2L["162"]);
+G2L["164"]["TextSize"] = 10;
+G2L["164"]["TextXAlignment"] = Enum.TextXAlignment.Right;
 G2L["164"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["164"]["TextColor3"] = Color3.fromRGB(247, 93, 83);
 G2L["164"]["BackgroundTransparency"] = 1;
-G2L["164"]["Size"] = UDim2.new(0, 14, 0, 14);
-G2L["164"]["Text"] = [[?]];
-G2L["164"]["Name"] = [[HelpBtn]];
-G2L["164"]["Position"] = UDim2.new(1, -46, 0.5, -7);
+G2L["164"]["Size"] = UDim2.new(0, 46, 0, 14);
+G2L["164"]["Text"] = [[0.10]];
+G2L["164"]["Name"] = [[ValueLabel]];
+G2L["164"]["Position"] = UDim2.new(1, -46, 0, 0);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.AimIgnoreCard.Toggle_Aim Ignore NPC.Switch
-G2L["165"] = Instance.new("TextButton", G2L["15b"]);
-G2L["165"]["AutoButtonColor"] = false;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col1.Aim BotCard.Slider_Trigger Delay.Track
+G2L["165"] = Instance.new("Frame", G2L["162"]);
+G2L["165"]["BorderSizePixel"] = 0;
 G2L["165"]["BackgroundColor3"] = Color3.fromRGB(37, 29, 33);
-G2L["165"]["Size"] = UDim2.new(0, 32, 0, 16);
-G2L["165"]["Text"] = [[]];
-G2L["165"]["Name"] = [[Switch]];
-G2L["165"]["Position"] = UDim2.new(1, -16, 0.5, -8);
+G2L["165"]["Size"] = UDim2.new(1, 0, 0, 6);
+G2L["165"]["Position"] = UDim2.new(0, 0, 0, 20);
+G2L["165"]["Name"] = [[Track]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.AimIgnoreCard.Toggle_Aim Ignore NPC.Switch.UICorner
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col1.Aim BotCard.Slider_Trigger Delay.Track.UICorner
 G2L["166"] = Instance.new("UICorner", G2L["165"]);
 G2L["166"]["CornerRadius"] = UDim.new(0, 999);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.AimIgnoreCard.Toggle_Aim Ignore NPC.Switch.Knob
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col1.Aim BotCard.Slider_Trigger Delay.Track.Fill
 G2L["167"] = Instance.new("Frame", G2L["165"]);
 G2L["167"]["BorderSizePixel"] = 0;
-G2L["167"]["BackgroundColor3"] = Color3.fromRGB(79, 69, 74);
-G2L["167"]["Size"] = UDim2.new(0, 12, 0, 12);
-G2L["167"]["Position"] = UDim2.new(0, 2, 0.5, -6);
-G2L["167"]["Name"] = [[Knob]];
+G2L["167"]["BackgroundColor3"] = Color3.fromRGB(247, 93, 83);
+G2L["167"]["Size"] = UDim2.new(0, 0, 1, 0);
+G2L["167"]["Name"] = [[Fill]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.AimIgnoreCard.Toggle_Aim Ignore NPC.Switch.Knob.UICorner
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col1.Aim BotCard.Slider_Trigger Delay.Track.Fill.UICorner
 G2L["168"] = Instance.new("UICorner", G2L["167"]);
 G2L["168"]["CornerRadius"] = UDim.new(0, 999);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MovementPage
-G2L["169"] = Instance.new("Frame", G2L["9d"]);
-G2L["169"]["Visible"] = false;
-G2L["169"]["Size"] = UDim2.new(1, 0, 1, 0);
-G2L["169"]["Name"] = [[MovementPage]];
-G2L["169"]["BackgroundTransparency"] = 1;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col1.Aim BotCard.Slider_Trigger Delay.Track.Knob
+G2L["169"] = Instance.new("Frame", G2L["165"]);
+G2L["169"]["BorderSizePixel"] = 0;
+G2L["169"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["169"]["AnchorPoint"] = Vector2.new(0.5, 0.5);
+G2L["169"]["Size"] = UDim2.new(0, 14, 0, 14);
+G2L["169"]["Position"] = UDim2.new(0, 0, 0.5, 0);
+G2L["169"]["Name"] = [[Knob]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MovementPage.Col1
-G2L["16a"] = Instance.new("ScrollingFrame", G2L["169"]);
-G2L["16a"]["CanvasSize"] = UDim2.new(0, 0, 0, 0);
-G2L["16a"]["Name"] = [[Col1]];
-G2L["16a"]["AutomaticCanvasSize"] = Enum.AutomaticSize.Y;
-G2L["16a"]["Size"] = UDim2.new(0.485, 0, 1, 0);
-G2L["16a"]["ScrollBarThickness"] = 0;
-G2L["16a"]["BackgroundTransparency"] = 1;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col1.Aim BotCard.Slider_Trigger Delay.Track.Knob.UICorner
+G2L["16a"] = Instance.new("UICorner", G2L["169"]);
+G2L["16a"]["CornerRadius"] = UDim.new(0, 999);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MovementPage.Col1.UIListLayout
-G2L["16b"] = Instance.new("UIListLayout", G2L["16a"]);
-G2L["16b"]["Padding"] = UDim.new(0, 12);
-G2L["16b"]["SortOrder"] = Enum.SortOrder.LayoutOrder;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2
+G2L["16b"] = Instance.new("ScrollingFrame", G2L["9e"]);
+G2L["16b"]["CanvasSize"] = UDim2.new(0, 0, 0, 0);
+G2L["16b"]["Name"] = [[Col2]];
+G2L["16b"]["AutomaticCanvasSize"] = Enum.AutomaticSize.Y;
+G2L["16b"]["Size"] = UDim2.new(0.485, 0, 1, 0);
+G2L["16b"]["Position"] = UDim2.new(0.515, 0, 0, 0);
+G2L["16b"]["ScrollBarThickness"] = 0;
+G2L["16b"]["BackgroundTransparency"] = 1;
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MovementPage.Col2
-G2L["16c"] = Instance.new("ScrollingFrame", G2L["169"]);
-G2L["16c"]["CanvasSize"] = UDim2.new(0, 0, 0, 0);
-G2L["16c"]["Name"] = [[Col2]];
-G2L["16c"]["AutomaticCanvasSize"] = Enum.AutomaticSize.Y;
-G2L["16c"]["Size"] = UDim2.new(0.485, 0, 1, 0);
-G2L["16c"]["Position"] = UDim2.new(0.515, 0, 0, 0);
-G2L["16c"]["ScrollBarThickness"] = 0;
-G2L["16c"]["BackgroundTransparency"] = 1;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.UIListLayout
+G2L["16c"] = Instance.new("UIListLayout", G2L["16b"]);
+G2L["16c"]["Padding"] = UDim.new(0, 12);
+G2L["16c"]["SortOrder"] = Enum.SortOrder.LayoutOrder;
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MovementPage.Col2.UIListLayout
-G2L["16d"] = Instance.new("UIListLayout", G2L["16c"]);
-G2L["16d"]["Padding"] = UDim.new(0, 12);
-G2L["16d"]["SortOrder"] = Enum.SortOrder.LayoutOrder;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.TargetCard
+G2L["16d"] = Instance.new("Frame", G2L["16b"]);
+G2L["16d"]["BorderSizePixel"] = 0;
+G2L["16d"]["BackgroundColor3"] = Color3.fromRGB(19, 14, 17);
+G2L["16d"]["AutomaticSize"] = Enum.AutomaticSize.Y;
+G2L["16d"]["Size"] = UDim2.new(1, 0, 0, 0);
+G2L["16d"]["Name"] = [[TargetCard]];
+G2L["16d"]["LayoutOrder"] = 1;
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage
-G2L["16e"] = Instance.new("Frame", G2L["9d"]);
-G2L["16e"]["Visible"] = false;
-G2L["16e"]["Size"] = UDim2.new(1, 0, 1, 0);
-G2L["16e"]["Name"] = [[VisualsPage]];
-G2L["16e"]["BackgroundTransparency"] = 1;
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1
-G2L["16f"] = Instance.new("ScrollingFrame", G2L["16e"]);
-G2L["16f"]["CanvasSize"] = UDim2.new(0, 0, 0, 0);
-G2L["16f"]["Name"] = [[Col1]];
-G2L["16f"]["AutomaticCanvasSize"] = Enum.AutomaticSize.Y;
-G2L["16f"]["Size"] = UDim2.new(0.485, 0, 1, 0);
-G2L["16f"]["ScrollBarThickness"] = 0;
-G2L["16f"]["BackgroundTransparency"] = 1;
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.UIListLayout
-G2L["170"] = Instance.new("UIListLayout", G2L["16f"]);
-G2L["170"]["Padding"] = UDim.new(0, 12);
-G2L["170"]["SortOrder"] = Enum.SortOrder.LayoutOrder;
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard
-G2L["171"] = Instance.new("Frame", G2L["16f"]);
-G2L["171"]["BorderSizePixel"] = 0;
-G2L["171"]["BackgroundColor3"] = Color3.fromRGB(19, 14, 17);
-G2L["171"]["AutomaticSize"] = Enum.AutomaticSize.Y;
-G2L["171"]["Size"] = UDim2.new(1, 0, 0, 0);
-G2L["171"]["Name"] = [[EspCard]];
-G2L["171"]["LayoutOrder"] = 1;
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.UICorner
-G2L["172"] = Instance.new("UICorner", G2L["171"]);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.TargetCard.UICorner
+G2L["16e"] = Instance.new("UICorner", G2L["16d"]);
 
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.UIStroke
-G2L["173"] = Instance.new("UIStroke", G2L["171"]);
-G2L["173"]["Thickness"] = 0.8;
-G2L["173"]["Color"] = Color3.fromRGB(37, 25, 29);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.TargetCard.UIStroke
+G2L["16f"] = Instance.new("UIStroke", G2L["16d"]);
+G2L["16f"]["Thickness"] = 0.8;
+G2L["16f"]["Color"] = Color3.fromRGB(37, 25, 29);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.UIPadding
-G2L["174"] = Instance.new("UIPadding", G2L["171"]);
-G2L["174"]["PaddingTop"] = UDim.new(0, 11);
-G2L["174"]["PaddingRight"] = UDim.new(0, 12);
-G2L["174"]["PaddingLeft"] = UDim.new(0, 12);
-G2L["174"]["PaddingBottom"] = UDim.new(0, 13);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.TargetCard.UIPadding
+G2L["170"] = Instance.new("UIPadding", G2L["16d"]);
+G2L["170"]["PaddingTop"] = UDim.new(0, 11);
+G2L["170"]["PaddingRight"] = UDim.new(0, 12);
+G2L["170"]["PaddingLeft"] = UDim.new(0, 12);
+G2L["170"]["PaddingBottom"] = UDim.new(0, 13);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.UIListLayout
-G2L["175"] = Instance.new("UIListLayout", G2L["171"]);
-G2L["175"]["Padding"] = UDim.new(0, 10);
-G2L["175"]["SortOrder"] = Enum.SortOrder.LayoutOrder;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.TargetCard.UIListLayout
+G2L["171"] = Instance.new("UIListLayout", G2L["16d"]);
+G2L["171"]["Padding"] = UDim.new(0, 10);
+G2L["171"]["SortOrder"] = Enum.SortOrder.LayoutOrder;
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Header
-G2L["176"] = Instance.new("Frame", G2L["171"]);
-G2L["176"]["Active"] = true;
-G2L["176"]["Size"] = UDim2.new(1, 0, 0, 18);
-G2L["176"]["Name"] = [[Header]];
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.TargetCard.Header
+G2L["172"] = Instance.new("Frame", G2L["16d"]);
+G2L["172"]["Active"] = true;
+G2L["172"]["Size"] = UDim2.new(1, 0, 0, 18);
+G2L["172"]["Name"] = [[Header]];
+G2L["172"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.TargetCard.Header.Title
+G2L["173"] = Instance.new("TextLabel", G2L["172"]);
+G2L["173"]["TextSize"] = 12;
+G2L["173"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["173"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["173"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
+G2L["173"]["BackgroundTransparency"] = 1;
+G2L["173"]["Size"] = UDim2.new(1, -20, 1, 0);
+G2L["173"]["Text"] = [[Target]];
+G2L["173"]["Name"] = [[Title]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.TargetCard.Header.Chevron
+G2L["174"] = Instance.new("TextLabel", G2L["172"]);
+G2L["174"]["TextSize"] = 14;
+G2L["174"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["174"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
+G2L["174"]["BackgroundTransparency"] = 1;
+G2L["174"]["Size"] = UDim2.new(0, 16, 0, 16);
+G2L["174"]["Text"] = [[▼]];
+G2L["174"]["Name"] = [[Chevron]];
+G2L["174"]["Position"] = UDim2.new(1, -22, 0.5, -8);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.TargetCard.Selector_Target Part
+G2L["175"] = Instance.new("Frame", G2L["16d"]);
+G2L["175"]["Size"] = UDim2.new(1, 0, 0, 21);
+G2L["175"]["Name"] = [[Selector_Target Part]];
+G2L["175"]["LayoutOrder"] = 5;
+G2L["175"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.TargetCard.Selector_Target Part.Title
+G2L["176"] = Instance.new("TextLabel", G2L["175"]);
+G2L["176"]["TextSize"] = 11;
+G2L["176"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["176"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
+G2L["176"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
 G2L["176"]["BackgroundTransparency"] = 1;
+G2L["176"]["Size"] = UDim2.new(1, -110, 1, 0);
+G2L["176"]["Text"] = [[Target Part]];
+G2L["176"]["Name"] = [[Title]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Header.Title
-G2L["177"] = Instance.new("TextLabel", G2L["176"]);
-G2L["177"]["TextSize"] = 12;
-G2L["177"]["TextXAlignment"] = Enum.TextXAlignment.Left;
-G2L["177"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["177"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
-G2L["177"]["BackgroundTransparency"] = 1;
-G2L["177"]["Size"] = UDim2.new(1, -20, 1, 0);
-G2L["177"]["Text"] = [[Esp]];
-G2L["177"]["Name"] = [[Title]];
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.TargetCard.Selector_Target Part.SelectBtn
+G2L["177"] = Instance.new("TextButton", G2L["175"]);
+G2L["177"]["AutoButtonColor"] = false;
+G2L["177"]["BackgroundColor3"] = Color3.fromRGB(26, 19, 23);
+G2L["177"]["Size"] = UDim2.new(0, 100, 0, 17);
+G2L["177"]["Text"] = [[]];
+G2L["177"]["Name"] = [[SelectBtn]];
+G2L["177"]["Position"] = UDim2.new(1, -100, 0.5, -8);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Header.Chevron
-G2L["178"] = Instance.new("TextLabel", G2L["176"]);
-G2L["178"]["TextSize"] = 14;
-G2L["178"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["178"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
-G2L["178"]["BackgroundTransparency"] = 1;
-G2L["178"]["Size"] = UDim2.new(0, 16, 0, 16);
-G2L["178"]["Text"] = [[▼]];
-G2L["178"]["Name"] = [[Chevron]];
-G2L["178"]["Position"] = UDim2.new(1, -22, 0.5, -8);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.TargetCard.Selector_Target Part.SelectBtn.UICorner
+G2L["178"] = Instance.new("UICorner", G2L["177"]);
+G2L["178"]["CornerRadius"] = UDim.new(0, 4);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Outline ESP
-G2L["179"] = Instance.new("Frame", G2L["171"]);
-G2L["179"]["Size"] = UDim2.new(1, 0, 0, 21);
-G2L["179"]["Name"] = [[Toggle_Outline ESP]];
-G2L["179"]["LayoutOrder"] = 1;
-G2L["179"]["BackgroundTransparency"] = 1;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.TargetCard.Selector_Target Part.SelectBtn.UIStroke
+G2L["179"] = Instance.new("UIStroke", G2L["177"]);
+G2L["179"]["Thickness"] = 0.8;
+G2L["179"]["Color"] = Color3.fromRGB(37, 25, 29);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Outline ESP.AccentBar
-G2L["17a"] = Instance.new("Frame", G2L["179"]);
-G2L["17a"]["BorderSizePixel"] = 0;
-G2L["17a"]["BackgroundColor3"] = Color3.fromRGB(247, 93, 83);
-G2L["17a"]["Size"] = UDim2.new(0, 2, 1, -4);
-G2L["17a"]["Position"] = UDim2.new(0, -12, 0, 2);
-G2L["17a"]["Name"] = [[AccentBar]];
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.TargetCard.Selector_Target Part.SelectBtn.Label
+G2L["17a"] = Instance.new("TextLabel", G2L["177"]);
+G2L["17a"]["TextSize"] = 9;
+G2L["17a"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["17a"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["17a"]["TextColor3"] = Color3.fromRGB(247, 93, 83);
 G2L["17a"]["BackgroundTransparency"] = 1;
+G2L["17a"]["Size"] = UDim2.new(1, -16, 1, 0);
+G2L["17a"]["Text"] = [[Head]];
+G2L["17a"]["Name"] = [[Label]];
+G2L["17a"]["Position"] = UDim2.new(0, 8, 0, 0);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Outline ESP.AccentBar.UICorner
-G2L["17b"] = Instance.new("UICorner", G2L["17a"]);
-G2L["17b"]["CornerRadius"] = UDim.new(0, 999);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.TargetCard.Selector_Team Check
+G2L["17b"] = Instance.new("Frame", G2L["16d"]);
+G2L["17b"]["Size"] = UDim2.new(1, 0, 0, 21);
+G2L["17b"]["Name"] = [[Selector_Team Check]];
+G2L["17b"]["LayoutOrder"] = 6;
+G2L["17b"]["BackgroundTransparency"] = 1;
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Outline ESP.TextContainer
-G2L["17c"] = Instance.new("Frame", G2L["179"]);
-G2L["17c"]["Size"] = UDim2.new(1, -80, 1, 0);
-G2L["17c"]["Name"] = [[TextContainer]];
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.TargetCard.Selector_Team Check.Title
+G2L["17c"] = Instance.new("TextLabel", G2L["17b"]);
+G2L["17c"]["TextSize"] = 11;
+G2L["17c"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["17c"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
+G2L["17c"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
 G2L["17c"]["BackgroundTransparency"] = 1;
+G2L["17c"]["Size"] = UDim2.new(1, -110, 1, 0);
+G2L["17c"]["Text"] = [[Team Check]];
+G2L["17c"]["Name"] = [[Title]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Outline ESP.TextContainer.Title
-G2L["17d"] = Instance.new("TextLabel", G2L["17c"]);
-G2L["17d"]["TextSize"] = 11;
-G2L["17d"]["TextXAlignment"] = Enum.TextXAlignment.Left;
-G2L["17d"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
-G2L["17d"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
-G2L["17d"]["BackgroundTransparency"] = 1;
-G2L["17d"]["Size"] = UDim2.new(1, 0, 1, 0);
-G2L["17d"]["Text"] = [[Outline ESP]];
-G2L["17d"]["Name"] = [[Title]];
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.TargetCard.Selector_Team Check.SelectBtn
+G2L["17d"] = Instance.new("TextButton", G2L["17b"]);
+G2L["17d"]["AutoButtonColor"] = false;
+G2L["17d"]["BackgroundColor3"] = Color3.fromRGB(26, 19, 23);
+G2L["17d"]["Size"] = UDim2.new(0, 100, 0, 17);
+G2L["17d"]["Text"] = [[]];
+G2L["17d"]["Name"] = [[SelectBtn]];
+G2L["17d"]["Position"] = UDim2.new(1, -100, 0.5, -8);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Outline ESP.KeyBadge
-G2L["17e"] = Instance.new("TextButton", G2L["179"]);
-G2L["17e"]["AutoButtonColor"] = false;
-G2L["17e"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
-G2L["17e"]["BackgroundColor3"] = Color3.fromRGB(26, 19, 23);
-G2L["17e"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["17e"]["Size"] = UDim2.new(0, 24, 0, 14);
-G2L["17e"]["Text"] = [[-]];
-G2L["17e"]["Name"] = [[KeyBadge]];
-G2L["17e"]["Position"] = UDim2.new(1, -92, 0.5, -7);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.TargetCard.Selector_Team Check.SelectBtn.UICorner
+G2L["17e"] = Instance.new("UICorner", G2L["17d"]);
+G2L["17e"]["CornerRadius"] = UDim.new(0, 4);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Outline ESP.KeyBadge.UICorner
-G2L["17f"] = Instance.new("UICorner", G2L["17e"]);
-G2L["17f"]["CornerRadius"] = UDim.new(0, 3);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.TargetCard.Selector_Team Check.SelectBtn.UIStroke
+G2L["17f"] = Instance.new("UIStroke", G2L["17d"]);
+G2L["17f"]["Thickness"] = 0.8;
+G2L["17f"]["Color"] = Color3.fromRGB(37, 25, 29);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Outline ESP.KeyBadge.UIStroke
-G2L["180"] = Instance.new("UIStroke", G2L["17e"]);
-G2L["180"]["Thickness"] = 0.8;
-G2L["180"]["Color"] = Color3.fromRGB(37, 25, 29);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.TargetCard.Selector_Team Check.SelectBtn.Label
+G2L["180"] = Instance.new("TextLabel", G2L["17d"]);
+G2L["180"]["TextSize"] = 9;
+G2L["180"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["180"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["180"]["TextColor3"] = Color3.fromRGB(247, 93, 83);
+G2L["180"]["BackgroundTransparency"] = 1;
+G2L["180"]["Size"] = UDim2.new(1, -16, 1, 0);
+G2L["180"]["Text"] = [[Enemy]];
+G2L["180"]["Name"] = [[Label]];
+G2L["180"]["Position"] = UDim2.new(0, 8, 0, 0);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Outline ESP.FavBtn
-G2L["181"] = Instance.new("TextButton", G2L["179"]);
-G2L["181"]["TextSize"] = 14;
-G2L["181"]["AutoButtonColor"] = false;
-G2L["181"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
-G2L["181"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["181"]["BackgroundTransparency"] = 1;
-G2L["181"]["Size"] = UDim2.new(0, 14, 0, 14);
-G2L["181"]["Text"] = [[☆]];
-G2L["181"]["Name"] = [[FavBtn]];
-G2L["181"]["Position"] = UDim2.new(1, -64, 0.5, -7);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.AimIgnoreCard
+G2L["181"] = Instance.new("Frame", G2L["16b"]);
+G2L["181"]["BorderSizePixel"] = 0;
+G2L["181"]["BackgroundColor3"] = Color3.fromRGB(19, 14, 17);
+G2L["181"]["AutomaticSize"] = Enum.AutomaticSize.Y;
+G2L["181"]["Size"] = UDim2.new(1, 0, 0, 0);
+G2L["181"]["Name"] = [[AimIgnoreCard]];
+G2L["181"]["LayoutOrder"] = 2;
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Outline ESP.HelpBtn
-G2L["182"] = Instance.new("TextButton", G2L["179"]);
-G2L["182"]["TextSize"] = 11;
-G2L["182"]["AutoButtonColor"] = false;
-G2L["182"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
-G2L["182"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["182"]["BackgroundTransparency"] = 1;
-G2L["182"]["Size"] = UDim2.new(0, 14, 0, 14);
-G2L["182"]["Text"] = [[?]];
-G2L["182"]["Name"] = [[HelpBtn]];
-G2L["182"]["Position"] = UDim2.new(1, -46, 0.5, -7);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.AimIgnoreCard.UICorner
+G2L["182"] = Instance.new("UICorner", G2L["181"]);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Outline ESP.Switch
-G2L["183"] = Instance.new("TextButton", G2L["179"]);
-G2L["183"]["AutoButtonColor"] = false;
-G2L["183"]["BackgroundColor3"] = Color3.fromRGB(37, 29, 33);
-G2L["183"]["Size"] = UDim2.new(0, 32, 0, 16);
-G2L["183"]["Text"] = [[]];
-G2L["183"]["Name"] = [[Switch]];
-G2L["183"]["Position"] = UDim2.new(1, -16, 0.5, -8);
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.AimIgnoreCard.UIStroke
+G2L["183"] = Instance.new("UIStroke", G2L["181"]);
+G2L["183"]["Thickness"] = 0.8;
+G2L["183"]["Color"] = Color3.fromRGB(37, 25, 29);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Outline ESP.Switch.UICorner
-G2L["184"] = Instance.new("UICorner", G2L["183"]);
-G2L["184"]["CornerRadius"] = UDim.new(0, 999);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.AimIgnoreCard.UIPadding
+G2L["184"] = Instance.new("UIPadding", G2L["181"]);
+G2L["184"]["PaddingTop"] = UDim.new(0, 11);
+G2L["184"]["PaddingRight"] = UDim.new(0, 12);
+G2L["184"]["PaddingLeft"] = UDim.new(0, 12);
+G2L["184"]["PaddingBottom"] = UDim.new(0, 13);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Outline ESP.Switch.Knob
-G2L["185"] = Instance.new("Frame", G2L["183"]);
-G2L["185"]["BorderSizePixel"] = 0;
-G2L["185"]["BackgroundColor3"] = Color3.fromRGB(79, 69, 74);
-G2L["185"]["Size"] = UDim2.new(0, 12, 0, 12);
-G2L["185"]["Position"] = UDim2.new(0, 2, 0.5, -6);
-G2L["185"]["Name"] = [[Knob]];
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.AimIgnoreCard.UIListLayout
+G2L["185"] = Instance.new("UIListLayout", G2L["181"]);
+G2L["185"]["Padding"] = UDim.new(0, 10);
+G2L["185"]["SortOrder"] = Enum.SortOrder.LayoutOrder;
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Outline ESP.Switch.Knob.UICorner
-G2L["186"] = Instance.new("UICorner", G2L["185"]);
-G2L["186"]["CornerRadius"] = UDim.new(0, 999);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.AimIgnoreCard.Header
+G2L["186"] = Instance.new("Frame", G2L["181"]);
+G2L["186"]["Active"] = true;
+G2L["186"]["Size"] = UDim2.new(1, 0, 0, 18);
+G2L["186"]["Name"] = [[Header]];
+G2L["186"]["BackgroundTransparency"] = 1;
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Name ESP
-G2L["187"] = Instance.new("Frame", G2L["171"]);
-G2L["187"]["Size"] = UDim2.new(1, 0, 0, 21);
-G2L["187"]["Name"] = [[Toggle_Name ESP]];
-G2L["187"]["LayoutOrder"] = 2;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.AimIgnoreCard.Header.Title
+G2L["187"] = Instance.new("TextLabel", G2L["186"]);
+G2L["187"]["TextSize"] = 12;
+G2L["187"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["187"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["187"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
 G2L["187"]["BackgroundTransparency"] = 1;
+G2L["187"]["Size"] = UDim2.new(1, -20, 1, 0);
+G2L["187"]["Text"] = [[Ignore]];
+G2L["187"]["Name"] = [[Title]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Name ESP.AccentBar
-G2L["188"] = Instance.new("Frame", G2L["187"]);
-G2L["188"]["BorderSizePixel"] = 0;
-G2L["188"]["BackgroundColor3"] = Color3.fromRGB(247, 93, 83);
-G2L["188"]["Size"] = UDim2.new(0, 2, 1, -4);
-G2L["188"]["Position"] = UDim2.new(0, -12, 0, 2);
-G2L["188"]["Name"] = [[AccentBar]];
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.AimIgnoreCard.Header.Chevron
+G2L["188"] = Instance.new("TextLabel", G2L["186"]);
+G2L["188"]["TextSize"] = 14;
+G2L["188"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["188"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
 G2L["188"]["BackgroundTransparency"] = 1;
+G2L["188"]["Size"] = UDim2.new(0, 16, 0, 16);
+G2L["188"]["Text"] = [[▼]];
+G2L["188"]["Name"] = [[Chevron]];
+G2L["188"]["Position"] = UDim2.new(1, -22, 0.5, -8);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Name ESP.AccentBar.UICorner
-G2L["189"] = Instance.new("UICorner", G2L["188"]);
-G2L["189"]["CornerRadius"] = UDim.new(0, 999);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.AimIgnoreCard.Toggle_Aim Ignore Friends
+G2L["189"] = Instance.new("Frame", G2L["181"]);
+G2L["189"]["Size"] = UDim2.new(1, 0, 0, 21);
+G2L["189"]["Name"] = [[Toggle_Aim Ignore Friends]];
+G2L["189"]["LayoutOrder"] = 1;
+G2L["189"]["BackgroundTransparency"] = 1;
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Name ESP.TextContainer
-G2L["18a"] = Instance.new("Frame", G2L["187"]);
-G2L["18a"]["Size"] = UDim2.new(1, -80, 1, 0);
-G2L["18a"]["Name"] = [[TextContainer]];
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.AimIgnoreCard.Toggle_Aim Ignore Friends.AccentBar
+G2L["18a"] = Instance.new("Frame", G2L["189"]);
+G2L["18a"]["BorderSizePixel"] = 0;
+G2L["18a"]["BackgroundColor3"] = Color3.fromRGB(247, 93, 83);
+G2L["18a"]["Size"] = UDim2.new(0, 2, 1, -4);
+G2L["18a"]["Position"] = UDim2.new(0, -12, 0, 2);
+G2L["18a"]["Name"] = [[AccentBar]];
 G2L["18a"]["BackgroundTransparency"] = 1;
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Name ESP.TextContainer.Title
-G2L["18b"] = Instance.new("TextLabel", G2L["18a"]);
-G2L["18b"]["TextSize"] = 11;
-G2L["18b"]["TextXAlignment"] = Enum.TextXAlignment.Left;
-G2L["18b"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
-G2L["18b"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
-G2L["18b"]["BackgroundTransparency"] = 1;
-G2L["18b"]["Size"] = UDim2.new(1, 0, 1, 0);
-G2L["18b"]["Text"] = [[Name ESP]];
-G2L["18b"]["Name"] = [[Title]];
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.AimIgnoreCard.Toggle_Aim Ignore Friends.AccentBar.UICorner
+G2L["18b"] = Instance.new("UICorner", G2L["18a"]);
+G2L["18b"]["CornerRadius"] = UDim.new(0, 999);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Name ESP.KeyBadge
-G2L["18c"] = Instance.new("TextButton", G2L["187"]);
-G2L["18c"]["AutoButtonColor"] = false;
-G2L["18c"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
-G2L["18c"]["BackgroundColor3"] = Color3.fromRGB(26, 19, 23);
-G2L["18c"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["18c"]["Size"] = UDim2.new(0, 24, 0, 14);
-G2L["18c"]["Text"] = [[-]];
-G2L["18c"]["Name"] = [[KeyBadge]];
-G2L["18c"]["Position"] = UDim2.new(1, -92, 0.5, -7);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.AimIgnoreCard.Toggle_Aim Ignore Friends.TextContainer
+G2L["18c"] = Instance.new("Frame", G2L["189"]);
+G2L["18c"]["Size"] = UDim2.new(1, -80, 1, 0);
+G2L["18c"]["Name"] = [[TextContainer]];
+G2L["18c"]["BackgroundTransparency"] = 1;
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Name ESP.KeyBadge.UICorner
-G2L["18d"] = Instance.new("UICorner", G2L["18c"]);
-G2L["18d"]["CornerRadius"] = UDim.new(0, 3);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.AimIgnoreCard.Toggle_Aim Ignore Friends.TextContainer.Title
+G2L["18d"] = Instance.new("TextLabel", G2L["18c"]);
+G2L["18d"]["TextSize"] = 11;
+G2L["18d"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["18d"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
+G2L["18d"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
+G2L["18d"]["BackgroundTransparency"] = 1;
+G2L["18d"]["Size"] = UDim2.new(1, 0, 1, 0);
+G2L["18d"]["Text"] = [[Ignore Friends]];
+G2L["18d"]["Name"] = [[Title]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Name ESP.KeyBadge.UIStroke
-G2L["18e"] = Instance.new("UIStroke", G2L["18c"]);
-G2L["18e"]["Thickness"] = 0.8;
-G2L["18e"]["Color"] = Color3.fromRGB(37, 25, 29);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.AimIgnoreCard.Toggle_Aim Ignore Friends.KeyBadge
+G2L["18e"] = Instance.new("TextButton", G2L["189"]);
+G2L["18e"]["AutoButtonColor"] = false;
+G2L["18e"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
+G2L["18e"]["BackgroundColor3"] = Color3.fromRGB(26, 19, 23);
+G2L["18e"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["18e"]["Size"] = UDim2.new(0, 24, 0, 14);
+G2L["18e"]["Text"] = [[]];
+G2L["18e"]["Name"] = [[KeyBadge]];
+G2L["18e"]["Position"] = UDim2.new(1, -92, 0.5, -7);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Name ESP.FavBtn
-G2L["18f"] = Instance.new("TextButton", G2L["187"]);
-G2L["18f"]["TextSize"] = 14;
-G2L["18f"]["AutoButtonColor"] = false;
-G2L["18f"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
-G2L["18f"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["18f"]["BackgroundTransparency"] = 1;
-G2L["18f"]["Size"] = UDim2.new(0, 14, 0, 14);
-G2L["18f"]["Text"] = [[☆]];
-G2L["18f"]["Name"] = [[FavBtn]];
-G2L["18f"]["Position"] = UDim2.new(1, -64, 0.5, -7);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.AimIgnoreCard.Toggle_Aim Ignore Friends.KeyBadge.UICorner
+G2L["18f"] = Instance.new("UICorner", G2L["18e"]);
+G2L["18f"]["CornerRadius"] = UDim.new(0, 3);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Name ESP.HelpBtn
-G2L["190"] = Instance.new("TextButton", G2L["187"]);
-G2L["190"]["TextSize"] = 11;
-G2L["190"]["AutoButtonColor"] = false;
-G2L["190"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
-G2L["190"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["190"]["BackgroundTransparency"] = 1;
-G2L["190"]["Size"] = UDim2.new(0, 14, 0, 14);
-G2L["190"]["Text"] = [[?]];
-G2L["190"]["Name"] = [[HelpBtn]];
-G2L["190"]["Position"] = UDim2.new(1, -46, 0.5, -7);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.AimIgnoreCard.Toggle_Aim Ignore Friends.KeyBadge.UIStroke
+G2L["190"] = Instance.new("UIStroke", G2L["18e"]);
+G2L["190"]["Thickness"] = 0.8;
+G2L["190"]["Color"] = Color3.fromRGB(37, 25, 29);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Name ESP.Switch
-G2L["191"] = Instance.new("TextButton", G2L["187"]);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.AimIgnoreCard.Toggle_Aim Ignore Friends.FavBtn
+G2L["191"] = Instance.new("TextButton", G2L["189"]);
+G2L["191"]["TextSize"] = 14;
 G2L["191"]["AutoButtonColor"] = false;
-G2L["191"]["BackgroundColor3"] = Color3.fromRGB(37, 29, 33);
-G2L["191"]["Size"] = UDim2.new(0, 32, 0, 16);
-G2L["191"]["Text"] = [[]];
-G2L["191"]["Name"] = [[Switch]];
-G2L["191"]["Position"] = UDim2.new(1, -16, 0.5, -8);
+G2L["191"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
+G2L["191"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["191"]["BackgroundTransparency"] = 1;
+G2L["191"]["Size"] = UDim2.new(0, 14, 0, 14);
+G2L["191"]["Text"] = [[☆]];
+G2L["191"]["Name"] = [[FavBtn]];
+G2L["191"]["Position"] = UDim2.new(1, -64, 0.5, -7);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Name ESP.Switch.UICorner
-G2L["192"] = Instance.new("UICorner", G2L["191"]);
-G2L["192"]["CornerRadius"] = UDim.new(0, 999);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.AimIgnoreCard.Toggle_Aim Ignore Friends.HelpBtn
+G2L["192"] = Instance.new("TextButton", G2L["189"]);
+G2L["192"]["TextSize"] = 11;
+G2L["192"]["AutoButtonColor"] = false;
+G2L["192"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
+G2L["192"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["192"]["BackgroundTransparency"] = 1;
+G2L["192"]["Size"] = UDim2.new(0, 14, 0, 14);
+G2L["192"]["Text"] = [[?]];
+G2L["192"]["Name"] = [[HelpBtn]];
+G2L["192"]["Position"] = UDim2.new(1, -46, 0.5, -7);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Name ESP.Switch.Knob
-G2L["193"] = Instance.new("Frame", G2L["191"]);
-G2L["193"]["BorderSizePixel"] = 0;
-G2L["193"]["BackgroundColor3"] = Color3.fromRGB(79, 69, 74);
-G2L["193"]["Size"] = UDim2.new(0, 12, 0, 12);
-G2L["193"]["Position"] = UDim2.new(0, 2, 0.5, -6);
-G2L["193"]["Name"] = [[Knob]];
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.AimIgnoreCard.Toggle_Aim Ignore Friends.Switch
+G2L["193"] = Instance.new("TextButton", G2L["189"]);
+G2L["193"]["AutoButtonColor"] = false;
+G2L["193"]["BackgroundColor3"] = Color3.fromRGB(37, 29, 33);
+G2L["193"]["Size"] = UDim2.new(0, 32, 0, 16);
+G2L["193"]["Text"] = [[]];
+G2L["193"]["Name"] = [[Switch]];
+G2L["193"]["Position"] = UDim2.new(1, -16, 0.5, -8);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Name ESP.Switch.Knob.UICorner
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.AimIgnoreCard.Toggle_Aim Ignore Friends.Switch.UICorner
 G2L["194"] = Instance.new("UICorner", G2L["193"]);
 G2L["194"]["CornerRadius"] = UDim.new(0, 999);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Distance ESP
-G2L["195"] = Instance.new("Frame", G2L["171"]);
-G2L["195"]["Size"] = UDim2.new(1, 0, 0, 21);
-G2L["195"]["Name"] = [[Toggle_Distance ESP]];
-G2L["195"]["LayoutOrder"] = 3;
-G2L["195"]["BackgroundTransparency"] = 1;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.AimIgnoreCard.Toggle_Aim Ignore Friends.Switch.Knob
+G2L["195"] = Instance.new("Frame", G2L["193"]);
+G2L["195"]["BorderSizePixel"] = 0;
+G2L["195"]["BackgroundColor3"] = Color3.fromRGB(79, 69, 74);
+G2L["195"]["Size"] = UDim2.new(0, 12, 0, 12);
+G2L["195"]["Position"] = UDim2.new(0, 2, 0.5, -6);
+G2L["195"]["Name"] = [[Knob]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Distance ESP.AccentBar
-G2L["196"] = Instance.new("Frame", G2L["195"]);
-G2L["196"]["BorderSizePixel"] = 0;
-G2L["196"]["BackgroundColor3"] = Color3.fromRGB(247, 93, 83);
-G2L["196"]["Size"] = UDim2.new(0, 2, 1, -4);
-G2L["196"]["Position"] = UDim2.new(0, -12, 0, 2);
-G2L["196"]["Name"] = [[AccentBar]];
-G2L["196"]["BackgroundTransparency"] = 1;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.AimIgnoreCard.Toggle_Aim Ignore Friends.Switch.Knob.UICorner
+G2L["196"] = Instance.new("UICorner", G2L["195"]);
+G2L["196"]["CornerRadius"] = UDim.new(0, 999);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Distance ESP.AccentBar.UICorner
-G2L["197"] = Instance.new("UICorner", G2L["196"]);
-G2L["197"]["CornerRadius"] = UDim.new(0, 999);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.AimIgnoreCard.Toggle_Aim Ignore Dead
+G2L["197"] = Instance.new("Frame", G2L["181"]);
+G2L["197"]["Size"] = UDim2.new(1, 0, 0, 21);
+G2L["197"]["Name"] = [[Toggle_Aim Ignore Dead]];
+G2L["197"]["LayoutOrder"] = 2;
+G2L["197"]["BackgroundTransparency"] = 1;
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Distance ESP.TextContainer
-G2L["198"] = Instance.new("Frame", G2L["195"]);
-G2L["198"]["Size"] = UDim2.new(1, -80, 1, 0);
-G2L["198"]["Name"] = [[TextContainer]];
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.AimIgnoreCard.Toggle_Aim Ignore Dead.AccentBar
+G2L["198"] = Instance.new("Frame", G2L["197"]);
+G2L["198"]["BorderSizePixel"] = 0;
+G2L["198"]["BackgroundColor3"] = Color3.fromRGB(247, 93, 83);
+G2L["198"]["Size"] = UDim2.new(0, 2, 1, -4);
+G2L["198"]["Position"] = UDim2.new(0, -12, 0, 2);
+G2L["198"]["Name"] = [[AccentBar]];
 G2L["198"]["BackgroundTransparency"] = 1;
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Distance ESP.TextContainer.Title
-G2L["199"] = Instance.new("TextLabel", G2L["198"]);
-G2L["199"]["TextSize"] = 11;
-G2L["199"]["TextXAlignment"] = Enum.TextXAlignment.Left;
-G2L["199"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
-G2L["199"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
-G2L["199"]["BackgroundTransparency"] = 1;
-G2L["199"]["Size"] = UDim2.new(1, 0, 1, 0);
-G2L["199"]["Text"] = [[Distance ESP]];
-G2L["199"]["Name"] = [[Title]];
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.AimIgnoreCard.Toggle_Aim Ignore Dead.AccentBar.UICorner
+G2L["199"] = Instance.new("UICorner", G2L["198"]);
+G2L["199"]["CornerRadius"] = UDim.new(0, 999);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Distance ESP.KeyBadge
-G2L["19a"] = Instance.new("TextButton", G2L["195"]);
-G2L["19a"]["AutoButtonColor"] = false;
-G2L["19a"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
-G2L["19a"]["BackgroundColor3"] = Color3.fromRGB(26, 19, 23);
-G2L["19a"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["19a"]["Size"] = UDim2.new(0, 24, 0, 14);
-G2L["19a"]["Text"] = [[-]];
-G2L["19a"]["Name"] = [[KeyBadge]];
-G2L["19a"]["Position"] = UDim2.new(1, -92, 0.5, -7);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.AimIgnoreCard.Toggle_Aim Ignore Dead.TextContainer
+G2L["19a"] = Instance.new("Frame", G2L["197"]);
+G2L["19a"]["Size"] = UDim2.new(1, -80, 1, 0);
+G2L["19a"]["Name"] = [[TextContainer]];
+G2L["19a"]["BackgroundTransparency"] = 1;
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Distance ESP.KeyBadge.UICorner
-G2L["19b"] = Instance.new("UICorner", G2L["19a"]);
-G2L["19b"]["CornerRadius"] = UDim.new(0, 3);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.AimIgnoreCard.Toggle_Aim Ignore Dead.TextContainer.Title
+G2L["19b"] = Instance.new("TextLabel", G2L["19a"]);
+G2L["19b"]["TextSize"] = 11;
+G2L["19b"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["19b"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
+G2L["19b"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
+G2L["19b"]["BackgroundTransparency"] = 1;
+G2L["19b"]["Size"] = UDim2.new(1, 0, 1, 0);
+G2L["19b"]["Text"] = [[Ignore Dead]];
+G2L["19b"]["Name"] = [[Title]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Distance ESP.KeyBadge.UIStroke
-G2L["19c"] = Instance.new("UIStroke", G2L["19a"]);
-G2L["19c"]["Thickness"] = 0.8;
-G2L["19c"]["Color"] = Color3.fromRGB(37, 25, 29);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.AimIgnoreCard.Toggle_Aim Ignore Dead.KeyBadge
+G2L["19c"] = Instance.new("TextButton", G2L["197"]);
+G2L["19c"]["AutoButtonColor"] = false;
+G2L["19c"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
+G2L["19c"]["BackgroundColor3"] = Color3.fromRGB(26, 19, 23);
+G2L["19c"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["19c"]["Size"] = UDim2.new(0, 24, 0, 14);
+G2L["19c"]["Text"] = [[]];
+G2L["19c"]["Name"] = [[KeyBadge]];
+G2L["19c"]["Position"] = UDim2.new(1, -92, 0.5, -7);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Distance ESP.FavBtn
-G2L["19d"] = Instance.new("TextButton", G2L["195"]);
-G2L["19d"]["TextSize"] = 14;
-G2L["19d"]["AutoButtonColor"] = false;
-G2L["19d"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
-G2L["19d"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["19d"]["BackgroundTransparency"] = 1;
-G2L["19d"]["Size"] = UDim2.new(0, 14, 0, 14);
-G2L["19d"]["Text"] = [[☆]];
-G2L["19d"]["Name"] = [[FavBtn]];
-G2L["19d"]["Position"] = UDim2.new(1, -64, 0.5, -7);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.AimIgnoreCard.Toggle_Aim Ignore Dead.KeyBadge.UICorner
+G2L["19d"] = Instance.new("UICorner", G2L["19c"]);
+G2L["19d"]["CornerRadius"] = UDim.new(0, 3);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Distance ESP.HelpBtn
-G2L["19e"] = Instance.new("TextButton", G2L["195"]);
-G2L["19e"]["TextSize"] = 11;
-G2L["19e"]["AutoButtonColor"] = false;
-G2L["19e"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
-G2L["19e"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["19e"]["BackgroundTransparency"] = 1;
-G2L["19e"]["Size"] = UDim2.new(0, 14, 0, 14);
-G2L["19e"]["Text"] = [[?]];
-G2L["19e"]["Name"] = [[HelpBtn]];
-G2L["19e"]["Position"] = UDim2.new(1, -46, 0.5, -7);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.AimIgnoreCard.Toggle_Aim Ignore Dead.KeyBadge.UIStroke
+G2L["19e"] = Instance.new("UIStroke", G2L["19c"]);
+G2L["19e"]["Thickness"] = 0.8;
+G2L["19e"]["Color"] = Color3.fromRGB(37, 25, 29);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Distance ESP.Switch
-G2L["19f"] = Instance.new("TextButton", G2L["195"]);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.AimIgnoreCard.Toggle_Aim Ignore Dead.FavBtn
+G2L["19f"] = Instance.new("TextButton", G2L["197"]);
+G2L["19f"]["TextSize"] = 14;
 G2L["19f"]["AutoButtonColor"] = false;
-G2L["19f"]["BackgroundColor3"] = Color3.fromRGB(37, 29, 33);
-G2L["19f"]["Size"] = UDim2.new(0, 32, 0, 16);
-G2L["19f"]["Text"] = [[]];
-G2L["19f"]["Name"] = [[Switch]];
-G2L["19f"]["Position"] = UDim2.new(1, -16, 0.5, -8);
+G2L["19f"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
+G2L["19f"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["19f"]["BackgroundTransparency"] = 1;
+G2L["19f"]["Size"] = UDim2.new(0, 14, 0, 14);
+G2L["19f"]["Text"] = [[☆]];
+G2L["19f"]["Name"] = [[FavBtn]];
+G2L["19f"]["Position"] = UDim2.new(1, -64, 0.5, -7);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Distance ESP.Switch.UICorner
-G2L["1a0"] = Instance.new("UICorner", G2L["19f"]);
-G2L["1a0"]["CornerRadius"] = UDim.new(0, 999);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.AimIgnoreCard.Toggle_Aim Ignore Dead.HelpBtn
+G2L["1a0"] = Instance.new("TextButton", G2L["197"]);
+G2L["1a0"]["TextSize"] = 11;
+G2L["1a0"]["AutoButtonColor"] = false;
+G2L["1a0"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
+G2L["1a0"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["1a0"]["BackgroundTransparency"] = 1;
+G2L["1a0"]["Size"] = UDim2.new(0, 14, 0, 14);
+G2L["1a0"]["Text"] = [[?]];
+G2L["1a0"]["Name"] = [[HelpBtn]];
+G2L["1a0"]["Position"] = UDim2.new(1, -46, 0.5, -7);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Distance ESP.Switch.Knob
-G2L["1a1"] = Instance.new("Frame", G2L["19f"]);
-G2L["1a1"]["BorderSizePixel"] = 0;
-G2L["1a1"]["BackgroundColor3"] = Color3.fromRGB(79, 69, 74);
-G2L["1a1"]["Size"] = UDim2.new(0, 12, 0, 12);
-G2L["1a1"]["Position"] = UDim2.new(0, 2, 0.5, -6);
-G2L["1a1"]["Name"] = [[Knob]];
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.AimIgnoreCard.Toggle_Aim Ignore Dead.Switch
+G2L["1a1"] = Instance.new("TextButton", G2L["197"]);
+G2L["1a1"]["AutoButtonColor"] = false;
+G2L["1a1"]["BackgroundColor3"] = Color3.fromRGB(37, 29, 33);
+G2L["1a1"]["Size"] = UDim2.new(0, 32, 0, 16);
+G2L["1a1"]["Text"] = [[]];
+G2L["1a1"]["Name"] = [[Switch]];
+G2L["1a1"]["Position"] = UDim2.new(1, -16, 0.5, -8);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Distance ESP.Switch.Knob.UICorner
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.AimIgnoreCard.Toggle_Aim Ignore Dead.Switch.UICorner
 G2L["1a2"] = Instance.new("UICorner", G2L["1a1"]);
 G2L["1a2"]["CornerRadius"] = UDim.new(0, 999);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_ESP
-G2L["1a3"] = Instance.new("Frame", G2L["171"]);
-G2L["1a3"]["Size"] = UDim2.new(1, 0, 0, 21);
-G2L["1a3"]["Name"] = [[Toggle_ESP]];
-G2L["1a3"]["LayoutOrder"] = -10;
-G2L["1a3"]["BackgroundTransparency"] = 1;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.AimIgnoreCard.Toggle_Aim Ignore Dead.Switch.Knob
+G2L["1a3"] = Instance.new("Frame", G2L["1a1"]);
+G2L["1a3"]["BorderSizePixel"] = 0;
+G2L["1a3"]["BackgroundColor3"] = Color3.fromRGB(79, 69, 74);
+G2L["1a3"]["Size"] = UDim2.new(0, 12, 0, 12);
+G2L["1a3"]["Position"] = UDim2.new(0, 2, 0.5, -6);
+G2L["1a3"]["Name"] = [[Knob]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_ESP.AccentBar
-G2L["1a4"] = Instance.new("Frame", G2L["1a3"]);
-G2L["1a4"]["BorderSizePixel"] = 0;
-G2L["1a4"]["BackgroundColor3"] = Color3.fromRGB(247, 93, 83);
-G2L["1a4"]["Size"] = UDim2.new(0, 2, 1, -4);
-G2L["1a4"]["Position"] = UDim2.new(0, -12, 0, 2);
-G2L["1a4"]["Name"] = [[AccentBar]];
-G2L["1a4"]["BackgroundTransparency"] = 1;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.AimIgnoreCard.Toggle_Aim Ignore Dead.Switch.Knob.UICorner
+G2L["1a4"] = Instance.new("UICorner", G2L["1a3"]);
+G2L["1a4"]["CornerRadius"] = UDim.new(0, 999);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_ESP.AccentBar.UICorner
-G2L["1a5"] = Instance.new("UICorner", G2L["1a4"]);
-G2L["1a5"]["CornerRadius"] = UDim.new(0, 999);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.AimIgnoreCard.Toggle_Aim Ignore NPC
+G2L["1a5"] = Instance.new("Frame", G2L["181"]);
+G2L["1a5"]["Size"] = UDim2.new(1, 0, 0, 21);
+G2L["1a5"]["Name"] = [[Toggle_Aim Ignore NPC]];
+G2L["1a5"]["LayoutOrder"] = 3;
+G2L["1a5"]["BackgroundTransparency"] = 1;
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_ESP.TextContainer
-G2L["1a6"] = Instance.new("Frame", G2L["1a3"]);
-G2L["1a6"]["Size"] = UDim2.new(1, -80, 1, 0);
-G2L["1a6"]["Name"] = [[TextContainer]];
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.AimIgnoreCard.Toggle_Aim Ignore NPC.AccentBar
+G2L["1a6"] = Instance.new("Frame", G2L["1a5"]);
+G2L["1a6"]["BorderSizePixel"] = 0;
+G2L["1a6"]["BackgroundColor3"] = Color3.fromRGB(247, 93, 83);
+G2L["1a6"]["Size"] = UDim2.new(0, 2, 1, -4);
+G2L["1a6"]["Position"] = UDim2.new(0, -12, 0, 2);
+G2L["1a6"]["Name"] = [[AccentBar]];
 G2L["1a6"]["BackgroundTransparency"] = 1;
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_ESP.TextContainer.Title
-G2L["1a7"] = Instance.new("TextLabel", G2L["1a6"]);
-G2L["1a7"]["TextSize"] = 11;
-G2L["1a7"]["TextXAlignment"] = Enum.TextXAlignment.Left;
-G2L["1a7"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
-G2L["1a7"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
-G2L["1a7"]["BackgroundTransparency"] = 1;
-G2L["1a7"]["Size"] = UDim2.new(1, 0, 1, 0);
-G2L["1a7"]["Text"] = [[ESP]];
-G2L["1a7"]["Name"] = [[Title]];
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.AimIgnoreCard.Toggle_Aim Ignore NPC.AccentBar.UICorner
+G2L["1a7"] = Instance.new("UICorner", G2L["1a6"]);
+G2L["1a7"]["CornerRadius"] = UDim.new(0, 999);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_ESP.KeyBadge
-G2L["1a8"] = Instance.new("TextButton", G2L["1a3"]);
-G2L["1a8"]["AutoButtonColor"] = false;
-G2L["1a8"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
-G2L["1a8"]["BackgroundColor3"] = Color3.fromRGB(26, 19, 23);
-G2L["1a8"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["1a8"]["Size"] = UDim2.new(0, 24, 0, 14);
-G2L["1a8"]["Text"] = [[]];
-G2L["1a8"]["Name"] = [[KeyBadge]];
-G2L["1a8"]["Position"] = UDim2.new(1, -92, 0.5, -7);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.AimIgnoreCard.Toggle_Aim Ignore NPC.TextContainer
+G2L["1a8"] = Instance.new("Frame", G2L["1a5"]);
+G2L["1a8"]["Size"] = UDim2.new(1, -80, 1, 0);
+G2L["1a8"]["Name"] = [[TextContainer]];
+G2L["1a8"]["BackgroundTransparency"] = 1;
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_ESP.KeyBadge.UICorner
-G2L["1a9"] = Instance.new("UICorner", G2L["1a8"]);
-G2L["1a9"]["CornerRadius"] = UDim.new(0, 3);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.AimIgnoreCard.Toggle_Aim Ignore NPC.TextContainer.Title
+G2L["1a9"] = Instance.new("TextLabel", G2L["1a8"]);
+G2L["1a9"]["TextSize"] = 11;
+G2L["1a9"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["1a9"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
+G2L["1a9"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
+G2L["1a9"]["BackgroundTransparency"] = 1;
+G2L["1a9"]["Size"] = UDim2.new(1, 0, 1, 0);
+G2L["1a9"]["Text"] = [[Ignore NPC]];
+G2L["1a9"]["Name"] = [[Title]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_ESP.KeyBadge.UIStroke
-G2L["1aa"] = Instance.new("UIStroke", G2L["1a8"]);
-G2L["1aa"]["Thickness"] = 0.8;
-G2L["1aa"]["Color"] = Color3.fromRGB(37, 25, 29);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.AimIgnoreCard.Toggle_Aim Ignore NPC.KeyBadge
+G2L["1aa"] = Instance.new("TextButton", G2L["1a5"]);
+G2L["1aa"]["AutoButtonColor"] = false;
+G2L["1aa"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
+G2L["1aa"]["BackgroundColor3"] = Color3.fromRGB(26, 19, 23);
+G2L["1aa"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["1aa"]["Size"] = UDim2.new(0, 24, 0, 14);
+G2L["1aa"]["Text"] = [[]];
+G2L["1aa"]["Name"] = [[KeyBadge]];
+G2L["1aa"]["Position"] = UDim2.new(1, -92, 0.5, -7);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_ESP.FavBtn
-G2L["1ab"] = Instance.new("TextButton", G2L["1a3"]);
-G2L["1ab"]["TextSize"] = 14;
-G2L["1ab"]["AutoButtonColor"] = false;
-G2L["1ab"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
-G2L["1ab"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["1ab"]["BackgroundTransparency"] = 1;
-G2L["1ab"]["Size"] = UDim2.new(0, 14, 0, 14);
-G2L["1ab"]["Text"] = [[☆]];
-G2L["1ab"]["Name"] = [[FavBtn]];
-G2L["1ab"]["Position"] = UDim2.new(1, -64, 0.5, -7);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.AimIgnoreCard.Toggle_Aim Ignore NPC.KeyBadge.UICorner
+G2L["1ab"] = Instance.new("UICorner", G2L["1aa"]);
+G2L["1ab"]["CornerRadius"] = UDim.new(0, 3);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_ESP.HelpBtn
-G2L["1ac"] = Instance.new("TextButton", G2L["1a3"]);
-G2L["1ac"]["TextSize"] = 11;
-G2L["1ac"]["AutoButtonColor"] = false;
-G2L["1ac"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
-G2L["1ac"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["1ac"]["BackgroundTransparency"] = 1;
-G2L["1ac"]["Size"] = UDim2.new(0, 14, 0, 14);
-G2L["1ac"]["Text"] = [[?]];
-G2L["1ac"]["Name"] = [[HelpBtn]];
-G2L["1ac"]["Position"] = UDim2.new(1, -46, 0.5, -7);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.AimIgnoreCard.Toggle_Aim Ignore NPC.KeyBadge.UIStroke
+G2L["1ac"] = Instance.new("UIStroke", G2L["1aa"]);
+G2L["1ac"]["Thickness"] = 0.8;
+G2L["1ac"]["Color"] = Color3.fromRGB(37, 25, 29);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_ESP.Switch
-G2L["1ad"] = Instance.new("TextButton", G2L["1a3"]);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.AimIgnoreCard.Toggle_Aim Ignore NPC.FavBtn
+G2L["1ad"] = Instance.new("TextButton", G2L["1a5"]);
+G2L["1ad"]["TextSize"] = 14;
 G2L["1ad"]["AutoButtonColor"] = false;
-G2L["1ad"]["BackgroundColor3"] = Color3.fromRGB(37, 29, 33);
-G2L["1ad"]["Size"] = UDim2.new(0, 32, 0, 16);
-G2L["1ad"]["Text"] = [[]];
-G2L["1ad"]["Name"] = [[Switch]];
-G2L["1ad"]["Position"] = UDim2.new(1, -16, 0.5, -8);
+G2L["1ad"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
+G2L["1ad"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["1ad"]["BackgroundTransparency"] = 1;
+G2L["1ad"]["Size"] = UDim2.new(0, 14, 0, 14);
+G2L["1ad"]["Text"] = [[☆]];
+G2L["1ad"]["Name"] = [[FavBtn]];
+G2L["1ad"]["Position"] = UDim2.new(1, -64, 0.5, -7);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_ESP.Switch.UICorner
-G2L["1ae"] = Instance.new("UICorner", G2L["1ad"]);
-G2L["1ae"]["CornerRadius"] = UDim.new(0, 999);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.AimIgnoreCard.Toggle_Aim Ignore NPC.HelpBtn
+G2L["1ae"] = Instance.new("TextButton", G2L["1a5"]);
+G2L["1ae"]["TextSize"] = 11;
+G2L["1ae"]["AutoButtonColor"] = false;
+G2L["1ae"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
+G2L["1ae"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["1ae"]["BackgroundTransparency"] = 1;
+G2L["1ae"]["Size"] = UDim2.new(0, 14, 0, 14);
+G2L["1ae"]["Text"] = [[?]];
+G2L["1ae"]["Name"] = [[HelpBtn]];
+G2L["1ae"]["Position"] = UDim2.new(1, -46, 0.5, -7);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_ESP.Switch.Knob
-G2L["1af"] = Instance.new("Frame", G2L["1ad"]);
-G2L["1af"]["BorderSizePixel"] = 0;
-G2L["1af"]["BackgroundColor3"] = Color3.fromRGB(79, 69, 74);
-G2L["1af"]["Size"] = UDim2.new(0, 12, 0, 12);
-G2L["1af"]["Position"] = UDim2.new(0, 2, 0.5, -6);
-G2L["1af"]["Name"] = [[Knob]];
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.AimIgnoreCard.Toggle_Aim Ignore NPC.Switch
+G2L["1af"] = Instance.new("TextButton", G2L["1a5"]);
+G2L["1af"]["AutoButtonColor"] = false;
+G2L["1af"]["BackgroundColor3"] = Color3.fromRGB(37, 29, 33);
+G2L["1af"]["Size"] = UDim2.new(0, 32, 0, 16);
+G2L["1af"]["Text"] = [[]];
+G2L["1af"]["Name"] = [[Switch]];
+G2L["1af"]["Position"] = UDim2.new(1, -16, 0.5, -8);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_ESP.Switch.Knob.UICorner
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.AimIgnoreCard.Toggle_Aim Ignore NPC.Switch.UICorner
 G2L["1b0"] = Instance.new("UICorner", G2L["1af"]);
 G2L["1b0"]["CornerRadius"] = UDim.new(0, 999);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Tool ESP
-G2L["1b1"] = Instance.new("Frame", G2L["171"]);
-G2L["1b1"]["Size"] = UDim2.new(1, 0, 0, 21);
-G2L["1b1"]["Name"] = [[Toggle_Tool ESP]];
-G2L["1b1"]["LayoutOrder"] = 4;
-G2L["1b1"]["BackgroundTransparency"] = 1;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.AimIgnoreCard.Toggle_Aim Ignore NPC.Switch.Knob
+G2L["1b1"] = Instance.new("Frame", G2L["1af"]);
+G2L["1b1"]["BorderSizePixel"] = 0;
+G2L["1b1"]["BackgroundColor3"] = Color3.fromRGB(79, 69, 74);
+G2L["1b1"]["Size"] = UDim2.new(0, 12, 0, 12);
+G2L["1b1"]["Position"] = UDim2.new(0, 2, 0.5, -6);
+G2L["1b1"]["Name"] = [[Knob]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Tool ESP.AccentBar
-G2L["1b2"] = Instance.new("Frame", G2L["1b1"]);
-G2L["1b2"]["BorderSizePixel"] = 0;
-G2L["1b2"]["BackgroundColor3"] = Color3.fromRGB(247, 93, 83);
-G2L["1b2"]["Size"] = UDim2.new(0, 2, 1, -4);
-G2L["1b2"]["Position"] = UDim2.new(0, -12, 0, 2);
-G2L["1b2"]["Name"] = [[AccentBar]];
-G2L["1b2"]["BackgroundTransparency"] = 1;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.CombatPage.Col2.AimIgnoreCard.Toggle_Aim Ignore NPC.Switch.Knob.UICorner
+G2L["1b2"] = Instance.new("UICorner", G2L["1b1"]);
+G2L["1b2"]["CornerRadius"] = UDim.new(0, 999);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Tool ESP.AccentBar.UICorner
-G2L["1b3"] = Instance.new("UICorner", G2L["1b2"]);
-G2L["1b3"]["CornerRadius"] = UDim.new(0, 999);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MovementPage
+G2L["1b3"] = Instance.new("Frame", G2L["9d"]);
+G2L["1b3"]["Visible"] = false;
+G2L["1b3"]["Size"] = UDim2.new(1, 0, 1, 0);
+G2L["1b3"]["Name"] = [[MovementPage]];
+G2L["1b3"]["BackgroundTransparency"] = 1;
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Tool ESP.TextContainer
-G2L["1b4"] = Instance.new("Frame", G2L["1b1"]);
-G2L["1b4"]["Size"] = UDim2.new(1, -80, 1, 0);
-G2L["1b4"]["Name"] = [[TextContainer]];
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MovementPage.Col1
+G2L["1b4"] = Instance.new("ScrollingFrame", G2L["1b3"]);
+G2L["1b4"]["CanvasSize"] = UDim2.new(0, 0, 0, 0);
+G2L["1b4"]["Name"] = [[Col1]];
+G2L["1b4"]["AutomaticCanvasSize"] = Enum.AutomaticSize.Y;
+G2L["1b4"]["Size"] = UDim2.new(0.485, 0, 1, 0);
+G2L["1b4"]["ScrollBarThickness"] = 0;
 G2L["1b4"]["BackgroundTransparency"] = 1;
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Tool ESP.TextContainer.Title
-G2L["1b5"] = Instance.new("TextLabel", G2L["1b4"]);
-G2L["1b5"]["TextSize"] = 11;
-G2L["1b5"]["TextXAlignment"] = Enum.TextXAlignment.Left;
-G2L["1b5"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
-G2L["1b5"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
-G2L["1b5"]["BackgroundTransparency"] = 1;
-G2L["1b5"]["Size"] = UDim2.new(1, 0, 1, 0);
-G2L["1b5"]["Text"] = [[Tool ESP]];
-G2L["1b5"]["Name"] = [[Title]];
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MovementPage.Col1.UIListLayout
+G2L["1b5"] = Instance.new("UIListLayout", G2L["1b4"]);
+G2L["1b5"]["Padding"] = UDim.new(0, 12);
+G2L["1b5"]["SortOrder"] = Enum.SortOrder.LayoutOrder;
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Tool ESP.KeyBadge
-G2L["1b6"] = Instance.new("TextButton", G2L["1b1"]);
-G2L["1b6"]["AutoButtonColor"] = false;
-G2L["1b6"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
-G2L["1b6"]["BackgroundColor3"] = Color3.fromRGB(26, 19, 23);
-G2L["1b6"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["1b6"]["Size"] = UDim2.new(0, 24, 0, 14);
-G2L["1b6"]["Text"] = [[]];
-G2L["1b6"]["Name"] = [[KeyBadge]];
-G2L["1b6"]["Position"] = UDim2.new(1, -92, 0.5, -7);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MovementPage.Col1.MovementCard
+G2L["1b6"] = Instance.new("Frame", G2L["1b4"]);
+G2L["1b6"]["BorderSizePixel"] = 0;
+G2L["1b6"]["BackgroundColor3"] = Color3.fromRGB(19, 14, 17);
+G2L["1b6"]["AutomaticSize"] = Enum.AutomaticSize.Y;
+G2L["1b6"]["Size"] = UDim2.new(1, 0, 0, 0);
+G2L["1b6"]["Name"] = [[MovementCard]];
+G2L["1b6"]["LayoutOrder"] = 1;
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Tool ESP.KeyBadge.UICorner
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MovementPage.Col1.MovementCard.UICorner
 G2L["1b7"] = Instance.new("UICorner", G2L["1b6"]);
-G2L["1b7"]["CornerRadius"] = UDim.new(0, 3);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Tool ESP.KeyBadge.UIStroke
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MovementPage.Col1.MovementCard.UIStroke
 G2L["1b8"] = Instance.new("UIStroke", G2L["1b6"]);
 G2L["1b8"]["Thickness"] = 0.8;
 G2L["1b8"]["Color"] = Color3.fromRGB(37, 25, 29);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Tool ESP.FavBtn
-G2L["1b9"] = Instance.new("TextButton", G2L["1b1"]);
-G2L["1b9"]["TextSize"] = 14;
-G2L["1b9"]["AutoButtonColor"] = false;
-G2L["1b9"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
-G2L["1b9"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["1b9"]["BackgroundTransparency"] = 1;
-G2L["1b9"]["Size"] = UDim2.new(0, 14, 0, 14);
-G2L["1b9"]["Text"] = [[☆]];
-G2L["1b9"]["Name"] = [[FavBtn]];
-G2L["1b9"]["Position"] = UDim2.new(1, -64, 0.5, -7);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MovementPage.Col1.MovementCard.UIPadding
+G2L["1b9"] = Instance.new("UIPadding", G2L["1b6"]);
+G2L["1b9"]["PaddingTop"] = UDim.new(0, 11);
+G2L["1b9"]["PaddingRight"] = UDim.new(0, 12);
+G2L["1b9"]["PaddingLeft"] = UDim.new(0, 12);
+G2L["1b9"]["PaddingBottom"] = UDim.new(0, 13);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Tool ESP.HelpBtn
-G2L["1ba"] = Instance.new("TextButton", G2L["1b1"]);
-G2L["1ba"]["TextSize"] = 11;
-G2L["1ba"]["AutoButtonColor"] = false;
-G2L["1ba"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
-G2L["1ba"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["1ba"]["BackgroundTransparency"] = 1;
-G2L["1ba"]["Size"] = UDim2.new(0, 14, 0, 14);
-G2L["1ba"]["Text"] = [[?]];
-G2L["1ba"]["Name"] = [[HelpBtn]];
-G2L["1ba"]["Position"] = UDim2.new(1, -46, 0.5, -7);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MovementPage.Col1.MovementCard.UIListLayout
+G2L["1ba"] = Instance.new("UIListLayout", G2L["1b6"]);
+G2L["1ba"]["Padding"] = UDim.new(0, 10);
+G2L["1ba"]["SortOrder"] = Enum.SortOrder.LayoutOrder;
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Tool ESP.Switch
-G2L["1bb"] = Instance.new("TextButton", G2L["1b1"]);
-G2L["1bb"]["AutoButtonColor"] = false;
-G2L["1bb"]["BackgroundColor3"] = Color3.fromRGB(37, 29, 33);
-G2L["1bb"]["Size"] = UDim2.new(0, 32, 0, 16);
-G2L["1bb"]["Text"] = [[]];
-G2L["1bb"]["Name"] = [[Switch]];
-G2L["1bb"]["Position"] = UDim2.new(1, -16, 0.5, -8);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MovementPage.Col1.MovementCard.Header
+G2L["1bb"] = Instance.new("Frame", G2L["1b6"]);
+G2L["1bb"]["Active"] = true;
+G2L["1bb"]["Size"] = UDim2.new(1, 0, 0, 18);
+G2L["1bb"]["Name"] = [[Header]];
+G2L["1bb"]["BackgroundTransparency"] = 1;
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Tool ESP.Switch.UICorner
-G2L["1bc"] = Instance.new("UICorner", G2L["1bb"]);
-G2L["1bc"]["CornerRadius"] = UDim.new(0, 999);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MovementPage.Col1.MovementCard.Header.Title
+G2L["1bc"] = Instance.new("TextLabel", G2L["1bb"]);
+G2L["1bc"]["TextSize"] = 12;
+G2L["1bc"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["1bc"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["1bc"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
+G2L["1bc"]["BackgroundTransparency"] = 1;
+G2L["1bc"]["Size"] = UDim2.new(1, -20, 1, 0);
+G2L["1bc"]["Text"] = [[Movement]];
+G2L["1bc"]["Name"] = [[Title]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Tool ESP.Switch.Knob
-G2L["1bd"] = Instance.new("Frame", G2L["1bb"]);
-G2L["1bd"]["BorderSizePixel"] = 0;
-G2L["1bd"]["BackgroundColor3"] = Color3.fromRGB(79, 69, 74);
-G2L["1bd"]["Size"] = UDim2.new(0, 12, 0, 12);
-G2L["1bd"]["Position"] = UDim2.new(0, 2, 0.5, -6);
-G2L["1bd"]["Name"] = [[Knob]];
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MovementPage.Col1.MovementCard.Header.Chevron
+G2L["1bd"] = Instance.new("TextLabel", G2L["1bb"]);
+G2L["1bd"]["TextSize"] = 14;
+G2L["1bd"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["1bd"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
+G2L["1bd"]["BackgroundTransparency"] = 1;
+G2L["1bd"]["Size"] = UDim2.new(0, 16, 0, 16);
+G2L["1bd"]["Text"] = [[▼]];
+G2L["1bd"]["Name"] = [[Chevron]];
+G2L["1bd"]["Position"] = UDim2.new(1, -22, 0.5, -8);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Tool ESP.Switch.Knob.UICorner
-G2L["1be"] = Instance.new("UICorner", G2L["1bd"]);
-G2L["1be"]["CornerRadius"] = UDim.new(0, 999);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MovementPage.Col1.MovementCard.Toggle_Infinite Jump
+G2L["1be"] = Instance.new("Frame", G2L["1b6"]);
+G2L["1be"]["Size"] = UDim2.new(1, 0, 0, 21);
+G2L["1be"]["Name"] = [[Toggle_Infinite Jump]];
+G2L["1be"]["LayoutOrder"] = 1;
+G2L["1be"]["BackgroundTransparency"] = 1;
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Box ESP
-G2L["1bf"] = Instance.new("Frame", G2L["171"]);
-G2L["1bf"]["Size"] = UDim2.new(1, 0, 0, 21);
-G2L["1bf"]["Name"] = [[Toggle_Box ESP]];
-G2L["1bf"]["LayoutOrder"] = 5;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MovementPage.Col1.MovementCard.Toggle_Infinite Jump.AccentBar
+G2L["1bf"] = Instance.new("Frame", G2L["1be"]);
+G2L["1bf"]["BorderSizePixel"] = 0;
+G2L["1bf"]["BackgroundColor3"] = Color3.fromRGB(247, 93, 83);
+G2L["1bf"]["Size"] = UDim2.new(0, 2, 1, -4);
+G2L["1bf"]["Position"] = UDim2.new(0, -12, 0, 2);
+G2L["1bf"]["Name"] = [[AccentBar]];
 G2L["1bf"]["BackgroundTransparency"] = 1;
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Box ESP.AccentBar
-G2L["1c0"] = Instance.new("Frame", G2L["1bf"]);
-G2L["1c0"]["BorderSizePixel"] = 0;
-G2L["1c0"]["BackgroundColor3"] = Color3.fromRGB(247, 93, 83);
-G2L["1c0"]["Size"] = UDim2.new(0, 2, 1, -4);
-G2L["1c0"]["Position"] = UDim2.new(0, -12, 0, 2);
-G2L["1c0"]["Name"] = [[AccentBar]];
-G2L["1c0"]["BackgroundTransparency"] = 1;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MovementPage.Col1.MovementCard.Toggle_Infinite Jump.AccentBar.UICorner
+G2L["1c0"] = Instance.new("UICorner", G2L["1bf"]);
+G2L["1c0"]["CornerRadius"] = UDim.new(0, 999);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Box ESP.AccentBar.UICorner
-G2L["1c1"] = Instance.new("UICorner", G2L["1c0"]);
-G2L["1c1"]["CornerRadius"] = UDim.new(0, 999);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MovementPage.Col1.MovementCard.Toggle_Infinite Jump.TextContainer
+G2L["1c1"] = Instance.new("Frame", G2L["1be"]);
+G2L["1c1"]["Size"] = UDim2.new(1, -80, 1, 0);
+G2L["1c1"]["Name"] = [[TextContainer]];
+G2L["1c1"]["BackgroundTransparency"] = 1;
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Box ESP.TextContainer
-G2L["1c2"] = Instance.new("Frame", G2L["1bf"]);
-G2L["1c2"]["Size"] = UDim2.new(1, -80, 1, 0);
-G2L["1c2"]["Name"] = [[TextContainer]];
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MovementPage.Col1.MovementCard.Toggle_Infinite Jump.TextContainer.Title
+G2L["1c2"] = Instance.new("TextLabel", G2L["1c1"]);
+G2L["1c2"]["TextSize"] = 11;
+G2L["1c2"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["1c2"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
+G2L["1c2"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
 G2L["1c2"]["BackgroundTransparency"] = 1;
+G2L["1c2"]["Size"] = UDim2.new(1, 0, 1, 0);
+G2L["1c2"]["Text"] = [[Infinite Jump]];
+G2L["1c2"]["Name"] = [[Title]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Box ESP.TextContainer.Title
-G2L["1c3"] = Instance.new("TextLabel", G2L["1c2"]);
-G2L["1c3"]["TextSize"] = 11;
-G2L["1c3"]["TextXAlignment"] = Enum.TextXAlignment.Left;
-G2L["1c3"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
-G2L["1c3"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
-G2L["1c3"]["BackgroundTransparency"] = 1;
-G2L["1c3"]["Size"] = UDim2.new(1, 0, 1, 0);
-G2L["1c3"]["Text"] = [[Box ESP]];
-G2L["1c3"]["Name"] = [[Title]];
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MovementPage.Col1.MovementCard.Toggle_Infinite Jump.KeyBadge
+G2L["1c3"] = Instance.new("TextButton", G2L["1be"]);
+G2L["1c3"]["AutoButtonColor"] = false;
+G2L["1c3"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
+G2L["1c3"]["BackgroundColor3"] = Color3.fromRGB(26, 19, 23);
+G2L["1c3"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["1c3"]["Size"] = UDim2.new(0, 24, 0, 14);
+G2L["1c3"]["Text"] = [[]];
+G2L["1c3"]["Name"] = [[KeyBadge]];
+G2L["1c3"]["Position"] = UDim2.new(1, -92, 0.5, -7);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Box ESP.KeyBadge
-G2L["1c4"] = Instance.new("TextButton", G2L["1bf"]);
-G2L["1c4"]["AutoButtonColor"] = false;
-G2L["1c4"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
-G2L["1c4"]["BackgroundColor3"] = Color3.fromRGB(26, 19, 23);
-G2L["1c4"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["1c4"]["Size"] = UDim2.new(0, 24, 0, 14);
-G2L["1c4"]["Text"] = [[]];
-G2L["1c4"]["Name"] = [[KeyBadge]];
-G2L["1c4"]["Position"] = UDim2.new(1, -92, 0.5, -7);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MovementPage.Col1.MovementCard.Toggle_Infinite Jump.KeyBadge.UICorner
+G2L["1c4"] = Instance.new("UICorner", G2L["1c3"]);
+G2L["1c4"]["CornerRadius"] = UDim.new(0, 3);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Box ESP.KeyBadge.UICorner
-G2L["1c5"] = Instance.new("UICorner", G2L["1c4"]);
-G2L["1c5"]["CornerRadius"] = UDim.new(0, 3);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MovementPage.Col1.MovementCard.Toggle_Infinite Jump.KeyBadge.UIStroke
+G2L["1c5"] = Instance.new("UIStroke", G2L["1c3"]);
+G2L["1c5"]["Thickness"] = 0.8;
+G2L["1c5"]["Color"] = Color3.fromRGB(37, 25, 29);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Box ESP.KeyBadge.UIStroke
-G2L["1c6"] = Instance.new("UIStroke", G2L["1c4"]);
-G2L["1c6"]["Thickness"] = 0.8;
-G2L["1c6"]["Color"] = Color3.fromRGB(37, 25, 29);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MovementPage.Col1.MovementCard.Toggle_Infinite Jump.FavBtn
+G2L["1c6"] = Instance.new("TextButton", G2L["1be"]);
+G2L["1c6"]["TextSize"] = 14;
+G2L["1c6"]["AutoButtonColor"] = false;
+G2L["1c6"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
+G2L["1c6"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["1c6"]["BackgroundTransparency"] = 1;
+G2L["1c6"]["Size"] = UDim2.new(0, 14, 0, 14);
+G2L["1c6"]["Text"] = [[☆]];
+G2L["1c6"]["Name"] = [[FavBtn]];
+G2L["1c6"]["Position"] = UDim2.new(1, -64, 0.5, -7);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Box ESP.FavBtn
-G2L["1c7"] = Instance.new("TextButton", G2L["1bf"]);
-G2L["1c7"]["TextSize"] = 14;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MovementPage.Col1.MovementCard.Toggle_Infinite Jump.HelpBtn
+G2L["1c7"] = Instance.new("TextButton", G2L["1be"]);
+G2L["1c7"]["TextSize"] = 11;
 G2L["1c7"]["AutoButtonColor"] = false;
 G2L["1c7"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
 G2L["1c7"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
 G2L["1c7"]["BackgroundTransparency"] = 1;
 G2L["1c7"]["Size"] = UDim2.new(0, 14, 0, 14);
-G2L["1c7"]["Text"] = [[☆]];
-G2L["1c7"]["Name"] = [[FavBtn]];
-G2L["1c7"]["Position"] = UDim2.new(1, -64, 0.5, -7);
+G2L["1c7"]["Text"] = [[?]];
+G2L["1c7"]["Name"] = [[HelpBtn]];
+G2L["1c7"]["Position"] = UDim2.new(1, -46, 0.5, -7);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Box ESP.HelpBtn
-G2L["1c8"] = Instance.new("TextButton", G2L["1bf"]);
-G2L["1c8"]["TextSize"] = 11;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MovementPage.Col1.MovementCard.Toggle_Infinite Jump.Switch
+G2L["1c8"] = Instance.new("TextButton", G2L["1be"]);
 G2L["1c8"]["AutoButtonColor"] = false;
-G2L["1c8"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
-G2L["1c8"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["1c8"]["BackgroundTransparency"] = 1;
-G2L["1c8"]["Size"] = UDim2.new(0, 14, 0, 14);
-G2L["1c8"]["Text"] = [[?]];
-G2L["1c8"]["Name"] = [[HelpBtn]];
-G2L["1c8"]["Position"] = UDim2.new(1, -46, 0.5, -7);
+G2L["1c8"]["BackgroundColor3"] = Color3.fromRGB(37, 29, 33);
+G2L["1c8"]["Size"] = UDim2.new(0, 32, 0, 16);
+G2L["1c8"]["Text"] = [[]];
+G2L["1c8"]["Name"] = [[Switch]];
+G2L["1c8"]["Position"] = UDim2.new(1, -16, 0.5, -8);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Box ESP.Switch
-G2L["1c9"] = Instance.new("TextButton", G2L["1bf"]);
-G2L["1c9"]["AutoButtonColor"] = false;
-G2L["1c9"]["BackgroundColor3"] = Color3.fromRGB(37, 29, 33);
-G2L["1c9"]["Size"] = UDim2.new(0, 32, 0, 16);
-G2L["1c9"]["Text"] = [[]];
-G2L["1c9"]["Name"] = [[Switch]];
-G2L["1c9"]["Position"] = UDim2.new(1, -16, 0.5, -8);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MovementPage.Col1.MovementCard.Toggle_Infinite Jump.Switch.UICorner
+G2L["1c9"] = Instance.new("UICorner", G2L["1c8"]);
+G2L["1c9"]["CornerRadius"] = UDim.new(0, 999);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Box ESP.Switch.UICorner
-G2L["1ca"] = Instance.new("UICorner", G2L["1c9"]);
-G2L["1ca"]["CornerRadius"] = UDim.new(0, 999);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MovementPage.Col1.MovementCard.Toggle_Infinite Jump.Switch.Knob
+G2L["1ca"] = Instance.new("Frame", G2L["1c8"]);
+G2L["1ca"]["BorderSizePixel"] = 0;
+G2L["1ca"]["BackgroundColor3"] = Color3.fromRGB(79, 69, 74);
+G2L["1ca"]["Size"] = UDim2.new(0, 12, 0, 12);
+G2L["1ca"]["Position"] = UDim2.new(0, 2, 0.5, -6);
+G2L["1ca"]["Name"] = [[Knob]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Box ESP.Switch.Knob
-G2L["1cb"] = Instance.new("Frame", G2L["1c9"]);
-G2L["1cb"]["BorderSizePixel"] = 0;
-G2L["1cb"]["BackgroundColor3"] = Color3.fromRGB(79, 69, 74);
-G2L["1cb"]["Size"] = UDim2.new(0, 12, 0, 12);
-G2L["1cb"]["Position"] = UDim2.new(0, 2, 0.5, -6);
-G2L["1cb"]["Name"] = [[Knob]];
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MovementPage.Col1.MovementCard.Toggle_Infinite Jump.Switch.Knob.UICorner
+G2L["1cb"] = Instance.new("UICorner", G2L["1ca"]);
+G2L["1cb"]["CornerRadius"] = UDim.new(0, 999);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Box ESP.Switch.Knob.UICorner
-G2L["1cc"] = Instance.new("UICorner", G2L["1cb"]);
-G2L["1cc"]["CornerRadius"] = UDim.new(0, 999);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MovementPage.Col1.MovementCard.Toggle_Fly
+G2L["1cc"] = Instance.new("Frame", G2L["1b6"]);
+G2L["1cc"]["Size"] = UDim2.new(1, 0, 0, 21);
+G2L["1cc"]["Name"] = [[Toggle_Fly]];
+G2L["1cc"]["LayoutOrder"] = 2;
+G2L["1cc"]["BackgroundTransparency"] = 1;
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard
-G2L["1cd"] = Instance.new("Frame", G2L["16f"]);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MovementPage.Col1.MovementCard.Toggle_Fly.AccentBar
+G2L["1cd"] = Instance.new("Frame", G2L["1cc"]);
 G2L["1cd"]["BorderSizePixel"] = 0;
-G2L["1cd"]["BackgroundColor3"] = Color3.fromRGB(19, 14, 17);
-G2L["1cd"]["AutomaticSize"] = Enum.AutomaticSize.Y;
-G2L["1cd"]["Size"] = UDim2.new(1, 0, 0, 0);
-G2L["1cd"]["Name"] = [[EspSettingsCard]];
-G2L["1cd"]["LayoutOrder"] = 2;
+G2L["1cd"]["BackgroundColor3"] = Color3.fromRGB(247, 93, 83);
+G2L["1cd"]["Size"] = UDim2.new(0, 2, 1, -4);
+G2L["1cd"]["Position"] = UDim2.new(0, -12, 0, 2);
+G2L["1cd"]["Name"] = [[AccentBar]];
+G2L["1cd"]["BackgroundTransparency"] = 1;
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.UICorner
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MovementPage.Col1.MovementCard.Toggle_Fly.AccentBar.UICorner
 G2L["1ce"] = Instance.new("UICorner", G2L["1cd"]);
+G2L["1ce"]["CornerRadius"] = UDim.new(0, 999);
 
 
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.UIStroke
-G2L["1cf"] = Instance.new("UIStroke", G2L["1cd"]);
-G2L["1cf"]["Thickness"] = 0.8;
-G2L["1cf"]["Color"] = Color3.fromRGB(37, 25, 29);
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.UIPadding
-G2L["1d0"] = Instance.new("UIPadding", G2L["1cd"]);
-G2L["1d0"]["PaddingTop"] = UDim.new(0, 11);
-G2L["1d0"]["PaddingRight"] = UDim.new(0, 12);
-G2L["1d0"]["PaddingLeft"] = UDim.new(0, 12);
-G2L["1d0"]["PaddingBottom"] = UDim.new(0, 13);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MovementPage.Col1.MovementCard.Toggle_Fly.TextContainer
+G2L["1cf"] = Instance.new("Frame", G2L["1cc"]);
+G2L["1cf"]["Size"] = UDim2.new(1, -80, 1, 0);
+G2L["1cf"]["Name"] = [[TextContainer]];
+G2L["1cf"]["BackgroundTransparency"] = 1;
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.UIListLayout
-G2L["1d1"] = Instance.new("UIListLayout", G2L["1cd"]);
-G2L["1d1"]["Padding"] = UDim.new(0, 10);
-G2L["1d1"]["SortOrder"] = Enum.SortOrder.LayoutOrder;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MovementPage.Col1.MovementCard.Toggle_Fly.TextContainer.Title
+G2L["1d0"] = Instance.new("TextLabel", G2L["1cf"]);
+G2L["1d0"]["TextSize"] = 11;
+G2L["1d0"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["1d0"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
+G2L["1d0"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
+G2L["1d0"]["BackgroundTransparency"] = 1;
+G2L["1d0"]["Size"] = UDim2.new(1, 0, 1, 0);
+G2L["1d0"]["Text"] = [[Fly]];
+G2L["1d0"]["Name"] = [[Title]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Header
-G2L["1d2"] = Instance.new("Frame", G2L["1cd"]);
-G2L["1d2"]["Active"] = true;
-G2L["1d2"]["Size"] = UDim2.new(1, 0, 0, 18);
-G2L["1d2"]["Name"] = [[Header]];
-G2L["1d2"]["BackgroundTransparency"] = 1;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MovementPage.Col1.MovementCard.Toggle_Fly.KeyBadge
+G2L["1d1"] = Instance.new("TextButton", G2L["1cc"]);
+G2L["1d1"]["AutoButtonColor"] = false;
+G2L["1d1"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
+G2L["1d1"]["BackgroundColor3"] = Color3.fromRGB(26, 19, 23);
+G2L["1d1"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["1d1"]["Size"] = UDim2.new(0, 24, 0, 14);
+G2L["1d1"]["Text"] = [[]];
+G2L["1d1"]["Name"] = [[KeyBadge]];
+G2L["1d1"]["Position"] = UDim2.new(1, -92, 0.5, -7);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Header.Title
-G2L["1d3"] = Instance.new("TextLabel", G2L["1d2"]);
-G2L["1d3"]["TextSize"] = 12;
-G2L["1d3"]["TextXAlignment"] = Enum.TextXAlignment.Left;
-G2L["1d3"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["1d3"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
-G2L["1d3"]["BackgroundTransparency"] = 1;
-G2L["1d3"]["Size"] = UDim2.new(1, -20, 1, 0);
-G2L["1d3"]["Text"] = [[ESP Settings]];
-G2L["1d3"]["Name"] = [[Title]];
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MovementPage.Col1.MovementCard.Toggle_Fly.KeyBadge.UICorner
+G2L["1d2"] = Instance.new("UICorner", G2L["1d1"]);
+G2L["1d2"]["CornerRadius"] = UDim.new(0, 3);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Header.Chevron
-G2L["1d4"] = Instance.new("TextLabel", G2L["1d2"]);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MovementPage.Col1.MovementCard.Toggle_Fly.KeyBadge.UIStroke
+G2L["1d3"] = Instance.new("UIStroke", G2L["1d1"]);
+G2L["1d3"]["Thickness"] = 0.8;
+G2L["1d3"]["Color"] = Color3.fromRGB(37, 25, 29);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MovementPage.Col1.MovementCard.Toggle_Fly.FavBtn
+G2L["1d4"] = Instance.new("TextButton", G2L["1cc"]);
 G2L["1d4"]["TextSize"] = 14;
+G2L["1d4"]["AutoButtonColor"] = false;
+G2L["1d4"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
 G2L["1d4"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["1d4"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
 G2L["1d4"]["BackgroundTransparency"] = 1;
-G2L["1d4"]["Size"] = UDim2.new(0, 16, 0, 16);
-G2L["1d4"]["Text"] = [[▼]];
-G2L["1d4"]["Name"] = [[Chevron]];
-G2L["1d4"]["Position"] = UDim2.new(1, -22, 0.5, -8);
+G2L["1d4"]["Size"] = UDim2.new(0, 14, 0, 14);
+G2L["1d4"]["Text"] = [[☆]];
+G2L["1d4"]["Name"] = [[FavBtn]];
+G2L["1d4"]["Position"] = UDim2.new(1, -64, 0.5, -7);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Toggle_Health ESP
-G2L["1d5"] = Instance.new("Frame", G2L["1cd"]);
-G2L["1d5"]["Size"] = UDim2.new(1, 0, 0, 21);
-G2L["1d5"]["Name"] = [[Toggle_Health ESP]];
-G2L["1d5"]["LayoutOrder"] = 1;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MovementPage.Col1.MovementCard.Toggle_Fly.HelpBtn
+G2L["1d5"] = Instance.new("TextButton", G2L["1cc"]);
+G2L["1d5"]["TextSize"] = 11;
+G2L["1d5"]["AutoButtonColor"] = false;
+G2L["1d5"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
+G2L["1d5"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
 G2L["1d5"]["BackgroundTransparency"] = 1;
+G2L["1d5"]["Size"] = UDim2.new(0, 14, 0, 14);
+G2L["1d5"]["Text"] = [[?]];
+G2L["1d5"]["Name"] = [[HelpBtn]];
+G2L["1d5"]["Position"] = UDim2.new(1, -46, 0.5, -7);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Toggle_Health ESP.AccentBar
-G2L["1d6"] = Instance.new("Frame", G2L["1d5"]);
-G2L["1d6"]["BorderSizePixel"] = 0;
-G2L["1d6"]["BackgroundColor3"] = Color3.fromRGB(247, 93, 83);
-G2L["1d6"]["Size"] = UDim2.new(0, 2, 1, -4);
-G2L["1d6"]["Position"] = UDim2.new(0, -12, 0, 2);
-G2L["1d6"]["Name"] = [[AccentBar]];
-G2L["1d6"]["BackgroundTransparency"] = 1;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MovementPage.Col1.MovementCard.Toggle_Fly.Switch
+G2L["1d6"] = Instance.new("TextButton", G2L["1cc"]);
+G2L["1d6"]["AutoButtonColor"] = false;
+G2L["1d6"]["BackgroundColor3"] = Color3.fromRGB(37, 29, 33);
+G2L["1d6"]["Size"] = UDim2.new(0, 32, 0, 16);
+G2L["1d6"]["Text"] = [[]];
+G2L["1d6"]["Name"] = [[Switch]];
+G2L["1d6"]["Position"] = UDim2.new(1, -16, 0.5, -8);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Toggle_Health ESP.AccentBar.UICorner
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MovementPage.Col1.MovementCard.Toggle_Fly.Switch.UICorner
 G2L["1d7"] = Instance.new("UICorner", G2L["1d6"]);
 G2L["1d7"]["CornerRadius"] = UDim.new(0, 999);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Toggle_Health ESP.TextContainer
-G2L["1d8"] = Instance.new("Frame", G2L["1d5"]);
-G2L["1d8"]["Size"] = UDim2.new(1, -80, 1, 0);
-G2L["1d8"]["Name"] = [[TextContainer]];
-G2L["1d8"]["BackgroundTransparency"] = 1;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MovementPage.Col1.MovementCard.Toggle_Fly.Switch.Knob
+G2L["1d8"] = Instance.new("Frame", G2L["1d6"]);
+G2L["1d8"]["BorderSizePixel"] = 0;
+G2L["1d8"]["BackgroundColor3"] = Color3.fromRGB(79, 69, 74);
+G2L["1d8"]["Size"] = UDim2.new(0, 12, 0, 12);
+G2L["1d8"]["Position"] = UDim2.new(0, 2, 0.5, -6);
+G2L["1d8"]["Name"] = [[Knob]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Toggle_Health ESP.TextContainer.Title
-G2L["1d9"] = Instance.new("TextLabel", G2L["1d8"]);
-G2L["1d9"]["TextSize"] = 11;
-G2L["1d9"]["TextXAlignment"] = Enum.TextXAlignment.Left;
-G2L["1d9"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
-G2L["1d9"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
-G2L["1d9"]["BackgroundTransparency"] = 1;
-G2L["1d9"]["Size"] = UDim2.new(1, 0, 1, 0);
-G2L["1d9"]["Text"] = [[Health ESP]];
-G2L["1d9"]["Name"] = [[Title]];
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MovementPage.Col1.MovementCard.Toggle_Fly.Switch.Knob.UICorner
+G2L["1d9"] = Instance.new("UICorner", G2L["1d8"]);
+G2L["1d9"]["CornerRadius"] = UDim.new(0, 999);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Toggle_Health ESP.KeyBadge
-G2L["1da"] = Instance.new("TextButton", G2L["1d5"]);
-G2L["1da"]["AutoButtonColor"] = false;
-G2L["1da"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
-G2L["1da"]["BackgroundColor3"] = Color3.fromRGB(26, 19, 23);
-G2L["1da"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["1da"]["Size"] = UDim2.new(0, 24, 0, 14);
-G2L["1da"]["Text"] = [[]];
-G2L["1da"]["Name"] = [[KeyBadge]];
-G2L["1da"]["Position"] = UDim2.new(1, -92, 0.5, -7);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MovementPage.Col1.MovementCard.Slider_Fly Speed
+G2L["1da"] = Instance.new("Frame", G2L["1b6"]);
+G2L["1da"]["Size"] = UDim2.new(1, 0, 0, 34);
+G2L["1da"]["Name"] = [[Slider_Fly Speed]];
+G2L["1da"]["LayoutOrder"] = 3;
+G2L["1da"]["BackgroundTransparency"] = 1;
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Toggle_Health ESP.KeyBadge.UICorner
-G2L["1db"] = Instance.new("UICorner", G2L["1da"]);
-G2L["1db"]["CornerRadius"] = UDim.new(0, 3);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MovementPage.Col1.MovementCard.Slider_Fly Speed.Title
+G2L["1db"] = Instance.new("TextLabel", G2L["1da"]);
+G2L["1db"]["TextSize"] = 11;
+G2L["1db"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["1db"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
+G2L["1db"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
+G2L["1db"]["BackgroundTransparency"] = 1;
+G2L["1db"]["Size"] = UDim2.new(1, -50, 0, 14);
+G2L["1db"]["Text"] = [[Fly Speed]];
+G2L["1db"]["Name"] = [[Title]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Toggle_Health ESP.KeyBadge.UIStroke
-G2L["1dc"] = Instance.new("UIStroke", G2L["1da"]);
-G2L["1dc"]["Thickness"] = 0.8;
-G2L["1dc"]["Color"] = Color3.fromRGB(37, 25, 29);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MovementPage.Col1.MovementCard.Slider_Fly Speed.ValueLabel
+G2L["1dc"] = Instance.new("TextLabel", G2L["1da"]);
+G2L["1dc"]["TextSize"] = 10;
+G2L["1dc"]["TextXAlignment"] = Enum.TextXAlignment.Right;
+G2L["1dc"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["1dc"]["TextColor3"] = Color3.fromRGB(247, 93, 83);
+G2L["1dc"]["BackgroundTransparency"] = 1;
+G2L["1dc"]["Size"] = UDim2.new(0, 46, 0, 14);
+G2L["1dc"]["Text"] = [[60]];
+G2L["1dc"]["Name"] = [[ValueLabel]];
+G2L["1dc"]["Position"] = UDim2.new(1, -46, 0, 0);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Toggle_Health ESP.FavBtn
-G2L["1dd"] = Instance.new("TextButton", G2L["1d5"]);
-G2L["1dd"]["TextSize"] = 14;
-G2L["1dd"]["AutoButtonColor"] = false;
-G2L["1dd"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
-G2L["1dd"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["1dd"]["BackgroundTransparency"] = 1;
-G2L["1dd"]["Size"] = UDim2.new(0, 14, 0, 14);
-G2L["1dd"]["Text"] = [[☆]];
-G2L["1dd"]["Name"] = [[FavBtn]];
-G2L["1dd"]["Position"] = UDim2.new(1, -64, 0.5, -7);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MovementPage.Col1.MovementCard.Slider_Fly Speed.Track
+G2L["1dd"] = Instance.new("Frame", G2L["1da"]);
+G2L["1dd"]["BorderSizePixel"] = 0;
+G2L["1dd"]["BackgroundColor3"] = Color3.fromRGB(37, 29, 33);
+G2L["1dd"]["Size"] = UDim2.new(1, 0, 0, 6);
+G2L["1dd"]["Position"] = UDim2.new(0, 0, 0, 20);
+G2L["1dd"]["Name"] = [[Track]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Toggle_Health ESP.HelpBtn
-G2L["1de"] = Instance.new("TextButton", G2L["1d5"]);
-G2L["1de"]["TextSize"] = 11;
-G2L["1de"]["AutoButtonColor"] = false;
-G2L["1de"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
-G2L["1de"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["1de"]["BackgroundTransparency"] = 1;
-G2L["1de"]["Size"] = UDim2.new(0, 14, 0, 14);
-G2L["1de"]["Text"] = [[?]];
-G2L["1de"]["Name"] = [[HelpBtn]];
-G2L["1de"]["Position"] = UDim2.new(1, -46, 0.5, -7);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MovementPage.Col1.MovementCard.Slider_Fly Speed.Track.UICorner
+G2L["1de"] = Instance.new("UICorner", G2L["1dd"]);
+G2L["1de"]["CornerRadius"] = UDim.new(0, 999);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Toggle_Health ESP.Switch
-G2L["1df"] = Instance.new("TextButton", G2L["1d5"]);
-G2L["1df"]["AutoButtonColor"] = false;
-G2L["1df"]["BackgroundColor3"] = Color3.fromRGB(37, 29, 33);
-G2L["1df"]["Size"] = UDim2.new(0, 32, 0, 16);
-G2L["1df"]["Text"] = [[]];
-G2L["1df"]["Name"] = [[Switch]];
-G2L["1df"]["Position"] = UDim2.new(1, -16, 0.5, -8);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MovementPage.Col1.MovementCard.Slider_Fly Speed.Track.Fill
+G2L["1df"] = Instance.new("Frame", G2L["1dd"]);
+G2L["1df"]["BorderSizePixel"] = 0;
+G2L["1df"]["BackgroundColor3"] = Color3.fromRGB(247, 93, 83);
+G2L["1df"]["Size"] = UDim2.new(0, 0, 1, 0);
+G2L["1df"]["Name"] = [[Fill]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Toggle_Health ESP.Switch.UICorner
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MovementPage.Col1.MovementCard.Slider_Fly Speed.Track.Fill.UICorner
 G2L["1e0"] = Instance.new("UICorner", G2L["1df"]);
 G2L["1e0"]["CornerRadius"] = UDim.new(0, 999);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Toggle_Health ESP.Switch.Knob
-G2L["1e1"] = Instance.new("Frame", G2L["1df"]);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MovementPage.Col1.MovementCard.Slider_Fly Speed.Track.Knob
+G2L["1e1"] = Instance.new("Frame", G2L["1dd"]);
 G2L["1e1"]["BorderSizePixel"] = 0;
-G2L["1e1"]["BackgroundColor3"] = Color3.fromRGB(79, 69, 74);
-G2L["1e1"]["Size"] = UDim2.new(0, 12, 0, 12);
-G2L["1e1"]["Position"] = UDim2.new(0, 2, 0.5, -6);
+G2L["1e1"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["1e1"]["AnchorPoint"] = Vector2.new(0.5, 0.5);
+G2L["1e1"]["Size"] = UDim2.new(0, 14, 0, 14);
+G2L["1e1"]["Position"] = UDim2.new(0, 0, 0.5, 0);
 G2L["1e1"]["Name"] = [[Knob]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Toggle_Health ESP.Switch.Knob.UICorner
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MovementPage.Col1.MovementCard.Slider_Fly Speed.Track.Knob.UICorner
 G2L["1e2"] = Instance.new("UICorner", G2L["1e1"]);
 G2L["1e2"]["CornerRadius"] = UDim.new(0, 999);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Toggle_Tracer ESP
-G2L["1e3"] = Instance.new("Frame", G2L["1cd"]);
-G2L["1e3"]["Size"] = UDim2.new(1, 0, 0, 21);
-G2L["1e3"]["Name"] = [[Toggle_Tracer ESP]];
-G2L["1e3"]["LayoutOrder"] = 2;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MovementPage.Col1.MovementCard.Slider_Walk Speed
+G2L["1e3"] = Instance.new("Frame", G2L["1b6"]);
+G2L["1e3"]["Size"] = UDim2.new(1, 0, 0, 34);
+G2L["1e3"]["Name"] = [[Slider_Walk Speed]];
+G2L["1e3"]["LayoutOrder"] = 4;
 G2L["1e3"]["BackgroundTransparency"] = 1;
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Toggle_Tracer ESP.AccentBar
-G2L["1e4"] = Instance.new("Frame", G2L["1e3"]);
-G2L["1e4"]["BorderSizePixel"] = 0;
-G2L["1e4"]["BackgroundColor3"] = Color3.fromRGB(247, 93, 83);
-G2L["1e4"]["Size"] = UDim2.new(0, 2, 1, -4);
-G2L["1e4"]["Position"] = UDim2.new(0, -12, 0, 2);
-G2L["1e4"]["Name"] = [[AccentBar]];
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MovementPage.Col1.MovementCard.Slider_Walk Speed.Title
+G2L["1e4"] = Instance.new("TextLabel", G2L["1e3"]);
+G2L["1e4"]["TextSize"] = 11;
+G2L["1e4"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["1e4"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
+G2L["1e4"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
 G2L["1e4"]["BackgroundTransparency"] = 1;
+G2L["1e4"]["Size"] = UDim2.new(1, -50, 0, 14);
+G2L["1e4"]["Text"] = [[Walk Speed]];
+G2L["1e4"]["Name"] = [[Title]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Toggle_Tracer ESP.AccentBar.UICorner
-G2L["1e5"] = Instance.new("UICorner", G2L["1e4"]);
-G2L["1e5"]["CornerRadius"] = UDim.new(0, 999);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MovementPage.Col1.MovementCard.Slider_Walk Speed.ValueLabel
+G2L["1e5"] = Instance.new("TextLabel", G2L["1e3"]);
+G2L["1e5"]["TextSize"] = 10;
+G2L["1e5"]["TextXAlignment"] = Enum.TextXAlignment.Right;
+G2L["1e5"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["1e5"]["TextColor3"] = Color3.fromRGB(247, 93, 83);
+G2L["1e5"]["BackgroundTransparency"] = 1;
+G2L["1e5"]["Size"] = UDim2.new(0, 46, 0, 14);
+G2L["1e5"]["Text"] = [[16]];
+G2L["1e5"]["Name"] = [[ValueLabel]];
+G2L["1e5"]["Position"] = UDim2.new(1, -46, 0, 0);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Toggle_Tracer ESP.TextContainer
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MovementPage.Col1.MovementCard.Slider_Walk Speed.Track
 G2L["1e6"] = Instance.new("Frame", G2L["1e3"]);
-G2L["1e6"]["Size"] = UDim2.new(1, -80, 1, 0);
-G2L["1e6"]["Name"] = [[TextContainer]];
-G2L["1e6"]["BackgroundTransparency"] = 1;
+G2L["1e6"]["BorderSizePixel"] = 0;
+G2L["1e6"]["BackgroundColor3"] = Color3.fromRGB(37, 29, 33);
+G2L["1e6"]["Size"] = UDim2.new(1, 0, 0, 6);
+G2L["1e6"]["Position"] = UDim2.new(0, 0, 0, 20);
+G2L["1e6"]["Name"] = [[Track]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Toggle_Tracer ESP.TextContainer.Title
-G2L["1e7"] = Instance.new("TextLabel", G2L["1e6"]);
-G2L["1e7"]["TextSize"] = 11;
-G2L["1e7"]["TextXAlignment"] = Enum.TextXAlignment.Left;
-G2L["1e7"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
-G2L["1e7"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
-G2L["1e7"]["BackgroundTransparency"] = 1;
-G2L["1e7"]["Size"] = UDim2.new(1, 0, 1, 0);
-G2L["1e7"]["Text"] = [[Tracer ESP]];
-G2L["1e7"]["Name"] = [[Title]];
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MovementPage.Col1.MovementCard.Slider_Walk Speed.Track.UICorner
+G2L["1e7"] = Instance.new("UICorner", G2L["1e6"]);
+G2L["1e7"]["CornerRadius"] = UDim.new(0, 999);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Toggle_Tracer ESP.KeyBadge
-G2L["1e8"] = Instance.new("TextButton", G2L["1e3"]);
-G2L["1e8"]["AutoButtonColor"] = false;
-G2L["1e8"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
-G2L["1e8"]["BackgroundColor3"] = Color3.fromRGB(26, 19, 23);
-G2L["1e8"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["1e8"]["Size"] = UDim2.new(0, 24, 0, 14);
-G2L["1e8"]["Text"] = [[]];
-G2L["1e8"]["Name"] = [[KeyBadge]];
-G2L["1e8"]["Position"] = UDim2.new(1, -92, 0.5, -7);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MovementPage.Col1.MovementCard.Slider_Walk Speed.Track.Fill
+G2L["1e8"] = Instance.new("Frame", G2L["1e6"]);
+G2L["1e8"]["BorderSizePixel"] = 0;
+G2L["1e8"]["BackgroundColor3"] = Color3.fromRGB(247, 93, 83);
+G2L["1e8"]["Size"] = UDim2.new(0, 0, 1, 0);
+G2L["1e8"]["Name"] = [[Fill]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Toggle_Tracer ESP.KeyBadge.UICorner
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MovementPage.Col1.MovementCard.Slider_Walk Speed.Track.Fill.UICorner
 G2L["1e9"] = Instance.new("UICorner", G2L["1e8"]);
-G2L["1e9"]["CornerRadius"] = UDim.new(0, 3);
+G2L["1e9"]["CornerRadius"] = UDim.new(0, 999);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Toggle_Tracer ESP.KeyBadge.UIStroke
-G2L["1ea"] = Instance.new("UIStroke", G2L["1e8"]);
-G2L["1ea"]["Thickness"] = 0.8;
-G2L["1ea"]["Color"] = Color3.fromRGB(37, 25, 29);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MovementPage.Col1.MovementCard.Slider_Walk Speed.Track.Knob
+G2L["1ea"] = Instance.new("Frame", G2L["1e6"]);
+G2L["1ea"]["BorderSizePixel"] = 0;
+G2L["1ea"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["1ea"]["AnchorPoint"] = Vector2.new(0.5, 0.5);
+G2L["1ea"]["Size"] = UDim2.new(0, 14, 0, 14);
+G2L["1ea"]["Position"] = UDim2.new(0, 0, 0.5, 0);
+G2L["1ea"]["Name"] = [[Knob]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Toggle_Tracer ESP.FavBtn
-G2L["1eb"] = Instance.new("TextButton", G2L["1e3"]);
-G2L["1eb"]["TextSize"] = 14;
-G2L["1eb"]["AutoButtonColor"] = false;
-G2L["1eb"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
-G2L["1eb"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["1eb"]["BackgroundTransparency"] = 1;
-G2L["1eb"]["Size"] = UDim2.new(0, 14, 0, 14);
-G2L["1eb"]["Text"] = [[☆]];
-G2L["1eb"]["Name"] = [[FavBtn]];
-G2L["1eb"]["Position"] = UDim2.new(1, -64, 0.5, -7);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MovementPage.Col1.MovementCard.Slider_Walk Speed.Track.Knob.UICorner
+G2L["1eb"] = Instance.new("UICorner", G2L["1ea"]);
+G2L["1eb"]["CornerRadius"] = UDim.new(0, 999);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Toggle_Tracer ESP.HelpBtn
-G2L["1ec"] = Instance.new("TextButton", G2L["1e3"]);
-G2L["1ec"]["TextSize"] = 11;
-G2L["1ec"]["AutoButtonColor"] = false;
-G2L["1ec"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
-G2L["1ec"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MovementPage.Col1.MovementCard.Slider_Jump Power
+G2L["1ec"] = Instance.new("Frame", G2L["1b6"]);
+G2L["1ec"]["Size"] = UDim2.new(1, 0, 0, 34);
+G2L["1ec"]["Name"] = [[Slider_Jump Power]];
+G2L["1ec"]["LayoutOrder"] = 5;
 G2L["1ec"]["BackgroundTransparency"] = 1;
-G2L["1ec"]["Size"] = UDim2.new(0, 14, 0, 14);
-G2L["1ec"]["Text"] = [[?]];
-G2L["1ec"]["Name"] = [[HelpBtn]];
-G2L["1ec"]["Position"] = UDim2.new(1, -46, 0.5, -7);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Toggle_Tracer ESP.Switch
-G2L["1ed"] = Instance.new("TextButton", G2L["1e3"]);
-G2L["1ed"]["AutoButtonColor"] = false;
-G2L["1ed"]["BackgroundColor3"] = Color3.fromRGB(37, 29, 33);
-G2L["1ed"]["Size"] = UDim2.new(0, 32, 0, 16);
-G2L["1ed"]["Text"] = [[]];
-G2L["1ed"]["Name"] = [[Switch]];
-G2L["1ed"]["Position"] = UDim2.new(1, -16, 0.5, -8);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MovementPage.Col1.MovementCard.Slider_Jump Power.Title
+G2L["1ed"] = Instance.new("TextLabel", G2L["1ec"]);
+G2L["1ed"]["TextSize"] = 11;
+G2L["1ed"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["1ed"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
+G2L["1ed"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
+G2L["1ed"]["BackgroundTransparency"] = 1;
+G2L["1ed"]["Size"] = UDim2.new(1, -50, 0, 14);
+G2L["1ed"]["Text"] = [[Jump Power]];
+G2L["1ed"]["Name"] = [[Title]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Toggle_Tracer ESP.Switch.UICorner
-G2L["1ee"] = Instance.new("UICorner", G2L["1ed"]);
-G2L["1ee"]["CornerRadius"] = UDim.new(0, 999);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MovementPage.Col1.MovementCard.Slider_Jump Power.ValueLabel
+G2L["1ee"] = Instance.new("TextLabel", G2L["1ec"]);
+G2L["1ee"]["TextSize"] = 10;
+G2L["1ee"]["TextXAlignment"] = Enum.TextXAlignment.Right;
+G2L["1ee"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["1ee"]["TextColor3"] = Color3.fromRGB(247, 93, 83);
+G2L["1ee"]["BackgroundTransparency"] = 1;
+G2L["1ee"]["Size"] = UDim2.new(0, 46, 0, 14);
+G2L["1ee"]["Text"] = [[50]];
+G2L["1ee"]["Name"] = [[ValueLabel]];
+G2L["1ee"]["Position"] = UDim2.new(1, -46, 0, 0);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Toggle_Tracer ESP.Switch.Knob
-G2L["1ef"] = Instance.new("Frame", G2L["1ed"]);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MovementPage.Col1.MovementCard.Slider_Jump Power.Track
+G2L["1ef"] = Instance.new("Frame", G2L["1ec"]);
 G2L["1ef"]["BorderSizePixel"] = 0;
-G2L["1ef"]["BackgroundColor3"] = Color3.fromRGB(79, 69, 74);
-G2L["1ef"]["Size"] = UDim2.new(0, 12, 0, 12);
-G2L["1ef"]["Position"] = UDim2.new(0, 2, 0.5, -6);
-G2L["1ef"]["Name"] = [[Knob]];
+G2L["1ef"]["BackgroundColor3"] = Color3.fromRGB(37, 29, 33);
+G2L["1ef"]["Size"] = UDim2.new(1, 0, 0, 6);
+G2L["1ef"]["Position"] = UDim2.new(0, 0, 0, 20);
+G2L["1ef"]["Name"] = [[Track]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Toggle_Tracer ESP.Switch.Knob.UICorner
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MovementPage.Col1.MovementCard.Slider_Jump Power.Track.UICorner
 G2L["1f0"] = Instance.new("UICorner", G2L["1ef"]);
 G2L["1f0"]["CornerRadius"] = UDim.new(0, 999);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Toggle_Chams
-G2L["1f1"] = Instance.new("Frame", G2L["1cd"]);
-G2L["1f1"]["Size"] = UDim2.new(1, 0, 0, 21);
-G2L["1f1"]["Name"] = [[Toggle_Chams]];
-G2L["1f1"]["LayoutOrder"] = 3;
-G2L["1f1"]["BackgroundTransparency"] = 1;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MovementPage.Col1.MovementCard.Slider_Jump Power.Track.Fill
+G2L["1f1"] = Instance.new("Frame", G2L["1ef"]);
+G2L["1f1"]["BorderSizePixel"] = 0;
+G2L["1f1"]["BackgroundColor3"] = Color3.fromRGB(247, 93, 83);
+G2L["1f1"]["Size"] = UDim2.new(0, 0, 1, 0);
+G2L["1f1"]["Name"] = [[Fill]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Toggle_Chams.AccentBar
-G2L["1f2"] = Instance.new("Frame", G2L["1f1"]);
-G2L["1f2"]["BorderSizePixel"] = 0;
-G2L["1f2"]["BackgroundColor3"] = Color3.fromRGB(247, 93, 83);
-G2L["1f2"]["Size"] = UDim2.new(0, 2, 1, -4);
-G2L["1f2"]["Position"] = UDim2.new(0, -12, 0, 2);
-G2L["1f2"]["Name"] = [[AccentBar]];
-G2L["1f2"]["BackgroundTransparency"] = 1;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MovementPage.Col1.MovementCard.Slider_Jump Power.Track.Fill.UICorner
+G2L["1f2"] = Instance.new("UICorner", G2L["1f1"]);
+G2L["1f2"]["CornerRadius"] = UDim.new(0, 999);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Toggle_Chams.AccentBar.UICorner
-G2L["1f3"] = Instance.new("UICorner", G2L["1f2"]);
-G2L["1f3"]["CornerRadius"] = UDim.new(0, 999);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MovementPage.Col1.MovementCard.Slider_Jump Power.Track.Knob
+G2L["1f3"] = Instance.new("Frame", G2L["1ef"]);
+G2L["1f3"]["BorderSizePixel"] = 0;
+G2L["1f3"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["1f3"]["AnchorPoint"] = Vector2.new(0.5, 0.5);
+G2L["1f3"]["Size"] = UDim2.new(0, 14, 0, 14);
+G2L["1f3"]["Position"] = UDim2.new(0, 0, 0.5, 0);
+G2L["1f3"]["Name"] = [[Knob]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Toggle_Chams.TextContainer
-G2L["1f4"] = Instance.new("Frame", G2L["1f1"]);
-G2L["1f4"]["Size"] = UDim2.new(1, -80, 1, 0);
-G2L["1f4"]["Name"] = [[TextContainer]];
-G2L["1f4"]["BackgroundTransparency"] = 1;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MovementPage.Col1.MovementCard.Slider_Jump Power.Track.Knob.UICorner
+G2L["1f4"] = Instance.new("UICorner", G2L["1f3"]);
+G2L["1f4"]["CornerRadius"] = UDim.new(0, 999);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Toggle_Chams.TextContainer.Title
-G2L["1f5"] = Instance.new("TextLabel", G2L["1f4"]);
-G2L["1f5"]["TextSize"] = 11;
-G2L["1f5"]["TextXAlignment"] = Enum.TextXAlignment.Left;
-G2L["1f5"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
-G2L["1f5"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MovementPage.Col1.MovementCard.Toggle_Sprint
+G2L["1f5"] = Instance.new("Frame", G2L["1b6"]);
+G2L["1f5"]["Size"] = UDim2.new(1, 0, 0, 21);
+G2L["1f5"]["Name"] = [[Toggle_Sprint]];
+G2L["1f5"]["LayoutOrder"] = 6;
 G2L["1f5"]["BackgroundTransparency"] = 1;
-G2L["1f5"]["Size"] = UDim2.new(1, 0, 1, 0);
-G2L["1f5"]["Text"] = [[Chams]];
-G2L["1f5"]["Name"] = [[Title]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Toggle_Chams.KeyBadge
-G2L["1f6"] = Instance.new("TextButton", G2L["1f1"]);
-G2L["1f6"]["AutoButtonColor"] = false;
-G2L["1f6"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
-G2L["1f6"]["BackgroundColor3"] = Color3.fromRGB(26, 19, 23);
-G2L["1f6"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["1f6"]["Size"] = UDim2.new(0, 24, 0, 14);
-G2L["1f6"]["Text"] = [[]];
-G2L["1f6"]["Name"] = [[KeyBadge]];
-G2L["1f6"]["Position"] = UDim2.new(1, -92, 0.5, -7);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MovementPage.Col1.MovementCard.Toggle_Sprint.AccentBar
+G2L["1f6"] = Instance.new("Frame", G2L["1f5"]);
+G2L["1f6"]["BorderSizePixel"] = 0;
+G2L["1f6"]["BackgroundColor3"] = Color3.fromRGB(247, 93, 83);
+G2L["1f6"]["Size"] = UDim2.new(0, 2, 1, -4);
+G2L["1f6"]["Position"] = UDim2.new(0, -12, 0, 2);
+G2L["1f6"]["Name"] = [[AccentBar]];
+G2L["1f6"]["BackgroundTransparency"] = 1;
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Toggle_Chams.KeyBadge.UICorner
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MovementPage.Col1.MovementCard.Toggle_Sprint.AccentBar.UICorner
 G2L["1f7"] = Instance.new("UICorner", G2L["1f6"]);
-G2L["1f7"]["CornerRadius"] = UDim.new(0, 3);
+G2L["1f7"]["CornerRadius"] = UDim.new(0, 999);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Toggle_Chams.KeyBadge.UIStroke
-G2L["1f8"] = Instance.new("UIStroke", G2L["1f6"]);
-G2L["1f8"]["Thickness"] = 0.8;
-G2L["1f8"]["Color"] = Color3.fromRGB(37, 25, 29);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MovementPage.Col1.MovementCard.Toggle_Sprint.TextContainer
+G2L["1f8"] = Instance.new("Frame", G2L["1f5"]);
+G2L["1f8"]["Size"] = UDim2.new(1, -80, 1, 0);
+G2L["1f8"]["Name"] = [[TextContainer]];
+G2L["1f8"]["BackgroundTransparency"] = 1;
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Toggle_Chams.FavBtn
-G2L["1f9"] = Instance.new("TextButton", G2L["1f1"]);
-G2L["1f9"]["TextSize"] = 14;
-G2L["1f9"]["AutoButtonColor"] = false;
-G2L["1f9"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
-G2L["1f9"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MovementPage.Col1.MovementCard.Toggle_Sprint.TextContainer.Title
+G2L["1f9"] = Instance.new("TextLabel", G2L["1f8"]);
+G2L["1f9"]["TextSize"] = 11;
+G2L["1f9"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["1f9"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
+G2L["1f9"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
 G2L["1f9"]["BackgroundTransparency"] = 1;
-G2L["1f9"]["Size"] = UDim2.new(0, 14, 0, 14);
-G2L["1f9"]["Text"] = [[☆]];
-G2L["1f9"]["Name"] = [[FavBtn]];
-G2L["1f9"]["Position"] = UDim2.new(1, -64, 0.5, -7);
+G2L["1f9"]["Size"] = UDim2.new(1, 0, 1, 0);
+G2L["1f9"]["Text"] = [[Sprint]];
+G2L["1f9"]["Name"] = [[Title]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Toggle_Chams.HelpBtn
-G2L["1fa"] = Instance.new("TextButton", G2L["1f1"]);
-G2L["1fa"]["TextSize"] = 11;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MovementPage.Col1.MovementCard.Toggle_Sprint.KeyBadge
+G2L["1fa"] = Instance.new("TextButton", G2L["1f5"]);
 G2L["1fa"]["AutoButtonColor"] = false;
-G2L["1fa"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
+G2L["1fa"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
+G2L["1fa"]["BackgroundColor3"] = Color3.fromRGB(26, 19, 23);
 G2L["1fa"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["1fa"]["BackgroundTransparency"] = 1;
-G2L["1fa"]["Size"] = UDim2.new(0, 14, 0, 14);
-G2L["1fa"]["Text"] = [[?]];
-G2L["1fa"]["Name"] = [[HelpBtn]];
-G2L["1fa"]["Position"] = UDim2.new(1, -46, 0.5, -7);
+G2L["1fa"]["Size"] = UDim2.new(0, 24, 0, 14);
+G2L["1fa"]["Text"] = [[]];
+G2L["1fa"]["Name"] = [[KeyBadge]];
+G2L["1fa"]["Position"] = UDim2.new(1, -92, 0.5, -7);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Toggle_Chams.Switch
-G2L["1fb"] = Instance.new("TextButton", G2L["1f1"]);
-G2L["1fb"]["AutoButtonColor"] = false;
-G2L["1fb"]["BackgroundColor3"] = Color3.fromRGB(37, 29, 33);
-G2L["1fb"]["Size"] = UDim2.new(0, 32, 0, 16);
-G2L["1fb"]["Text"] = [[]];
-G2L["1fb"]["Name"] = [[Switch]];
-G2L["1fb"]["Position"] = UDim2.new(1, -16, 0.5, -8);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MovementPage.Col1.MovementCard.Toggle_Sprint.KeyBadge.UICorner
+G2L["1fb"] = Instance.new("UICorner", G2L["1fa"]);
+G2L["1fb"]["CornerRadius"] = UDim.new(0, 3);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Toggle_Chams.Switch.UICorner
-G2L["1fc"] = Instance.new("UICorner", G2L["1fb"]);
-G2L["1fc"]["CornerRadius"] = UDim.new(0, 999);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MovementPage.Col1.MovementCard.Toggle_Sprint.KeyBadge.UIStroke
+G2L["1fc"] = Instance.new("UIStroke", G2L["1fa"]);
+G2L["1fc"]["Thickness"] = 0.8;
+G2L["1fc"]["Color"] = Color3.fromRGB(37, 25, 29);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Toggle_Chams.Switch.Knob
-G2L["1fd"] = Instance.new("Frame", G2L["1fb"]);
-G2L["1fd"]["BorderSizePixel"] = 0;
-G2L["1fd"]["BackgroundColor3"] = Color3.fromRGB(79, 69, 74);
-G2L["1fd"]["Size"] = UDim2.new(0, 12, 0, 12);
-G2L["1fd"]["Position"] = UDim2.new(0, 2, 0.5, -6);
-G2L["1fd"]["Name"] = [[Knob]];
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MovementPage.Col1.MovementCard.Toggle_Sprint.FavBtn
+G2L["1fd"] = Instance.new("TextButton", G2L["1f5"]);
+G2L["1fd"]["TextSize"] = 14;
+G2L["1fd"]["AutoButtonColor"] = false;
+G2L["1fd"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
+G2L["1fd"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["1fd"]["BackgroundTransparency"] = 1;
+G2L["1fd"]["Size"] = UDim2.new(0, 14, 0, 14);
+G2L["1fd"]["Text"] = [[☆]];
+G2L["1fd"]["Name"] = [[FavBtn]];
+G2L["1fd"]["Position"] = UDim2.new(1, -64, 0.5, -7);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Toggle_Chams.Switch.Knob.UICorner
-G2L["1fe"] = Instance.new("UICorner", G2L["1fd"]);
-G2L["1fe"]["CornerRadius"] = UDim.new(0, 999);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MovementPage.Col1.MovementCard.Toggle_Sprint.HelpBtn
+G2L["1fe"] = Instance.new("TextButton", G2L["1f5"]);
+G2L["1fe"]["TextSize"] = 11;
+G2L["1fe"]["AutoButtonColor"] = false;
+G2L["1fe"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
+G2L["1fe"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["1fe"]["BackgroundTransparency"] = 1;
+G2L["1fe"]["Size"] = UDim2.new(0, 14, 0, 14);
+G2L["1fe"]["Text"] = [[?]];
+G2L["1fe"]["Name"] = [[HelpBtn]];
+G2L["1fe"]["Position"] = UDim2.new(1, -46, 0.5, -7);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Toggle_Team Colors
-G2L["1ff"] = Instance.new("Frame", G2L["1cd"]);
-G2L["1ff"]["Size"] = UDim2.new(1, 0, 0, 21);
-G2L["1ff"]["Name"] = [[Toggle_Team Colors]];
-G2L["1ff"]["LayoutOrder"] = 4;
-G2L["1ff"]["BackgroundTransparency"] = 1;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MovementPage.Col1.MovementCard.Toggle_Sprint.Switch
+G2L["1ff"] = Instance.new("TextButton", G2L["1f5"]);
+G2L["1ff"]["AutoButtonColor"] = false;
+G2L["1ff"]["BackgroundColor3"] = Color3.fromRGB(37, 29, 33);
+G2L["1ff"]["Size"] = UDim2.new(0, 32, 0, 16);
+G2L["1ff"]["Text"] = [[]];
+G2L["1ff"]["Name"] = [[Switch]];
+G2L["1ff"]["Position"] = UDim2.new(1, -16, 0.5, -8);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Toggle_Team Colors.AccentBar
-G2L["200"] = Instance.new("Frame", G2L["1ff"]);
-G2L["200"]["BorderSizePixel"] = 0;
-G2L["200"]["BackgroundColor3"] = Color3.fromRGB(247, 93, 83);
-G2L["200"]["Size"] = UDim2.new(0, 2, 1, -4);
-G2L["200"]["Position"] = UDim2.new(0, -12, 0, 2);
-G2L["200"]["Name"] = [[AccentBar]];
-G2L["200"]["BackgroundTransparency"] = 1;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MovementPage.Col1.MovementCard.Toggle_Sprint.Switch.UICorner
+G2L["200"] = Instance.new("UICorner", G2L["1ff"]);
+G2L["200"]["CornerRadius"] = UDim.new(0, 999);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Toggle_Team Colors.AccentBar.UICorner
-G2L["201"] = Instance.new("UICorner", G2L["200"]);
-G2L["201"]["CornerRadius"] = UDim.new(0, 999);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MovementPage.Col1.MovementCard.Toggle_Sprint.Switch.Knob
+G2L["201"] = Instance.new("Frame", G2L["1ff"]);
+G2L["201"]["BorderSizePixel"] = 0;
+G2L["201"]["BackgroundColor3"] = Color3.fromRGB(79, 69, 74);
+G2L["201"]["Size"] = UDim2.new(0, 12, 0, 12);
+G2L["201"]["Position"] = UDim2.new(0, 2, 0.5, -6);
+G2L["201"]["Name"] = [[Knob]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Toggle_Team Colors.TextContainer
-G2L["202"] = Instance.new("Frame", G2L["1ff"]);
-G2L["202"]["Size"] = UDim2.new(1, -80, 1, 0);
-G2L["202"]["Name"] = [[TextContainer]];
-G2L["202"]["BackgroundTransparency"] = 1;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MovementPage.Col1.MovementCard.Toggle_Sprint.Switch.Knob.UICorner
+G2L["202"] = Instance.new("UICorner", G2L["201"]);
+G2L["202"]["CornerRadius"] = UDim.new(0, 999);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Toggle_Team Colors.TextContainer.Title
-G2L["203"] = Instance.new("TextLabel", G2L["202"]);
-G2L["203"]["TextSize"] = 11;
-G2L["203"]["TextXAlignment"] = Enum.TextXAlignment.Left;
-G2L["203"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
-G2L["203"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MovementPage.Col2
+G2L["203"] = Instance.new("ScrollingFrame", G2L["1b3"]);
+G2L["203"]["CanvasSize"] = UDim2.new(0, 0, 0, 0);
+G2L["203"]["Name"] = [[Col2]];
+G2L["203"]["AutomaticCanvasSize"] = Enum.AutomaticSize.Y;
+G2L["203"]["Size"] = UDim2.new(0.485, 0, 1, 0);
+G2L["203"]["Position"] = UDim2.new(0.515, 0, 0, 0);
+G2L["203"]["ScrollBarThickness"] = 0;
 G2L["203"]["BackgroundTransparency"] = 1;
-G2L["203"]["Size"] = UDim2.new(1, 0, 1, 0);
-G2L["203"]["Text"] = [[Team Colors]];
-G2L["203"]["Name"] = [[Title]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Toggle_Team Colors.KeyBadge
-G2L["204"] = Instance.new("TextButton", G2L["1ff"]);
-G2L["204"]["AutoButtonColor"] = false;
-G2L["204"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
-G2L["204"]["BackgroundColor3"] = Color3.fromRGB(26, 19, 23);
-G2L["204"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["204"]["Size"] = UDim2.new(0, 24, 0, 14);
-G2L["204"]["Text"] = [[]];
-G2L["204"]["Name"] = [[KeyBadge]];
-G2L["204"]["Position"] = UDim2.new(1, -92, 0.5, -7);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MovementPage.Col2.UIListLayout
+G2L["204"] = Instance.new("UIListLayout", G2L["203"]);
+G2L["204"]["Padding"] = UDim.new(0, 12);
+G2L["204"]["SortOrder"] = Enum.SortOrder.LayoutOrder;
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Toggle_Team Colors.KeyBadge.UICorner
-G2L["205"] = Instance.new("UICorner", G2L["204"]);
-G2L["205"]["CornerRadius"] = UDim.new(0, 3);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage
+G2L["205"] = Instance.new("Frame", G2L["9d"]);
+G2L["205"]["Visible"] = false;
+G2L["205"]["Size"] = UDim2.new(1, 0, 1, 0);
+G2L["205"]["Name"] = [[VisualsPage]];
+G2L["205"]["BackgroundTransparency"] = 1;
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Toggle_Team Colors.KeyBadge.UIStroke
-G2L["206"] = Instance.new("UIStroke", G2L["204"]);
-G2L["206"]["Thickness"] = 0.8;
-G2L["206"]["Color"] = Color3.fromRGB(37, 25, 29);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1
+G2L["206"] = Instance.new("ScrollingFrame", G2L["205"]);
+G2L["206"]["CanvasSize"] = UDim2.new(0, 0, 0, 0);
+G2L["206"]["Name"] = [[Col1]];
+G2L["206"]["AutomaticCanvasSize"] = Enum.AutomaticSize.Y;
+G2L["206"]["Size"] = UDim2.new(0.485, 0, 1, 0);
+G2L["206"]["ScrollBarThickness"] = 0;
+G2L["206"]["BackgroundTransparency"] = 1;
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Toggle_Team Colors.FavBtn
-G2L["207"] = Instance.new("TextButton", G2L["1ff"]);
-G2L["207"]["TextSize"] = 14;
-G2L["207"]["AutoButtonColor"] = false;
-G2L["207"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
-G2L["207"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["207"]["BackgroundTransparency"] = 1;
-G2L["207"]["Size"] = UDim2.new(0, 14, 0, 14);
-G2L["207"]["Text"] = [[☆]];
-G2L["207"]["Name"] = [[FavBtn]];
-G2L["207"]["Position"] = UDim2.new(1, -64, 0.5, -7);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.UIListLayout
+G2L["207"] = Instance.new("UIListLayout", G2L["206"]);
+G2L["207"]["Padding"] = UDim.new(0, 12);
+G2L["207"]["SortOrder"] = Enum.SortOrder.LayoutOrder;
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Toggle_Team Colors.HelpBtn
-G2L["208"] = Instance.new("TextButton", G2L["1ff"]);
-G2L["208"]["TextSize"] = 11;
-G2L["208"]["AutoButtonColor"] = false;
-G2L["208"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
-G2L["208"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["208"]["BackgroundTransparency"] = 1;
-G2L["208"]["Size"] = UDim2.new(0, 14, 0, 14);
-G2L["208"]["Text"] = [[?]];
-G2L["208"]["Name"] = [[HelpBtn]];
-G2L["208"]["Position"] = UDim2.new(1, -46, 0.5, -7);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard
+G2L["208"] = Instance.new("Frame", G2L["206"]);
+G2L["208"]["BorderSizePixel"] = 0;
+G2L["208"]["BackgroundColor3"] = Color3.fromRGB(19, 14, 17);
+G2L["208"]["AutomaticSize"] = Enum.AutomaticSize.Y;
+G2L["208"]["Size"] = UDim2.new(1, 0, 0, 0);
+G2L["208"]["Name"] = [[EspCard]];
+G2L["208"]["LayoutOrder"] = 1;
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Toggle_Team Colors.Switch
-G2L["209"] = Instance.new("TextButton", G2L["1ff"]);
-G2L["209"]["AutoButtonColor"] = false;
-G2L["209"]["BackgroundColor3"] = Color3.fromRGB(37, 29, 33);
-G2L["209"]["Size"] = UDim2.new(0, 32, 0, 16);
-G2L["209"]["Text"] = [[]];
-G2L["209"]["Name"] = [[Switch]];
-G2L["209"]["Position"] = UDim2.new(1, -16, 0.5, -8);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.UICorner
+G2L["209"] = Instance.new("UICorner", G2L["208"]);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Toggle_Team Colors.Switch.UICorner
-G2L["20a"] = Instance.new("UICorner", G2L["209"]);
-G2L["20a"]["CornerRadius"] = UDim.new(0, 999);
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.UIStroke
+G2L["20a"] = Instance.new("UIStroke", G2L["208"]);
+G2L["20a"]["Thickness"] = 0.8;
+G2L["20a"]["Color"] = Color3.fromRGB(37, 25, 29);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Toggle_Team Colors.Switch.Knob
-G2L["20b"] = Instance.new("Frame", G2L["209"]);
-G2L["20b"]["BorderSizePixel"] = 0;
-G2L["20b"]["BackgroundColor3"] = Color3.fromRGB(79, 69, 74);
-G2L["20b"]["Size"] = UDim2.new(0, 12, 0, 12);
-G2L["20b"]["Position"] = UDim2.new(0, 2, 0.5, -6);
-G2L["20b"]["Name"] = [[Knob]];
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.UIPadding
+G2L["20b"] = Instance.new("UIPadding", G2L["208"]);
+G2L["20b"]["PaddingTop"] = UDim.new(0, 11);
+G2L["20b"]["PaddingRight"] = UDim.new(0, 12);
+G2L["20b"]["PaddingLeft"] = UDim.new(0, 12);
+G2L["20b"]["PaddingBottom"] = UDim.new(0, 13);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Toggle_Team Colors.Switch.Knob.UICorner
-G2L["20c"] = Instance.new("UICorner", G2L["20b"]);
-G2L["20c"]["CornerRadius"] = UDim.new(0, 999);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.UIListLayout
+G2L["20c"] = Instance.new("UIListLayout", G2L["208"]);
+G2L["20c"]["Padding"] = UDim.new(0, 10);
+G2L["20c"]["SortOrder"] = Enum.SortOrder.LayoutOrder;
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Slider_ESP Text Size
-G2L["20d"] = Instance.new("Frame", G2L["1cd"]);
-G2L["20d"]["Size"] = UDim2.new(1, 0, 0, 34);
-G2L["20d"]["Name"] = [[Slider_ESP Text Size]];
-G2L["20d"]["LayoutOrder"] = 5;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Header
+G2L["20d"] = Instance.new("Frame", G2L["208"]);
+G2L["20d"]["Active"] = true;
+G2L["20d"]["Size"] = UDim2.new(1, 0, 0, 18);
+G2L["20d"]["Name"] = [[Header]];
 G2L["20d"]["BackgroundTransparency"] = 1;
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Slider_ESP Text Size.Title
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Header.Title
 G2L["20e"] = Instance.new("TextLabel", G2L["20d"]);
-G2L["20e"]["TextSize"] = 11;
+G2L["20e"]["TextSize"] = 12;
 G2L["20e"]["TextXAlignment"] = Enum.TextXAlignment.Left;
-G2L["20e"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
+G2L["20e"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
 G2L["20e"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
 G2L["20e"]["BackgroundTransparency"] = 1;
-G2L["20e"]["Size"] = UDim2.new(1, -50, 0, 14);
-G2L["20e"]["Text"] = [[ESP Text Size]];
+G2L["20e"]["Size"] = UDim2.new(1, -20, 1, 0);
+G2L["20e"]["Text"] = [[Esp]];
 G2L["20e"]["Name"] = [[Title]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Slider_ESP Text Size.ValueLabel
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Header.Chevron
 G2L["20f"] = Instance.new("TextLabel", G2L["20d"]);
-G2L["20f"]["TextSize"] = 10;
-G2L["20f"]["TextXAlignment"] = Enum.TextXAlignment.Right;
+G2L["20f"]["TextSize"] = 14;
 G2L["20f"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["20f"]["TextColor3"] = Color3.fromRGB(247, 93, 83);
+G2L["20f"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
 G2L["20f"]["BackgroundTransparency"] = 1;
-G2L["20f"]["Size"] = UDim2.new(0, 46, 0, 14);
-G2L["20f"]["Text"] = [[0.25]];
-G2L["20f"]["Name"] = [[ValueLabel]];
-G2L["20f"]["Position"] = UDim2.new(1, -46, 0, 0);
+G2L["20f"]["Size"] = UDim2.new(0, 16, 0, 16);
+G2L["20f"]["Text"] = [[▼]];
+G2L["20f"]["Name"] = [[Chevron]];
+G2L["20f"]["Position"] = UDim2.new(1, -22, 0.5, -8);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Outline ESP
+G2L["210"] = Instance.new("Frame", G2L["208"]);
+G2L["210"]["Size"] = UDim2.new(1, 0, 0, 21);
+G2L["210"]["Name"] = [[Toggle_Outline ESP]];
+G2L["210"]["LayoutOrder"] = 1;
+G2L["210"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Outline ESP.AccentBar
+G2L["211"] = Instance.new("Frame", G2L["210"]);
+G2L["211"]["BorderSizePixel"] = 0;
+G2L["211"]["BackgroundColor3"] = Color3.fromRGB(247, 93, 83);
+G2L["211"]["Size"] = UDim2.new(0, 2, 1, -4);
+G2L["211"]["Position"] = UDim2.new(0, -12, 0, 2);
+G2L["211"]["Name"] = [[AccentBar]];
+G2L["211"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Outline ESP.AccentBar.UICorner
+G2L["212"] = Instance.new("UICorner", G2L["211"]);
+G2L["212"]["CornerRadius"] = UDim.new(0, 999);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Outline ESP.TextContainer
+G2L["213"] = Instance.new("Frame", G2L["210"]);
+G2L["213"]["Size"] = UDim2.new(1, -80, 1, 0);
+G2L["213"]["Name"] = [[TextContainer]];
+G2L["213"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Outline ESP.TextContainer.Title
+G2L["214"] = Instance.new("TextLabel", G2L["213"]);
+G2L["214"]["TextSize"] = 11;
+G2L["214"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["214"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
+G2L["214"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
+G2L["214"]["BackgroundTransparency"] = 1;
+G2L["214"]["Size"] = UDim2.new(1, 0, 1, 0);
+G2L["214"]["Text"] = [[Outline ESP]];
+G2L["214"]["Name"] = [[Title]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Outline ESP.KeyBadge
+G2L["215"] = Instance.new("TextButton", G2L["210"]);
+G2L["215"]["AutoButtonColor"] = false;
+G2L["215"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
+G2L["215"]["BackgroundColor3"] = Color3.fromRGB(26, 19, 23);
+G2L["215"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["215"]["Size"] = UDim2.new(0, 24, 0, 14);
+G2L["215"]["Text"] = [[-]];
+G2L["215"]["Name"] = [[KeyBadge]];
+G2L["215"]["Position"] = UDim2.new(1, -92, 0.5, -7);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Outline ESP.KeyBadge.UICorner
+G2L["216"] = Instance.new("UICorner", G2L["215"]);
+G2L["216"]["CornerRadius"] = UDim.new(0, 3);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Outline ESP.KeyBadge.UIStroke
+G2L["217"] = Instance.new("UIStroke", G2L["215"]);
+G2L["217"]["Thickness"] = 0.8;
+G2L["217"]["Color"] = Color3.fromRGB(37, 25, 29);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Outline ESP.FavBtn
+G2L["218"] = Instance.new("TextButton", G2L["210"]);
+G2L["218"]["TextSize"] = 14;
+G2L["218"]["AutoButtonColor"] = false;
+G2L["218"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
+G2L["218"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["218"]["BackgroundTransparency"] = 1;
+G2L["218"]["Size"] = UDim2.new(0, 14, 0, 14);
+G2L["218"]["Text"] = [[☆]];
+G2L["218"]["Name"] = [[FavBtn]];
+G2L["218"]["Position"] = UDim2.new(1, -64, 0.5, -7);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Outline ESP.HelpBtn
+G2L["219"] = Instance.new("TextButton", G2L["210"]);
+G2L["219"]["TextSize"] = 11;
+G2L["219"]["AutoButtonColor"] = false;
+G2L["219"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
+G2L["219"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["219"]["BackgroundTransparency"] = 1;
+G2L["219"]["Size"] = UDim2.new(0, 14, 0, 14);
+G2L["219"]["Text"] = [[?]];
+G2L["219"]["Name"] = [[HelpBtn]];
+G2L["219"]["Position"] = UDim2.new(1, -46, 0.5, -7);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Outline ESP.Switch
+G2L["21a"] = Instance.new("TextButton", G2L["210"]);
+G2L["21a"]["AutoButtonColor"] = false;
+G2L["21a"]["BackgroundColor3"] = Color3.fromRGB(37, 29, 33);
+G2L["21a"]["Size"] = UDim2.new(0, 32, 0, 16);
+G2L["21a"]["Text"] = [[]];
+G2L["21a"]["Name"] = [[Switch]];
+G2L["21a"]["Position"] = UDim2.new(1, -16, 0.5, -8);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Outline ESP.Switch.UICorner
+G2L["21b"] = Instance.new("UICorner", G2L["21a"]);
+G2L["21b"]["CornerRadius"] = UDim.new(0, 999);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Outline ESP.Switch.Knob
+G2L["21c"] = Instance.new("Frame", G2L["21a"]);
+G2L["21c"]["BorderSizePixel"] = 0;
+G2L["21c"]["BackgroundColor3"] = Color3.fromRGB(79, 69, 74);
+G2L["21c"]["Size"] = UDim2.new(0, 12, 0, 12);
+G2L["21c"]["Position"] = UDim2.new(0, 2, 0.5, -6);
+G2L["21c"]["Name"] = [[Knob]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Outline ESP.Switch.Knob.UICorner
+G2L["21d"] = Instance.new("UICorner", G2L["21c"]);
+G2L["21d"]["CornerRadius"] = UDim.new(0, 999);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Name ESP
+G2L["21e"] = Instance.new("Frame", G2L["208"]);
+G2L["21e"]["Size"] = UDim2.new(1, 0, 0, 21);
+G2L["21e"]["Name"] = [[Toggle_Name ESP]];
+G2L["21e"]["LayoutOrder"] = 2;
+G2L["21e"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Name ESP.AccentBar
+G2L["21f"] = Instance.new("Frame", G2L["21e"]);
+G2L["21f"]["BorderSizePixel"] = 0;
+G2L["21f"]["BackgroundColor3"] = Color3.fromRGB(247, 93, 83);
+G2L["21f"]["Size"] = UDim2.new(0, 2, 1, -4);
+G2L["21f"]["Position"] = UDim2.new(0, -12, 0, 2);
+G2L["21f"]["Name"] = [[AccentBar]];
+G2L["21f"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Name ESP.AccentBar.UICorner
+G2L["220"] = Instance.new("UICorner", G2L["21f"]);
+G2L["220"]["CornerRadius"] = UDim.new(0, 999);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Name ESP.TextContainer
+G2L["221"] = Instance.new("Frame", G2L["21e"]);
+G2L["221"]["Size"] = UDim2.new(1, -80, 1, 0);
+G2L["221"]["Name"] = [[TextContainer]];
+G2L["221"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Name ESP.TextContainer.Title
+G2L["222"] = Instance.new("TextLabel", G2L["221"]);
+G2L["222"]["TextSize"] = 11;
+G2L["222"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["222"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
+G2L["222"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
+G2L["222"]["BackgroundTransparency"] = 1;
+G2L["222"]["Size"] = UDim2.new(1, 0, 1, 0);
+G2L["222"]["Text"] = [[Name ESP]];
+G2L["222"]["Name"] = [[Title]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Name ESP.KeyBadge
+G2L["223"] = Instance.new("TextButton", G2L["21e"]);
+G2L["223"]["AutoButtonColor"] = false;
+G2L["223"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
+G2L["223"]["BackgroundColor3"] = Color3.fromRGB(26, 19, 23);
+G2L["223"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["223"]["Size"] = UDim2.new(0, 24, 0, 14);
+G2L["223"]["Text"] = [[-]];
+G2L["223"]["Name"] = [[KeyBadge]];
+G2L["223"]["Position"] = UDim2.new(1, -92, 0.5, -7);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Name ESP.KeyBadge.UICorner
+G2L["224"] = Instance.new("UICorner", G2L["223"]);
+G2L["224"]["CornerRadius"] = UDim.new(0, 3);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Name ESP.KeyBadge.UIStroke
+G2L["225"] = Instance.new("UIStroke", G2L["223"]);
+G2L["225"]["Thickness"] = 0.8;
+G2L["225"]["Color"] = Color3.fromRGB(37, 25, 29);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Name ESP.FavBtn
+G2L["226"] = Instance.new("TextButton", G2L["21e"]);
+G2L["226"]["TextSize"] = 14;
+G2L["226"]["AutoButtonColor"] = false;
+G2L["226"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
+G2L["226"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["226"]["BackgroundTransparency"] = 1;
+G2L["226"]["Size"] = UDim2.new(0, 14, 0, 14);
+G2L["226"]["Text"] = [[☆]];
+G2L["226"]["Name"] = [[FavBtn]];
+G2L["226"]["Position"] = UDim2.new(1, -64, 0.5, -7);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Name ESP.HelpBtn
+G2L["227"] = Instance.new("TextButton", G2L["21e"]);
+G2L["227"]["TextSize"] = 11;
+G2L["227"]["AutoButtonColor"] = false;
+G2L["227"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
+G2L["227"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["227"]["BackgroundTransparency"] = 1;
+G2L["227"]["Size"] = UDim2.new(0, 14, 0, 14);
+G2L["227"]["Text"] = [[?]];
+G2L["227"]["Name"] = [[HelpBtn]];
+G2L["227"]["Position"] = UDim2.new(1, -46, 0.5, -7);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Name ESP.Switch
+G2L["228"] = Instance.new("TextButton", G2L["21e"]);
+G2L["228"]["AutoButtonColor"] = false;
+G2L["228"]["BackgroundColor3"] = Color3.fromRGB(37, 29, 33);
+G2L["228"]["Size"] = UDim2.new(0, 32, 0, 16);
+G2L["228"]["Text"] = [[]];
+G2L["228"]["Name"] = [[Switch]];
+G2L["228"]["Position"] = UDim2.new(1, -16, 0.5, -8);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Name ESP.Switch.UICorner
+G2L["229"] = Instance.new("UICorner", G2L["228"]);
+G2L["229"]["CornerRadius"] = UDim.new(0, 999);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Name ESP.Switch.Knob
+G2L["22a"] = Instance.new("Frame", G2L["228"]);
+G2L["22a"]["BorderSizePixel"] = 0;
+G2L["22a"]["BackgroundColor3"] = Color3.fromRGB(79, 69, 74);
+G2L["22a"]["Size"] = UDim2.new(0, 12, 0, 12);
+G2L["22a"]["Position"] = UDim2.new(0, 2, 0.5, -6);
+G2L["22a"]["Name"] = [[Knob]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Name ESP.Switch.Knob.UICorner
+G2L["22b"] = Instance.new("UICorner", G2L["22a"]);
+G2L["22b"]["CornerRadius"] = UDim.new(0, 999);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Distance ESP
+G2L["22c"] = Instance.new("Frame", G2L["208"]);
+G2L["22c"]["Size"] = UDim2.new(1, 0, 0, 21);
+G2L["22c"]["Name"] = [[Toggle_Distance ESP]];
+G2L["22c"]["LayoutOrder"] = 3;
+G2L["22c"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Distance ESP.AccentBar
+G2L["22d"] = Instance.new("Frame", G2L["22c"]);
+G2L["22d"]["BorderSizePixel"] = 0;
+G2L["22d"]["BackgroundColor3"] = Color3.fromRGB(247, 93, 83);
+G2L["22d"]["Size"] = UDim2.new(0, 2, 1, -4);
+G2L["22d"]["Position"] = UDim2.new(0, -12, 0, 2);
+G2L["22d"]["Name"] = [[AccentBar]];
+G2L["22d"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Distance ESP.AccentBar.UICorner
+G2L["22e"] = Instance.new("UICorner", G2L["22d"]);
+G2L["22e"]["CornerRadius"] = UDim.new(0, 999);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Distance ESP.TextContainer
+G2L["22f"] = Instance.new("Frame", G2L["22c"]);
+G2L["22f"]["Size"] = UDim2.new(1, -80, 1, 0);
+G2L["22f"]["Name"] = [[TextContainer]];
+G2L["22f"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Distance ESP.TextContainer.Title
+G2L["230"] = Instance.new("TextLabel", G2L["22f"]);
+G2L["230"]["TextSize"] = 11;
+G2L["230"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["230"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
+G2L["230"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
+G2L["230"]["BackgroundTransparency"] = 1;
+G2L["230"]["Size"] = UDim2.new(1, 0, 1, 0);
+G2L["230"]["Text"] = [[Distance ESP]];
+G2L["230"]["Name"] = [[Title]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Distance ESP.KeyBadge
+G2L["231"] = Instance.new("TextButton", G2L["22c"]);
+G2L["231"]["AutoButtonColor"] = false;
+G2L["231"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
+G2L["231"]["BackgroundColor3"] = Color3.fromRGB(26, 19, 23);
+G2L["231"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["231"]["Size"] = UDim2.new(0, 24, 0, 14);
+G2L["231"]["Text"] = [[-]];
+G2L["231"]["Name"] = [[KeyBadge]];
+G2L["231"]["Position"] = UDim2.new(1, -92, 0.5, -7);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Distance ESP.KeyBadge.UICorner
+G2L["232"] = Instance.new("UICorner", G2L["231"]);
+G2L["232"]["CornerRadius"] = UDim.new(0, 3);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Distance ESP.KeyBadge.UIStroke
+G2L["233"] = Instance.new("UIStroke", G2L["231"]);
+G2L["233"]["Thickness"] = 0.8;
+G2L["233"]["Color"] = Color3.fromRGB(37, 25, 29);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Distance ESP.FavBtn
+G2L["234"] = Instance.new("TextButton", G2L["22c"]);
+G2L["234"]["TextSize"] = 14;
+G2L["234"]["AutoButtonColor"] = false;
+G2L["234"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
+G2L["234"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["234"]["BackgroundTransparency"] = 1;
+G2L["234"]["Size"] = UDim2.new(0, 14, 0, 14);
+G2L["234"]["Text"] = [[☆]];
+G2L["234"]["Name"] = [[FavBtn]];
+G2L["234"]["Position"] = UDim2.new(1, -64, 0.5, -7);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Distance ESP.HelpBtn
+G2L["235"] = Instance.new("TextButton", G2L["22c"]);
+G2L["235"]["TextSize"] = 11;
+G2L["235"]["AutoButtonColor"] = false;
+G2L["235"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
+G2L["235"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["235"]["BackgroundTransparency"] = 1;
+G2L["235"]["Size"] = UDim2.new(0, 14, 0, 14);
+G2L["235"]["Text"] = [[?]];
+G2L["235"]["Name"] = [[HelpBtn]];
+G2L["235"]["Position"] = UDim2.new(1, -46, 0.5, -7);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Distance ESP.Switch
+G2L["236"] = Instance.new("TextButton", G2L["22c"]);
+G2L["236"]["AutoButtonColor"] = false;
+G2L["236"]["BackgroundColor3"] = Color3.fromRGB(37, 29, 33);
+G2L["236"]["Size"] = UDim2.new(0, 32, 0, 16);
+G2L["236"]["Text"] = [[]];
+G2L["236"]["Name"] = [[Switch]];
+G2L["236"]["Position"] = UDim2.new(1, -16, 0.5, -8);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Distance ESP.Switch.UICorner
+G2L["237"] = Instance.new("UICorner", G2L["236"]);
+G2L["237"]["CornerRadius"] = UDim.new(0, 999);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Distance ESP.Switch.Knob
+G2L["238"] = Instance.new("Frame", G2L["236"]);
+G2L["238"]["BorderSizePixel"] = 0;
+G2L["238"]["BackgroundColor3"] = Color3.fromRGB(79, 69, 74);
+G2L["238"]["Size"] = UDim2.new(0, 12, 0, 12);
+G2L["238"]["Position"] = UDim2.new(0, 2, 0.5, -6);
+G2L["238"]["Name"] = [[Knob]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Distance ESP.Switch.Knob.UICorner
+G2L["239"] = Instance.new("UICorner", G2L["238"]);
+G2L["239"]["CornerRadius"] = UDim.new(0, 999);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_ESP
+G2L["23a"] = Instance.new("Frame", G2L["208"]);
+G2L["23a"]["Size"] = UDim2.new(1, 0, 0, 21);
+G2L["23a"]["Name"] = [[Toggle_ESP]];
+G2L["23a"]["LayoutOrder"] = -10;
+G2L["23a"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_ESP.AccentBar
+G2L["23b"] = Instance.new("Frame", G2L["23a"]);
+G2L["23b"]["BorderSizePixel"] = 0;
+G2L["23b"]["BackgroundColor3"] = Color3.fromRGB(247, 93, 83);
+G2L["23b"]["Size"] = UDim2.new(0, 2, 1, -4);
+G2L["23b"]["Position"] = UDim2.new(0, -12, 0, 2);
+G2L["23b"]["Name"] = [[AccentBar]];
+G2L["23b"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_ESP.AccentBar.UICorner
+G2L["23c"] = Instance.new("UICorner", G2L["23b"]);
+G2L["23c"]["CornerRadius"] = UDim.new(0, 999);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_ESP.TextContainer
+G2L["23d"] = Instance.new("Frame", G2L["23a"]);
+G2L["23d"]["Size"] = UDim2.new(1, -80, 1, 0);
+G2L["23d"]["Name"] = [[TextContainer]];
+G2L["23d"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_ESP.TextContainer.Title
+G2L["23e"] = Instance.new("TextLabel", G2L["23d"]);
+G2L["23e"]["TextSize"] = 11;
+G2L["23e"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["23e"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
+G2L["23e"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
+G2L["23e"]["BackgroundTransparency"] = 1;
+G2L["23e"]["Size"] = UDim2.new(1, 0, 1, 0);
+G2L["23e"]["Text"] = [[ESP]];
+G2L["23e"]["Name"] = [[Title]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_ESP.KeyBadge
+G2L["23f"] = Instance.new("TextButton", G2L["23a"]);
+G2L["23f"]["AutoButtonColor"] = false;
+G2L["23f"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
+G2L["23f"]["BackgroundColor3"] = Color3.fromRGB(26, 19, 23);
+G2L["23f"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["23f"]["Size"] = UDim2.new(0, 24, 0, 14);
+G2L["23f"]["Text"] = [[]];
+G2L["23f"]["Name"] = [[KeyBadge]];
+G2L["23f"]["Position"] = UDim2.new(1, -92, 0.5, -7);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_ESP.KeyBadge.UICorner
+G2L["240"] = Instance.new("UICorner", G2L["23f"]);
+G2L["240"]["CornerRadius"] = UDim.new(0, 3);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_ESP.KeyBadge.UIStroke
+G2L["241"] = Instance.new("UIStroke", G2L["23f"]);
+G2L["241"]["Thickness"] = 0.8;
+G2L["241"]["Color"] = Color3.fromRGB(37, 25, 29);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_ESP.FavBtn
+G2L["242"] = Instance.new("TextButton", G2L["23a"]);
+G2L["242"]["TextSize"] = 14;
+G2L["242"]["AutoButtonColor"] = false;
+G2L["242"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
+G2L["242"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["242"]["BackgroundTransparency"] = 1;
+G2L["242"]["Size"] = UDim2.new(0, 14, 0, 14);
+G2L["242"]["Text"] = [[☆]];
+G2L["242"]["Name"] = [[FavBtn]];
+G2L["242"]["Position"] = UDim2.new(1, -64, 0.5, -7);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_ESP.HelpBtn
+G2L["243"] = Instance.new("TextButton", G2L["23a"]);
+G2L["243"]["TextSize"] = 11;
+G2L["243"]["AutoButtonColor"] = false;
+G2L["243"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
+G2L["243"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["243"]["BackgroundTransparency"] = 1;
+G2L["243"]["Size"] = UDim2.new(0, 14, 0, 14);
+G2L["243"]["Text"] = [[?]];
+G2L["243"]["Name"] = [[HelpBtn]];
+G2L["243"]["Position"] = UDim2.new(1, -46, 0.5, -7);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_ESP.Switch
+G2L["244"] = Instance.new("TextButton", G2L["23a"]);
+G2L["244"]["AutoButtonColor"] = false;
+G2L["244"]["BackgroundColor3"] = Color3.fromRGB(37, 29, 33);
+G2L["244"]["Size"] = UDim2.new(0, 32, 0, 16);
+G2L["244"]["Text"] = [[]];
+G2L["244"]["Name"] = [[Switch]];
+G2L["244"]["Position"] = UDim2.new(1, -16, 0.5, -8);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_ESP.Switch.UICorner
+G2L["245"] = Instance.new("UICorner", G2L["244"]);
+G2L["245"]["CornerRadius"] = UDim.new(0, 999);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_ESP.Switch.Knob
+G2L["246"] = Instance.new("Frame", G2L["244"]);
+G2L["246"]["BorderSizePixel"] = 0;
+G2L["246"]["BackgroundColor3"] = Color3.fromRGB(79, 69, 74);
+G2L["246"]["Size"] = UDim2.new(0, 12, 0, 12);
+G2L["246"]["Position"] = UDim2.new(0, 2, 0.5, -6);
+G2L["246"]["Name"] = [[Knob]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_ESP.Switch.Knob.UICorner
+G2L["247"] = Instance.new("UICorner", G2L["246"]);
+G2L["247"]["CornerRadius"] = UDim.new(0, 999);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Tool ESP
+G2L["248"] = Instance.new("Frame", G2L["208"]);
+G2L["248"]["Size"] = UDim2.new(1, 0, 0, 21);
+G2L["248"]["Name"] = [[Toggle_Tool ESP]];
+G2L["248"]["LayoutOrder"] = 4;
+G2L["248"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Tool ESP.AccentBar
+G2L["249"] = Instance.new("Frame", G2L["248"]);
+G2L["249"]["BorderSizePixel"] = 0;
+G2L["249"]["BackgroundColor3"] = Color3.fromRGB(247, 93, 83);
+G2L["249"]["Size"] = UDim2.new(0, 2, 1, -4);
+G2L["249"]["Position"] = UDim2.new(0, -12, 0, 2);
+G2L["249"]["Name"] = [[AccentBar]];
+G2L["249"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Tool ESP.AccentBar.UICorner
+G2L["24a"] = Instance.new("UICorner", G2L["249"]);
+G2L["24a"]["CornerRadius"] = UDim.new(0, 999);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Tool ESP.TextContainer
+G2L["24b"] = Instance.new("Frame", G2L["248"]);
+G2L["24b"]["Size"] = UDim2.new(1, -80, 1, 0);
+G2L["24b"]["Name"] = [[TextContainer]];
+G2L["24b"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Tool ESP.TextContainer.Title
+G2L["24c"] = Instance.new("TextLabel", G2L["24b"]);
+G2L["24c"]["TextSize"] = 11;
+G2L["24c"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["24c"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
+G2L["24c"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
+G2L["24c"]["BackgroundTransparency"] = 1;
+G2L["24c"]["Size"] = UDim2.new(1, 0, 1, 0);
+G2L["24c"]["Text"] = [[Tool ESP]];
+G2L["24c"]["Name"] = [[Title]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Tool ESP.KeyBadge
+G2L["24d"] = Instance.new("TextButton", G2L["248"]);
+G2L["24d"]["AutoButtonColor"] = false;
+G2L["24d"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
+G2L["24d"]["BackgroundColor3"] = Color3.fromRGB(26, 19, 23);
+G2L["24d"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["24d"]["Size"] = UDim2.new(0, 24, 0, 14);
+G2L["24d"]["Text"] = [[]];
+G2L["24d"]["Name"] = [[KeyBadge]];
+G2L["24d"]["Position"] = UDim2.new(1, -92, 0.5, -7);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Tool ESP.KeyBadge.UICorner
+G2L["24e"] = Instance.new("UICorner", G2L["24d"]);
+G2L["24e"]["CornerRadius"] = UDim.new(0, 3);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Tool ESP.KeyBadge.UIStroke
+G2L["24f"] = Instance.new("UIStroke", G2L["24d"]);
+G2L["24f"]["Thickness"] = 0.8;
+G2L["24f"]["Color"] = Color3.fromRGB(37, 25, 29);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Tool ESP.FavBtn
+G2L["250"] = Instance.new("TextButton", G2L["248"]);
+G2L["250"]["TextSize"] = 14;
+G2L["250"]["AutoButtonColor"] = false;
+G2L["250"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
+G2L["250"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["250"]["BackgroundTransparency"] = 1;
+G2L["250"]["Size"] = UDim2.new(0, 14, 0, 14);
+G2L["250"]["Text"] = [[☆]];
+G2L["250"]["Name"] = [[FavBtn]];
+G2L["250"]["Position"] = UDim2.new(1, -64, 0.5, -7);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Tool ESP.HelpBtn
+G2L["251"] = Instance.new("TextButton", G2L["248"]);
+G2L["251"]["TextSize"] = 11;
+G2L["251"]["AutoButtonColor"] = false;
+G2L["251"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
+G2L["251"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["251"]["BackgroundTransparency"] = 1;
+G2L["251"]["Size"] = UDim2.new(0, 14, 0, 14);
+G2L["251"]["Text"] = [[?]];
+G2L["251"]["Name"] = [[HelpBtn]];
+G2L["251"]["Position"] = UDim2.new(1, -46, 0.5, -7);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Tool ESP.Switch
+G2L["252"] = Instance.new("TextButton", G2L["248"]);
+G2L["252"]["AutoButtonColor"] = false;
+G2L["252"]["BackgroundColor3"] = Color3.fromRGB(37, 29, 33);
+G2L["252"]["Size"] = UDim2.new(0, 32, 0, 16);
+G2L["252"]["Text"] = [[]];
+G2L["252"]["Name"] = [[Switch]];
+G2L["252"]["Position"] = UDim2.new(1, -16, 0.5, -8);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Tool ESP.Switch.UICorner
+G2L["253"] = Instance.new("UICorner", G2L["252"]);
+G2L["253"]["CornerRadius"] = UDim.new(0, 999);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Tool ESP.Switch.Knob
+G2L["254"] = Instance.new("Frame", G2L["252"]);
+G2L["254"]["BorderSizePixel"] = 0;
+G2L["254"]["BackgroundColor3"] = Color3.fromRGB(79, 69, 74);
+G2L["254"]["Size"] = UDim2.new(0, 12, 0, 12);
+G2L["254"]["Position"] = UDim2.new(0, 2, 0.5, -6);
+G2L["254"]["Name"] = [[Knob]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Tool ESP.Switch.Knob.UICorner
+G2L["255"] = Instance.new("UICorner", G2L["254"]);
+G2L["255"]["CornerRadius"] = UDim.new(0, 999);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Box ESP
+G2L["256"] = Instance.new("Frame", G2L["208"]);
+G2L["256"]["Size"] = UDim2.new(1, 0, 0, 21);
+G2L["256"]["Name"] = [[Toggle_Box ESP]];
+G2L["256"]["LayoutOrder"] = 5;
+G2L["256"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Box ESP.AccentBar
+G2L["257"] = Instance.new("Frame", G2L["256"]);
+G2L["257"]["BorderSizePixel"] = 0;
+G2L["257"]["BackgroundColor3"] = Color3.fromRGB(247, 93, 83);
+G2L["257"]["Size"] = UDim2.new(0, 2, 1, -4);
+G2L["257"]["Position"] = UDim2.new(0, -12, 0, 2);
+G2L["257"]["Name"] = [[AccentBar]];
+G2L["257"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Box ESP.AccentBar.UICorner
+G2L["258"] = Instance.new("UICorner", G2L["257"]);
+G2L["258"]["CornerRadius"] = UDim.new(0, 999);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Box ESP.TextContainer
+G2L["259"] = Instance.new("Frame", G2L["256"]);
+G2L["259"]["Size"] = UDim2.new(1, -80, 1, 0);
+G2L["259"]["Name"] = [[TextContainer]];
+G2L["259"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Box ESP.TextContainer.Title
+G2L["25a"] = Instance.new("TextLabel", G2L["259"]);
+G2L["25a"]["TextSize"] = 11;
+G2L["25a"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["25a"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
+G2L["25a"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
+G2L["25a"]["BackgroundTransparency"] = 1;
+G2L["25a"]["Size"] = UDim2.new(1, 0, 1, 0);
+G2L["25a"]["Text"] = [[Box ESP]];
+G2L["25a"]["Name"] = [[Title]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Box ESP.KeyBadge
+G2L["25b"] = Instance.new("TextButton", G2L["256"]);
+G2L["25b"]["AutoButtonColor"] = false;
+G2L["25b"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
+G2L["25b"]["BackgroundColor3"] = Color3.fromRGB(26, 19, 23);
+G2L["25b"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["25b"]["Size"] = UDim2.new(0, 24, 0, 14);
+G2L["25b"]["Text"] = [[]];
+G2L["25b"]["Name"] = [[KeyBadge]];
+G2L["25b"]["Position"] = UDim2.new(1, -92, 0.5, -7);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Box ESP.KeyBadge.UICorner
+G2L["25c"] = Instance.new("UICorner", G2L["25b"]);
+G2L["25c"]["CornerRadius"] = UDim.new(0, 3);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Box ESP.KeyBadge.UIStroke
+G2L["25d"] = Instance.new("UIStroke", G2L["25b"]);
+G2L["25d"]["Thickness"] = 0.8;
+G2L["25d"]["Color"] = Color3.fromRGB(37, 25, 29);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Box ESP.FavBtn
+G2L["25e"] = Instance.new("TextButton", G2L["256"]);
+G2L["25e"]["TextSize"] = 14;
+G2L["25e"]["AutoButtonColor"] = false;
+G2L["25e"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
+G2L["25e"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["25e"]["BackgroundTransparency"] = 1;
+G2L["25e"]["Size"] = UDim2.new(0, 14, 0, 14);
+G2L["25e"]["Text"] = [[☆]];
+G2L["25e"]["Name"] = [[FavBtn]];
+G2L["25e"]["Position"] = UDim2.new(1, -64, 0.5, -7);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Box ESP.HelpBtn
+G2L["25f"] = Instance.new("TextButton", G2L["256"]);
+G2L["25f"]["TextSize"] = 11;
+G2L["25f"]["AutoButtonColor"] = false;
+G2L["25f"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
+G2L["25f"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["25f"]["BackgroundTransparency"] = 1;
+G2L["25f"]["Size"] = UDim2.new(0, 14, 0, 14);
+G2L["25f"]["Text"] = [[?]];
+G2L["25f"]["Name"] = [[HelpBtn]];
+G2L["25f"]["Position"] = UDim2.new(1, -46, 0.5, -7);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Box ESP.Switch
+G2L["260"] = Instance.new("TextButton", G2L["256"]);
+G2L["260"]["AutoButtonColor"] = false;
+G2L["260"]["BackgroundColor3"] = Color3.fromRGB(37, 29, 33);
+G2L["260"]["Size"] = UDim2.new(0, 32, 0, 16);
+G2L["260"]["Text"] = [[]];
+G2L["260"]["Name"] = [[Switch]];
+G2L["260"]["Position"] = UDim2.new(1, -16, 0.5, -8);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Box ESP.Switch.UICorner
+G2L["261"] = Instance.new("UICorner", G2L["260"]);
+G2L["261"]["CornerRadius"] = UDim.new(0, 999);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Box ESP.Switch.Knob
+G2L["262"] = Instance.new("Frame", G2L["260"]);
+G2L["262"]["BorderSizePixel"] = 0;
+G2L["262"]["BackgroundColor3"] = Color3.fromRGB(79, 69, 74);
+G2L["262"]["Size"] = UDim2.new(0, 12, 0, 12);
+G2L["262"]["Position"] = UDim2.new(0, 2, 0.5, -6);
+G2L["262"]["Name"] = [[Knob]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspCard.Toggle_Box ESP.Switch.Knob.UICorner
+G2L["263"] = Instance.new("UICorner", G2L["262"]);
+G2L["263"]["CornerRadius"] = UDim.new(0, 999);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard
+G2L["264"] = Instance.new("Frame", G2L["206"]);
+G2L["264"]["BorderSizePixel"] = 0;
+G2L["264"]["BackgroundColor3"] = Color3.fromRGB(19, 14, 17);
+G2L["264"]["AutomaticSize"] = Enum.AutomaticSize.Y;
+G2L["264"]["Size"] = UDim2.new(1, 0, 0, 0);
+G2L["264"]["Name"] = [[EspSettingsCard]];
+G2L["264"]["LayoutOrder"] = 2;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.UICorner
+G2L["265"] = Instance.new("UICorner", G2L["264"]);
+
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.UIStroke
+G2L["266"] = Instance.new("UIStroke", G2L["264"]);
+G2L["266"]["Thickness"] = 0.8;
+G2L["266"]["Color"] = Color3.fromRGB(37, 25, 29);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.UIPadding
+G2L["267"] = Instance.new("UIPadding", G2L["264"]);
+G2L["267"]["PaddingTop"] = UDim.new(0, 11);
+G2L["267"]["PaddingRight"] = UDim.new(0, 12);
+G2L["267"]["PaddingLeft"] = UDim.new(0, 12);
+G2L["267"]["PaddingBottom"] = UDim.new(0, 13);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.UIListLayout
+G2L["268"] = Instance.new("UIListLayout", G2L["264"]);
+G2L["268"]["Padding"] = UDim.new(0, 10);
+G2L["268"]["SortOrder"] = Enum.SortOrder.LayoutOrder;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Header
+G2L["269"] = Instance.new("Frame", G2L["264"]);
+G2L["269"]["Active"] = true;
+G2L["269"]["Size"] = UDim2.new(1, 0, 0, 18);
+G2L["269"]["Name"] = [[Header]];
+G2L["269"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Header.Title
+G2L["26a"] = Instance.new("TextLabel", G2L["269"]);
+G2L["26a"]["TextSize"] = 12;
+G2L["26a"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["26a"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["26a"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
+G2L["26a"]["BackgroundTransparency"] = 1;
+G2L["26a"]["Size"] = UDim2.new(1, -20, 1, 0);
+G2L["26a"]["Text"] = [[ESP Settings]];
+G2L["26a"]["Name"] = [[Title]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Header.Chevron
+G2L["26b"] = Instance.new("TextLabel", G2L["269"]);
+G2L["26b"]["TextSize"] = 14;
+G2L["26b"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["26b"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
+G2L["26b"]["BackgroundTransparency"] = 1;
+G2L["26b"]["Size"] = UDim2.new(0, 16, 0, 16);
+G2L["26b"]["Text"] = [[▼]];
+G2L["26b"]["Name"] = [[Chevron]];
+G2L["26b"]["Position"] = UDim2.new(1, -22, 0.5, -8);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Toggle_Health ESP
+G2L["26c"] = Instance.new("Frame", G2L["264"]);
+G2L["26c"]["Size"] = UDim2.new(1, 0, 0, 21);
+G2L["26c"]["Name"] = [[Toggle_Health ESP]];
+G2L["26c"]["LayoutOrder"] = 1;
+G2L["26c"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Toggle_Health ESP.AccentBar
+G2L["26d"] = Instance.new("Frame", G2L["26c"]);
+G2L["26d"]["BorderSizePixel"] = 0;
+G2L["26d"]["BackgroundColor3"] = Color3.fromRGB(247, 93, 83);
+G2L["26d"]["Size"] = UDim2.new(0, 2, 1, -4);
+G2L["26d"]["Position"] = UDim2.new(0, -12, 0, 2);
+G2L["26d"]["Name"] = [[AccentBar]];
+G2L["26d"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Toggle_Health ESP.AccentBar.UICorner
+G2L["26e"] = Instance.new("UICorner", G2L["26d"]);
+G2L["26e"]["CornerRadius"] = UDim.new(0, 999);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Toggle_Health ESP.TextContainer
+G2L["26f"] = Instance.new("Frame", G2L["26c"]);
+G2L["26f"]["Size"] = UDim2.new(1, -80, 1, 0);
+G2L["26f"]["Name"] = [[TextContainer]];
+G2L["26f"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Toggle_Health ESP.TextContainer.Title
+G2L["270"] = Instance.new("TextLabel", G2L["26f"]);
+G2L["270"]["TextSize"] = 11;
+G2L["270"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["270"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
+G2L["270"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
+G2L["270"]["BackgroundTransparency"] = 1;
+G2L["270"]["Size"] = UDim2.new(1, 0, 1, 0);
+G2L["270"]["Text"] = [[Health ESP]];
+G2L["270"]["Name"] = [[Title]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Toggle_Health ESP.KeyBadge
+G2L["271"] = Instance.new("TextButton", G2L["26c"]);
+G2L["271"]["AutoButtonColor"] = false;
+G2L["271"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
+G2L["271"]["BackgroundColor3"] = Color3.fromRGB(26, 19, 23);
+G2L["271"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["271"]["Size"] = UDim2.new(0, 24, 0, 14);
+G2L["271"]["Text"] = [[]];
+G2L["271"]["Name"] = [[KeyBadge]];
+G2L["271"]["Position"] = UDim2.new(1, -92, 0.5, -7);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Toggle_Health ESP.KeyBadge.UICorner
+G2L["272"] = Instance.new("UICorner", G2L["271"]);
+G2L["272"]["CornerRadius"] = UDim.new(0, 3);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Toggle_Health ESP.KeyBadge.UIStroke
+G2L["273"] = Instance.new("UIStroke", G2L["271"]);
+G2L["273"]["Thickness"] = 0.8;
+G2L["273"]["Color"] = Color3.fromRGB(37, 25, 29);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Toggle_Health ESP.FavBtn
+G2L["274"] = Instance.new("TextButton", G2L["26c"]);
+G2L["274"]["TextSize"] = 14;
+G2L["274"]["AutoButtonColor"] = false;
+G2L["274"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
+G2L["274"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["274"]["BackgroundTransparency"] = 1;
+G2L["274"]["Size"] = UDim2.new(0, 14, 0, 14);
+G2L["274"]["Text"] = [[☆]];
+G2L["274"]["Name"] = [[FavBtn]];
+G2L["274"]["Position"] = UDim2.new(1, -64, 0.5, -7);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Toggle_Health ESP.HelpBtn
+G2L["275"] = Instance.new("TextButton", G2L["26c"]);
+G2L["275"]["TextSize"] = 11;
+G2L["275"]["AutoButtonColor"] = false;
+G2L["275"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
+G2L["275"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["275"]["BackgroundTransparency"] = 1;
+G2L["275"]["Size"] = UDim2.new(0, 14, 0, 14);
+G2L["275"]["Text"] = [[?]];
+G2L["275"]["Name"] = [[HelpBtn]];
+G2L["275"]["Position"] = UDim2.new(1, -46, 0.5, -7);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Toggle_Health ESP.Switch
+G2L["276"] = Instance.new("TextButton", G2L["26c"]);
+G2L["276"]["AutoButtonColor"] = false;
+G2L["276"]["BackgroundColor3"] = Color3.fromRGB(37, 29, 33);
+G2L["276"]["Size"] = UDim2.new(0, 32, 0, 16);
+G2L["276"]["Text"] = [[]];
+G2L["276"]["Name"] = [[Switch]];
+G2L["276"]["Position"] = UDim2.new(1, -16, 0.5, -8);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Toggle_Health ESP.Switch.UICorner
+G2L["277"] = Instance.new("UICorner", G2L["276"]);
+G2L["277"]["CornerRadius"] = UDim.new(0, 999);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Toggle_Health ESP.Switch.Knob
+G2L["278"] = Instance.new("Frame", G2L["276"]);
+G2L["278"]["BorderSizePixel"] = 0;
+G2L["278"]["BackgroundColor3"] = Color3.fromRGB(79, 69, 74);
+G2L["278"]["Size"] = UDim2.new(0, 12, 0, 12);
+G2L["278"]["Position"] = UDim2.new(0, 2, 0.5, -6);
+G2L["278"]["Name"] = [[Knob]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Toggle_Health ESP.Switch.Knob.UICorner
+G2L["279"] = Instance.new("UICorner", G2L["278"]);
+G2L["279"]["CornerRadius"] = UDim.new(0, 999);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Toggle_Tracer ESP
+G2L["27a"] = Instance.new("Frame", G2L["264"]);
+G2L["27a"]["Size"] = UDim2.new(1, 0, 0, 21);
+G2L["27a"]["Name"] = [[Toggle_Tracer ESP]];
+G2L["27a"]["LayoutOrder"] = 2;
+G2L["27a"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Toggle_Tracer ESP.AccentBar
+G2L["27b"] = Instance.new("Frame", G2L["27a"]);
+G2L["27b"]["BorderSizePixel"] = 0;
+G2L["27b"]["BackgroundColor3"] = Color3.fromRGB(247, 93, 83);
+G2L["27b"]["Size"] = UDim2.new(0, 2, 1, -4);
+G2L["27b"]["Position"] = UDim2.new(0, -12, 0, 2);
+G2L["27b"]["Name"] = [[AccentBar]];
+G2L["27b"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Toggle_Tracer ESP.AccentBar.UICorner
+G2L["27c"] = Instance.new("UICorner", G2L["27b"]);
+G2L["27c"]["CornerRadius"] = UDim.new(0, 999);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Toggle_Tracer ESP.TextContainer
+G2L["27d"] = Instance.new("Frame", G2L["27a"]);
+G2L["27d"]["Size"] = UDim2.new(1, -80, 1, 0);
+G2L["27d"]["Name"] = [[TextContainer]];
+G2L["27d"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Toggle_Tracer ESP.TextContainer.Title
+G2L["27e"] = Instance.new("TextLabel", G2L["27d"]);
+G2L["27e"]["TextSize"] = 11;
+G2L["27e"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["27e"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
+G2L["27e"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
+G2L["27e"]["BackgroundTransparency"] = 1;
+G2L["27e"]["Size"] = UDim2.new(1, 0, 1, 0);
+G2L["27e"]["Text"] = [[Tracer ESP]];
+G2L["27e"]["Name"] = [[Title]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Toggle_Tracer ESP.KeyBadge
+G2L["27f"] = Instance.new("TextButton", G2L["27a"]);
+G2L["27f"]["AutoButtonColor"] = false;
+G2L["27f"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
+G2L["27f"]["BackgroundColor3"] = Color3.fromRGB(26, 19, 23);
+G2L["27f"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["27f"]["Size"] = UDim2.new(0, 24, 0, 14);
+G2L["27f"]["Text"] = [[]];
+G2L["27f"]["Name"] = [[KeyBadge]];
+G2L["27f"]["Position"] = UDim2.new(1, -92, 0.5, -7);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Toggle_Tracer ESP.KeyBadge.UICorner
+G2L["280"] = Instance.new("UICorner", G2L["27f"]);
+G2L["280"]["CornerRadius"] = UDim.new(0, 3);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Toggle_Tracer ESP.KeyBadge.UIStroke
+G2L["281"] = Instance.new("UIStroke", G2L["27f"]);
+G2L["281"]["Thickness"] = 0.8;
+G2L["281"]["Color"] = Color3.fromRGB(37, 25, 29);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Toggle_Tracer ESP.FavBtn
+G2L["282"] = Instance.new("TextButton", G2L["27a"]);
+G2L["282"]["TextSize"] = 14;
+G2L["282"]["AutoButtonColor"] = false;
+G2L["282"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
+G2L["282"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["282"]["BackgroundTransparency"] = 1;
+G2L["282"]["Size"] = UDim2.new(0, 14, 0, 14);
+G2L["282"]["Text"] = [[☆]];
+G2L["282"]["Name"] = [[FavBtn]];
+G2L["282"]["Position"] = UDim2.new(1, -64, 0.5, -7);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Toggle_Tracer ESP.HelpBtn
+G2L["283"] = Instance.new("TextButton", G2L["27a"]);
+G2L["283"]["TextSize"] = 11;
+G2L["283"]["AutoButtonColor"] = false;
+G2L["283"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
+G2L["283"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["283"]["BackgroundTransparency"] = 1;
+G2L["283"]["Size"] = UDim2.new(0, 14, 0, 14);
+G2L["283"]["Text"] = [[?]];
+G2L["283"]["Name"] = [[HelpBtn]];
+G2L["283"]["Position"] = UDim2.new(1, -46, 0.5, -7);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Toggle_Tracer ESP.Switch
+G2L["284"] = Instance.new("TextButton", G2L["27a"]);
+G2L["284"]["AutoButtonColor"] = false;
+G2L["284"]["BackgroundColor3"] = Color3.fromRGB(37, 29, 33);
+G2L["284"]["Size"] = UDim2.new(0, 32, 0, 16);
+G2L["284"]["Text"] = [[]];
+G2L["284"]["Name"] = [[Switch]];
+G2L["284"]["Position"] = UDim2.new(1, -16, 0.5, -8);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Toggle_Tracer ESP.Switch.UICorner
+G2L["285"] = Instance.new("UICorner", G2L["284"]);
+G2L["285"]["CornerRadius"] = UDim.new(0, 999);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Toggle_Tracer ESP.Switch.Knob
+G2L["286"] = Instance.new("Frame", G2L["284"]);
+G2L["286"]["BorderSizePixel"] = 0;
+G2L["286"]["BackgroundColor3"] = Color3.fromRGB(79, 69, 74);
+G2L["286"]["Size"] = UDim2.new(0, 12, 0, 12);
+G2L["286"]["Position"] = UDim2.new(0, 2, 0.5, -6);
+G2L["286"]["Name"] = [[Knob]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Toggle_Tracer ESP.Switch.Knob.UICorner
+G2L["287"] = Instance.new("UICorner", G2L["286"]);
+G2L["287"]["CornerRadius"] = UDim.new(0, 999);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Toggle_Chams
+G2L["288"] = Instance.new("Frame", G2L["264"]);
+G2L["288"]["Size"] = UDim2.new(1, 0, 0, 21);
+G2L["288"]["Name"] = [[Toggle_Chams]];
+G2L["288"]["LayoutOrder"] = 3;
+G2L["288"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Toggle_Chams.AccentBar
+G2L["289"] = Instance.new("Frame", G2L["288"]);
+G2L["289"]["BorderSizePixel"] = 0;
+G2L["289"]["BackgroundColor3"] = Color3.fromRGB(247, 93, 83);
+G2L["289"]["Size"] = UDim2.new(0, 2, 1, -4);
+G2L["289"]["Position"] = UDim2.new(0, -12, 0, 2);
+G2L["289"]["Name"] = [[AccentBar]];
+G2L["289"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Toggle_Chams.AccentBar.UICorner
+G2L["28a"] = Instance.new("UICorner", G2L["289"]);
+G2L["28a"]["CornerRadius"] = UDim.new(0, 999);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Toggle_Chams.TextContainer
+G2L["28b"] = Instance.new("Frame", G2L["288"]);
+G2L["28b"]["Size"] = UDim2.new(1, -80, 1, 0);
+G2L["28b"]["Name"] = [[TextContainer]];
+G2L["28b"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Toggle_Chams.TextContainer.Title
+G2L["28c"] = Instance.new("TextLabel", G2L["28b"]);
+G2L["28c"]["TextSize"] = 11;
+G2L["28c"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["28c"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
+G2L["28c"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
+G2L["28c"]["BackgroundTransparency"] = 1;
+G2L["28c"]["Size"] = UDim2.new(1, 0, 1, 0);
+G2L["28c"]["Text"] = [[Chams]];
+G2L["28c"]["Name"] = [[Title]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Toggle_Chams.KeyBadge
+G2L["28d"] = Instance.new("TextButton", G2L["288"]);
+G2L["28d"]["AutoButtonColor"] = false;
+G2L["28d"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
+G2L["28d"]["BackgroundColor3"] = Color3.fromRGB(26, 19, 23);
+G2L["28d"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["28d"]["Size"] = UDim2.new(0, 24, 0, 14);
+G2L["28d"]["Text"] = [[]];
+G2L["28d"]["Name"] = [[KeyBadge]];
+G2L["28d"]["Position"] = UDim2.new(1, -92, 0.5, -7);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Toggle_Chams.KeyBadge.UICorner
+G2L["28e"] = Instance.new("UICorner", G2L["28d"]);
+G2L["28e"]["CornerRadius"] = UDim.new(0, 3);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Toggle_Chams.KeyBadge.UIStroke
+G2L["28f"] = Instance.new("UIStroke", G2L["28d"]);
+G2L["28f"]["Thickness"] = 0.8;
+G2L["28f"]["Color"] = Color3.fromRGB(37, 25, 29);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Toggle_Chams.FavBtn
+G2L["290"] = Instance.new("TextButton", G2L["288"]);
+G2L["290"]["TextSize"] = 14;
+G2L["290"]["AutoButtonColor"] = false;
+G2L["290"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
+G2L["290"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["290"]["BackgroundTransparency"] = 1;
+G2L["290"]["Size"] = UDim2.new(0, 14, 0, 14);
+G2L["290"]["Text"] = [[☆]];
+G2L["290"]["Name"] = [[FavBtn]];
+G2L["290"]["Position"] = UDim2.new(1, -64, 0.5, -7);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Toggle_Chams.HelpBtn
+G2L["291"] = Instance.new("TextButton", G2L["288"]);
+G2L["291"]["TextSize"] = 11;
+G2L["291"]["AutoButtonColor"] = false;
+G2L["291"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
+G2L["291"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["291"]["BackgroundTransparency"] = 1;
+G2L["291"]["Size"] = UDim2.new(0, 14, 0, 14);
+G2L["291"]["Text"] = [[?]];
+G2L["291"]["Name"] = [[HelpBtn]];
+G2L["291"]["Position"] = UDim2.new(1, -46, 0.5, -7);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Toggle_Chams.Switch
+G2L["292"] = Instance.new("TextButton", G2L["288"]);
+G2L["292"]["AutoButtonColor"] = false;
+G2L["292"]["BackgroundColor3"] = Color3.fromRGB(37, 29, 33);
+G2L["292"]["Size"] = UDim2.new(0, 32, 0, 16);
+G2L["292"]["Text"] = [[]];
+G2L["292"]["Name"] = [[Switch]];
+G2L["292"]["Position"] = UDim2.new(1, -16, 0.5, -8);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Toggle_Chams.Switch.UICorner
+G2L["293"] = Instance.new("UICorner", G2L["292"]);
+G2L["293"]["CornerRadius"] = UDim.new(0, 999);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Toggle_Chams.Switch.Knob
+G2L["294"] = Instance.new("Frame", G2L["292"]);
+G2L["294"]["BorderSizePixel"] = 0;
+G2L["294"]["BackgroundColor3"] = Color3.fromRGB(79, 69, 74);
+G2L["294"]["Size"] = UDim2.new(0, 12, 0, 12);
+G2L["294"]["Position"] = UDim2.new(0, 2, 0.5, -6);
+G2L["294"]["Name"] = [[Knob]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Toggle_Chams.Switch.Knob.UICorner
+G2L["295"] = Instance.new("UICorner", G2L["294"]);
+G2L["295"]["CornerRadius"] = UDim.new(0, 999);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Toggle_Team Colors
+G2L["296"] = Instance.new("Frame", G2L["264"]);
+G2L["296"]["Size"] = UDim2.new(1, 0, 0, 21);
+G2L["296"]["Name"] = [[Toggle_Team Colors]];
+G2L["296"]["LayoutOrder"] = 4;
+G2L["296"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Toggle_Team Colors.AccentBar
+G2L["297"] = Instance.new("Frame", G2L["296"]);
+G2L["297"]["BorderSizePixel"] = 0;
+G2L["297"]["BackgroundColor3"] = Color3.fromRGB(247, 93, 83);
+G2L["297"]["Size"] = UDim2.new(0, 2, 1, -4);
+G2L["297"]["Position"] = UDim2.new(0, -12, 0, 2);
+G2L["297"]["Name"] = [[AccentBar]];
+G2L["297"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Toggle_Team Colors.AccentBar.UICorner
+G2L["298"] = Instance.new("UICorner", G2L["297"]);
+G2L["298"]["CornerRadius"] = UDim.new(0, 999);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Toggle_Team Colors.TextContainer
+G2L["299"] = Instance.new("Frame", G2L["296"]);
+G2L["299"]["Size"] = UDim2.new(1, -80, 1, 0);
+G2L["299"]["Name"] = [[TextContainer]];
+G2L["299"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Toggle_Team Colors.TextContainer.Title
+G2L["29a"] = Instance.new("TextLabel", G2L["299"]);
+G2L["29a"]["TextSize"] = 11;
+G2L["29a"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["29a"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
+G2L["29a"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
+G2L["29a"]["BackgroundTransparency"] = 1;
+G2L["29a"]["Size"] = UDim2.new(1, 0, 1, 0);
+G2L["29a"]["Text"] = [[Team Colors]];
+G2L["29a"]["Name"] = [[Title]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Toggle_Team Colors.KeyBadge
+G2L["29b"] = Instance.new("TextButton", G2L["296"]);
+G2L["29b"]["AutoButtonColor"] = false;
+G2L["29b"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
+G2L["29b"]["BackgroundColor3"] = Color3.fromRGB(26, 19, 23);
+G2L["29b"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["29b"]["Size"] = UDim2.new(0, 24, 0, 14);
+G2L["29b"]["Text"] = [[]];
+G2L["29b"]["Name"] = [[KeyBadge]];
+G2L["29b"]["Position"] = UDim2.new(1, -92, 0.5, -7);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Toggle_Team Colors.KeyBadge.UICorner
+G2L["29c"] = Instance.new("UICorner", G2L["29b"]);
+G2L["29c"]["CornerRadius"] = UDim.new(0, 3);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Toggle_Team Colors.KeyBadge.UIStroke
+G2L["29d"] = Instance.new("UIStroke", G2L["29b"]);
+G2L["29d"]["Thickness"] = 0.8;
+G2L["29d"]["Color"] = Color3.fromRGB(37, 25, 29);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Toggle_Team Colors.FavBtn
+G2L["29e"] = Instance.new("TextButton", G2L["296"]);
+G2L["29e"]["TextSize"] = 14;
+G2L["29e"]["AutoButtonColor"] = false;
+G2L["29e"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
+G2L["29e"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["29e"]["BackgroundTransparency"] = 1;
+G2L["29e"]["Size"] = UDim2.new(0, 14, 0, 14);
+G2L["29e"]["Text"] = [[☆]];
+G2L["29e"]["Name"] = [[FavBtn]];
+G2L["29e"]["Position"] = UDim2.new(1, -64, 0.5, -7);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Toggle_Team Colors.HelpBtn
+G2L["29f"] = Instance.new("TextButton", G2L["296"]);
+G2L["29f"]["TextSize"] = 11;
+G2L["29f"]["AutoButtonColor"] = false;
+G2L["29f"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
+G2L["29f"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["29f"]["BackgroundTransparency"] = 1;
+G2L["29f"]["Size"] = UDim2.new(0, 14, 0, 14);
+G2L["29f"]["Text"] = [[?]];
+G2L["29f"]["Name"] = [[HelpBtn]];
+G2L["29f"]["Position"] = UDim2.new(1, -46, 0.5, -7);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Toggle_Team Colors.Switch
+G2L["2a0"] = Instance.new("TextButton", G2L["296"]);
+G2L["2a0"]["AutoButtonColor"] = false;
+G2L["2a0"]["BackgroundColor3"] = Color3.fromRGB(37, 29, 33);
+G2L["2a0"]["Size"] = UDim2.new(0, 32, 0, 16);
+G2L["2a0"]["Text"] = [[]];
+G2L["2a0"]["Name"] = [[Switch]];
+G2L["2a0"]["Position"] = UDim2.new(1, -16, 0.5, -8);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Toggle_Team Colors.Switch.UICorner
+G2L["2a1"] = Instance.new("UICorner", G2L["2a0"]);
+G2L["2a1"]["CornerRadius"] = UDim.new(0, 999);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Toggle_Team Colors.Switch.Knob
+G2L["2a2"] = Instance.new("Frame", G2L["2a0"]);
+G2L["2a2"]["BorderSizePixel"] = 0;
+G2L["2a2"]["BackgroundColor3"] = Color3.fromRGB(79, 69, 74);
+G2L["2a2"]["Size"] = UDim2.new(0, 12, 0, 12);
+G2L["2a2"]["Position"] = UDim2.new(0, 2, 0.5, -6);
+G2L["2a2"]["Name"] = [[Knob]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Toggle_Team Colors.Switch.Knob.UICorner
+G2L["2a3"] = Instance.new("UICorner", G2L["2a2"]);
+G2L["2a3"]["CornerRadius"] = UDim.new(0, 999);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Slider_ESP Text Size
+G2L["2a4"] = Instance.new("Frame", G2L["264"]);
+G2L["2a4"]["Size"] = UDim2.new(1, 0, 0, 34);
+G2L["2a4"]["Name"] = [[Slider_ESP Text Size]];
+G2L["2a4"]["LayoutOrder"] = 5;
+G2L["2a4"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Slider_ESP Text Size.Title
+G2L["2a5"] = Instance.new("TextLabel", G2L["2a4"]);
+G2L["2a5"]["TextSize"] = 11;
+G2L["2a5"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["2a5"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
+G2L["2a5"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
+G2L["2a5"]["BackgroundTransparency"] = 1;
+G2L["2a5"]["Size"] = UDim2.new(1, -50, 0, 14);
+G2L["2a5"]["Text"] = [[ESP Text Size]];
+G2L["2a5"]["Name"] = [[Title]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Slider_ESP Text Size.ValueLabel
+G2L["2a6"] = Instance.new("TextLabel", G2L["2a4"]);
+G2L["2a6"]["TextSize"] = 10;
+G2L["2a6"]["TextXAlignment"] = Enum.TextXAlignment.Right;
+G2L["2a6"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["2a6"]["TextColor3"] = Color3.fromRGB(247, 93, 83);
+G2L["2a6"]["BackgroundTransparency"] = 1;
+G2L["2a6"]["Size"] = UDim2.new(0, 46, 0, 14);
+G2L["2a6"]["Text"] = [[0.25]];
+G2L["2a6"]["Name"] = [[ValueLabel]];
+G2L["2a6"]["Position"] = UDim2.new(1, -46, 0, 0);
 
 
 -- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Slider_ESP Text Size.Track
-G2L["210"] = Instance.new("Frame", G2L["20d"]);
-G2L["210"]["BorderSizePixel"] = 0;
-G2L["210"]["BackgroundColor3"] = Color3.fromRGB(37, 29, 33);
-G2L["210"]["Size"] = UDim2.new(1, 0, 0, 6);
-G2L["210"]["Position"] = UDim2.new(0, 0, 0, 20);
-G2L["210"]["Name"] = [[Track]];
+G2L["2a7"] = Instance.new("Frame", G2L["2a4"]);
+G2L["2a7"]["BorderSizePixel"] = 0;
+G2L["2a7"]["BackgroundColor3"] = Color3.fromRGB(37, 29, 33);
+G2L["2a7"]["Size"] = UDim2.new(1, 0, 0, 6);
+G2L["2a7"]["Position"] = UDim2.new(0, 0, 0, 20);
+G2L["2a7"]["Name"] = [[Track]];
 
 
 -- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Slider_ESP Text Size.Track.UICorner
-G2L["211"] = Instance.new("UICorner", G2L["210"]);
-G2L["211"]["CornerRadius"] = UDim.new(0, 999);
+G2L["2a8"] = Instance.new("UICorner", G2L["2a7"]);
+G2L["2a8"]["CornerRadius"] = UDim.new(0, 999);
 
 
 -- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Slider_ESP Text Size.Track.Fill
-G2L["212"] = Instance.new("Frame", G2L["210"]);
-G2L["212"]["BorderSizePixel"] = 0;
-G2L["212"]["BackgroundColor3"] = Color3.fromRGB(247, 93, 83);
-G2L["212"]["Size"] = UDim2.new(0.21053, 0, 1, 0);
-G2L["212"]["Name"] = [[Fill]];
+G2L["2a9"] = Instance.new("Frame", G2L["2a7"]);
+G2L["2a9"]["BorderSizePixel"] = 0;
+G2L["2a9"]["BackgroundColor3"] = Color3.fromRGB(247, 93, 83);
+G2L["2a9"]["Size"] = UDim2.new(0.21053, 0, 1, 0);
+G2L["2a9"]["Name"] = [[Fill]];
 
 
 -- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Slider_ESP Text Size.Track.Fill.UICorner
-G2L["213"] = Instance.new("UICorner", G2L["212"]);
-G2L["213"]["CornerRadius"] = UDim.new(0, 999);
+G2L["2aa"] = Instance.new("UICorner", G2L["2a9"]);
+G2L["2aa"]["CornerRadius"] = UDim.new(0, 999);
 
 
 -- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Slider_ESP Text Size.Track.Knob
-G2L["214"] = Instance.new("Frame", G2L["210"]);
-G2L["214"]["BorderSizePixel"] = 0;
-G2L["214"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
-G2L["214"]["AnchorPoint"] = Vector2.new(0.5, 0.5);
-G2L["214"]["Size"] = UDim2.new(0, 14, 0, 14);
-G2L["214"]["Position"] = UDim2.new(0.21053, 0, 0.5, 0);
-G2L["214"]["Name"] = [[Knob]];
+G2L["2ab"] = Instance.new("Frame", G2L["2a7"]);
+G2L["2ab"]["BorderSizePixel"] = 0;
+G2L["2ab"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["2ab"]["AnchorPoint"] = Vector2.new(0.5, 0.5);
+G2L["2ab"]["Size"] = UDim2.new(0, 14, 0, 14);
+G2L["2ab"]["Position"] = UDim2.new(0.21053, 0, 0.5, 0);
+G2L["2ab"]["Name"] = [[Knob]];
 
 
 -- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Slider_ESP Text Size.Track.Knob.UICorner
-G2L["215"] = Instance.new("UICorner", G2L["214"]);
-G2L["215"]["CornerRadius"] = UDim.new(0, 999);
+G2L["2ac"] = Instance.new("UICorner", G2L["2ab"]);
+G2L["2ac"]["CornerRadius"] = UDim.new(0, 999);
 
 
 -- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Slider_ESP Max Distance
-G2L["216"] = Instance.new("Frame", G2L["1cd"]);
-G2L["216"]["Size"] = UDim2.new(1, 0, 0, 34);
-G2L["216"]["Name"] = [[Slider_ESP Max Distance]];
-G2L["216"]["LayoutOrder"] = 6;
-G2L["216"]["BackgroundTransparency"] = 1;
+G2L["2ad"] = Instance.new("Frame", G2L["264"]);
+G2L["2ad"]["Size"] = UDim2.new(1, 0, 0, 34);
+G2L["2ad"]["Name"] = [[Slider_ESP Max Distance]];
+G2L["2ad"]["LayoutOrder"] = 6;
+G2L["2ad"]["BackgroundTransparency"] = 1;
 
 
 -- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Slider_ESP Max Distance.Title
-G2L["217"] = Instance.new("TextLabel", G2L["216"]);
-G2L["217"]["TextSize"] = 11;
-G2L["217"]["TextXAlignment"] = Enum.TextXAlignment.Left;
-G2L["217"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
-G2L["217"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
-G2L["217"]["BackgroundTransparency"] = 1;
-G2L["217"]["Size"] = UDim2.new(1, -50, 0, 14);
-G2L["217"]["Text"] = [[ESP Max Distance]];
-G2L["217"]["Name"] = [[Title]];
+G2L["2ae"] = Instance.new("TextLabel", G2L["2ad"]);
+G2L["2ae"]["TextSize"] = 11;
+G2L["2ae"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["2ae"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
+G2L["2ae"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
+G2L["2ae"]["BackgroundTransparency"] = 1;
+G2L["2ae"]["Size"] = UDim2.new(1, -50, 0, 14);
+G2L["2ae"]["Text"] = [[ESP Max Distance]];
+G2L["2ae"]["Name"] = [[Title]];
 
 
 -- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Slider_ESP Max Distance.ValueLabel
-G2L["218"] = Instance.new("TextLabel", G2L["216"]);
-G2L["218"]["TextSize"] = 10;
-G2L["218"]["TextXAlignment"] = Enum.TextXAlignment.Right;
-G2L["218"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["218"]["TextColor3"] = Color3.fromRGB(247, 93, 83);
-G2L["218"]["BackgroundTransparency"] = 1;
-G2L["218"]["Size"] = UDim2.new(0, 46, 0, 14);
-G2L["218"]["Text"] = [[0.25]];
-G2L["218"]["Name"] = [[ValueLabel]];
-G2L["218"]["Position"] = UDim2.new(1, -46, 0, 0);
+G2L["2af"] = Instance.new("TextLabel", G2L["2ad"]);
+G2L["2af"]["TextSize"] = 10;
+G2L["2af"]["TextXAlignment"] = Enum.TextXAlignment.Right;
+G2L["2af"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["2af"]["TextColor3"] = Color3.fromRGB(247, 93, 83);
+G2L["2af"]["BackgroundTransparency"] = 1;
+G2L["2af"]["Size"] = UDim2.new(0, 46, 0, 14);
+G2L["2af"]["Text"] = [[0.25]];
+G2L["2af"]["Name"] = [[ValueLabel]];
+G2L["2af"]["Position"] = UDim2.new(1, -46, 0, 0);
 
 
 -- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Slider_ESP Max Distance.Track
-G2L["219"] = Instance.new("Frame", G2L["216"]);
-G2L["219"]["BorderSizePixel"] = 0;
-G2L["219"]["BackgroundColor3"] = Color3.fromRGB(37, 29, 33);
-G2L["219"]["Size"] = UDim2.new(1, 0, 0, 6);
-G2L["219"]["Position"] = UDim2.new(0, 0, 0, 20);
-G2L["219"]["Name"] = [[Track]];
+G2L["2b0"] = Instance.new("Frame", G2L["2ad"]);
+G2L["2b0"]["BorderSizePixel"] = 0;
+G2L["2b0"]["BackgroundColor3"] = Color3.fromRGB(37, 29, 33);
+G2L["2b0"]["Size"] = UDim2.new(1, 0, 0, 6);
+G2L["2b0"]["Position"] = UDim2.new(0, 0, 0, 20);
+G2L["2b0"]["Name"] = [[Track]];
 
 
 -- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Slider_ESP Max Distance.Track.UICorner
-G2L["21a"] = Instance.new("UICorner", G2L["219"]);
-G2L["21a"]["CornerRadius"] = UDim.new(0, 999);
+G2L["2b1"] = Instance.new("UICorner", G2L["2b0"]);
+G2L["2b1"]["CornerRadius"] = UDim.new(0, 999);
 
 
 -- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Slider_ESP Max Distance.Track.Fill
-G2L["21b"] = Instance.new("Frame", G2L["219"]);
-G2L["21b"]["BorderSizePixel"] = 0;
-G2L["21b"]["BackgroundColor3"] = Color3.fromRGB(247, 93, 83);
-G2L["21b"]["Size"] = UDim2.new(0.21053, 0, 1, 0);
-G2L["21b"]["Name"] = [[Fill]];
+G2L["2b2"] = Instance.new("Frame", G2L["2b0"]);
+G2L["2b2"]["BorderSizePixel"] = 0;
+G2L["2b2"]["BackgroundColor3"] = Color3.fromRGB(247, 93, 83);
+G2L["2b2"]["Size"] = UDim2.new(0.21053, 0, 1, 0);
+G2L["2b2"]["Name"] = [[Fill]];
 
 
 -- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Slider_ESP Max Distance.Track.Fill.UICorner
-G2L["21c"] = Instance.new("UICorner", G2L["21b"]);
-G2L["21c"]["CornerRadius"] = UDim.new(0, 999);
+G2L["2b3"] = Instance.new("UICorner", G2L["2b2"]);
+G2L["2b3"]["CornerRadius"] = UDim.new(0, 999);
 
 
 -- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Slider_ESP Max Distance.Track.Knob
-G2L["21d"] = Instance.new("Frame", G2L["219"]);
-G2L["21d"]["BorderSizePixel"] = 0;
-G2L["21d"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
-G2L["21d"]["AnchorPoint"] = Vector2.new(0.5, 0.5);
-G2L["21d"]["Size"] = UDim2.new(0, 14, 0, 14);
-G2L["21d"]["Position"] = UDim2.new(0.21053, 0, 0.5, 0);
-G2L["21d"]["Name"] = [[Knob]];
+G2L["2b4"] = Instance.new("Frame", G2L["2b0"]);
+G2L["2b4"]["BorderSizePixel"] = 0;
+G2L["2b4"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["2b4"]["AnchorPoint"] = Vector2.new(0.5, 0.5);
+G2L["2b4"]["Size"] = UDim2.new(0, 14, 0, 14);
+G2L["2b4"]["Position"] = UDim2.new(0.21053, 0, 0.5, 0);
+G2L["2b4"]["Name"] = [[Knob]];
 
 
 -- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Slider_ESP Max Distance.Track.Knob.UICorner
-G2L["21e"] = Instance.new("UICorner", G2L["21d"]);
-G2L["21e"]["CornerRadius"] = UDim.new(0, 999);
+G2L["2b5"] = Instance.new("UICorner", G2L["2b4"]);
+G2L["2b5"]["CornerRadius"] = UDim.new(0, 999);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Toggle_Skeleton ESP
+G2L["2b6"] = Instance.new("Frame", G2L["264"]);
+G2L["2b6"]["Size"] = UDim2.new(1, 0, 0, 21);
+G2L["2b6"]["Name"] = [[Toggle_Skeleton ESP]];
+G2L["2b6"]["LayoutOrder"] = 7;
+G2L["2b6"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Toggle_Skeleton ESP.AccentBar
+G2L["2b7"] = Instance.new("Frame", G2L["2b6"]);
+G2L["2b7"]["BorderSizePixel"] = 0;
+G2L["2b7"]["BackgroundColor3"] = Color3.fromRGB(247, 93, 83);
+G2L["2b7"]["Size"] = UDim2.new(0, 2, 1, -4);
+G2L["2b7"]["Position"] = UDim2.new(0, -12, 0, 2);
+G2L["2b7"]["Name"] = [[AccentBar]];
+G2L["2b7"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Toggle_Skeleton ESP.AccentBar.UICorner
+G2L["2b8"] = Instance.new("UICorner", G2L["2b7"]);
+G2L["2b8"]["CornerRadius"] = UDim.new(0, 999);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Toggle_Skeleton ESP.TextContainer
+G2L["2b9"] = Instance.new("Frame", G2L["2b6"]);
+G2L["2b9"]["Size"] = UDim2.new(1, -80, 1, 0);
+G2L["2b9"]["Name"] = [[TextContainer]];
+G2L["2b9"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Toggle_Skeleton ESP.TextContainer.Title
+G2L["2ba"] = Instance.new("TextLabel", G2L["2b9"]);
+G2L["2ba"]["TextSize"] = 11;
+G2L["2ba"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["2ba"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
+G2L["2ba"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
+G2L["2ba"]["BackgroundTransparency"] = 1;
+G2L["2ba"]["Size"] = UDim2.new(1, 0, 1, 0);
+G2L["2ba"]["Text"] = [[Skeleton ESP]];
+G2L["2ba"]["Name"] = [[Title]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Toggle_Skeleton ESP.KeyBadge
+G2L["2bb"] = Instance.new("TextButton", G2L["2b6"]);
+G2L["2bb"]["AutoButtonColor"] = false;
+G2L["2bb"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
+G2L["2bb"]["BackgroundColor3"] = Color3.fromRGB(26, 19, 23);
+G2L["2bb"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["2bb"]["Size"] = UDim2.new(0, 24, 0, 14);
+G2L["2bb"]["Text"] = [[]];
+G2L["2bb"]["Name"] = [[KeyBadge]];
+G2L["2bb"]["Position"] = UDim2.new(1, -92, 0.5, -7);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Toggle_Skeleton ESP.KeyBadge.UICorner
+G2L["2bc"] = Instance.new("UICorner", G2L["2bb"]);
+G2L["2bc"]["CornerRadius"] = UDim.new(0, 3);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Toggle_Skeleton ESP.KeyBadge.UIStroke
+G2L["2bd"] = Instance.new("UIStroke", G2L["2bb"]);
+G2L["2bd"]["Thickness"] = 0.8;
+G2L["2bd"]["Color"] = Color3.fromRGB(37, 25, 29);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Toggle_Skeleton ESP.FavBtn
+G2L["2be"] = Instance.new("TextButton", G2L["2b6"]);
+G2L["2be"]["TextSize"] = 14;
+G2L["2be"]["AutoButtonColor"] = false;
+G2L["2be"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
+G2L["2be"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["2be"]["BackgroundTransparency"] = 1;
+G2L["2be"]["Size"] = UDim2.new(0, 14, 0, 14);
+G2L["2be"]["Text"] = [[☆]];
+G2L["2be"]["Name"] = [[FavBtn]];
+G2L["2be"]["Position"] = UDim2.new(1, -64, 0.5, -7);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Toggle_Skeleton ESP.HelpBtn
+G2L["2bf"] = Instance.new("TextButton", G2L["2b6"]);
+G2L["2bf"]["TextSize"] = 11;
+G2L["2bf"]["AutoButtonColor"] = false;
+G2L["2bf"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
+G2L["2bf"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["2bf"]["BackgroundTransparency"] = 1;
+G2L["2bf"]["Size"] = UDim2.new(0, 14, 0, 14);
+G2L["2bf"]["Text"] = [[?]];
+G2L["2bf"]["Name"] = [[HelpBtn]];
+G2L["2bf"]["Position"] = UDim2.new(1, -46, 0.5, -7);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Toggle_Skeleton ESP.Switch
+G2L["2c0"] = Instance.new("TextButton", G2L["2b6"]);
+G2L["2c0"]["AutoButtonColor"] = false;
+G2L["2c0"]["BackgroundColor3"] = Color3.fromRGB(37, 29, 33);
+G2L["2c0"]["Size"] = UDim2.new(0, 32, 0, 16);
+G2L["2c0"]["Text"] = [[]];
+G2L["2c0"]["Name"] = [[Switch]];
+G2L["2c0"]["Position"] = UDim2.new(1, -16, 0.5, -8);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Toggle_Skeleton ESP.Switch.UICorner
+G2L["2c1"] = Instance.new("UICorner", G2L["2c0"]);
+G2L["2c1"]["CornerRadius"] = UDim.new(0, 999);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Toggle_Skeleton ESP.Switch.Knob
+G2L["2c2"] = Instance.new("Frame", G2L["2c0"]);
+G2L["2c2"]["BorderSizePixel"] = 0;
+G2L["2c2"]["BackgroundColor3"] = Color3.fromRGB(79, 69, 74);
+G2L["2c2"]["Size"] = UDim2.new(0, 12, 0, 12);
+G2L["2c2"]["Position"] = UDim2.new(0, 2, 0.5, -6);
+G2L["2c2"]["Name"] = [[Knob]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspSettingsCard.Toggle_Skeleton ESP.Switch.Knob.UICorner
+G2L["2c3"] = Instance.new("UICorner", G2L["2c2"]);
+G2L["2c3"]["CornerRadius"] = UDim.new(0, 999);
 
 
 -- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard
-G2L["21f"] = Instance.new("Frame", G2L["16f"]);
-G2L["21f"]["BorderSizePixel"] = 0;
-G2L["21f"]["BackgroundColor3"] = Color3.fromRGB(19, 14, 17);
-G2L["21f"]["AutomaticSize"] = Enum.AutomaticSize.Y;
-G2L["21f"]["Size"] = UDim2.new(1, 0, 0, 0);
-G2L["21f"]["Name"] = [[EspColorsCard]];
-G2L["21f"]["LayoutOrder"] = 3;
+G2L["2c4"] = Instance.new("Frame", G2L["206"]);
+G2L["2c4"]["BorderSizePixel"] = 0;
+G2L["2c4"]["BackgroundColor3"] = Color3.fromRGB(19, 14, 17);
+G2L["2c4"]["AutomaticSize"] = Enum.AutomaticSize.Y;
+G2L["2c4"]["Size"] = UDim2.new(1, 0, 0, 0);
+G2L["2c4"]["Name"] = [[EspColorsCard]];
+G2L["2c4"]["LayoutOrder"] = 3;
 
 
 -- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.UICorner
-G2L["220"] = Instance.new("UICorner", G2L["21f"]);
+G2L["2c5"] = Instance.new("UICorner", G2L["2c4"]);
 
 
 
 -- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.UIStroke
-G2L["221"] = Instance.new("UIStroke", G2L["21f"]);
-G2L["221"]["Thickness"] = 0.8;
-G2L["221"]["Color"] = Color3.fromRGB(37, 25, 29);
+G2L["2c6"] = Instance.new("UIStroke", G2L["2c4"]);
+G2L["2c6"]["Thickness"] = 0.8;
+G2L["2c6"]["Color"] = Color3.fromRGB(37, 25, 29);
 
 
 -- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.UIPadding
-G2L["222"] = Instance.new("UIPadding", G2L["21f"]);
-G2L["222"]["PaddingTop"] = UDim.new(0, 11);
-G2L["222"]["PaddingRight"] = UDim.new(0, 12);
-G2L["222"]["PaddingLeft"] = UDim.new(0, 12);
-G2L["222"]["PaddingBottom"] = UDim.new(0, 13);
+G2L["2c7"] = Instance.new("UIPadding", G2L["2c4"]);
+G2L["2c7"]["PaddingTop"] = UDim.new(0, 11);
+G2L["2c7"]["PaddingRight"] = UDim.new(0, 12);
+G2L["2c7"]["PaddingLeft"] = UDim.new(0, 12);
+G2L["2c7"]["PaddingBottom"] = UDim.new(0, 13);
 
 
 -- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.UIListLayout
-G2L["223"] = Instance.new("UIListLayout", G2L["21f"]);
-G2L["223"]["Padding"] = UDim.new(0, 10);
-G2L["223"]["SortOrder"] = Enum.SortOrder.LayoutOrder;
+G2L["2c8"] = Instance.new("UIListLayout", G2L["2c4"]);
+G2L["2c8"]["Padding"] = UDim.new(0, 10);
+G2L["2c8"]["SortOrder"] = Enum.SortOrder.LayoutOrder;
 
 
 -- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.Header
-G2L["224"] = Instance.new("Frame", G2L["21f"]);
-G2L["224"]["Active"] = true;
-G2L["224"]["Size"] = UDim2.new(1, 0, 0, 18);
-G2L["224"]["Name"] = [[Header]];
-G2L["224"]["BackgroundTransparency"] = 1;
+G2L["2c9"] = Instance.new("Frame", G2L["2c4"]);
+G2L["2c9"]["Active"] = true;
+G2L["2c9"]["Size"] = UDim2.new(1, 0, 0, 18);
+G2L["2c9"]["Name"] = [[Header]];
+G2L["2c9"]["BackgroundTransparency"] = 1;
 
 
 -- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.Header.Title
-G2L["225"] = Instance.new("TextLabel", G2L["224"]);
-G2L["225"]["TextSize"] = 12;
-G2L["225"]["TextXAlignment"] = Enum.TextXAlignment.Left;
-G2L["225"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["225"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
-G2L["225"]["BackgroundTransparency"] = 1;
-G2L["225"]["Size"] = UDim2.new(1, -20, 1, 0);
-G2L["225"]["Text"] = [[ESP Colors]];
-G2L["225"]["Name"] = [[Title]];
+G2L["2ca"] = Instance.new("TextLabel", G2L["2c9"]);
+G2L["2ca"]["TextSize"] = 12;
+G2L["2ca"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["2ca"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["2ca"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
+G2L["2ca"]["BackgroundTransparency"] = 1;
+G2L["2ca"]["Size"] = UDim2.new(1, -20, 1, 0);
+G2L["2ca"]["Text"] = [[ESP Colors]];
+G2L["2ca"]["Name"] = [[Title]];
 
 
 -- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.Header.Chevron
-G2L["226"] = Instance.new("TextLabel", G2L["224"]);
-G2L["226"]["TextSize"] = 14;
-G2L["226"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["226"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
-G2L["226"]["BackgroundTransparency"] = 1;
-G2L["226"]["Size"] = UDim2.new(0, 16, 0, 16);
-G2L["226"]["Text"] = [[▼]];
-G2L["226"]["Name"] = [[Chevron]];
-G2L["226"]["Position"] = UDim2.new(1, -22, 0.5, -8);
+G2L["2cb"] = Instance.new("TextLabel", G2L["2c9"]);
+G2L["2cb"]["TextSize"] = 14;
+G2L["2cb"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["2cb"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
+G2L["2cb"]["BackgroundTransparency"] = 1;
+G2L["2cb"]["Size"] = UDim2.new(0, 16, 0, 16);
+G2L["2cb"]["Text"] = [[▼]];
+G2L["2cb"]["Name"] = [[Chevron]];
+G2L["2cb"]["Position"] = UDim2.new(1, -22, 0.5, -8);
 
 
 -- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Outline
-G2L["227"] = Instance.new("Frame", G2L["21f"]);
-G2L["227"]["Size"] = UDim2.new(1, 0, 0, 21);
-G2L["227"]["Name"] = [[ColorRow_Outline]];
-G2L["227"]["LayoutOrder"] = 1;
-G2L["227"]["BackgroundTransparency"] = 1;
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Outline.Title
-G2L["228"] = Instance.new("TextLabel", G2L["227"]);
-G2L["228"]["TextSize"] = 11;
-G2L["228"]["TextXAlignment"] = Enum.TextXAlignment.Left;
-G2L["228"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
-G2L["228"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
-G2L["228"]["BackgroundTransparency"] = 1;
-G2L["228"]["Size"] = UDim2.new(0, 92, 1, 0);
-G2L["228"]["Text"] = [[Outline Color]];
-G2L["228"]["Name"] = [[Title]];
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Outline.Swatches
-G2L["229"] = Instance.new("Frame", G2L["227"]);
-G2L["229"]["AnchorPoint"] = Vector2.new(1, 0.5);
-G2L["229"]["AutomaticSize"] = Enum.AutomaticSize.X;
-G2L["229"]["Size"] = UDim2.new(0, 0, 0, 14);
-G2L["229"]["Position"] = UDim2.new(1, 0, 0.5, 0);
-G2L["229"]["Name"] = [[Swatches]];
-G2L["229"]["BackgroundTransparency"] = 1;
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Outline.Swatches.UIListLayout
-G2L["22a"] = Instance.new("UIListLayout", G2L["229"]);
-G2L["22a"]["Padding"] = UDim.new(0, 4);
-G2L["22a"]["VerticalAlignment"] = Enum.VerticalAlignment.Center;
-G2L["22a"]["SortOrder"] = Enum.SortOrder.LayoutOrder;
-G2L["22a"]["FillDirection"] = Enum.FillDirection.Horizontal;
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Outline.Swatches.White
-G2L["22b"] = Instance.new("TextButton", G2L["229"]);
-G2L["22b"]["AutoButtonColor"] = false;
-G2L["22b"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
-G2L["22b"]["Size"] = UDim2.new(0, 13, 0, 13);
-G2L["22b"]["LayoutOrder"] = 1;
-G2L["22b"]["Text"] = [[]];
-G2L["22b"]["Name"] = [[White]];
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Outline.Swatches.White.UICorner
-G2L["22c"] = Instance.new("UICorner", G2L["22b"]);
-G2L["22c"]["CornerRadius"] = UDim.new(0, 4);
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Outline.Swatches.White.SelStroke
-G2L["22d"] = Instance.new("UIStroke", G2L["22b"]);
-G2L["22d"]["Transparency"] = 1;
-G2L["22d"]["Thickness"] = 1.5;
-G2L["22d"]["Color"] = Color3.fromRGB(236, 236, 236);
-G2L["22d"]["Name"] = [[SelStroke]];
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Outline.Swatches.Red
-G2L["22e"] = Instance.new("TextButton", G2L["229"]);
-G2L["22e"]["AutoButtonColor"] = false;
-G2L["22e"]["BackgroundColor3"] = Color3.fromRGB(247, 93, 83);
-G2L["22e"]["Size"] = UDim2.new(0, 13, 0, 13);
-G2L["22e"]["LayoutOrder"] = 2;
-G2L["22e"]["Text"] = [[]];
-G2L["22e"]["Name"] = [[Red]];
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Outline.Swatches.Red.UICorner
-G2L["22f"] = Instance.new("UICorner", G2L["22e"]);
-G2L["22f"]["CornerRadius"] = UDim.new(0, 4);
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Outline.Swatches.Red.SelStroke
-G2L["230"] = Instance.new("UIStroke", G2L["22e"]);
-G2L["230"]["Transparency"] = 1;
-G2L["230"]["Thickness"] = 1.5;
-G2L["230"]["Color"] = Color3.fromRGB(236, 236, 236);
-G2L["230"]["Name"] = [[SelStroke]];
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Outline.Swatches.Orange
-G2L["231"] = Instance.new("TextButton", G2L["229"]);
-G2L["231"]["AutoButtonColor"] = false;
-G2L["231"]["BackgroundColor3"] = Color3.fromRGB(255, 153, 67);
-G2L["231"]["Size"] = UDim2.new(0, 13, 0, 13);
-G2L["231"]["LayoutOrder"] = 3;
-G2L["231"]["Text"] = [[]];
-G2L["231"]["Name"] = [[Orange]];
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Outline.Swatches.Orange.UICorner
-G2L["232"] = Instance.new("UICorner", G2L["231"]);
-G2L["232"]["CornerRadius"] = UDim.new(0, 4);
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Outline.Swatches.Orange.SelStroke
-G2L["233"] = Instance.new("UIStroke", G2L["231"]);
-G2L["233"]["Transparency"] = 1;
-G2L["233"]["Thickness"] = 1.5;
-G2L["233"]["Color"] = Color3.fromRGB(236, 236, 236);
-G2L["233"]["Name"] = [[SelStroke]];
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Outline.Swatches.Yellow
-G2L["234"] = Instance.new("TextButton", G2L["229"]);
-G2L["234"]["AutoButtonColor"] = false;
-G2L["234"]["BackgroundColor3"] = Color3.fromRGB(255, 215, 65);
-G2L["234"]["Size"] = UDim2.new(0, 13, 0, 13);
-G2L["234"]["LayoutOrder"] = 4;
-G2L["234"]["Text"] = [[]];
-G2L["234"]["Name"] = [[Yellow]];
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Outline.Swatches.Yellow.UICorner
-G2L["235"] = Instance.new("UICorner", G2L["234"]);
-G2L["235"]["CornerRadius"] = UDim.new(0, 4);
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Outline.Swatches.Yellow.SelStroke
-G2L["236"] = Instance.new("UIStroke", G2L["234"]);
-G2L["236"]["Transparency"] = 1;
-G2L["236"]["Thickness"] = 1.5;
-G2L["236"]["Color"] = Color3.fromRGB(236, 236, 236);
-G2L["236"]["Name"] = [[SelStroke]];
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Outline.Swatches.Green
-G2L["237"] = Instance.new("TextButton", G2L["229"]);
-G2L["237"]["AutoButtonColor"] = false;
-G2L["237"]["BackgroundColor3"] = Color3.fromRGB(97, 215, 129);
-G2L["237"]["Size"] = UDim2.new(0, 13, 0, 13);
-G2L["237"]["LayoutOrder"] = 5;
-G2L["237"]["Text"] = [[]];
-G2L["237"]["Name"] = [[Green]];
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Outline.Swatches.Green.UICorner
-G2L["238"] = Instance.new("UICorner", G2L["237"]);
-G2L["238"]["CornerRadius"] = UDim.new(0, 4);
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Outline.Swatches.Green.SelStroke
-G2L["239"] = Instance.new("UIStroke", G2L["237"]);
-G2L["239"]["Transparency"] = 1;
-G2L["239"]["Thickness"] = 1.5;
-G2L["239"]["Color"] = Color3.fromRGB(236, 236, 236);
-G2L["239"]["Name"] = [[SelStroke]];
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Outline.Swatches.Cyan
-G2L["23a"] = Instance.new("TextButton", G2L["229"]);
-G2L["23a"]["AutoButtonColor"] = false;
-G2L["23a"]["BackgroundColor3"] = Color3.fromRGB(65, 225, 209);
-G2L["23a"]["Size"] = UDim2.new(0, 13, 0, 13);
-G2L["23a"]["LayoutOrder"] = 6;
-G2L["23a"]["Text"] = [[]];
-G2L["23a"]["Name"] = [[Cyan]];
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Outline.Swatches.Cyan.UICorner
-G2L["23b"] = Instance.new("UICorner", G2L["23a"]);
-G2L["23b"]["CornerRadius"] = UDim.new(0, 4);
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Outline.Swatches.Cyan.SelStroke
-G2L["23c"] = Instance.new("UIStroke", G2L["23a"]);
-G2L["23c"]["Transparency"] = 1;
-G2L["23c"]["Thickness"] = 1.5;
-G2L["23c"]["Color"] = Color3.fromRGB(236, 236, 236);
-G2L["23c"]["Name"] = [[SelStroke]];
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Outline.Swatches.Blue
-G2L["23d"] = Instance.new("TextButton", G2L["229"]);
-G2L["23d"]["AutoButtonColor"] = false;
-G2L["23d"]["BackgroundColor3"] = Color3.fromRGB(89, 149, 255);
-G2L["23d"]["Size"] = UDim2.new(0, 13, 0, 13);
-G2L["23d"]["LayoutOrder"] = 7;
-G2L["23d"]["Text"] = [[]];
-G2L["23d"]["Name"] = [[Blue]];
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Outline.Swatches.Blue.UICorner
-G2L["23e"] = Instance.new("UICorner", G2L["23d"]);
-G2L["23e"]["CornerRadius"] = UDim.new(0, 4);
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Outline.Swatches.Blue.SelStroke
-G2L["23f"] = Instance.new("UIStroke", G2L["23d"]);
-G2L["23f"]["Transparency"] = 1;
-G2L["23f"]["Thickness"] = 1.5;
-G2L["23f"]["Color"] = Color3.fromRGB(236, 236, 236);
-G2L["23f"]["Name"] = [[SelStroke]];
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Outline.Swatches.Pink
-G2L["240"] = Instance.new("TextButton", G2L["229"]);
-G2L["240"]["AutoButtonColor"] = false;
-G2L["240"]["BackgroundColor3"] = Color3.fromRGB(255, 121, 191);
-G2L["240"]["Size"] = UDim2.new(0, 13, 0, 13);
-G2L["240"]["LayoutOrder"] = 8;
-G2L["240"]["Text"] = [[]];
-G2L["240"]["Name"] = [[Pink]];
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Outline.Swatches.Pink.UICorner
-G2L["241"] = Instance.new("UICorner", G2L["240"]);
-G2L["241"]["CornerRadius"] = UDim.new(0, 4);
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Outline.Swatches.Pink.SelStroke
-G2L["242"] = Instance.new("UIStroke", G2L["240"]);
-G2L["242"]["Transparency"] = 1;
-G2L["242"]["Thickness"] = 1.5;
-G2L["242"]["Color"] = Color3.fromRGB(236, 236, 236);
-G2L["242"]["Name"] = [[SelStroke]];
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Name
-G2L["243"] = Instance.new("Frame", G2L["21f"]);
-G2L["243"]["Size"] = UDim2.new(1, 0, 0, 21);
-G2L["243"]["Name"] = [[ColorRow_Name]];
-G2L["243"]["LayoutOrder"] = 2;
-G2L["243"]["BackgroundTransparency"] = 1;
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Name.Title
-G2L["244"] = Instance.new("TextLabel", G2L["243"]);
-G2L["244"]["TextSize"] = 11;
-G2L["244"]["TextXAlignment"] = Enum.TextXAlignment.Left;
-G2L["244"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
-G2L["244"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
-G2L["244"]["BackgroundTransparency"] = 1;
-G2L["244"]["Size"] = UDim2.new(0, 92, 1, 0);
-G2L["244"]["Text"] = [[Name Color]];
-G2L["244"]["Name"] = [[Title]];
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Name.Swatches
-G2L["245"] = Instance.new("Frame", G2L["243"]);
-G2L["245"]["AnchorPoint"] = Vector2.new(1, 0.5);
-G2L["245"]["AutomaticSize"] = Enum.AutomaticSize.X;
-G2L["245"]["Size"] = UDim2.new(0, 0, 0, 14);
-G2L["245"]["Position"] = UDim2.new(1, 0, 0.5, 0);
-G2L["245"]["Name"] = [[Swatches]];
-G2L["245"]["BackgroundTransparency"] = 1;
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Name.Swatches.UIListLayout
-G2L["246"] = Instance.new("UIListLayout", G2L["245"]);
-G2L["246"]["Padding"] = UDim.new(0, 4);
-G2L["246"]["VerticalAlignment"] = Enum.VerticalAlignment.Center;
-G2L["246"]["SortOrder"] = Enum.SortOrder.LayoutOrder;
-G2L["246"]["FillDirection"] = Enum.FillDirection.Horizontal;
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Name.Swatches.White
-G2L["247"] = Instance.new("TextButton", G2L["245"]);
-G2L["247"]["AutoButtonColor"] = false;
-G2L["247"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
-G2L["247"]["Size"] = UDim2.new(0, 13, 0, 13);
-G2L["247"]["LayoutOrder"] = 1;
-G2L["247"]["Text"] = [[]];
-G2L["247"]["Name"] = [[White]];
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Name.Swatches.White.UICorner
-G2L["248"] = Instance.new("UICorner", G2L["247"]);
-G2L["248"]["CornerRadius"] = UDim.new(0, 4);
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Name.Swatches.White.SelStroke
-G2L["249"] = Instance.new("UIStroke", G2L["247"]);
-G2L["249"]["Transparency"] = 1;
-G2L["249"]["Thickness"] = 1.5;
-G2L["249"]["Color"] = Color3.fromRGB(236, 236, 236);
-G2L["249"]["Name"] = [[SelStroke]];
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Name.Swatches.Red
-G2L["24a"] = Instance.new("TextButton", G2L["245"]);
-G2L["24a"]["AutoButtonColor"] = false;
-G2L["24a"]["BackgroundColor3"] = Color3.fromRGB(247, 93, 83);
-G2L["24a"]["Size"] = UDim2.new(0, 13, 0, 13);
-G2L["24a"]["LayoutOrder"] = 2;
-G2L["24a"]["Text"] = [[]];
-G2L["24a"]["Name"] = [[Red]];
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Name.Swatches.Red.UICorner
-G2L["24b"] = Instance.new("UICorner", G2L["24a"]);
-G2L["24b"]["CornerRadius"] = UDim.new(0, 4);
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Name.Swatches.Red.SelStroke
-G2L["24c"] = Instance.new("UIStroke", G2L["24a"]);
-G2L["24c"]["Transparency"] = 1;
-G2L["24c"]["Thickness"] = 1.5;
-G2L["24c"]["Color"] = Color3.fromRGB(236, 236, 236);
-G2L["24c"]["Name"] = [[SelStroke]];
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Name.Swatches.Orange
-G2L["24d"] = Instance.new("TextButton", G2L["245"]);
-G2L["24d"]["AutoButtonColor"] = false;
-G2L["24d"]["BackgroundColor3"] = Color3.fromRGB(255, 153, 67);
-G2L["24d"]["Size"] = UDim2.new(0, 13, 0, 13);
-G2L["24d"]["LayoutOrder"] = 3;
-G2L["24d"]["Text"] = [[]];
-G2L["24d"]["Name"] = [[Orange]];
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Name.Swatches.Orange.UICorner
-G2L["24e"] = Instance.new("UICorner", G2L["24d"]);
-G2L["24e"]["CornerRadius"] = UDim.new(0, 4);
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Name.Swatches.Orange.SelStroke
-G2L["24f"] = Instance.new("UIStroke", G2L["24d"]);
-G2L["24f"]["Transparency"] = 1;
-G2L["24f"]["Thickness"] = 1.5;
-G2L["24f"]["Color"] = Color3.fromRGB(236, 236, 236);
-G2L["24f"]["Name"] = [[SelStroke]];
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Name.Swatches.Yellow
-G2L["250"] = Instance.new("TextButton", G2L["245"]);
-G2L["250"]["AutoButtonColor"] = false;
-G2L["250"]["BackgroundColor3"] = Color3.fromRGB(255, 215, 65);
-G2L["250"]["Size"] = UDim2.new(0, 13, 0, 13);
-G2L["250"]["LayoutOrder"] = 4;
-G2L["250"]["Text"] = [[]];
-G2L["250"]["Name"] = [[Yellow]];
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Name.Swatches.Yellow.UICorner
-G2L["251"] = Instance.new("UICorner", G2L["250"]);
-G2L["251"]["CornerRadius"] = UDim.new(0, 4);
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Name.Swatches.Yellow.SelStroke
-G2L["252"] = Instance.new("UIStroke", G2L["250"]);
-G2L["252"]["Transparency"] = 1;
-G2L["252"]["Thickness"] = 1.5;
-G2L["252"]["Color"] = Color3.fromRGB(236, 236, 236);
-G2L["252"]["Name"] = [[SelStroke]];
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Name.Swatches.Green
-G2L["253"] = Instance.new("TextButton", G2L["245"]);
-G2L["253"]["AutoButtonColor"] = false;
-G2L["253"]["BackgroundColor3"] = Color3.fromRGB(97, 215, 129);
-G2L["253"]["Size"] = UDim2.new(0, 13, 0, 13);
-G2L["253"]["LayoutOrder"] = 5;
-G2L["253"]["Text"] = [[]];
-G2L["253"]["Name"] = [[Green]];
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Name.Swatches.Green.UICorner
-G2L["254"] = Instance.new("UICorner", G2L["253"]);
-G2L["254"]["CornerRadius"] = UDim.new(0, 4);
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Name.Swatches.Green.SelStroke
-G2L["255"] = Instance.new("UIStroke", G2L["253"]);
-G2L["255"]["Transparency"] = 1;
-G2L["255"]["Thickness"] = 1.5;
-G2L["255"]["Color"] = Color3.fromRGB(236, 236, 236);
-G2L["255"]["Name"] = [[SelStroke]];
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Name.Swatches.Cyan
-G2L["256"] = Instance.new("TextButton", G2L["245"]);
-G2L["256"]["AutoButtonColor"] = false;
-G2L["256"]["BackgroundColor3"] = Color3.fromRGB(65, 225, 209);
-G2L["256"]["Size"] = UDim2.new(0, 13, 0, 13);
-G2L["256"]["LayoutOrder"] = 6;
-G2L["256"]["Text"] = [[]];
-G2L["256"]["Name"] = [[Cyan]];
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Name.Swatches.Cyan.UICorner
-G2L["257"] = Instance.new("UICorner", G2L["256"]);
-G2L["257"]["CornerRadius"] = UDim.new(0, 4);
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Name.Swatches.Cyan.SelStroke
-G2L["258"] = Instance.new("UIStroke", G2L["256"]);
-G2L["258"]["Transparency"] = 1;
-G2L["258"]["Thickness"] = 1.5;
-G2L["258"]["Color"] = Color3.fromRGB(236, 236, 236);
-G2L["258"]["Name"] = [[SelStroke]];
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Name.Swatches.Blue
-G2L["259"] = Instance.new("TextButton", G2L["245"]);
-G2L["259"]["AutoButtonColor"] = false;
-G2L["259"]["BackgroundColor3"] = Color3.fromRGB(89, 149, 255);
-G2L["259"]["Size"] = UDim2.new(0, 13, 0, 13);
-G2L["259"]["LayoutOrder"] = 7;
-G2L["259"]["Text"] = [[]];
-G2L["259"]["Name"] = [[Blue]];
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Name.Swatches.Blue.UICorner
-G2L["25a"] = Instance.new("UICorner", G2L["259"]);
-G2L["25a"]["CornerRadius"] = UDim.new(0, 4);
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Name.Swatches.Blue.SelStroke
-G2L["25b"] = Instance.new("UIStroke", G2L["259"]);
-G2L["25b"]["Transparency"] = 1;
-G2L["25b"]["Thickness"] = 1.5;
-G2L["25b"]["Color"] = Color3.fromRGB(236, 236, 236);
-G2L["25b"]["Name"] = [[SelStroke]];
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Name.Swatches.Pink
-G2L["25c"] = Instance.new("TextButton", G2L["245"]);
-G2L["25c"]["AutoButtonColor"] = false;
-G2L["25c"]["BackgroundColor3"] = Color3.fromRGB(255, 121, 191);
-G2L["25c"]["Size"] = UDim2.new(0, 13, 0, 13);
-G2L["25c"]["LayoutOrder"] = 8;
-G2L["25c"]["Text"] = [[]];
-G2L["25c"]["Name"] = [[Pink]];
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Name.Swatches.Pink.UICorner
-G2L["25d"] = Instance.new("UICorner", G2L["25c"]);
-G2L["25d"]["CornerRadius"] = UDim.new(0, 4);
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Name.Swatches.Pink.SelStroke
-G2L["25e"] = Instance.new("UIStroke", G2L["25c"]);
-G2L["25e"]["Transparency"] = 1;
-G2L["25e"]["Thickness"] = 1.5;
-G2L["25e"]["Color"] = Color3.fromRGB(236, 236, 236);
-G2L["25e"]["Name"] = [[SelStroke]];
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Distance
-G2L["25f"] = Instance.new("Frame", G2L["21f"]);
-G2L["25f"]["Size"] = UDim2.new(1, 0, 0, 21);
-G2L["25f"]["Name"] = [[ColorRow_Distance]];
-G2L["25f"]["LayoutOrder"] = 3;
-G2L["25f"]["BackgroundTransparency"] = 1;
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Distance.Title
-G2L["260"] = Instance.new("TextLabel", G2L["25f"]);
-G2L["260"]["TextSize"] = 11;
-G2L["260"]["TextXAlignment"] = Enum.TextXAlignment.Left;
-G2L["260"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
-G2L["260"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
-G2L["260"]["BackgroundTransparency"] = 1;
-G2L["260"]["Size"] = UDim2.new(0, 92, 1, 0);
-G2L["260"]["Text"] = [[Distance Color]];
-G2L["260"]["Name"] = [[Title]];
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Distance.Swatches
-G2L["261"] = Instance.new("Frame", G2L["25f"]);
-G2L["261"]["AnchorPoint"] = Vector2.new(1, 0.5);
-G2L["261"]["AutomaticSize"] = Enum.AutomaticSize.X;
-G2L["261"]["Size"] = UDim2.new(0, 0, 0, 14);
-G2L["261"]["Position"] = UDim2.new(1, 0, 0.5, 0);
-G2L["261"]["Name"] = [[Swatches]];
-G2L["261"]["BackgroundTransparency"] = 1;
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Distance.Swatches.UIListLayout
-G2L["262"] = Instance.new("UIListLayout", G2L["261"]);
-G2L["262"]["Padding"] = UDim.new(0, 4);
-G2L["262"]["VerticalAlignment"] = Enum.VerticalAlignment.Center;
-G2L["262"]["SortOrder"] = Enum.SortOrder.LayoutOrder;
-G2L["262"]["FillDirection"] = Enum.FillDirection.Horizontal;
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Distance.Swatches.White
-G2L["263"] = Instance.new("TextButton", G2L["261"]);
-G2L["263"]["AutoButtonColor"] = false;
-G2L["263"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
-G2L["263"]["Size"] = UDim2.new(0, 13, 0, 13);
-G2L["263"]["LayoutOrder"] = 1;
-G2L["263"]["Text"] = [[]];
-G2L["263"]["Name"] = [[White]];
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Distance.Swatches.White.UICorner
-G2L["264"] = Instance.new("UICorner", G2L["263"]);
-G2L["264"]["CornerRadius"] = UDim.new(0, 4);
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Distance.Swatches.White.SelStroke
-G2L["265"] = Instance.new("UIStroke", G2L["263"]);
-G2L["265"]["Transparency"] = 1;
-G2L["265"]["Thickness"] = 1.5;
-G2L["265"]["Color"] = Color3.fromRGB(236, 236, 236);
-G2L["265"]["Name"] = [[SelStroke]];
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Distance.Swatches.Red
-G2L["266"] = Instance.new("TextButton", G2L["261"]);
-G2L["266"]["AutoButtonColor"] = false;
-G2L["266"]["BackgroundColor3"] = Color3.fromRGB(247, 93, 83);
-G2L["266"]["Size"] = UDim2.new(0, 13, 0, 13);
-G2L["266"]["LayoutOrder"] = 2;
-G2L["266"]["Text"] = [[]];
-G2L["266"]["Name"] = [[Red]];
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Distance.Swatches.Red.UICorner
-G2L["267"] = Instance.new("UICorner", G2L["266"]);
-G2L["267"]["CornerRadius"] = UDim.new(0, 4);
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Distance.Swatches.Red.SelStroke
-G2L["268"] = Instance.new("UIStroke", G2L["266"]);
-G2L["268"]["Transparency"] = 1;
-G2L["268"]["Thickness"] = 1.5;
-G2L["268"]["Color"] = Color3.fromRGB(236, 236, 236);
-G2L["268"]["Name"] = [[SelStroke]];
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Distance.Swatches.Orange
-G2L["269"] = Instance.new("TextButton", G2L["261"]);
-G2L["269"]["AutoButtonColor"] = false;
-G2L["269"]["BackgroundColor3"] = Color3.fromRGB(255, 153, 67);
-G2L["269"]["Size"] = UDim2.new(0, 13, 0, 13);
-G2L["269"]["LayoutOrder"] = 3;
-G2L["269"]["Text"] = [[]];
-G2L["269"]["Name"] = [[Orange]];
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Distance.Swatches.Orange.UICorner
-G2L["26a"] = Instance.new("UICorner", G2L["269"]);
-G2L["26a"]["CornerRadius"] = UDim.new(0, 4);
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Distance.Swatches.Orange.SelStroke
-G2L["26b"] = Instance.new("UIStroke", G2L["269"]);
-G2L["26b"]["Transparency"] = 1;
-G2L["26b"]["Thickness"] = 1.5;
-G2L["26b"]["Color"] = Color3.fromRGB(236, 236, 236);
-G2L["26b"]["Name"] = [[SelStroke]];
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Distance.Swatches.Yellow
-G2L["26c"] = Instance.new("TextButton", G2L["261"]);
-G2L["26c"]["AutoButtonColor"] = false;
-G2L["26c"]["BackgroundColor3"] = Color3.fromRGB(255, 215, 65);
-G2L["26c"]["Size"] = UDim2.new(0, 13, 0, 13);
-G2L["26c"]["LayoutOrder"] = 4;
-G2L["26c"]["Text"] = [[]];
-G2L["26c"]["Name"] = [[Yellow]];
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Distance.Swatches.Yellow.UICorner
-G2L["26d"] = Instance.new("UICorner", G2L["26c"]);
-G2L["26d"]["CornerRadius"] = UDim.new(0, 4);
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Distance.Swatches.Yellow.SelStroke
-G2L["26e"] = Instance.new("UIStroke", G2L["26c"]);
-G2L["26e"]["Transparency"] = 1;
-G2L["26e"]["Thickness"] = 1.5;
-G2L["26e"]["Color"] = Color3.fromRGB(236, 236, 236);
-G2L["26e"]["Name"] = [[SelStroke]];
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Distance.Swatches.Green
-G2L["26f"] = Instance.new("TextButton", G2L["261"]);
-G2L["26f"]["AutoButtonColor"] = false;
-G2L["26f"]["BackgroundColor3"] = Color3.fromRGB(97, 215, 129);
-G2L["26f"]["Size"] = UDim2.new(0, 13, 0, 13);
-G2L["26f"]["LayoutOrder"] = 5;
-G2L["26f"]["Text"] = [[]];
-G2L["26f"]["Name"] = [[Green]];
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Distance.Swatches.Green.UICorner
-G2L["270"] = Instance.new("UICorner", G2L["26f"]);
-G2L["270"]["CornerRadius"] = UDim.new(0, 4);
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Distance.Swatches.Green.SelStroke
-G2L["271"] = Instance.new("UIStroke", G2L["26f"]);
-G2L["271"]["Transparency"] = 1;
-G2L["271"]["Thickness"] = 1.5;
-G2L["271"]["Color"] = Color3.fromRGB(236, 236, 236);
-G2L["271"]["Name"] = [[SelStroke]];
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Distance.Swatches.Cyan
-G2L["272"] = Instance.new("TextButton", G2L["261"]);
-G2L["272"]["AutoButtonColor"] = false;
-G2L["272"]["BackgroundColor3"] = Color3.fromRGB(65, 225, 209);
-G2L["272"]["Size"] = UDim2.new(0, 13, 0, 13);
-G2L["272"]["LayoutOrder"] = 6;
-G2L["272"]["Text"] = [[]];
-G2L["272"]["Name"] = [[Cyan]];
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Distance.Swatches.Cyan.UICorner
-G2L["273"] = Instance.new("UICorner", G2L["272"]);
-G2L["273"]["CornerRadius"] = UDim.new(0, 4);
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Distance.Swatches.Cyan.SelStroke
-G2L["274"] = Instance.new("UIStroke", G2L["272"]);
-G2L["274"]["Transparency"] = 1;
-G2L["274"]["Thickness"] = 1.5;
-G2L["274"]["Color"] = Color3.fromRGB(236, 236, 236);
-G2L["274"]["Name"] = [[SelStroke]];
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Distance.Swatches.Blue
-G2L["275"] = Instance.new("TextButton", G2L["261"]);
-G2L["275"]["AutoButtonColor"] = false;
-G2L["275"]["BackgroundColor3"] = Color3.fromRGB(89, 149, 255);
-G2L["275"]["Size"] = UDim2.new(0, 13, 0, 13);
-G2L["275"]["LayoutOrder"] = 7;
-G2L["275"]["Text"] = [[]];
-G2L["275"]["Name"] = [[Blue]];
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Distance.Swatches.Blue.UICorner
-G2L["276"] = Instance.new("UICorner", G2L["275"]);
-G2L["276"]["CornerRadius"] = UDim.new(0, 4);
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Distance.Swatches.Blue.SelStroke
-G2L["277"] = Instance.new("UIStroke", G2L["275"]);
-G2L["277"]["Transparency"] = 1;
-G2L["277"]["Thickness"] = 1.5;
-G2L["277"]["Color"] = Color3.fromRGB(236, 236, 236);
-G2L["277"]["Name"] = [[SelStroke]];
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Distance.Swatches.Pink
-G2L["278"] = Instance.new("TextButton", G2L["261"]);
-G2L["278"]["AutoButtonColor"] = false;
-G2L["278"]["BackgroundColor3"] = Color3.fromRGB(255, 121, 191);
-G2L["278"]["Size"] = UDim2.new(0, 13, 0, 13);
-G2L["278"]["LayoutOrder"] = 8;
-G2L["278"]["Text"] = [[]];
-G2L["278"]["Name"] = [[Pink]];
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Distance.Swatches.Pink.UICorner
-G2L["279"] = Instance.new("UICorner", G2L["278"]);
-G2L["279"]["CornerRadius"] = UDim.new(0, 4);
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Distance.Swatches.Pink.SelStroke
-G2L["27a"] = Instance.new("UIStroke", G2L["278"]);
-G2L["27a"]["Transparency"] = 1;
-G2L["27a"]["Thickness"] = 1.5;
-G2L["27a"]["Color"] = Color3.fromRGB(236, 236, 236);
-G2L["27a"]["Name"] = [[SelStroke]];
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Health
-G2L["27b"] = Instance.new("Frame", G2L["21f"]);
-G2L["27b"]["Size"] = UDim2.new(1, 0, 0, 21);
-G2L["27b"]["Name"] = [[ColorRow_Health]];
-G2L["27b"]["LayoutOrder"] = 4;
-G2L["27b"]["BackgroundTransparency"] = 1;
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Health.Title
-G2L["27c"] = Instance.new("TextLabel", G2L["27b"]);
-G2L["27c"]["TextSize"] = 11;
-G2L["27c"]["TextXAlignment"] = Enum.TextXAlignment.Left;
-G2L["27c"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
-G2L["27c"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
-G2L["27c"]["BackgroundTransparency"] = 1;
-G2L["27c"]["Size"] = UDim2.new(0, 92, 1, 0);
-G2L["27c"]["Text"] = [[Health Color]];
-G2L["27c"]["Name"] = [[Title]];
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Health.Swatches
-G2L["27d"] = Instance.new("Frame", G2L["27b"]);
-G2L["27d"]["AnchorPoint"] = Vector2.new(1, 0.5);
-G2L["27d"]["AutomaticSize"] = Enum.AutomaticSize.X;
-G2L["27d"]["Size"] = UDim2.new(0, 0, 0, 14);
-G2L["27d"]["Position"] = UDim2.new(1, 0, 0.5, 0);
-G2L["27d"]["Name"] = [[Swatches]];
-G2L["27d"]["BackgroundTransparency"] = 1;
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Health.Swatches.UIListLayout
-G2L["27e"] = Instance.new("UIListLayout", G2L["27d"]);
-G2L["27e"]["Padding"] = UDim.new(0, 4);
-G2L["27e"]["VerticalAlignment"] = Enum.VerticalAlignment.Center;
-G2L["27e"]["SortOrder"] = Enum.SortOrder.LayoutOrder;
-G2L["27e"]["FillDirection"] = Enum.FillDirection.Horizontal;
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Health.Swatches.White
-G2L["27f"] = Instance.new("TextButton", G2L["27d"]);
-G2L["27f"]["AutoButtonColor"] = false;
-G2L["27f"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
-G2L["27f"]["Size"] = UDim2.new(0, 13, 0, 13);
-G2L["27f"]["LayoutOrder"] = 1;
-G2L["27f"]["Text"] = [[]];
-G2L["27f"]["Name"] = [[White]];
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Health.Swatches.White.UICorner
-G2L["280"] = Instance.new("UICorner", G2L["27f"]);
-G2L["280"]["CornerRadius"] = UDim.new(0, 4);
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Health.Swatches.White.SelStroke
-G2L["281"] = Instance.new("UIStroke", G2L["27f"]);
-G2L["281"]["Transparency"] = 1;
-G2L["281"]["Thickness"] = 1.5;
-G2L["281"]["Color"] = Color3.fromRGB(236, 236, 236);
-G2L["281"]["Name"] = [[SelStroke]];
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Health.Swatches.Red
-G2L["282"] = Instance.new("TextButton", G2L["27d"]);
-G2L["282"]["AutoButtonColor"] = false;
-G2L["282"]["BackgroundColor3"] = Color3.fromRGB(247, 93, 83);
-G2L["282"]["Size"] = UDim2.new(0, 13, 0, 13);
-G2L["282"]["LayoutOrder"] = 2;
-G2L["282"]["Text"] = [[]];
-G2L["282"]["Name"] = [[Red]];
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Health.Swatches.Red.UICorner
-G2L["283"] = Instance.new("UICorner", G2L["282"]);
-G2L["283"]["CornerRadius"] = UDim.new(0, 4);
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Health.Swatches.Red.SelStroke
-G2L["284"] = Instance.new("UIStroke", G2L["282"]);
-G2L["284"]["Transparency"] = 1;
-G2L["284"]["Thickness"] = 1.5;
-G2L["284"]["Color"] = Color3.fromRGB(236, 236, 236);
-G2L["284"]["Name"] = [[SelStroke]];
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Health.Swatches.Orange
-G2L["285"] = Instance.new("TextButton", G2L["27d"]);
-G2L["285"]["AutoButtonColor"] = false;
-G2L["285"]["BackgroundColor3"] = Color3.fromRGB(255, 153, 67);
-G2L["285"]["Size"] = UDim2.new(0, 13, 0, 13);
-G2L["285"]["LayoutOrder"] = 3;
-G2L["285"]["Text"] = [[]];
-G2L["285"]["Name"] = [[Orange]];
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Health.Swatches.Orange.UICorner
-G2L["286"] = Instance.new("UICorner", G2L["285"]);
-G2L["286"]["CornerRadius"] = UDim.new(0, 4);
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Health.Swatches.Orange.SelStroke
-G2L["287"] = Instance.new("UIStroke", G2L["285"]);
-G2L["287"]["Transparency"] = 1;
-G2L["287"]["Thickness"] = 1.5;
-G2L["287"]["Color"] = Color3.fromRGB(236, 236, 236);
-G2L["287"]["Name"] = [[SelStroke]];
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Health.Swatches.Yellow
-G2L["288"] = Instance.new("TextButton", G2L["27d"]);
-G2L["288"]["AutoButtonColor"] = false;
-G2L["288"]["BackgroundColor3"] = Color3.fromRGB(255, 215, 65);
-G2L["288"]["Size"] = UDim2.new(0, 13, 0, 13);
-G2L["288"]["LayoutOrder"] = 4;
-G2L["288"]["Text"] = [[]];
-G2L["288"]["Name"] = [[Yellow]];
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Health.Swatches.Yellow.UICorner
-G2L["289"] = Instance.new("UICorner", G2L["288"]);
-G2L["289"]["CornerRadius"] = UDim.new(0, 4);
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Health.Swatches.Yellow.SelStroke
-G2L["28a"] = Instance.new("UIStroke", G2L["288"]);
-G2L["28a"]["Transparency"] = 1;
-G2L["28a"]["Thickness"] = 1.5;
-G2L["28a"]["Color"] = Color3.fromRGB(236, 236, 236);
-G2L["28a"]["Name"] = [[SelStroke]];
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Health.Swatches.Green
-G2L["28b"] = Instance.new("TextButton", G2L["27d"]);
-G2L["28b"]["AutoButtonColor"] = false;
-G2L["28b"]["BackgroundColor3"] = Color3.fromRGB(97, 215, 129);
-G2L["28b"]["Size"] = UDim2.new(0, 13, 0, 13);
-G2L["28b"]["LayoutOrder"] = 5;
-G2L["28b"]["Text"] = [[]];
-G2L["28b"]["Name"] = [[Green]];
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Health.Swatches.Green.UICorner
-G2L["28c"] = Instance.new("UICorner", G2L["28b"]);
-G2L["28c"]["CornerRadius"] = UDim.new(0, 4);
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Health.Swatches.Green.SelStroke
-G2L["28d"] = Instance.new("UIStroke", G2L["28b"]);
-G2L["28d"]["Transparency"] = 1;
-G2L["28d"]["Thickness"] = 1.5;
-G2L["28d"]["Color"] = Color3.fromRGB(236, 236, 236);
-G2L["28d"]["Name"] = [[SelStroke]];
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Health.Swatches.Cyan
-G2L["28e"] = Instance.new("TextButton", G2L["27d"]);
-G2L["28e"]["AutoButtonColor"] = false;
-G2L["28e"]["BackgroundColor3"] = Color3.fromRGB(65, 225, 209);
-G2L["28e"]["Size"] = UDim2.new(0, 13, 0, 13);
-G2L["28e"]["LayoutOrder"] = 6;
-G2L["28e"]["Text"] = [[]];
-G2L["28e"]["Name"] = [[Cyan]];
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Health.Swatches.Cyan.UICorner
-G2L["28f"] = Instance.new("UICorner", G2L["28e"]);
-G2L["28f"]["CornerRadius"] = UDim.new(0, 4);
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Health.Swatches.Cyan.SelStroke
-G2L["290"] = Instance.new("UIStroke", G2L["28e"]);
-G2L["290"]["Transparency"] = 1;
-G2L["290"]["Thickness"] = 1.5;
-G2L["290"]["Color"] = Color3.fromRGB(236, 236, 236);
-G2L["290"]["Name"] = [[SelStroke]];
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Health.Swatches.Blue
-G2L["291"] = Instance.new("TextButton", G2L["27d"]);
-G2L["291"]["AutoButtonColor"] = false;
-G2L["291"]["BackgroundColor3"] = Color3.fromRGB(89, 149, 255);
-G2L["291"]["Size"] = UDim2.new(0, 13, 0, 13);
-G2L["291"]["LayoutOrder"] = 7;
-G2L["291"]["Text"] = [[]];
-G2L["291"]["Name"] = [[Blue]];
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Health.Swatches.Blue.UICorner
-G2L["292"] = Instance.new("UICorner", G2L["291"]);
-G2L["292"]["CornerRadius"] = UDim.new(0, 4);
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Health.Swatches.Blue.SelStroke
-G2L["293"] = Instance.new("UIStroke", G2L["291"]);
-G2L["293"]["Transparency"] = 1;
-G2L["293"]["Thickness"] = 1.5;
-G2L["293"]["Color"] = Color3.fromRGB(236, 236, 236);
-G2L["293"]["Name"] = [[SelStroke]];
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Health.Swatches.Pink
-G2L["294"] = Instance.new("TextButton", G2L["27d"]);
-G2L["294"]["AutoButtonColor"] = false;
-G2L["294"]["BackgroundColor3"] = Color3.fromRGB(255, 121, 191);
-G2L["294"]["Size"] = UDim2.new(0, 13, 0, 13);
-G2L["294"]["LayoutOrder"] = 8;
-G2L["294"]["Text"] = [[]];
-G2L["294"]["Name"] = [[Pink]];
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Health.Swatches.Pink.UICorner
-G2L["295"] = Instance.new("UICorner", G2L["294"]);
-G2L["295"]["CornerRadius"] = UDim.new(0, 4);
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Health.Swatches.Pink.SelStroke
-G2L["296"] = Instance.new("UIStroke", G2L["294"]);
-G2L["296"]["Transparency"] = 1;
-G2L["296"]["Thickness"] = 1.5;
-G2L["296"]["Color"] = Color3.fromRGB(236, 236, 236);
-G2L["296"]["Name"] = [[SelStroke]];
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Tracer
-G2L["297"] = Instance.new("Frame", G2L["21f"]);
-G2L["297"]["Size"] = UDim2.new(1, 0, 0, 21);
-G2L["297"]["Name"] = [[ColorRow_Tracer]];
-G2L["297"]["LayoutOrder"] = 5;
-G2L["297"]["BackgroundTransparency"] = 1;
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Tracer.Title
-G2L["298"] = Instance.new("TextLabel", G2L["297"]);
-G2L["298"]["TextSize"] = 11;
-G2L["298"]["TextXAlignment"] = Enum.TextXAlignment.Left;
-G2L["298"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
-G2L["298"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
-G2L["298"]["BackgroundTransparency"] = 1;
-G2L["298"]["Size"] = UDim2.new(0, 92, 1, 0);
-G2L["298"]["Text"] = [[Tracer Color]];
-G2L["298"]["Name"] = [[Title]];
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Tracer.Swatches
-G2L["299"] = Instance.new("Frame", G2L["297"]);
-G2L["299"]["AnchorPoint"] = Vector2.new(1, 0.5);
-G2L["299"]["AutomaticSize"] = Enum.AutomaticSize.X;
-G2L["299"]["Size"] = UDim2.new(0, 0, 0, 14);
-G2L["299"]["Position"] = UDim2.new(1, 0, 0.5, 0);
-G2L["299"]["Name"] = [[Swatches]];
-G2L["299"]["BackgroundTransparency"] = 1;
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Tracer.Swatches.UIListLayout
-G2L["29a"] = Instance.new("UIListLayout", G2L["299"]);
-G2L["29a"]["Padding"] = UDim.new(0, 4);
-G2L["29a"]["VerticalAlignment"] = Enum.VerticalAlignment.Center;
-G2L["29a"]["SortOrder"] = Enum.SortOrder.LayoutOrder;
-G2L["29a"]["FillDirection"] = Enum.FillDirection.Horizontal;
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Tracer.Swatches.White
-G2L["29b"] = Instance.new("TextButton", G2L["299"]);
-G2L["29b"]["AutoButtonColor"] = false;
-G2L["29b"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
-G2L["29b"]["Size"] = UDim2.new(0, 13, 0, 13);
-G2L["29b"]["LayoutOrder"] = 1;
-G2L["29b"]["Text"] = [[]];
-G2L["29b"]["Name"] = [[White]];
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Tracer.Swatches.White.UICorner
-G2L["29c"] = Instance.new("UICorner", G2L["29b"]);
-G2L["29c"]["CornerRadius"] = UDim.new(0, 4);
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Tracer.Swatches.White.SelStroke
-G2L["29d"] = Instance.new("UIStroke", G2L["29b"]);
-G2L["29d"]["Transparency"] = 1;
-G2L["29d"]["Thickness"] = 1.5;
-G2L["29d"]["Color"] = Color3.fromRGB(236, 236, 236);
-G2L["29d"]["Name"] = [[SelStroke]];
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Tracer.Swatches.Red
-G2L["29e"] = Instance.new("TextButton", G2L["299"]);
-G2L["29e"]["AutoButtonColor"] = false;
-G2L["29e"]["BackgroundColor3"] = Color3.fromRGB(247, 93, 83);
-G2L["29e"]["Size"] = UDim2.new(0, 13, 0, 13);
-G2L["29e"]["LayoutOrder"] = 2;
-G2L["29e"]["Text"] = [[]];
-G2L["29e"]["Name"] = [[Red]];
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Tracer.Swatches.Red.UICorner
-G2L["29f"] = Instance.new("UICorner", G2L["29e"]);
-G2L["29f"]["CornerRadius"] = UDim.new(0, 4);
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Tracer.Swatches.Red.SelStroke
-G2L["2a0"] = Instance.new("UIStroke", G2L["29e"]);
-G2L["2a0"]["Transparency"] = 1;
-G2L["2a0"]["Thickness"] = 1.5;
-G2L["2a0"]["Color"] = Color3.fromRGB(236, 236, 236);
-G2L["2a0"]["Name"] = [[SelStroke]];
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Tracer.Swatches.Orange
-G2L["2a1"] = Instance.new("TextButton", G2L["299"]);
-G2L["2a1"]["AutoButtonColor"] = false;
-G2L["2a1"]["BackgroundColor3"] = Color3.fromRGB(255, 153, 67);
-G2L["2a1"]["Size"] = UDim2.new(0, 13, 0, 13);
-G2L["2a1"]["LayoutOrder"] = 3;
-G2L["2a1"]["Text"] = [[]];
-G2L["2a1"]["Name"] = [[Orange]];
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Tracer.Swatches.Orange.UICorner
-G2L["2a2"] = Instance.new("UICorner", G2L["2a1"]);
-G2L["2a2"]["CornerRadius"] = UDim.new(0, 4);
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Tracer.Swatches.Orange.SelStroke
-G2L["2a3"] = Instance.new("UIStroke", G2L["2a1"]);
-G2L["2a3"]["Transparency"] = 1;
-G2L["2a3"]["Thickness"] = 1.5;
-G2L["2a3"]["Color"] = Color3.fromRGB(236, 236, 236);
-G2L["2a3"]["Name"] = [[SelStroke]];
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Tracer.Swatches.Yellow
-G2L["2a4"] = Instance.new("TextButton", G2L["299"]);
-G2L["2a4"]["AutoButtonColor"] = false;
-G2L["2a4"]["BackgroundColor3"] = Color3.fromRGB(255, 215, 65);
-G2L["2a4"]["Size"] = UDim2.new(0, 13, 0, 13);
-G2L["2a4"]["LayoutOrder"] = 4;
-G2L["2a4"]["Text"] = [[]];
-G2L["2a4"]["Name"] = [[Yellow]];
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Tracer.Swatches.Yellow.UICorner
-G2L["2a5"] = Instance.new("UICorner", G2L["2a4"]);
-G2L["2a5"]["CornerRadius"] = UDim.new(0, 4);
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Tracer.Swatches.Yellow.SelStroke
-G2L["2a6"] = Instance.new("UIStroke", G2L["2a4"]);
-G2L["2a6"]["Transparency"] = 1;
-G2L["2a6"]["Thickness"] = 1.5;
-G2L["2a6"]["Color"] = Color3.fromRGB(236, 236, 236);
-G2L["2a6"]["Name"] = [[SelStroke]];
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Tracer.Swatches.Green
-G2L["2a7"] = Instance.new("TextButton", G2L["299"]);
-G2L["2a7"]["AutoButtonColor"] = false;
-G2L["2a7"]["BackgroundColor3"] = Color3.fromRGB(97, 215, 129);
-G2L["2a7"]["Size"] = UDim2.new(0, 13, 0, 13);
-G2L["2a7"]["LayoutOrder"] = 5;
-G2L["2a7"]["Text"] = [[]];
-G2L["2a7"]["Name"] = [[Green]];
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Tracer.Swatches.Green.UICorner
-G2L["2a8"] = Instance.new("UICorner", G2L["2a7"]);
-G2L["2a8"]["CornerRadius"] = UDim.new(0, 4);
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Tracer.Swatches.Green.SelStroke
-G2L["2a9"] = Instance.new("UIStroke", G2L["2a7"]);
-G2L["2a9"]["Transparency"] = 1;
-G2L["2a9"]["Thickness"] = 1.5;
-G2L["2a9"]["Color"] = Color3.fromRGB(236, 236, 236);
-G2L["2a9"]["Name"] = [[SelStroke]];
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Tracer.Swatches.Cyan
-G2L["2aa"] = Instance.new("TextButton", G2L["299"]);
-G2L["2aa"]["AutoButtonColor"] = false;
-G2L["2aa"]["BackgroundColor3"] = Color3.fromRGB(65, 225, 209);
-G2L["2aa"]["Size"] = UDim2.new(0, 13, 0, 13);
-G2L["2aa"]["LayoutOrder"] = 6;
-G2L["2aa"]["Text"] = [[]];
-G2L["2aa"]["Name"] = [[Cyan]];
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Tracer.Swatches.Cyan.UICorner
-G2L["2ab"] = Instance.new("UICorner", G2L["2aa"]);
-G2L["2ab"]["CornerRadius"] = UDim.new(0, 4);
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Tracer.Swatches.Cyan.SelStroke
-G2L["2ac"] = Instance.new("UIStroke", G2L["2aa"]);
-G2L["2ac"]["Transparency"] = 1;
-G2L["2ac"]["Thickness"] = 1.5;
-G2L["2ac"]["Color"] = Color3.fromRGB(236, 236, 236);
-G2L["2ac"]["Name"] = [[SelStroke]];
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Tracer.Swatches.Blue
-G2L["2ad"] = Instance.new("TextButton", G2L["299"]);
-G2L["2ad"]["AutoButtonColor"] = false;
-G2L["2ad"]["BackgroundColor3"] = Color3.fromRGB(89, 149, 255);
-G2L["2ad"]["Size"] = UDim2.new(0, 13, 0, 13);
-G2L["2ad"]["LayoutOrder"] = 7;
-G2L["2ad"]["Text"] = [[]];
-G2L["2ad"]["Name"] = [[Blue]];
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Tracer.Swatches.Blue.UICorner
-G2L["2ae"] = Instance.new("UICorner", G2L["2ad"]);
-G2L["2ae"]["CornerRadius"] = UDim.new(0, 4);
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Tracer.Swatches.Blue.SelStroke
-G2L["2af"] = Instance.new("UIStroke", G2L["2ad"]);
-G2L["2af"]["Transparency"] = 1;
-G2L["2af"]["Thickness"] = 1.5;
-G2L["2af"]["Color"] = Color3.fromRGB(236, 236, 236);
-G2L["2af"]["Name"] = [[SelStroke]];
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Tracer.Swatches.Pink
-G2L["2b0"] = Instance.new("TextButton", G2L["299"]);
-G2L["2b0"]["AutoButtonColor"] = false;
-G2L["2b0"]["BackgroundColor3"] = Color3.fromRGB(255, 121, 191);
-G2L["2b0"]["Size"] = UDim2.new(0, 13, 0, 13);
-G2L["2b0"]["LayoutOrder"] = 8;
-G2L["2b0"]["Text"] = [[]];
-G2L["2b0"]["Name"] = [[Pink]];
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Tracer.Swatches.Pink.UICorner
-G2L["2b1"] = Instance.new("UICorner", G2L["2b0"]);
-G2L["2b1"]["CornerRadius"] = UDim.new(0, 4);
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Tracer.Swatches.Pink.SelStroke
-G2L["2b2"] = Instance.new("UIStroke", G2L["2b0"]);
-G2L["2b2"]["Transparency"] = 1;
-G2L["2b2"]["Thickness"] = 1.5;
-G2L["2b2"]["Color"] = Color3.fromRGB(236, 236, 236);
-G2L["2b2"]["Name"] = [[SelStroke]];
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col2
-G2L["2b3"] = Instance.new("ScrollingFrame", G2L["16e"]);
-G2L["2b3"]["CanvasSize"] = UDim2.new(0, 0, 0, 0);
-G2L["2b3"]["Name"] = [[Col2]];
-G2L["2b3"]["AutomaticCanvasSize"] = Enum.AutomaticSize.Y;
-G2L["2b3"]["Size"] = UDim2.new(0.485, 0, 1, 0);
-G2L["2b3"]["Position"] = UDim2.new(0.515, 0, 0, 0);
-G2L["2b3"]["ScrollBarThickness"] = 0;
-G2L["2b3"]["BackgroundTransparency"] = 1;
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col2.UIListLayout
-G2L["2b4"] = Instance.new("UIListLayout", G2L["2b3"]);
-G2L["2b4"]["Padding"] = UDim.new(0, 12);
-G2L["2b4"]["SortOrder"] = Enum.SortOrder.LayoutOrder;
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col2.IgnoreCard
-G2L["2b5"] = Instance.new("Frame", G2L["2b3"]);
-G2L["2b5"]["BorderSizePixel"] = 0;
-G2L["2b5"]["BackgroundColor3"] = Color3.fromRGB(19, 14, 17);
-G2L["2b5"]["AutomaticSize"] = Enum.AutomaticSize.Y;
-G2L["2b5"]["Size"] = UDim2.new(1, 0, 0, 0);
-G2L["2b5"]["Name"] = [[IgnoreCard]];
-G2L["2b5"]["LayoutOrder"] = 1;
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col2.IgnoreCard.UICorner
-G2L["2b6"] = Instance.new("UICorner", G2L["2b5"]);
-
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col2.IgnoreCard.UIStroke
-G2L["2b7"] = Instance.new("UIStroke", G2L["2b5"]);
-G2L["2b7"]["Thickness"] = 0.8;
-G2L["2b7"]["Color"] = Color3.fromRGB(37, 25, 29);
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col2.IgnoreCard.UIPadding
-G2L["2b8"] = Instance.new("UIPadding", G2L["2b5"]);
-G2L["2b8"]["PaddingTop"] = UDim.new(0, 11);
-G2L["2b8"]["PaddingRight"] = UDim.new(0, 12);
-G2L["2b8"]["PaddingLeft"] = UDim.new(0, 12);
-G2L["2b8"]["PaddingBottom"] = UDim.new(0, 13);
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col2.IgnoreCard.UIListLayout
-G2L["2b9"] = Instance.new("UIListLayout", G2L["2b5"]);
-G2L["2b9"]["Padding"] = UDim.new(0, 10);
-G2L["2b9"]["SortOrder"] = Enum.SortOrder.LayoutOrder;
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col2.IgnoreCard.Header
-G2L["2ba"] = Instance.new("Frame", G2L["2b5"]);
-G2L["2ba"]["Active"] = true;
-G2L["2ba"]["Size"] = UDim2.new(1, 0, 0, 18);
-G2L["2ba"]["Name"] = [[Header]];
-G2L["2ba"]["BackgroundTransparency"] = 1;
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col2.IgnoreCard.Header.Title
-G2L["2bb"] = Instance.new("TextLabel", G2L["2ba"]);
-G2L["2bb"]["TextSize"] = 12;
-G2L["2bb"]["TextXAlignment"] = Enum.TextXAlignment.Left;
-G2L["2bb"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["2bb"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
-G2L["2bb"]["BackgroundTransparency"] = 1;
-G2L["2bb"]["Size"] = UDim2.new(1, -20, 1, 0);
-G2L["2bb"]["Text"] = [[Ignored]];
-G2L["2bb"]["Name"] = [[Title]];
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col2.IgnoreCard.Header.Chevron
-G2L["2bc"] = Instance.new("TextLabel", G2L["2ba"]);
-G2L["2bc"]["TextSize"] = 14;
-G2L["2bc"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["2bc"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
-G2L["2bc"]["BackgroundTransparency"] = 1;
-G2L["2bc"]["Size"] = UDim2.new(0, 16, 0, 16);
-G2L["2bc"]["Text"] = [[▼]];
-G2L["2bc"]["Name"] = [[Chevron]];
-G2L["2bc"]["Position"] = UDim2.new(1, -22, 0.5, -8);
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col2.IgnoreCard.Toggle_Ignore Friends
-G2L["2bd"] = Instance.new("Frame", G2L["2b5"]);
-G2L["2bd"]["Size"] = UDim2.new(1, 0, 0, 21);
-G2L["2bd"]["Name"] = [[Toggle_Ignore Friends]];
-G2L["2bd"]["LayoutOrder"] = 1;
-G2L["2bd"]["BackgroundTransparency"] = 1;
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col2.IgnoreCard.Toggle_Ignore Friends.AccentBar
-G2L["2be"] = Instance.new("Frame", G2L["2bd"]);
-G2L["2be"]["BorderSizePixel"] = 0;
-G2L["2be"]["BackgroundColor3"] = Color3.fromRGB(247, 93, 83);
-G2L["2be"]["Size"] = UDim2.new(0, 2, 1, -4);
-G2L["2be"]["Position"] = UDim2.new(0, -12, 0, 2);
-G2L["2be"]["Name"] = [[AccentBar]];
-G2L["2be"]["BackgroundTransparency"] = 1;
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col2.IgnoreCard.Toggle_Ignore Friends.AccentBar.UICorner
-G2L["2bf"] = Instance.new("UICorner", G2L["2be"]);
-G2L["2bf"]["CornerRadius"] = UDim.new(0, 999);
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col2.IgnoreCard.Toggle_Ignore Friends.TextContainer
-G2L["2c0"] = Instance.new("Frame", G2L["2bd"]);
-G2L["2c0"]["Size"] = UDim2.new(1, -80, 1, 0);
-G2L["2c0"]["Name"] = [[TextContainer]];
-G2L["2c0"]["BackgroundTransparency"] = 1;
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col2.IgnoreCard.Toggle_Ignore Friends.TextContainer.Title
-G2L["2c1"] = Instance.new("TextLabel", G2L["2c0"]);
-G2L["2c1"]["TextSize"] = 11;
-G2L["2c1"]["TextXAlignment"] = Enum.TextXAlignment.Left;
-G2L["2c1"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
-G2L["2c1"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
-G2L["2c1"]["BackgroundTransparency"] = 1;
-G2L["2c1"]["Size"] = UDim2.new(1, 0, 1, 0);
-G2L["2c1"]["Text"] = [[Ignore Friends]];
-G2L["2c1"]["Name"] = [[Title]];
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col2.IgnoreCard.Toggle_Ignore Friends.KeyBadge
-G2L["2c2"] = Instance.new("TextButton", G2L["2bd"]);
-G2L["2c2"]["AutoButtonColor"] = false;
-G2L["2c2"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
-G2L["2c2"]["BackgroundColor3"] = Color3.fromRGB(26, 19, 23);
-G2L["2c2"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["2c2"]["Size"] = UDim2.new(0, 24, 0, 14);
-G2L["2c2"]["Text"] = [[-]];
-G2L["2c2"]["Name"] = [[KeyBadge]];
-G2L["2c2"]["Position"] = UDim2.new(1, -92, 0.5, -7);
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col2.IgnoreCard.Toggle_Ignore Friends.KeyBadge.UICorner
-G2L["2c3"] = Instance.new("UICorner", G2L["2c2"]);
-G2L["2c3"]["CornerRadius"] = UDim.new(0, 3);
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col2.IgnoreCard.Toggle_Ignore Friends.KeyBadge.UIStroke
-G2L["2c4"] = Instance.new("UIStroke", G2L["2c2"]);
-G2L["2c4"]["Thickness"] = 0.8;
-G2L["2c4"]["Color"] = Color3.fromRGB(37, 25, 29);
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col2.IgnoreCard.Toggle_Ignore Friends.FavBtn
-G2L["2c5"] = Instance.new("TextButton", G2L["2bd"]);
-G2L["2c5"]["TextSize"] = 14;
-G2L["2c5"]["AutoButtonColor"] = false;
-G2L["2c5"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
-G2L["2c5"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["2c5"]["BackgroundTransparency"] = 1;
-G2L["2c5"]["Size"] = UDim2.new(0, 14, 0, 14);
-G2L["2c5"]["Text"] = [[☆]];
-G2L["2c5"]["Name"] = [[FavBtn]];
-G2L["2c5"]["Position"] = UDim2.new(1, -64, 0.5, -7);
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col2.IgnoreCard.Toggle_Ignore Friends.HelpBtn
-G2L["2c6"] = Instance.new("TextButton", G2L["2bd"]);
-G2L["2c6"]["TextSize"] = 11;
-G2L["2c6"]["AutoButtonColor"] = false;
-G2L["2c6"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
-G2L["2c6"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["2c6"]["BackgroundTransparency"] = 1;
-G2L["2c6"]["Size"] = UDim2.new(0, 14, 0, 14);
-G2L["2c6"]["Text"] = [[?]];
-G2L["2c6"]["Name"] = [[HelpBtn]];
-G2L["2c6"]["Position"] = UDim2.new(1, -46, 0.5, -7);
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col2.IgnoreCard.Toggle_Ignore Friends.Switch
-G2L["2c7"] = Instance.new("TextButton", G2L["2bd"]);
-G2L["2c7"]["AutoButtonColor"] = false;
-G2L["2c7"]["BackgroundColor3"] = Color3.fromRGB(247, 93, 83);
-G2L["2c7"]["Size"] = UDim2.new(0, 32, 0, 16);
-G2L["2c7"]["Text"] = [[]];
-G2L["2c7"]["Name"] = [[Switch]];
-G2L["2c7"]["Position"] = UDim2.new(1, -16, 0.5, -8);
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col2.IgnoreCard.Toggle_Ignore Friends.Switch.UICorner
-G2L["2c8"] = Instance.new("UICorner", G2L["2c7"]);
-G2L["2c8"]["CornerRadius"] = UDim.new(0, 999);
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col2.IgnoreCard.Toggle_Ignore Friends.Switch.Knob
-G2L["2c9"] = Instance.new("Frame", G2L["2c7"]);
-G2L["2c9"]["BorderSizePixel"] = 0;
-G2L["2c9"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
-G2L["2c9"]["Size"] = UDim2.new(0, 12, 0, 12);
-G2L["2c9"]["Position"] = UDim2.new(1, -14, 0.5, -6);
-G2L["2c9"]["Name"] = [[Knob]];
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col2.IgnoreCard.Toggle_Ignore Friends.Switch.Knob.UICorner
-G2L["2ca"] = Instance.new("UICorner", G2L["2c9"]);
-G2L["2ca"]["CornerRadius"] = UDim.new(0, 999);
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col2.IgnoreCard.Toggle_Ignore Dead
-G2L["2cb"] = Instance.new("Frame", G2L["2b5"]);
-G2L["2cb"]["Size"] = UDim2.new(1, 0, 0, 21);
-G2L["2cb"]["Name"] = [[Toggle_Ignore Dead]];
-G2L["2cb"]["LayoutOrder"] = 2;
-G2L["2cb"]["BackgroundTransparency"] = 1;
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col2.IgnoreCard.Toggle_Ignore Dead.AccentBar
-G2L["2cc"] = Instance.new("Frame", G2L["2cb"]);
-G2L["2cc"]["BorderSizePixel"] = 0;
-G2L["2cc"]["BackgroundColor3"] = Color3.fromRGB(247, 93, 83);
-G2L["2cc"]["Size"] = UDim2.new(0, 2, 1, -4);
-G2L["2cc"]["Position"] = UDim2.new(0, -12, 0, 2);
-G2L["2cc"]["Name"] = [[AccentBar]];
+G2L["2cc"] = Instance.new("Frame", G2L["2c4"]);
+G2L["2cc"]["Size"] = UDim2.new(1, 0, 0, 21);
+G2L["2cc"]["Name"] = [[ColorRow_Outline]];
+G2L["2cc"]["LayoutOrder"] = 1;
 G2L["2cc"]["BackgroundTransparency"] = 1;
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col2.IgnoreCard.Toggle_Ignore Dead.AccentBar.UICorner
-G2L["2cd"] = Instance.new("UICorner", G2L["2cc"]);
-G2L["2cd"]["CornerRadius"] = UDim.new(0, 999);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Outline.Title
+G2L["2cd"] = Instance.new("TextLabel", G2L["2cc"]);
+G2L["2cd"]["TextSize"] = 11;
+G2L["2cd"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["2cd"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["2cd"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
+G2L["2cd"]["BackgroundTransparency"] = 1;
+G2L["2cd"]["Size"] = UDim2.new(0, 92, 1, 0);
+G2L["2cd"]["Text"] = [[Outline Color]];
+G2L["2cd"]["Name"] = [[Title]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col2.IgnoreCard.Toggle_Ignore Dead.TextContainer
-G2L["2ce"] = Instance.new("Frame", G2L["2cb"]);
-G2L["2ce"]["Size"] = UDim2.new(1, -80, 1, 0);
-G2L["2ce"]["Name"] = [[TextContainer]];
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Outline.Swatches
+G2L["2ce"] = Instance.new("Frame", G2L["2cc"]);
+G2L["2ce"]["AnchorPoint"] = Vector2.new(1, 0.5);
+G2L["2ce"]["AutomaticSize"] = Enum.AutomaticSize.X;
+G2L["2ce"]["Size"] = UDim2.new(0, 0, 0, 14);
+G2L["2ce"]["Position"] = UDim2.new(1, 0, 0.5, 0);
+G2L["2ce"]["Name"] = [[Swatches]];
 G2L["2ce"]["BackgroundTransparency"] = 1;
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col2.IgnoreCard.Toggle_Ignore Dead.TextContainer.Title
-G2L["2cf"] = Instance.new("TextLabel", G2L["2ce"]);
-G2L["2cf"]["TextSize"] = 11;
-G2L["2cf"]["TextXAlignment"] = Enum.TextXAlignment.Left;
-G2L["2cf"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
-G2L["2cf"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
-G2L["2cf"]["BackgroundTransparency"] = 1;
-G2L["2cf"]["Size"] = UDim2.new(1, 0, 1, 0);
-G2L["2cf"]["Text"] = [[Ignore Dead]];
-G2L["2cf"]["Name"] = [[Title]];
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Outline.Swatches.UIListLayout
+G2L["2cf"] = Instance.new("UIListLayout", G2L["2ce"]);
+G2L["2cf"]["Padding"] = UDim.new(0, 4);
+G2L["2cf"]["VerticalAlignment"] = Enum.VerticalAlignment.Center;
+G2L["2cf"]["SortOrder"] = Enum.SortOrder.LayoutOrder;
+G2L["2cf"]["FillDirection"] = Enum.FillDirection.Horizontal;
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col2.IgnoreCard.Toggle_Ignore Dead.KeyBadge
-G2L["2d0"] = Instance.new("TextButton", G2L["2cb"]);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Outline.Swatches.White
+G2L["2d0"] = Instance.new("TextButton", G2L["2ce"]);
 G2L["2d0"]["AutoButtonColor"] = false;
-G2L["2d0"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
-G2L["2d0"]["BackgroundColor3"] = Color3.fromRGB(26, 19, 23);
-G2L["2d0"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["2d0"]["Size"] = UDim2.new(0, 24, 0, 14);
-G2L["2d0"]["Text"] = [[-]];
-G2L["2d0"]["Name"] = [[KeyBadge]];
-G2L["2d0"]["Position"] = UDim2.new(1, -92, 0.5, -7);
+G2L["2d0"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["2d0"]["Size"] = UDim2.new(0, 13, 0, 13);
+G2L["2d0"]["LayoutOrder"] = 1;
+G2L["2d0"]["Text"] = [[]];
+G2L["2d0"]["Name"] = [[White]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col2.IgnoreCard.Toggle_Ignore Dead.KeyBadge.UICorner
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Outline.Swatches.White.UICorner
 G2L["2d1"] = Instance.new("UICorner", G2L["2d0"]);
-G2L["2d1"]["CornerRadius"] = UDim.new(0, 3);
+G2L["2d1"]["CornerRadius"] = UDim.new(0, 4);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col2.IgnoreCard.Toggle_Ignore Dead.KeyBadge.UIStroke
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Outline.Swatches.White.SelStroke
 G2L["2d2"] = Instance.new("UIStroke", G2L["2d0"]);
-G2L["2d2"]["Thickness"] = 0.8;
-G2L["2d2"]["Color"] = Color3.fromRGB(37, 25, 29);
+G2L["2d2"]["Transparency"] = 1;
+G2L["2d2"]["Thickness"] = 1.5;
+G2L["2d2"]["Color"] = Color3.fromRGB(236, 236, 236);
+G2L["2d2"]["Name"] = [[SelStroke]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col2.IgnoreCard.Toggle_Ignore Dead.FavBtn
-G2L["2d3"] = Instance.new("TextButton", G2L["2cb"]);
-G2L["2d3"]["TextSize"] = 14;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Outline.Swatches.Red
+G2L["2d3"] = Instance.new("TextButton", G2L["2ce"]);
 G2L["2d3"]["AutoButtonColor"] = false;
-G2L["2d3"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
-G2L["2d3"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["2d3"]["BackgroundTransparency"] = 1;
-G2L["2d3"]["Size"] = UDim2.new(0, 14, 0, 14);
-G2L["2d3"]["Text"] = [[☆]];
-G2L["2d3"]["Name"] = [[FavBtn]];
-G2L["2d3"]["Position"] = UDim2.new(1, -64, 0.5, -7);
+G2L["2d3"]["BackgroundColor3"] = Color3.fromRGB(247, 93, 83);
+G2L["2d3"]["Size"] = UDim2.new(0, 13, 0, 13);
+G2L["2d3"]["LayoutOrder"] = 2;
+G2L["2d3"]["Text"] = [[]];
+G2L["2d3"]["Name"] = [[Red]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col2.IgnoreCard.Toggle_Ignore Dead.HelpBtn
-G2L["2d4"] = Instance.new("TextButton", G2L["2cb"]);
-G2L["2d4"]["TextSize"] = 11;
-G2L["2d4"]["AutoButtonColor"] = false;
-G2L["2d4"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
-G2L["2d4"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["2d4"]["BackgroundTransparency"] = 1;
-G2L["2d4"]["Size"] = UDim2.new(0, 14, 0, 14);
-G2L["2d4"]["Text"] = [[?]];
-G2L["2d4"]["Name"] = [[HelpBtn]];
-G2L["2d4"]["Position"] = UDim2.new(1, -46, 0.5, -7);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Outline.Swatches.Red.UICorner
+G2L["2d4"] = Instance.new("UICorner", G2L["2d3"]);
+G2L["2d4"]["CornerRadius"] = UDim.new(0, 4);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col2.IgnoreCard.Toggle_Ignore Dead.Switch
-G2L["2d5"] = Instance.new("TextButton", G2L["2cb"]);
-G2L["2d5"]["AutoButtonColor"] = false;
-G2L["2d5"]["BackgroundColor3"] = Color3.fromRGB(247, 93, 83);
-G2L["2d5"]["Size"] = UDim2.new(0, 32, 0, 16);
-G2L["2d5"]["Text"] = [[]];
-G2L["2d5"]["Name"] = [[Switch]];
-G2L["2d5"]["Position"] = UDim2.new(1, -16, 0.5, -8);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Outline.Swatches.Red.SelStroke
+G2L["2d5"] = Instance.new("UIStroke", G2L["2d3"]);
+G2L["2d5"]["Transparency"] = 1;
+G2L["2d5"]["Thickness"] = 1.5;
+G2L["2d5"]["Color"] = Color3.fromRGB(236, 236, 236);
+G2L["2d5"]["Name"] = [[SelStroke]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col2.IgnoreCard.Toggle_Ignore Dead.Switch.UICorner
-G2L["2d6"] = Instance.new("UICorner", G2L["2d5"]);
-G2L["2d6"]["CornerRadius"] = UDim.new(0, 999);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Outline.Swatches.Orange
+G2L["2d6"] = Instance.new("TextButton", G2L["2ce"]);
+G2L["2d6"]["AutoButtonColor"] = false;
+G2L["2d6"]["BackgroundColor3"] = Color3.fromRGB(255, 153, 67);
+G2L["2d6"]["Size"] = UDim2.new(0, 13, 0, 13);
+G2L["2d6"]["LayoutOrder"] = 3;
+G2L["2d6"]["Text"] = [[]];
+G2L["2d6"]["Name"] = [[Orange]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col2.IgnoreCard.Toggle_Ignore Dead.Switch.Knob
-G2L["2d7"] = Instance.new("Frame", G2L["2d5"]);
-G2L["2d7"]["BorderSizePixel"] = 0;
-G2L["2d7"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
-G2L["2d7"]["Size"] = UDim2.new(0, 12, 0, 12);
-G2L["2d7"]["Position"] = UDim2.new(1, -14, 0.5, -6);
-G2L["2d7"]["Name"] = [[Knob]];
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Outline.Swatches.Orange.UICorner
+G2L["2d7"] = Instance.new("UICorner", G2L["2d6"]);
+G2L["2d7"]["CornerRadius"] = UDim.new(0, 4);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col2.IgnoreCard.Toggle_Ignore Dead.Switch.Knob.UICorner
-G2L["2d8"] = Instance.new("UICorner", G2L["2d7"]);
-G2L["2d8"]["CornerRadius"] = UDim.new(0, 999);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Outline.Swatches.Orange.SelStroke
+G2L["2d8"] = Instance.new("UIStroke", G2L["2d6"]);
+G2L["2d8"]["Transparency"] = 1;
+G2L["2d8"]["Thickness"] = 1.5;
+G2L["2d8"]["Color"] = Color3.fromRGB(236, 236, 236);
+G2L["2d8"]["Name"] = [[SelStroke]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col2.IgnoreCard.Toggle_Ignore NPC
-G2L["2d9"] = Instance.new("Frame", G2L["2b5"]);
-G2L["2d9"]["Size"] = UDim2.new(1, 0, 0, 21);
-G2L["2d9"]["Name"] = [[Toggle_Ignore NPC]];
-G2L["2d9"]["LayoutOrder"] = 3;
-G2L["2d9"]["BackgroundTransparency"] = 1;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Outline.Swatches.Yellow
+G2L["2d9"] = Instance.new("TextButton", G2L["2ce"]);
+G2L["2d9"]["AutoButtonColor"] = false;
+G2L["2d9"]["BackgroundColor3"] = Color3.fromRGB(255, 215, 65);
+G2L["2d9"]["Size"] = UDim2.new(0, 13, 0, 13);
+G2L["2d9"]["LayoutOrder"] = 4;
+G2L["2d9"]["Text"] = [[]];
+G2L["2d9"]["Name"] = [[Yellow]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col2.IgnoreCard.Toggle_Ignore NPC.AccentBar
-G2L["2da"] = Instance.new("Frame", G2L["2d9"]);
-G2L["2da"]["BorderSizePixel"] = 0;
-G2L["2da"]["BackgroundColor3"] = Color3.fromRGB(247, 93, 83);
-G2L["2da"]["Size"] = UDim2.new(0, 2, 1, -4);
-G2L["2da"]["Position"] = UDim2.new(0, -12, 0, 2);
-G2L["2da"]["Name"] = [[AccentBar]];
-G2L["2da"]["BackgroundTransparency"] = 1;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Outline.Swatches.Yellow.UICorner
+G2L["2da"] = Instance.new("UICorner", G2L["2d9"]);
+G2L["2da"]["CornerRadius"] = UDim.new(0, 4);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col2.IgnoreCard.Toggle_Ignore NPC.AccentBar.UICorner
-G2L["2db"] = Instance.new("UICorner", G2L["2da"]);
-G2L["2db"]["CornerRadius"] = UDim.new(0, 999);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Outline.Swatches.Yellow.SelStroke
+G2L["2db"] = Instance.new("UIStroke", G2L["2d9"]);
+G2L["2db"]["Transparency"] = 1;
+G2L["2db"]["Thickness"] = 1.5;
+G2L["2db"]["Color"] = Color3.fromRGB(236, 236, 236);
+G2L["2db"]["Name"] = [[SelStroke]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col2.IgnoreCard.Toggle_Ignore NPC.TextContainer
-G2L["2dc"] = Instance.new("Frame", G2L["2d9"]);
-G2L["2dc"]["Size"] = UDim2.new(1, -80, 1, 0);
-G2L["2dc"]["Name"] = [[TextContainer]];
-G2L["2dc"]["BackgroundTransparency"] = 1;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Outline.Swatches.Green
+G2L["2dc"] = Instance.new("TextButton", G2L["2ce"]);
+G2L["2dc"]["AutoButtonColor"] = false;
+G2L["2dc"]["BackgroundColor3"] = Color3.fromRGB(97, 215, 129);
+G2L["2dc"]["Size"] = UDim2.new(0, 13, 0, 13);
+G2L["2dc"]["LayoutOrder"] = 5;
+G2L["2dc"]["Text"] = [[]];
+G2L["2dc"]["Name"] = [[Green]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col2.IgnoreCard.Toggle_Ignore NPC.TextContainer.Title
-G2L["2dd"] = Instance.new("TextLabel", G2L["2dc"]);
-G2L["2dd"]["TextSize"] = 11;
-G2L["2dd"]["TextXAlignment"] = Enum.TextXAlignment.Left;
-G2L["2dd"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
-G2L["2dd"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
-G2L["2dd"]["BackgroundTransparency"] = 1;
-G2L["2dd"]["Size"] = UDim2.new(1, 0, 1, 0);
-G2L["2dd"]["Text"] = [[Ignore NPC]];
-G2L["2dd"]["Name"] = [[Title]];
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Outline.Swatches.Green.UICorner
+G2L["2dd"] = Instance.new("UICorner", G2L["2dc"]);
+G2L["2dd"]["CornerRadius"] = UDim.new(0, 4);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col2.IgnoreCard.Toggle_Ignore NPC.KeyBadge
-G2L["2de"] = Instance.new("TextButton", G2L["2d9"]);
-G2L["2de"]["AutoButtonColor"] = false;
-G2L["2de"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
-G2L["2de"]["BackgroundColor3"] = Color3.fromRGB(26, 19, 23);
-G2L["2de"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["2de"]["Size"] = UDim2.new(0, 24, 0, 14);
-G2L["2de"]["Text"] = [[-]];
-G2L["2de"]["Name"] = [[KeyBadge]];
-G2L["2de"]["Position"] = UDim2.new(1, -92, 0.5, -7);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Outline.Swatches.Green.SelStroke
+G2L["2de"] = Instance.new("UIStroke", G2L["2dc"]);
+G2L["2de"]["Transparency"] = 1;
+G2L["2de"]["Thickness"] = 1.5;
+G2L["2de"]["Color"] = Color3.fromRGB(236, 236, 236);
+G2L["2de"]["Name"] = [[SelStroke]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col2.IgnoreCard.Toggle_Ignore NPC.KeyBadge.UICorner
-G2L["2df"] = Instance.new("UICorner", G2L["2de"]);
-G2L["2df"]["CornerRadius"] = UDim.new(0, 3);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Outline.Swatches.Cyan
+G2L["2df"] = Instance.new("TextButton", G2L["2ce"]);
+G2L["2df"]["AutoButtonColor"] = false;
+G2L["2df"]["BackgroundColor3"] = Color3.fromRGB(65, 225, 209);
+G2L["2df"]["Size"] = UDim2.new(0, 13, 0, 13);
+G2L["2df"]["LayoutOrder"] = 6;
+G2L["2df"]["Text"] = [[]];
+G2L["2df"]["Name"] = [[Cyan]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col2.IgnoreCard.Toggle_Ignore NPC.KeyBadge.UIStroke
-G2L["2e0"] = Instance.new("UIStroke", G2L["2de"]);
-G2L["2e0"]["Thickness"] = 0.8;
-G2L["2e0"]["Color"] = Color3.fromRGB(37, 25, 29);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Outline.Swatches.Cyan.UICorner
+G2L["2e0"] = Instance.new("UICorner", G2L["2df"]);
+G2L["2e0"]["CornerRadius"] = UDim.new(0, 4);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col2.IgnoreCard.Toggle_Ignore NPC.FavBtn
-G2L["2e1"] = Instance.new("TextButton", G2L["2d9"]);
-G2L["2e1"]["TextSize"] = 14;
-G2L["2e1"]["AutoButtonColor"] = false;
-G2L["2e1"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
-G2L["2e1"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["2e1"]["BackgroundTransparency"] = 1;
-G2L["2e1"]["Size"] = UDim2.new(0, 14, 0, 14);
-G2L["2e1"]["Text"] = [[☆]];
-G2L["2e1"]["Name"] = [[FavBtn]];
-G2L["2e1"]["Position"] = UDim2.new(1, -64, 0.5, -7);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Outline.Swatches.Cyan.SelStroke
+G2L["2e1"] = Instance.new("UIStroke", G2L["2df"]);
+G2L["2e1"]["Transparency"] = 1;
+G2L["2e1"]["Thickness"] = 1.5;
+G2L["2e1"]["Color"] = Color3.fromRGB(236, 236, 236);
+G2L["2e1"]["Name"] = [[SelStroke]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col2.IgnoreCard.Toggle_Ignore NPC.HelpBtn
-G2L["2e2"] = Instance.new("TextButton", G2L["2d9"]);
-G2L["2e2"]["TextSize"] = 11;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Outline.Swatches.Blue
+G2L["2e2"] = Instance.new("TextButton", G2L["2ce"]);
 G2L["2e2"]["AutoButtonColor"] = false;
-G2L["2e2"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
-G2L["2e2"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["2e2"]["BackgroundTransparency"] = 1;
-G2L["2e2"]["Size"] = UDim2.new(0, 14, 0, 14);
-G2L["2e2"]["Text"] = [[?]];
-G2L["2e2"]["Name"] = [[HelpBtn]];
-G2L["2e2"]["Position"] = UDim2.new(1, -46, 0.5, -7);
+G2L["2e2"]["BackgroundColor3"] = Color3.fromRGB(89, 149, 255);
+G2L["2e2"]["Size"] = UDim2.new(0, 13, 0, 13);
+G2L["2e2"]["LayoutOrder"] = 7;
+G2L["2e2"]["Text"] = [[]];
+G2L["2e2"]["Name"] = [[Blue]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col2.IgnoreCard.Toggle_Ignore NPC.Switch
-G2L["2e3"] = Instance.new("TextButton", G2L["2d9"]);
-G2L["2e3"]["AutoButtonColor"] = false;
-G2L["2e3"]["BackgroundColor3"] = Color3.fromRGB(37, 29, 33);
-G2L["2e3"]["Size"] = UDim2.new(0, 32, 0, 16);
-G2L["2e3"]["Text"] = [[]];
-G2L["2e3"]["Name"] = [[Switch]];
-G2L["2e3"]["Position"] = UDim2.new(1, -16, 0.5, -8);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Outline.Swatches.Blue.UICorner
+G2L["2e3"] = Instance.new("UICorner", G2L["2e2"]);
+G2L["2e3"]["CornerRadius"] = UDim.new(0, 4);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col2.IgnoreCard.Toggle_Ignore NPC.Switch.UICorner
-G2L["2e4"] = Instance.new("UICorner", G2L["2e3"]);
-G2L["2e4"]["CornerRadius"] = UDim.new(0, 999);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Outline.Swatches.Blue.SelStroke
+G2L["2e4"] = Instance.new("UIStroke", G2L["2e2"]);
+G2L["2e4"]["Transparency"] = 1;
+G2L["2e4"]["Thickness"] = 1.5;
+G2L["2e4"]["Color"] = Color3.fromRGB(236, 236, 236);
+G2L["2e4"]["Name"] = [[SelStroke]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col2.IgnoreCard.Toggle_Ignore NPC.Switch.Knob
-G2L["2e5"] = Instance.new("Frame", G2L["2e3"]);
-G2L["2e5"]["BorderSizePixel"] = 0;
-G2L["2e5"]["BackgroundColor3"] = Color3.fromRGB(79, 69, 74);
-G2L["2e5"]["Size"] = UDim2.new(0, 12, 0, 12);
-G2L["2e5"]["Position"] = UDim2.new(0, 2, 0.5, -6);
-G2L["2e5"]["Name"] = [[Knob]];
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Outline.Swatches.Pink
+G2L["2e5"] = Instance.new("TextButton", G2L["2ce"]);
+G2L["2e5"]["AutoButtonColor"] = false;
+G2L["2e5"]["BackgroundColor3"] = Color3.fromRGB(255, 121, 191);
+G2L["2e5"]["Size"] = UDim2.new(0, 13, 0, 13);
+G2L["2e5"]["LayoutOrder"] = 8;
+G2L["2e5"]["Text"] = [[]];
+G2L["2e5"]["Name"] = [[Pink]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col2.IgnoreCard.Toggle_Ignore NPC.Switch.Knob.UICorner
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Outline.Swatches.Pink.UICorner
 G2L["2e6"] = Instance.new("UICorner", G2L["2e5"]);
-G2L["2e6"]["CornerRadius"] = UDim.new(0, 999);
+G2L["2e6"]["CornerRadius"] = UDim.new(0, 4);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage
-G2L["2e7"] = Instance.new("Frame", G2L["9d"]);
-G2L["2e7"]["Visible"] = false;
-G2L["2e7"]["Size"] = UDim2.new(1, 0, 1, 0);
-G2L["2e7"]["Name"] = [[PlayerPage]];
-G2L["2e7"]["BackgroundTransparency"] = 1;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Outline.Swatches.Pink.SelStroke
+G2L["2e7"] = Instance.new("UIStroke", G2L["2e5"]);
+G2L["2e7"]["Transparency"] = 1;
+G2L["2e7"]["Thickness"] = 1.5;
+G2L["2e7"]["Color"] = Color3.fromRGB(236, 236, 236);
+G2L["2e7"]["Name"] = [[SelStroke]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1
-G2L["2e8"] = Instance.new("ScrollingFrame", G2L["2e7"]);
-G2L["2e8"]["CanvasSize"] = UDim2.new(0, 0, 0, 0);
-G2L["2e8"]["Name"] = [[Col1]];
-G2L["2e8"]["AutomaticCanvasSize"] = Enum.AutomaticSize.Y;
-G2L["2e8"]["Size"] = UDim2.new(0.485, 0, 1, 0);
-G2L["2e8"]["ScrollBarThickness"] = 0;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Name
+G2L["2e8"] = Instance.new("Frame", G2L["2c4"]);
+G2L["2e8"]["Size"] = UDim2.new(1, 0, 0, 21);
+G2L["2e8"]["Name"] = [[ColorRow_Name]];
+G2L["2e8"]["LayoutOrder"] = 2;
 G2L["2e8"]["BackgroundTransparency"] = 1;
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.UIListLayout
-G2L["2e9"] = Instance.new("UIListLayout", G2L["2e8"]);
-G2L["2e9"]["Padding"] = UDim.new(0, 12);
-G2L["2e9"]["SortOrder"] = Enum.SortOrder.LayoutOrder;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Name.Title
+G2L["2e9"] = Instance.new("TextLabel", G2L["2e8"]);
+G2L["2e9"]["TextSize"] = 11;
+G2L["2e9"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["2e9"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["2e9"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
+G2L["2e9"]["BackgroundTransparency"] = 1;
+G2L["2e9"]["Size"] = UDim2.new(0, 92, 1, 0);
+G2L["2e9"]["Text"] = [[Name Color]];
+G2L["2e9"]["Name"] = [[Title]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Name.Swatches
 G2L["2ea"] = Instance.new("Frame", G2L["2e8"]);
-G2L["2ea"]["BorderSizePixel"] = 0;
-G2L["2ea"]["BackgroundColor3"] = Color3.fromRGB(19, 14, 17);
-G2L["2ea"]["AutomaticSize"] = Enum.AutomaticSize.Y;
-G2L["2ea"]["Size"] = UDim2.new(1, 0, 0, 0);
-G2L["2ea"]["Name"] = [[PlayerCard]];
-G2L["2ea"]["LayoutOrder"] = 2;
+G2L["2ea"]["AnchorPoint"] = Vector2.new(1, 0.5);
+G2L["2ea"]["AutomaticSize"] = Enum.AutomaticSize.X;
+G2L["2ea"]["Size"] = UDim2.new(0, 0, 0, 14);
+G2L["2ea"]["Position"] = UDim2.new(1, 0, 0.5, 0);
+G2L["2ea"]["Name"] = [[Swatches]];
+G2L["2ea"]["BackgroundTransparency"] = 1;
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.UICorner
-G2L["2eb"] = Instance.new("UICorner", G2L["2ea"]);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Name.Swatches.UIListLayout
+G2L["2eb"] = Instance.new("UIListLayout", G2L["2ea"]);
+G2L["2eb"]["Padding"] = UDim.new(0, 4);
+G2L["2eb"]["VerticalAlignment"] = Enum.VerticalAlignment.Center;
+G2L["2eb"]["SortOrder"] = Enum.SortOrder.LayoutOrder;
+G2L["2eb"]["FillDirection"] = Enum.FillDirection.Horizontal;
 
 
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.UIStroke
-G2L["2ec"] = Instance.new("UIStroke", G2L["2ea"]);
-G2L["2ec"]["Thickness"] = 0.8;
-G2L["2ec"]["Color"] = Color3.fromRGB(37, 25, 29);
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.UIPadding
-G2L["2ed"] = Instance.new("UIPadding", G2L["2ea"]);
-G2L["2ed"]["PaddingTop"] = UDim.new(0, 11);
-G2L["2ed"]["PaddingRight"] = UDim.new(0, 12);
-G2L["2ed"]["PaddingLeft"] = UDim.new(0, 12);
-G2L["2ed"]["PaddingBottom"] = UDim.new(0, 13);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Name.Swatches.White
+G2L["2ec"] = Instance.new("TextButton", G2L["2ea"]);
+G2L["2ec"]["AutoButtonColor"] = false;
+G2L["2ec"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["2ec"]["Size"] = UDim2.new(0, 13, 0, 13);
+G2L["2ec"]["LayoutOrder"] = 1;
+G2L["2ec"]["Text"] = [[]];
+G2L["2ec"]["Name"] = [[White]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.UIListLayout
-G2L["2ee"] = Instance.new("UIListLayout", G2L["2ea"]);
-G2L["2ee"]["Padding"] = UDim.new(0, 10);
-G2L["2ee"]["SortOrder"] = Enum.SortOrder.LayoutOrder;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Name.Swatches.White.UICorner
+G2L["2ed"] = Instance.new("UICorner", G2L["2ec"]);
+G2L["2ed"]["CornerRadius"] = UDim.new(0, 4);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Header
-G2L["2ef"] = Instance.new("Frame", G2L["2ea"]);
-G2L["2ef"]["Active"] = true;
-G2L["2ef"]["Size"] = UDim2.new(1, 0, 0, 18);
-G2L["2ef"]["Name"] = [[Header]];
-G2L["2ef"]["BackgroundTransparency"] = 1;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Name.Swatches.White.SelStroke
+G2L["2ee"] = Instance.new("UIStroke", G2L["2ec"]);
+G2L["2ee"]["Transparency"] = 1;
+G2L["2ee"]["Thickness"] = 1.5;
+G2L["2ee"]["Color"] = Color3.fromRGB(236, 236, 236);
+G2L["2ee"]["Name"] = [[SelStroke]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Header.Title
-G2L["2f0"] = Instance.new("TextLabel", G2L["2ef"]);
-G2L["2f0"]["TextSize"] = 12;
-G2L["2f0"]["TextXAlignment"] = Enum.TextXAlignment.Left;
-G2L["2f0"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["2f0"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
-G2L["2f0"]["BackgroundTransparency"] = 1;
-G2L["2f0"]["Size"] = UDim2.new(1, -20, 1, 0);
-G2L["2f0"]["Text"] = [[Player]];
-G2L["2f0"]["Name"] = [[Title]];
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Name.Swatches.Red
+G2L["2ef"] = Instance.new("TextButton", G2L["2ea"]);
+G2L["2ef"]["AutoButtonColor"] = false;
+G2L["2ef"]["BackgroundColor3"] = Color3.fromRGB(247, 93, 83);
+G2L["2ef"]["Size"] = UDim2.new(0, 13, 0, 13);
+G2L["2ef"]["LayoutOrder"] = 2;
+G2L["2ef"]["Text"] = [[]];
+G2L["2ef"]["Name"] = [[Red]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Header.Chevron
-G2L["2f1"] = Instance.new("TextLabel", G2L["2ef"]);
-G2L["2f1"]["TextSize"] = 14;
-G2L["2f1"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["2f1"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
-G2L["2f1"]["BackgroundTransparency"] = 1;
-G2L["2f1"]["Size"] = UDim2.new(0, 16, 0, 16);
-G2L["2f1"]["Text"] = [[▼]];
-G2L["2f1"]["Name"] = [[Chevron]];
-G2L["2f1"]["Position"] = UDim2.new(1, -22, 0.5, -8);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Name.Swatches.Red.UICorner
+G2L["2f0"] = Instance.new("UICorner", G2L["2ef"]);
+G2L["2f0"]["CornerRadius"] = UDim.new(0, 4);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Toggle_FOV Changer
-G2L["2f2"] = Instance.new("Frame", G2L["2ea"]);
-G2L["2f2"]["Size"] = UDim2.new(1, 0, 0, 21);
-G2L["2f2"]["Name"] = [[Toggle_FOV Changer]];
-G2L["2f2"]["LayoutOrder"] = 1;
-G2L["2f2"]["BackgroundTransparency"] = 1;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Name.Swatches.Red.SelStroke
+G2L["2f1"] = Instance.new("UIStroke", G2L["2ef"]);
+G2L["2f1"]["Transparency"] = 1;
+G2L["2f1"]["Thickness"] = 1.5;
+G2L["2f1"]["Color"] = Color3.fromRGB(236, 236, 236);
+G2L["2f1"]["Name"] = [[SelStroke]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Toggle_FOV Changer.AccentBar
-G2L["2f3"] = Instance.new("Frame", G2L["2f2"]);
-G2L["2f3"]["BorderSizePixel"] = 0;
-G2L["2f3"]["BackgroundColor3"] = Color3.fromRGB(247, 93, 83);
-G2L["2f3"]["Size"] = UDim2.new(0, 2, 1, -4);
-G2L["2f3"]["Position"] = UDim2.new(0, -12, 0, 2);
-G2L["2f3"]["Name"] = [[AccentBar]];
-G2L["2f3"]["BackgroundTransparency"] = 1;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Name.Swatches.Orange
+G2L["2f2"] = Instance.new("TextButton", G2L["2ea"]);
+G2L["2f2"]["AutoButtonColor"] = false;
+G2L["2f2"]["BackgroundColor3"] = Color3.fromRGB(255, 153, 67);
+G2L["2f2"]["Size"] = UDim2.new(0, 13, 0, 13);
+G2L["2f2"]["LayoutOrder"] = 3;
+G2L["2f2"]["Text"] = [[]];
+G2L["2f2"]["Name"] = [[Orange]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Toggle_FOV Changer.AccentBar.UICorner
-G2L["2f4"] = Instance.new("UICorner", G2L["2f3"]);
-G2L["2f4"]["CornerRadius"] = UDim.new(0, 999);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Name.Swatches.Orange.UICorner
+G2L["2f3"] = Instance.new("UICorner", G2L["2f2"]);
+G2L["2f3"]["CornerRadius"] = UDim.new(0, 4);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Toggle_FOV Changer.TextContainer
-G2L["2f5"] = Instance.new("Frame", G2L["2f2"]);
-G2L["2f5"]["Size"] = UDim2.new(1, -80, 1, 0);
-G2L["2f5"]["Name"] = [[TextContainer]];
-G2L["2f5"]["BackgroundTransparency"] = 1;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Name.Swatches.Orange.SelStroke
+G2L["2f4"] = Instance.new("UIStroke", G2L["2f2"]);
+G2L["2f4"]["Transparency"] = 1;
+G2L["2f4"]["Thickness"] = 1.5;
+G2L["2f4"]["Color"] = Color3.fromRGB(236, 236, 236);
+G2L["2f4"]["Name"] = [[SelStroke]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Toggle_FOV Changer.TextContainer.Title
-G2L["2f6"] = Instance.new("TextLabel", G2L["2f5"]);
-G2L["2f6"]["TextSize"] = 11;
-G2L["2f6"]["TextXAlignment"] = Enum.TextXAlignment.Left;
-G2L["2f6"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
-G2L["2f6"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
-G2L["2f6"]["BackgroundTransparency"] = 1;
-G2L["2f6"]["Size"] = UDim2.new(1, 0, 1, 0);
-G2L["2f6"]["Text"] = [[FOV Changer]];
-G2L["2f6"]["Name"] = [[Title]];
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Name.Swatches.Yellow
+G2L["2f5"] = Instance.new("TextButton", G2L["2ea"]);
+G2L["2f5"]["AutoButtonColor"] = false;
+G2L["2f5"]["BackgroundColor3"] = Color3.fromRGB(255, 215, 65);
+G2L["2f5"]["Size"] = UDim2.new(0, 13, 0, 13);
+G2L["2f5"]["LayoutOrder"] = 4;
+G2L["2f5"]["Text"] = [[]];
+G2L["2f5"]["Name"] = [[Yellow]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Toggle_FOV Changer.KeyBadge
-G2L["2f7"] = Instance.new("TextButton", G2L["2f2"]);
-G2L["2f7"]["AutoButtonColor"] = false;
-G2L["2f7"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
-G2L["2f7"]["BackgroundColor3"] = Color3.fromRGB(26, 19, 23);
-G2L["2f7"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["2f7"]["Size"] = UDim2.new(0, 24, 0, 14);
-G2L["2f7"]["Text"] = [[]];
-G2L["2f7"]["Name"] = [[KeyBadge]];
-G2L["2f7"]["Position"] = UDim2.new(1, -92, 0.5, -7);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Name.Swatches.Yellow.UICorner
+G2L["2f6"] = Instance.new("UICorner", G2L["2f5"]);
+G2L["2f6"]["CornerRadius"] = UDim.new(0, 4);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Toggle_FOV Changer.KeyBadge.UICorner
-G2L["2f8"] = Instance.new("UICorner", G2L["2f7"]);
-G2L["2f8"]["CornerRadius"] = UDim.new(0, 3);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Name.Swatches.Yellow.SelStroke
+G2L["2f7"] = Instance.new("UIStroke", G2L["2f5"]);
+G2L["2f7"]["Transparency"] = 1;
+G2L["2f7"]["Thickness"] = 1.5;
+G2L["2f7"]["Color"] = Color3.fromRGB(236, 236, 236);
+G2L["2f7"]["Name"] = [[SelStroke]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Toggle_FOV Changer.KeyBadge.UIStroke
-G2L["2f9"] = Instance.new("UIStroke", G2L["2f7"]);
-G2L["2f9"]["Thickness"] = 0.8;
-G2L["2f9"]["Color"] = Color3.fromRGB(37, 25, 29);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Name.Swatches.Green
+G2L["2f8"] = Instance.new("TextButton", G2L["2ea"]);
+G2L["2f8"]["AutoButtonColor"] = false;
+G2L["2f8"]["BackgroundColor3"] = Color3.fromRGB(97, 215, 129);
+G2L["2f8"]["Size"] = UDim2.new(0, 13, 0, 13);
+G2L["2f8"]["LayoutOrder"] = 5;
+G2L["2f8"]["Text"] = [[]];
+G2L["2f8"]["Name"] = [[Green]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Toggle_FOV Changer.FavBtn
-G2L["2fa"] = Instance.new("TextButton", G2L["2f2"]);
-G2L["2fa"]["TextSize"] = 14;
-G2L["2fa"]["AutoButtonColor"] = false;
-G2L["2fa"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
-G2L["2fa"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["2fa"]["BackgroundTransparency"] = 1;
-G2L["2fa"]["Size"] = UDim2.new(0, 14, 0, 14);
-G2L["2fa"]["Text"] = [[☆]];
-G2L["2fa"]["Name"] = [[FavBtn]];
-G2L["2fa"]["Position"] = UDim2.new(1, -64, 0.5, -7);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Name.Swatches.Green.UICorner
+G2L["2f9"] = Instance.new("UICorner", G2L["2f8"]);
+G2L["2f9"]["CornerRadius"] = UDim.new(0, 4);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Toggle_FOV Changer.HelpBtn
-G2L["2fb"] = Instance.new("TextButton", G2L["2f2"]);
-G2L["2fb"]["TextSize"] = 11;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Name.Swatches.Green.SelStroke
+G2L["2fa"] = Instance.new("UIStroke", G2L["2f8"]);
+G2L["2fa"]["Transparency"] = 1;
+G2L["2fa"]["Thickness"] = 1.5;
+G2L["2fa"]["Color"] = Color3.fromRGB(236, 236, 236);
+G2L["2fa"]["Name"] = [[SelStroke]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Name.Swatches.Cyan
+G2L["2fb"] = Instance.new("TextButton", G2L["2ea"]);
 G2L["2fb"]["AutoButtonColor"] = false;
-G2L["2fb"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
-G2L["2fb"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["2fb"]["BackgroundTransparency"] = 1;
-G2L["2fb"]["Size"] = UDim2.new(0, 14, 0, 14);
-G2L["2fb"]["Text"] = [[?]];
-G2L["2fb"]["Name"] = [[HelpBtn]];
-G2L["2fb"]["Position"] = UDim2.new(1, -46, 0.5, -7);
+G2L["2fb"]["BackgroundColor3"] = Color3.fromRGB(65, 225, 209);
+G2L["2fb"]["Size"] = UDim2.new(0, 13, 0, 13);
+G2L["2fb"]["LayoutOrder"] = 6;
+G2L["2fb"]["Text"] = [[]];
+G2L["2fb"]["Name"] = [[Cyan]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Toggle_FOV Changer.Switch
-G2L["2fc"] = Instance.new("TextButton", G2L["2f2"]);
-G2L["2fc"]["AutoButtonColor"] = false;
-G2L["2fc"]["BackgroundColor3"] = Color3.fromRGB(247, 93, 83);
-G2L["2fc"]["Size"] = UDim2.new(0, 32, 0, 16);
-G2L["2fc"]["Text"] = [[]];
-G2L["2fc"]["Name"] = [[Switch]];
-G2L["2fc"]["Position"] = UDim2.new(1, -16, 0.5, -8);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Name.Swatches.Cyan.UICorner
+G2L["2fc"] = Instance.new("UICorner", G2L["2fb"]);
+G2L["2fc"]["CornerRadius"] = UDim.new(0, 4);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Toggle_FOV Changer.Switch.UICorner
-G2L["2fd"] = Instance.new("UICorner", G2L["2fc"]);
-G2L["2fd"]["CornerRadius"] = UDim.new(0, 999);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Name.Swatches.Cyan.SelStroke
+G2L["2fd"] = Instance.new("UIStroke", G2L["2fb"]);
+G2L["2fd"]["Transparency"] = 1;
+G2L["2fd"]["Thickness"] = 1.5;
+G2L["2fd"]["Color"] = Color3.fromRGB(236, 236, 236);
+G2L["2fd"]["Name"] = [[SelStroke]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Toggle_FOV Changer.Switch.Knob
-G2L["2fe"] = Instance.new("Frame", G2L["2fc"]);
-G2L["2fe"]["BorderSizePixel"] = 0;
-G2L["2fe"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
-G2L["2fe"]["Size"] = UDim2.new(0, 12, 0, 12);
-G2L["2fe"]["Position"] = UDim2.new(1, -14, 0.5, -6);
-G2L["2fe"]["Name"] = [[Knob]];
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Name.Swatches.Blue
+G2L["2fe"] = Instance.new("TextButton", G2L["2ea"]);
+G2L["2fe"]["AutoButtonColor"] = false;
+G2L["2fe"]["BackgroundColor3"] = Color3.fromRGB(89, 149, 255);
+G2L["2fe"]["Size"] = UDim2.new(0, 13, 0, 13);
+G2L["2fe"]["LayoutOrder"] = 7;
+G2L["2fe"]["Text"] = [[]];
+G2L["2fe"]["Name"] = [[Blue]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Toggle_FOV Changer.Switch.Knob.UICorner
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Name.Swatches.Blue.UICorner
 G2L["2ff"] = Instance.new("UICorner", G2L["2fe"]);
-G2L["2ff"]["CornerRadius"] = UDim.new(0, 999);
+G2L["2ff"]["CornerRadius"] = UDim.new(0, 4);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Slider_Camera FOV
-G2L["300"] = Instance.new("Frame", G2L["2ea"]);
-G2L["300"]["Size"] = UDim2.new(1, 0, 0, 34);
-G2L["300"]["Name"] = [[Slider_Camera FOV]];
-G2L["300"]["LayoutOrder"] = 2;
-G2L["300"]["BackgroundTransparency"] = 1;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Name.Swatches.Blue.SelStroke
+G2L["300"] = Instance.new("UIStroke", G2L["2fe"]);
+G2L["300"]["Transparency"] = 1;
+G2L["300"]["Thickness"] = 1.5;
+G2L["300"]["Color"] = Color3.fromRGB(236, 236, 236);
+G2L["300"]["Name"] = [[SelStroke]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Slider_Camera FOV.Title
-G2L["301"] = Instance.new("TextLabel", G2L["300"]);
-G2L["301"]["TextSize"] = 11;
-G2L["301"]["TextXAlignment"] = Enum.TextXAlignment.Left;
-G2L["301"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
-G2L["301"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
-G2L["301"]["BackgroundTransparency"] = 1;
-G2L["301"]["Size"] = UDim2.new(1, -50, 0, 14);
-G2L["301"]["Text"] = [[Camera FOV]];
-G2L["301"]["Name"] = [[Title]];
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Name.Swatches.Pink
+G2L["301"] = Instance.new("TextButton", G2L["2ea"]);
+G2L["301"]["AutoButtonColor"] = false;
+G2L["301"]["BackgroundColor3"] = Color3.fromRGB(255, 121, 191);
+G2L["301"]["Size"] = UDim2.new(0, 13, 0, 13);
+G2L["301"]["LayoutOrder"] = 8;
+G2L["301"]["Text"] = [[]];
+G2L["301"]["Name"] = [[Pink]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Slider_Camera FOV.ValueLabel
-G2L["302"] = Instance.new("TextLabel", G2L["300"]);
-G2L["302"]["TextSize"] = 10;
-G2L["302"]["TextXAlignment"] = Enum.TextXAlignment.Right;
-G2L["302"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["302"]["TextColor3"] = Color3.fromRGB(247, 93, 83);
-G2L["302"]["BackgroundTransparency"] = 1;
-G2L["302"]["Size"] = UDim2.new(0, 46, 0, 14);
-G2L["302"]["Text"] = [[0.25]];
-G2L["302"]["Name"] = [[ValueLabel]];
-G2L["302"]["Position"] = UDim2.new(1, -46, 0, 0);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Name.Swatches.Pink.UICorner
+G2L["302"] = Instance.new("UICorner", G2L["301"]);
+G2L["302"]["CornerRadius"] = UDim.new(0, 4);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Slider_Camera FOV.Track
-G2L["303"] = Instance.new("Frame", G2L["300"]);
-G2L["303"]["BorderSizePixel"] = 0;
-G2L["303"]["BackgroundColor3"] = Color3.fromRGB(37, 29, 33);
-G2L["303"]["Size"] = UDim2.new(1, 0, 0, 6);
-G2L["303"]["Position"] = UDim2.new(0, 0, 0, 20);
-G2L["303"]["Name"] = [[Track]];
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Name.Swatches.Pink.SelStroke
+G2L["303"] = Instance.new("UIStroke", G2L["301"]);
+G2L["303"]["Transparency"] = 1;
+G2L["303"]["Thickness"] = 1.5;
+G2L["303"]["Color"] = Color3.fromRGB(236, 236, 236);
+G2L["303"]["Name"] = [[SelStroke]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Slider_Camera FOV.Track.UICorner
-G2L["304"] = Instance.new("UICorner", G2L["303"]);
-G2L["304"]["CornerRadius"] = UDim.new(0, 999);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Distance
+G2L["304"] = Instance.new("Frame", G2L["2c4"]);
+G2L["304"]["Size"] = UDim2.new(1, 0, 0, 21);
+G2L["304"]["Name"] = [[ColorRow_Distance]];
+G2L["304"]["LayoutOrder"] = 3;
+G2L["304"]["BackgroundTransparency"] = 1;
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Slider_Camera FOV.Track.Fill
-G2L["305"] = Instance.new("Frame", G2L["303"]);
-G2L["305"]["BorderSizePixel"] = 0;
-G2L["305"]["BackgroundColor3"] = Color3.fromRGB(247, 93, 83);
-G2L["305"]["Size"] = UDim2.new(0.21053, 0, 1, 0);
-G2L["305"]["Name"] = [[Fill]];
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Distance.Title
+G2L["305"] = Instance.new("TextLabel", G2L["304"]);
+G2L["305"]["TextSize"] = 11;
+G2L["305"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["305"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["305"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
+G2L["305"]["BackgroundTransparency"] = 1;
+G2L["305"]["Size"] = UDim2.new(0, 92, 1, 0);
+G2L["305"]["Text"] = [[Distance Color]];
+G2L["305"]["Name"] = [[Title]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Slider_Camera FOV.Track.Fill.UICorner
-G2L["306"] = Instance.new("UICorner", G2L["305"]);
-G2L["306"]["CornerRadius"] = UDim.new(0, 999);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Distance.Swatches
+G2L["306"] = Instance.new("Frame", G2L["304"]);
+G2L["306"]["AnchorPoint"] = Vector2.new(1, 0.5);
+G2L["306"]["AutomaticSize"] = Enum.AutomaticSize.X;
+G2L["306"]["Size"] = UDim2.new(0, 0, 0, 14);
+G2L["306"]["Position"] = UDim2.new(1, 0, 0.5, 0);
+G2L["306"]["Name"] = [[Swatches]];
+G2L["306"]["BackgroundTransparency"] = 1;
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Slider_Camera FOV.Track.Knob
-G2L["307"] = Instance.new("Frame", G2L["303"]);
-G2L["307"]["BorderSizePixel"] = 0;
-G2L["307"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
-G2L["307"]["AnchorPoint"] = Vector2.new(0.5, 0.5);
-G2L["307"]["Size"] = UDim2.new(0, 14, 0, 14);
-G2L["307"]["Position"] = UDim2.new(0.21053, 0, 0.5, 0);
-G2L["307"]["Name"] = [[Knob]];
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Distance.Swatches.UIListLayout
+G2L["307"] = Instance.new("UIListLayout", G2L["306"]);
+G2L["307"]["Padding"] = UDim.new(0, 4);
+G2L["307"]["VerticalAlignment"] = Enum.VerticalAlignment.Center;
+G2L["307"]["SortOrder"] = Enum.SortOrder.LayoutOrder;
+G2L["307"]["FillDirection"] = Enum.FillDirection.Horizontal;
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Slider_Camera FOV.Track.Knob.UICorner
-G2L["308"] = Instance.new("UICorner", G2L["307"]);
-G2L["308"]["CornerRadius"] = UDim.new(0, 999);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Distance.Swatches.White
+G2L["308"] = Instance.new("TextButton", G2L["306"]);
+G2L["308"]["AutoButtonColor"] = false;
+G2L["308"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["308"]["Size"] = UDim2.new(0, 13, 0, 13);
+G2L["308"]["LayoutOrder"] = 1;
+G2L["308"]["Text"] = [[]];
+G2L["308"]["Name"] = [[White]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Slider_Zoom Distance
-G2L["309"] = Instance.new("Frame", G2L["2ea"]);
-G2L["309"]["Size"] = UDim2.new(1, 0, 0, 34);
-G2L["309"]["Name"] = [[Slider_Zoom Distance]];
-G2L["309"]["LayoutOrder"] = 3;
-G2L["309"]["BackgroundTransparency"] = 1;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Distance.Swatches.White.UICorner
+G2L["309"] = Instance.new("UICorner", G2L["308"]);
+G2L["309"]["CornerRadius"] = UDim.new(0, 4);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Slider_Zoom Distance.Title
-G2L["30a"] = Instance.new("TextLabel", G2L["309"]);
-G2L["30a"]["TextSize"] = 11;
-G2L["30a"]["TextXAlignment"] = Enum.TextXAlignment.Left;
-G2L["30a"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
-G2L["30a"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
-G2L["30a"]["BackgroundTransparency"] = 1;
-G2L["30a"]["Size"] = UDim2.new(1, -50, 0, 14);
-G2L["30a"]["Text"] = [[Zoom Distance]];
-G2L["30a"]["Name"] = [[Title]];
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Distance.Swatches.White.SelStroke
+G2L["30a"] = Instance.new("UIStroke", G2L["308"]);
+G2L["30a"]["Transparency"] = 1;
+G2L["30a"]["Thickness"] = 1.5;
+G2L["30a"]["Color"] = Color3.fromRGB(236, 236, 236);
+G2L["30a"]["Name"] = [[SelStroke]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Slider_Zoom Distance.ValueLabel
-G2L["30b"] = Instance.new("TextLabel", G2L["309"]);
-G2L["30b"]["TextSize"] = 10;
-G2L["30b"]["TextXAlignment"] = Enum.TextXAlignment.Right;
-G2L["30b"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["30b"]["TextColor3"] = Color3.fromRGB(247, 93, 83);
-G2L["30b"]["BackgroundTransparency"] = 1;
-G2L["30b"]["Size"] = UDim2.new(0, 46, 0, 14);
-G2L["30b"]["Text"] = [[0.25]];
-G2L["30b"]["Name"] = [[ValueLabel]];
-G2L["30b"]["Position"] = UDim2.new(1, -46, 0, 0);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Distance.Swatches.Red
+G2L["30b"] = Instance.new("TextButton", G2L["306"]);
+G2L["30b"]["AutoButtonColor"] = false;
+G2L["30b"]["BackgroundColor3"] = Color3.fromRGB(247, 93, 83);
+G2L["30b"]["Size"] = UDim2.new(0, 13, 0, 13);
+G2L["30b"]["LayoutOrder"] = 2;
+G2L["30b"]["Text"] = [[]];
+G2L["30b"]["Name"] = [[Red]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Slider_Zoom Distance.Track
-G2L["30c"] = Instance.new("Frame", G2L["309"]);
-G2L["30c"]["BorderSizePixel"] = 0;
-G2L["30c"]["BackgroundColor3"] = Color3.fromRGB(37, 29, 33);
-G2L["30c"]["Size"] = UDim2.new(1, 0, 0, 6);
-G2L["30c"]["Position"] = UDim2.new(0, 0, 0, 20);
-G2L["30c"]["Name"] = [[Track]];
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Distance.Swatches.Red.UICorner
+G2L["30c"] = Instance.new("UICorner", G2L["30b"]);
+G2L["30c"]["CornerRadius"] = UDim.new(0, 4);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Slider_Zoom Distance.Track.UICorner
-G2L["30d"] = Instance.new("UICorner", G2L["30c"]);
-G2L["30d"]["CornerRadius"] = UDim.new(0, 999);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Distance.Swatches.Red.SelStroke
+G2L["30d"] = Instance.new("UIStroke", G2L["30b"]);
+G2L["30d"]["Transparency"] = 1;
+G2L["30d"]["Thickness"] = 1.5;
+G2L["30d"]["Color"] = Color3.fromRGB(236, 236, 236);
+G2L["30d"]["Name"] = [[SelStroke]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Slider_Zoom Distance.Track.Fill
-G2L["30e"] = Instance.new("Frame", G2L["30c"]);
-G2L["30e"]["BorderSizePixel"] = 0;
-G2L["30e"]["BackgroundColor3"] = Color3.fromRGB(247, 93, 83);
-G2L["30e"]["Size"] = UDim2.new(0.21053, 0, 1, 0);
-G2L["30e"]["Name"] = [[Fill]];
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Distance.Swatches.Orange
+G2L["30e"] = Instance.new("TextButton", G2L["306"]);
+G2L["30e"]["AutoButtonColor"] = false;
+G2L["30e"]["BackgroundColor3"] = Color3.fromRGB(255, 153, 67);
+G2L["30e"]["Size"] = UDim2.new(0, 13, 0, 13);
+G2L["30e"]["LayoutOrder"] = 3;
+G2L["30e"]["Text"] = [[]];
+G2L["30e"]["Name"] = [[Orange]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Slider_Zoom Distance.Track.Fill.UICorner
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Distance.Swatches.Orange.UICorner
 G2L["30f"] = Instance.new("UICorner", G2L["30e"]);
-G2L["30f"]["CornerRadius"] = UDim.new(0, 999);
+G2L["30f"]["CornerRadius"] = UDim.new(0, 4);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Slider_Zoom Distance.Track.Knob
-G2L["310"] = Instance.new("Frame", G2L["30c"]);
-G2L["310"]["BorderSizePixel"] = 0;
-G2L["310"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
-G2L["310"]["AnchorPoint"] = Vector2.new(0.5, 0.5);
-G2L["310"]["Size"] = UDim2.new(0, 14, 0, 14);
-G2L["310"]["Position"] = UDim2.new(0.21053, 0, 0.5, 0);
-G2L["310"]["Name"] = [[Knob]];
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Distance.Swatches.Orange.SelStroke
+G2L["310"] = Instance.new("UIStroke", G2L["30e"]);
+G2L["310"]["Transparency"] = 1;
+G2L["310"]["Thickness"] = 1.5;
+G2L["310"]["Color"] = Color3.fromRGB(236, 236, 236);
+G2L["310"]["Name"] = [[SelStroke]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Slider_Zoom Distance.Track.Knob.UICorner
-G2L["311"] = Instance.new("UICorner", G2L["310"]);
-G2L["311"]["CornerRadius"] = UDim.new(0, 999);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Distance.Swatches.Yellow
+G2L["311"] = Instance.new("TextButton", G2L["306"]);
+G2L["311"]["AutoButtonColor"] = false;
+G2L["311"]["BackgroundColor3"] = Color3.fromRGB(255, 215, 65);
+G2L["311"]["Size"] = UDim2.new(0, 13, 0, 13);
+G2L["311"]["LayoutOrder"] = 4;
+G2L["311"]["Text"] = [[]];
+G2L["311"]["Name"] = [[Yellow]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Toggle_Fullbright
-G2L["312"] = Instance.new("Frame", G2L["2ea"]);
-G2L["312"]["Size"] = UDim2.new(1, 0, 0, 21);
-G2L["312"]["Name"] = [[Toggle_Fullbright]];
-G2L["312"]["LayoutOrder"] = 4;
-G2L["312"]["BackgroundTransparency"] = 1;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Distance.Swatches.Yellow.UICorner
+G2L["312"] = Instance.new("UICorner", G2L["311"]);
+G2L["312"]["CornerRadius"] = UDim.new(0, 4);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Toggle_Fullbright.AccentBar
-G2L["313"] = Instance.new("Frame", G2L["312"]);
-G2L["313"]["BorderSizePixel"] = 0;
-G2L["313"]["BackgroundColor3"] = Color3.fromRGB(247, 93, 83);
-G2L["313"]["Size"] = UDim2.new(0, 2, 1, -4);
-G2L["313"]["Position"] = UDim2.new(0, -12, 0, 2);
-G2L["313"]["Name"] = [[AccentBar]];
-G2L["313"]["BackgroundTransparency"] = 1;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Distance.Swatches.Yellow.SelStroke
+G2L["313"] = Instance.new("UIStroke", G2L["311"]);
+G2L["313"]["Transparency"] = 1;
+G2L["313"]["Thickness"] = 1.5;
+G2L["313"]["Color"] = Color3.fromRGB(236, 236, 236);
+G2L["313"]["Name"] = [[SelStroke]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Toggle_Fullbright.AccentBar.UICorner
-G2L["314"] = Instance.new("UICorner", G2L["313"]);
-G2L["314"]["CornerRadius"] = UDim.new(0, 999);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Distance.Swatches.Green
+G2L["314"] = Instance.new("TextButton", G2L["306"]);
+G2L["314"]["AutoButtonColor"] = false;
+G2L["314"]["BackgroundColor3"] = Color3.fromRGB(97, 215, 129);
+G2L["314"]["Size"] = UDim2.new(0, 13, 0, 13);
+G2L["314"]["LayoutOrder"] = 5;
+G2L["314"]["Text"] = [[]];
+G2L["314"]["Name"] = [[Green]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Toggle_Fullbright.TextContainer
-G2L["315"] = Instance.new("Frame", G2L["312"]);
-G2L["315"]["Size"] = UDim2.new(1, -80, 1, 0);
-G2L["315"]["Name"] = [[TextContainer]];
-G2L["315"]["BackgroundTransparency"] = 1;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Distance.Swatches.Green.UICorner
+G2L["315"] = Instance.new("UICorner", G2L["314"]);
+G2L["315"]["CornerRadius"] = UDim.new(0, 4);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Toggle_Fullbright.TextContainer.Title
-G2L["316"] = Instance.new("TextLabel", G2L["315"]);
-G2L["316"]["TextSize"] = 11;
-G2L["316"]["TextXAlignment"] = Enum.TextXAlignment.Left;
-G2L["316"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
-G2L["316"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
-G2L["316"]["BackgroundTransparency"] = 1;
-G2L["316"]["Size"] = UDim2.new(1, 0, 1, 0);
-G2L["316"]["Text"] = [[Fullbright]];
-G2L["316"]["Name"] = [[Title]];
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Distance.Swatches.Green.SelStroke
+G2L["316"] = Instance.new("UIStroke", G2L["314"]);
+G2L["316"]["Transparency"] = 1;
+G2L["316"]["Thickness"] = 1.5;
+G2L["316"]["Color"] = Color3.fromRGB(236, 236, 236);
+G2L["316"]["Name"] = [[SelStroke]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Toggle_Fullbright.KeyBadge
-G2L["317"] = Instance.new("TextButton", G2L["312"]);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Distance.Swatches.Cyan
+G2L["317"] = Instance.new("TextButton", G2L["306"]);
 G2L["317"]["AutoButtonColor"] = false;
-G2L["317"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
-G2L["317"]["BackgroundColor3"] = Color3.fromRGB(26, 19, 23);
-G2L["317"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["317"]["Size"] = UDim2.new(0, 24, 0, 14);
+G2L["317"]["BackgroundColor3"] = Color3.fromRGB(65, 225, 209);
+G2L["317"]["Size"] = UDim2.new(0, 13, 0, 13);
+G2L["317"]["LayoutOrder"] = 6;
 G2L["317"]["Text"] = [[]];
-G2L["317"]["Name"] = [[KeyBadge]];
-G2L["317"]["Position"] = UDim2.new(1, -92, 0.5, -7);
+G2L["317"]["Name"] = [[Cyan]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Toggle_Fullbright.KeyBadge.UICorner
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Distance.Swatches.Cyan.UICorner
 G2L["318"] = Instance.new("UICorner", G2L["317"]);
-G2L["318"]["CornerRadius"] = UDim.new(0, 3);
+G2L["318"]["CornerRadius"] = UDim.new(0, 4);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Toggle_Fullbright.KeyBadge.UIStroke
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Distance.Swatches.Cyan.SelStroke
 G2L["319"] = Instance.new("UIStroke", G2L["317"]);
-G2L["319"]["Thickness"] = 0.8;
-G2L["319"]["Color"] = Color3.fromRGB(37, 25, 29);
+G2L["319"]["Transparency"] = 1;
+G2L["319"]["Thickness"] = 1.5;
+G2L["319"]["Color"] = Color3.fromRGB(236, 236, 236);
+G2L["319"]["Name"] = [[SelStroke]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Toggle_Fullbright.FavBtn
-G2L["31a"] = Instance.new("TextButton", G2L["312"]);
-G2L["31a"]["TextSize"] = 14;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Distance.Swatches.Blue
+G2L["31a"] = Instance.new("TextButton", G2L["306"]);
 G2L["31a"]["AutoButtonColor"] = false;
-G2L["31a"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
-G2L["31a"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["31a"]["BackgroundTransparency"] = 1;
-G2L["31a"]["Size"] = UDim2.new(0, 14, 0, 14);
-G2L["31a"]["Text"] = [[☆]];
-G2L["31a"]["Name"] = [[FavBtn]];
-G2L["31a"]["Position"] = UDim2.new(1, -64, 0.5, -7);
+G2L["31a"]["BackgroundColor3"] = Color3.fromRGB(89, 149, 255);
+G2L["31a"]["Size"] = UDim2.new(0, 13, 0, 13);
+G2L["31a"]["LayoutOrder"] = 7;
+G2L["31a"]["Text"] = [[]];
+G2L["31a"]["Name"] = [[Blue]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Toggle_Fullbright.HelpBtn
-G2L["31b"] = Instance.new("TextButton", G2L["312"]);
-G2L["31b"]["TextSize"] = 11;
-G2L["31b"]["AutoButtonColor"] = false;
-G2L["31b"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
-G2L["31b"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["31b"]["BackgroundTransparency"] = 1;
-G2L["31b"]["Size"] = UDim2.new(0, 14, 0, 14);
-G2L["31b"]["Text"] = [[?]];
-G2L["31b"]["Name"] = [[HelpBtn]];
-G2L["31b"]["Position"] = UDim2.new(1, -46, 0.5, -7);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Distance.Swatches.Blue.UICorner
+G2L["31b"] = Instance.new("UICorner", G2L["31a"]);
+G2L["31b"]["CornerRadius"] = UDim.new(0, 4);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Toggle_Fullbright.Switch
-G2L["31c"] = Instance.new("TextButton", G2L["312"]);
-G2L["31c"]["AutoButtonColor"] = false;
-G2L["31c"]["BackgroundColor3"] = Color3.fromRGB(247, 93, 83);
-G2L["31c"]["Size"] = UDim2.new(0, 32, 0, 16);
-G2L["31c"]["Text"] = [[]];
-G2L["31c"]["Name"] = [[Switch]];
-G2L["31c"]["Position"] = UDim2.new(1, -16, 0.5, -8);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Distance.Swatches.Blue.SelStroke
+G2L["31c"] = Instance.new("UIStroke", G2L["31a"]);
+G2L["31c"]["Transparency"] = 1;
+G2L["31c"]["Thickness"] = 1.5;
+G2L["31c"]["Color"] = Color3.fromRGB(236, 236, 236);
+G2L["31c"]["Name"] = [[SelStroke]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Toggle_Fullbright.Switch.UICorner
-G2L["31d"] = Instance.new("UICorner", G2L["31c"]);
-G2L["31d"]["CornerRadius"] = UDim.new(0, 999);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Distance.Swatches.Pink
+G2L["31d"] = Instance.new("TextButton", G2L["306"]);
+G2L["31d"]["AutoButtonColor"] = false;
+G2L["31d"]["BackgroundColor3"] = Color3.fromRGB(255, 121, 191);
+G2L["31d"]["Size"] = UDim2.new(0, 13, 0, 13);
+G2L["31d"]["LayoutOrder"] = 8;
+G2L["31d"]["Text"] = [[]];
+G2L["31d"]["Name"] = [[Pink]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Toggle_Fullbright.Switch.Knob
-G2L["31e"] = Instance.new("Frame", G2L["31c"]);
-G2L["31e"]["BorderSizePixel"] = 0;
-G2L["31e"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
-G2L["31e"]["Size"] = UDim2.new(0, 12, 0, 12);
-G2L["31e"]["Position"] = UDim2.new(1, -14, 0.5, -6);
-G2L["31e"]["Name"] = [[Knob]];
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Distance.Swatches.Pink.UICorner
+G2L["31e"] = Instance.new("UICorner", G2L["31d"]);
+G2L["31e"]["CornerRadius"] = UDim.new(0, 4);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Toggle_Fullbright.Switch.Knob.UICorner
-G2L["31f"] = Instance.new("UICorner", G2L["31e"]);
-G2L["31f"]["CornerRadius"] = UDim.new(0, 999);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Distance.Swatches.Pink.SelStroke
+G2L["31f"] = Instance.new("UIStroke", G2L["31d"]);
+G2L["31f"]["Transparency"] = 1;
+G2L["31f"]["Thickness"] = 1.5;
+G2L["31f"]["Color"] = Color3.fromRGB(236, 236, 236);
+G2L["31f"]["Name"] = [[SelStroke]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Toggle_Infinite Jump
-G2L["320"] = Instance.new("Frame", G2L["2ea"]);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Health
+G2L["320"] = Instance.new("Frame", G2L["2c4"]);
 G2L["320"]["Size"] = UDim2.new(1, 0, 0, 21);
-G2L["320"]["Name"] = [[Toggle_Infinite Jump]];
-G2L["320"]["LayoutOrder"] = 5;
+G2L["320"]["Name"] = [[ColorRow_Health]];
+G2L["320"]["LayoutOrder"] = 4;
 G2L["320"]["BackgroundTransparency"] = 1;
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Toggle_Infinite Jump.AccentBar
-G2L["321"] = Instance.new("Frame", G2L["320"]);
-G2L["321"]["BorderSizePixel"] = 0;
-G2L["321"]["BackgroundColor3"] = Color3.fromRGB(247, 93, 83);
-G2L["321"]["Size"] = UDim2.new(0, 2, 1, -4);
-G2L["321"]["Position"] = UDim2.new(0, -12, 0, 2);
-G2L["321"]["Name"] = [[AccentBar]];
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Health.Title
+G2L["321"] = Instance.new("TextLabel", G2L["320"]);
+G2L["321"]["TextSize"] = 11;
+G2L["321"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["321"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["321"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
 G2L["321"]["BackgroundTransparency"] = 1;
+G2L["321"]["Size"] = UDim2.new(0, 92, 1, 0);
+G2L["321"]["Text"] = [[Health Color]];
+G2L["321"]["Name"] = [[Title]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Toggle_Infinite Jump.AccentBar.UICorner
-G2L["322"] = Instance.new("UICorner", G2L["321"]);
-G2L["322"]["CornerRadius"] = UDim.new(0, 999);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Health.Swatches
+G2L["322"] = Instance.new("Frame", G2L["320"]);
+G2L["322"]["AnchorPoint"] = Vector2.new(1, 0.5);
+G2L["322"]["AutomaticSize"] = Enum.AutomaticSize.X;
+G2L["322"]["Size"] = UDim2.new(0, 0, 0, 14);
+G2L["322"]["Position"] = UDim2.new(1, 0, 0.5, 0);
+G2L["322"]["Name"] = [[Swatches]];
+G2L["322"]["BackgroundTransparency"] = 1;
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Toggle_Infinite Jump.TextContainer
-G2L["323"] = Instance.new("Frame", G2L["320"]);
-G2L["323"]["Size"] = UDim2.new(1, -80, 1, 0);
-G2L["323"]["Name"] = [[TextContainer]];
-G2L["323"]["BackgroundTransparency"] = 1;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Health.Swatches.UIListLayout
+G2L["323"] = Instance.new("UIListLayout", G2L["322"]);
+G2L["323"]["Padding"] = UDim.new(0, 4);
+G2L["323"]["VerticalAlignment"] = Enum.VerticalAlignment.Center;
+G2L["323"]["SortOrder"] = Enum.SortOrder.LayoutOrder;
+G2L["323"]["FillDirection"] = Enum.FillDirection.Horizontal;
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Toggle_Infinite Jump.TextContainer.Title
-G2L["324"] = Instance.new("TextLabel", G2L["323"]);
-G2L["324"]["TextSize"] = 11;
-G2L["324"]["TextXAlignment"] = Enum.TextXAlignment.Left;
-G2L["324"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
-G2L["324"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
-G2L["324"]["BackgroundTransparency"] = 1;
-G2L["324"]["Size"] = UDim2.new(1, 0, 1, 0);
-G2L["324"]["Text"] = [[Infinite Jump]];
-G2L["324"]["Name"] = [[Title]];
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Health.Swatches.White
+G2L["324"] = Instance.new("TextButton", G2L["322"]);
+G2L["324"]["AutoButtonColor"] = false;
+G2L["324"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["324"]["Size"] = UDim2.new(0, 13, 0, 13);
+G2L["324"]["LayoutOrder"] = 1;
+G2L["324"]["Text"] = [[]];
+G2L["324"]["Name"] = [[White]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Toggle_Infinite Jump.KeyBadge
-G2L["325"] = Instance.new("TextButton", G2L["320"]);
-G2L["325"]["AutoButtonColor"] = false;
-G2L["325"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
-G2L["325"]["BackgroundColor3"] = Color3.fromRGB(26, 19, 23);
-G2L["325"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["325"]["Size"] = UDim2.new(0, 24, 0, 14);
-G2L["325"]["Text"] = [[]];
-G2L["325"]["Name"] = [[KeyBadge]];
-G2L["325"]["Position"] = UDim2.new(1, -92, 0.5, -7);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Health.Swatches.White.UICorner
+G2L["325"] = Instance.new("UICorner", G2L["324"]);
+G2L["325"]["CornerRadius"] = UDim.new(0, 4);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Toggle_Infinite Jump.KeyBadge.UICorner
-G2L["326"] = Instance.new("UICorner", G2L["325"]);
-G2L["326"]["CornerRadius"] = UDim.new(0, 3);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Health.Swatches.White.SelStroke
+G2L["326"] = Instance.new("UIStroke", G2L["324"]);
+G2L["326"]["Transparency"] = 1;
+G2L["326"]["Thickness"] = 1.5;
+G2L["326"]["Color"] = Color3.fromRGB(236, 236, 236);
+G2L["326"]["Name"] = [[SelStroke]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Toggle_Infinite Jump.KeyBadge.UIStroke
-G2L["327"] = Instance.new("UIStroke", G2L["325"]);
-G2L["327"]["Thickness"] = 0.8;
-G2L["327"]["Color"] = Color3.fromRGB(37, 25, 29);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Health.Swatches.Red
+G2L["327"] = Instance.new("TextButton", G2L["322"]);
+G2L["327"]["AutoButtonColor"] = false;
+G2L["327"]["BackgroundColor3"] = Color3.fromRGB(247, 93, 83);
+G2L["327"]["Size"] = UDim2.new(0, 13, 0, 13);
+G2L["327"]["LayoutOrder"] = 2;
+G2L["327"]["Text"] = [[]];
+G2L["327"]["Name"] = [[Red]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Toggle_Infinite Jump.FavBtn
-G2L["328"] = Instance.new("TextButton", G2L["320"]);
-G2L["328"]["TextSize"] = 14;
-G2L["328"]["AutoButtonColor"] = false;
-G2L["328"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
-G2L["328"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["328"]["BackgroundTransparency"] = 1;
-G2L["328"]["Size"] = UDim2.new(0, 14, 0, 14);
-G2L["328"]["Text"] = [[☆]];
-G2L["328"]["Name"] = [[FavBtn]];
-G2L["328"]["Position"] = UDim2.new(1, -64, 0.5, -7);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Health.Swatches.Red.UICorner
+G2L["328"] = Instance.new("UICorner", G2L["327"]);
+G2L["328"]["CornerRadius"] = UDim.new(0, 4);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Toggle_Infinite Jump.HelpBtn
-G2L["329"] = Instance.new("TextButton", G2L["320"]);
-G2L["329"]["TextSize"] = 11;
-G2L["329"]["AutoButtonColor"] = false;
-G2L["329"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
-G2L["329"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["329"]["BackgroundTransparency"] = 1;
-G2L["329"]["Size"] = UDim2.new(0, 14, 0, 14);
-G2L["329"]["Text"] = [[?]];
-G2L["329"]["Name"] = [[HelpBtn]];
-G2L["329"]["Position"] = UDim2.new(1, -46, 0.5, -7);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Health.Swatches.Red.SelStroke
+G2L["329"] = Instance.new("UIStroke", G2L["327"]);
+G2L["329"]["Transparency"] = 1;
+G2L["329"]["Thickness"] = 1.5;
+G2L["329"]["Color"] = Color3.fromRGB(236, 236, 236);
+G2L["329"]["Name"] = [[SelStroke]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Toggle_Infinite Jump.Switch
-G2L["32a"] = Instance.new("TextButton", G2L["320"]);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Health.Swatches.Orange
+G2L["32a"] = Instance.new("TextButton", G2L["322"]);
 G2L["32a"]["AutoButtonColor"] = false;
-G2L["32a"]["BackgroundColor3"] = Color3.fromRGB(37, 29, 33);
-G2L["32a"]["Size"] = UDim2.new(0, 32, 0, 16);
+G2L["32a"]["BackgroundColor3"] = Color3.fromRGB(255, 153, 67);
+G2L["32a"]["Size"] = UDim2.new(0, 13, 0, 13);
+G2L["32a"]["LayoutOrder"] = 3;
 G2L["32a"]["Text"] = [[]];
-G2L["32a"]["Name"] = [[Switch]];
-G2L["32a"]["Position"] = UDim2.new(1, -16, 0.5, -8);
+G2L["32a"]["Name"] = [[Orange]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Toggle_Infinite Jump.Switch.UICorner
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Health.Swatches.Orange.UICorner
 G2L["32b"] = Instance.new("UICorner", G2L["32a"]);
-G2L["32b"]["CornerRadius"] = UDim.new(0, 999);
+G2L["32b"]["CornerRadius"] = UDim.new(0, 4);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Toggle_Infinite Jump.Switch.Knob
-G2L["32c"] = Instance.new("Frame", G2L["32a"]);
-G2L["32c"]["BorderSizePixel"] = 0;
-G2L["32c"]["BackgroundColor3"] = Color3.fromRGB(79, 69, 74);
-G2L["32c"]["Size"] = UDim2.new(0, 12, 0, 12);
-G2L["32c"]["Position"] = UDim2.new(0, 2, 0.5, -6);
-G2L["32c"]["Name"] = [[Knob]];
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Health.Swatches.Orange.SelStroke
+G2L["32c"] = Instance.new("UIStroke", G2L["32a"]);
+G2L["32c"]["Transparency"] = 1;
+G2L["32c"]["Thickness"] = 1.5;
+G2L["32c"]["Color"] = Color3.fromRGB(236, 236, 236);
+G2L["32c"]["Name"] = [[SelStroke]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Toggle_Infinite Jump.Switch.Knob.UICorner
-G2L["32d"] = Instance.new("UICorner", G2L["32c"]);
-G2L["32d"]["CornerRadius"] = UDim.new(0, 999);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Health.Swatches.Yellow
+G2L["32d"] = Instance.new("TextButton", G2L["322"]);
+G2L["32d"]["AutoButtonColor"] = false;
+G2L["32d"]["BackgroundColor3"] = Color3.fromRGB(255, 215, 65);
+G2L["32d"]["Size"] = UDim2.new(0, 13, 0, 13);
+G2L["32d"]["LayoutOrder"] = 4;
+G2L["32d"]["Text"] = [[]];
+G2L["32d"]["Name"] = [[Yellow]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Toggle_Fly
-G2L["32e"] = Instance.new("Frame", G2L["2ea"]);
-G2L["32e"]["Size"] = UDim2.new(1, 0, 0, 21);
-G2L["32e"]["Name"] = [[Toggle_Fly]];
-G2L["32e"]["LayoutOrder"] = 6;
-G2L["32e"]["BackgroundTransparency"] = 1;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Health.Swatches.Yellow.UICorner
+G2L["32e"] = Instance.new("UICorner", G2L["32d"]);
+G2L["32e"]["CornerRadius"] = UDim.new(0, 4);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Toggle_Fly.AccentBar
-G2L["32f"] = Instance.new("Frame", G2L["32e"]);
-G2L["32f"]["BorderSizePixel"] = 0;
-G2L["32f"]["BackgroundColor3"] = Color3.fromRGB(247, 93, 83);
-G2L["32f"]["Size"] = UDim2.new(0, 2, 1, -4);
-G2L["32f"]["Position"] = UDim2.new(0, -12, 0, 2);
-G2L["32f"]["Name"] = [[AccentBar]];
-G2L["32f"]["BackgroundTransparency"] = 1;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Health.Swatches.Yellow.SelStroke
+G2L["32f"] = Instance.new("UIStroke", G2L["32d"]);
+G2L["32f"]["Transparency"] = 1;
+G2L["32f"]["Thickness"] = 1.5;
+G2L["32f"]["Color"] = Color3.fromRGB(236, 236, 236);
+G2L["32f"]["Name"] = [[SelStroke]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Toggle_Fly.AccentBar.UICorner
-G2L["330"] = Instance.new("UICorner", G2L["32f"]);
-G2L["330"]["CornerRadius"] = UDim.new(0, 999);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Health.Swatches.Green
+G2L["330"] = Instance.new("TextButton", G2L["322"]);
+G2L["330"]["AutoButtonColor"] = false;
+G2L["330"]["BackgroundColor3"] = Color3.fromRGB(97, 215, 129);
+G2L["330"]["Size"] = UDim2.new(0, 13, 0, 13);
+G2L["330"]["LayoutOrder"] = 5;
+G2L["330"]["Text"] = [[]];
+G2L["330"]["Name"] = [[Green]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Toggle_Fly.TextContainer
-G2L["331"] = Instance.new("Frame", G2L["32e"]);
-G2L["331"]["Size"] = UDim2.new(1, -80, 1, 0);
-G2L["331"]["Name"] = [[TextContainer]];
-G2L["331"]["BackgroundTransparency"] = 1;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Health.Swatches.Green.UICorner
+G2L["331"] = Instance.new("UICorner", G2L["330"]);
+G2L["331"]["CornerRadius"] = UDim.new(0, 4);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Toggle_Fly.TextContainer.Title
-G2L["332"] = Instance.new("TextLabel", G2L["331"]);
-G2L["332"]["TextSize"] = 11;
-G2L["332"]["TextXAlignment"] = Enum.TextXAlignment.Left;
-G2L["332"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
-G2L["332"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
-G2L["332"]["BackgroundTransparency"] = 1;
-G2L["332"]["Size"] = UDim2.new(1, 0, 1, 0);
-G2L["332"]["Text"] = [[Fly]];
-G2L["332"]["Name"] = [[Title]];
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Health.Swatches.Green.SelStroke
+G2L["332"] = Instance.new("UIStroke", G2L["330"]);
+G2L["332"]["Transparency"] = 1;
+G2L["332"]["Thickness"] = 1.5;
+G2L["332"]["Color"] = Color3.fromRGB(236, 236, 236);
+G2L["332"]["Name"] = [[SelStroke]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Toggle_Fly.KeyBadge
-G2L["333"] = Instance.new("TextButton", G2L["32e"]);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Health.Swatches.Cyan
+G2L["333"] = Instance.new("TextButton", G2L["322"]);
 G2L["333"]["AutoButtonColor"] = false;
-G2L["333"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
-G2L["333"]["BackgroundColor3"] = Color3.fromRGB(26, 19, 23);
-G2L["333"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["333"]["Size"] = UDim2.new(0, 24, 0, 14);
+G2L["333"]["BackgroundColor3"] = Color3.fromRGB(65, 225, 209);
+G2L["333"]["Size"] = UDim2.new(0, 13, 0, 13);
+G2L["333"]["LayoutOrder"] = 6;
 G2L["333"]["Text"] = [[]];
-G2L["333"]["Name"] = [[KeyBadge]];
-G2L["333"]["Position"] = UDim2.new(1, -92, 0.5, -7);
+G2L["333"]["Name"] = [[Cyan]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Toggle_Fly.KeyBadge.UICorner
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Health.Swatches.Cyan.UICorner
 G2L["334"] = Instance.new("UICorner", G2L["333"]);
-G2L["334"]["CornerRadius"] = UDim.new(0, 3);
+G2L["334"]["CornerRadius"] = UDim.new(0, 4);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Toggle_Fly.KeyBadge.UIStroke
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Health.Swatches.Cyan.SelStroke
 G2L["335"] = Instance.new("UIStroke", G2L["333"]);
-G2L["335"]["Thickness"] = 0.8;
-G2L["335"]["Color"] = Color3.fromRGB(37, 25, 29);
+G2L["335"]["Transparency"] = 1;
+G2L["335"]["Thickness"] = 1.5;
+G2L["335"]["Color"] = Color3.fromRGB(236, 236, 236);
+G2L["335"]["Name"] = [[SelStroke]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Toggle_Fly.FavBtn
-G2L["336"] = Instance.new("TextButton", G2L["32e"]);
-G2L["336"]["TextSize"] = 14;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Health.Swatches.Blue
+G2L["336"] = Instance.new("TextButton", G2L["322"]);
 G2L["336"]["AutoButtonColor"] = false;
-G2L["336"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
-G2L["336"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["336"]["BackgroundTransparency"] = 1;
-G2L["336"]["Size"] = UDim2.new(0, 14, 0, 14);
-G2L["336"]["Text"] = [[☆]];
-G2L["336"]["Name"] = [[FavBtn]];
-G2L["336"]["Position"] = UDim2.new(1, -64, 0.5, -7);
+G2L["336"]["BackgroundColor3"] = Color3.fromRGB(89, 149, 255);
+G2L["336"]["Size"] = UDim2.new(0, 13, 0, 13);
+G2L["336"]["LayoutOrder"] = 7;
+G2L["336"]["Text"] = [[]];
+G2L["336"]["Name"] = [[Blue]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Toggle_Fly.HelpBtn
-G2L["337"] = Instance.new("TextButton", G2L["32e"]);
-G2L["337"]["TextSize"] = 11;
-G2L["337"]["AutoButtonColor"] = false;
-G2L["337"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
-G2L["337"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["337"]["BackgroundTransparency"] = 1;
-G2L["337"]["Size"] = UDim2.new(0, 14, 0, 14);
-G2L["337"]["Text"] = [[?]];
-G2L["337"]["Name"] = [[HelpBtn]];
-G2L["337"]["Position"] = UDim2.new(1, -46, 0.5, -7);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Health.Swatches.Blue.UICorner
+G2L["337"] = Instance.new("UICorner", G2L["336"]);
+G2L["337"]["CornerRadius"] = UDim.new(0, 4);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Toggle_Fly.Switch
-G2L["338"] = Instance.new("TextButton", G2L["32e"]);
-G2L["338"]["AutoButtonColor"] = false;
-G2L["338"]["BackgroundColor3"] = Color3.fromRGB(37, 29, 33);
-G2L["338"]["Size"] = UDim2.new(0, 32, 0, 16);
-G2L["338"]["Text"] = [[]];
-G2L["338"]["Name"] = [[Switch]];
-G2L["338"]["Position"] = UDim2.new(1, -16, 0.5, -8);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Health.Swatches.Blue.SelStroke
+G2L["338"] = Instance.new("UIStroke", G2L["336"]);
+G2L["338"]["Transparency"] = 1;
+G2L["338"]["Thickness"] = 1.5;
+G2L["338"]["Color"] = Color3.fromRGB(236, 236, 236);
+G2L["338"]["Name"] = [[SelStroke]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Toggle_Fly.Switch.UICorner
-G2L["339"] = Instance.new("UICorner", G2L["338"]);
-G2L["339"]["CornerRadius"] = UDim.new(0, 999);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Health.Swatches.Pink
+G2L["339"] = Instance.new("TextButton", G2L["322"]);
+G2L["339"]["AutoButtonColor"] = false;
+G2L["339"]["BackgroundColor3"] = Color3.fromRGB(255, 121, 191);
+G2L["339"]["Size"] = UDim2.new(0, 13, 0, 13);
+G2L["339"]["LayoutOrder"] = 8;
+G2L["339"]["Text"] = [[]];
+G2L["339"]["Name"] = [[Pink]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Toggle_Fly.Switch.Knob
-G2L["33a"] = Instance.new("Frame", G2L["338"]);
-G2L["33a"]["BorderSizePixel"] = 0;
-G2L["33a"]["BackgroundColor3"] = Color3.fromRGB(79, 69, 74);
-G2L["33a"]["Size"] = UDim2.new(0, 12, 0, 12);
-G2L["33a"]["Position"] = UDim2.new(0, 2, 0.5, -6);
-G2L["33a"]["Name"] = [[Knob]];
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Health.Swatches.Pink.UICorner
+G2L["33a"] = Instance.new("UICorner", G2L["339"]);
+G2L["33a"]["CornerRadius"] = UDim.new(0, 4);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Toggle_Fly.Switch.Knob.UICorner
-G2L["33b"] = Instance.new("UICorner", G2L["33a"]);
-G2L["33b"]["CornerRadius"] = UDim.new(0, 999);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Health.Swatches.Pink.SelStroke
+G2L["33b"] = Instance.new("UIStroke", G2L["339"]);
+G2L["33b"]["Transparency"] = 1;
+G2L["33b"]["Thickness"] = 1.5;
+G2L["33b"]["Color"] = Color3.fromRGB(236, 236, 236);
+G2L["33b"]["Name"] = [[SelStroke]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Slider_Fly Speed
-G2L["33c"] = Instance.new("Frame", G2L["2ea"]);
-G2L["33c"]["Size"] = UDim2.new(1, 0, 0, 34);
-G2L["33c"]["Name"] = [[Slider_Fly Speed]];
-G2L["33c"]["LayoutOrder"] = 7;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Tracer
+G2L["33c"] = Instance.new("Frame", G2L["2c4"]);
+G2L["33c"]["Size"] = UDim2.new(1, 0, 0, 21);
+G2L["33c"]["Name"] = [[ColorRow_Tracer]];
+G2L["33c"]["LayoutOrder"] = 5;
 G2L["33c"]["BackgroundTransparency"] = 1;
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Slider_Fly Speed.Title
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Tracer.Title
 G2L["33d"] = Instance.new("TextLabel", G2L["33c"]);
 G2L["33d"]["TextSize"] = 11;
 G2L["33d"]["TextXAlignment"] = Enum.TextXAlignment.Left;
-G2L["33d"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
+G2L["33d"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
 G2L["33d"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
 G2L["33d"]["BackgroundTransparency"] = 1;
-G2L["33d"]["Size"] = UDim2.new(1, -50, 0, 14);
-G2L["33d"]["Text"] = [[Fly Speed]];
+G2L["33d"]["Size"] = UDim2.new(0, 92, 1, 0);
+G2L["33d"]["Text"] = [[Tracer Color]];
 G2L["33d"]["Name"] = [[Title]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Slider_Fly Speed.ValueLabel
-G2L["33e"] = Instance.new("TextLabel", G2L["33c"]);
-G2L["33e"]["TextSize"] = 10;
-G2L["33e"]["TextXAlignment"] = Enum.TextXAlignment.Right;
-G2L["33e"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["33e"]["TextColor3"] = Color3.fromRGB(247, 93, 83);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Tracer.Swatches
+G2L["33e"] = Instance.new("Frame", G2L["33c"]);
+G2L["33e"]["AnchorPoint"] = Vector2.new(1, 0.5);
+G2L["33e"]["AutomaticSize"] = Enum.AutomaticSize.X;
+G2L["33e"]["Size"] = UDim2.new(0, 0, 0, 14);
+G2L["33e"]["Position"] = UDim2.new(1, 0, 0.5, 0);
+G2L["33e"]["Name"] = [[Swatches]];
 G2L["33e"]["BackgroundTransparency"] = 1;
-G2L["33e"]["Size"] = UDim2.new(0, 46, 0, 14);
-G2L["33e"]["Text"] = [[60]];
-G2L["33e"]["Name"] = [[ValueLabel]];
-G2L["33e"]["Position"] = UDim2.new(1, -46, 0, 0);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Slider_Fly Speed.Track
-G2L["33f"] = Instance.new("Frame", G2L["33c"]);
-G2L["33f"]["BorderSizePixel"] = 0;
-G2L["33f"]["BackgroundColor3"] = Color3.fromRGB(37, 29, 33);
-G2L["33f"]["Size"] = UDim2.new(1, 0, 0, 6);
-G2L["33f"]["Position"] = UDim2.new(0, 0, 0, 20);
-G2L["33f"]["Name"] = [[Track]];
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Tracer.Swatches.UIListLayout
+G2L["33f"] = Instance.new("UIListLayout", G2L["33e"]);
+G2L["33f"]["Padding"] = UDim.new(0, 4);
+G2L["33f"]["VerticalAlignment"] = Enum.VerticalAlignment.Center;
+G2L["33f"]["SortOrder"] = Enum.SortOrder.LayoutOrder;
+G2L["33f"]["FillDirection"] = Enum.FillDirection.Horizontal;
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Slider_Fly Speed.Track.UICorner
-G2L["340"] = Instance.new("UICorner", G2L["33f"]);
-G2L["340"]["CornerRadius"] = UDim.new(0, 999);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Tracer.Swatches.White
+G2L["340"] = Instance.new("TextButton", G2L["33e"]);
+G2L["340"]["AutoButtonColor"] = false;
+G2L["340"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["340"]["Size"] = UDim2.new(0, 13, 0, 13);
+G2L["340"]["LayoutOrder"] = 1;
+G2L["340"]["Text"] = [[]];
+G2L["340"]["Name"] = [[White]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Slider_Fly Speed.Track.Fill
-G2L["341"] = Instance.new("Frame", G2L["33f"]);
-G2L["341"]["BorderSizePixel"] = 0;
-G2L["341"]["BackgroundColor3"] = Color3.fromRGB(247, 93, 83);
-G2L["341"]["Size"] = UDim2.new(0, 0, 1, 0);
-G2L["341"]["Name"] = [[Fill]];
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Tracer.Swatches.White.UICorner
+G2L["341"] = Instance.new("UICorner", G2L["340"]);
+G2L["341"]["CornerRadius"] = UDim.new(0, 4);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Slider_Fly Speed.Track.Fill.UICorner
-G2L["342"] = Instance.new("UICorner", G2L["341"]);
-G2L["342"]["CornerRadius"] = UDim.new(0, 999);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Tracer.Swatches.White.SelStroke
+G2L["342"] = Instance.new("UIStroke", G2L["340"]);
+G2L["342"]["Transparency"] = 1;
+G2L["342"]["Thickness"] = 1.5;
+G2L["342"]["Color"] = Color3.fromRGB(236, 236, 236);
+G2L["342"]["Name"] = [[SelStroke]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Slider_Fly Speed.Track.Knob
-G2L["343"] = Instance.new("Frame", G2L["33f"]);
-G2L["343"]["BorderSizePixel"] = 0;
-G2L["343"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
-G2L["343"]["AnchorPoint"] = Vector2.new(0.5, 0.5);
-G2L["343"]["Size"] = UDim2.new(0, 14, 0, 14);
-G2L["343"]["Position"] = UDim2.new(0, 0, 0.5, 0);
-G2L["343"]["Name"] = [[Knob]];
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Tracer.Swatches.Red
+G2L["343"] = Instance.new("TextButton", G2L["33e"]);
+G2L["343"]["AutoButtonColor"] = false;
+G2L["343"]["BackgroundColor3"] = Color3.fromRGB(247, 93, 83);
+G2L["343"]["Size"] = UDim2.new(0, 13, 0, 13);
+G2L["343"]["LayoutOrder"] = 2;
+G2L["343"]["Text"] = [[]];
+G2L["343"]["Name"] = [[Red]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Slider_Fly Speed.Track.Knob.UICorner
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Tracer.Swatches.Red.UICorner
 G2L["344"] = Instance.new("UICorner", G2L["343"]);
-G2L["344"]["CornerRadius"] = UDim.new(0, 999);
+G2L["344"]["CornerRadius"] = UDim.new(0, 4);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Slider_Walk Speed
-G2L["345"] = Instance.new("Frame", G2L["2ea"]);
-G2L["345"]["Size"] = UDim2.new(1, 0, 0, 34);
-G2L["345"]["Name"] = [[Slider_Walk Speed]];
-G2L["345"]["LayoutOrder"] = 8;
-G2L["345"]["BackgroundTransparency"] = 1;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Tracer.Swatches.Red.SelStroke
+G2L["345"] = Instance.new("UIStroke", G2L["343"]);
+G2L["345"]["Transparency"] = 1;
+G2L["345"]["Thickness"] = 1.5;
+G2L["345"]["Color"] = Color3.fromRGB(236, 236, 236);
+G2L["345"]["Name"] = [[SelStroke]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Slider_Walk Speed.Title
-G2L["346"] = Instance.new("TextLabel", G2L["345"]);
-G2L["346"]["TextSize"] = 11;
-G2L["346"]["TextXAlignment"] = Enum.TextXAlignment.Left;
-G2L["346"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
-G2L["346"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
-G2L["346"]["BackgroundTransparency"] = 1;
-G2L["346"]["Size"] = UDim2.new(1, -50, 0, 14);
-G2L["346"]["Text"] = [[Walk Speed]];
-G2L["346"]["Name"] = [[Title]];
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Tracer.Swatches.Orange
+G2L["346"] = Instance.new("TextButton", G2L["33e"]);
+G2L["346"]["AutoButtonColor"] = false;
+G2L["346"]["BackgroundColor3"] = Color3.fromRGB(255, 153, 67);
+G2L["346"]["Size"] = UDim2.new(0, 13, 0, 13);
+G2L["346"]["LayoutOrder"] = 3;
+G2L["346"]["Text"] = [[]];
+G2L["346"]["Name"] = [[Orange]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Slider_Walk Speed.ValueLabel
-G2L["347"] = Instance.new("TextLabel", G2L["345"]);
-G2L["347"]["TextSize"] = 10;
-G2L["347"]["TextXAlignment"] = Enum.TextXAlignment.Right;
-G2L["347"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["347"]["TextColor3"] = Color3.fromRGB(247, 93, 83);
-G2L["347"]["BackgroundTransparency"] = 1;
-G2L["347"]["Size"] = UDim2.new(0, 46, 0, 14);
-G2L["347"]["Text"] = [[16]];
-G2L["347"]["Name"] = [[ValueLabel]];
-G2L["347"]["Position"] = UDim2.new(1, -46, 0, 0);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Tracer.Swatches.Orange.UICorner
+G2L["347"] = Instance.new("UICorner", G2L["346"]);
+G2L["347"]["CornerRadius"] = UDim.new(0, 4);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Slider_Walk Speed.Track
-G2L["348"] = Instance.new("Frame", G2L["345"]);
-G2L["348"]["BorderSizePixel"] = 0;
-G2L["348"]["BackgroundColor3"] = Color3.fromRGB(37, 29, 33);
-G2L["348"]["Size"] = UDim2.new(1, 0, 0, 6);
-G2L["348"]["Position"] = UDim2.new(0, 0, 0, 20);
-G2L["348"]["Name"] = [[Track]];
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Tracer.Swatches.Orange.SelStroke
+G2L["348"] = Instance.new("UIStroke", G2L["346"]);
+G2L["348"]["Transparency"] = 1;
+G2L["348"]["Thickness"] = 1.5;
+G2L["348"]["Color"] = Color3.fromRGB(236, 236, 236);
+G2L["348"]["Name"] = [[SelStroke]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Slider_Walk Speed.Track.UICorner
-G2L["349"] = Instance.new("UICorner", G2L["348"]);
-G2L["349"]["CornerRadius"] = UDim.new(0, 999);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Tracer.Swatches.Yellow
+G2L["349"] = Instance.new("TextButton", G2L["33e"]);
+G2L["349"]["AutoButtonColor"] = false;
+G2L["349"]["BackgroundColor3"] = Color3.fromRGB(255, 215, 65);
+G2L["349"]["Size"] = UDim2.new(0, 13, 0, 13);
+G2L["349"]["LayoutOrder"] = 4;
+G2L["349"]["Text"] = [[]];
+G2L["349"]["Name"] = [[Yellow]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Slider_Walk Speed.Track.Fill
-G2L["34a"] = Instance.new("Frame", G2L["348"]);
-G2L["34a"]["BorderSizePixel"] = 0;
-G2L["34a"]["BackgroundColor3"] = Color3.fromRGB(247, 93, 83);
-G2L["34a"]["Size"] = UDim2.new(0, 0, 1, 0);
-G2L["34a"]["Name"] = [[Fill]];
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Tracer.Swatches.Yellow.UICorner
+G2L["34a"] = Instance.new("UICorner", G2L["349"]);
+G2L["34a"]["CornerRadius"] = UDim.new(0, 4);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Slider_Walk Speed.Track.Fill.UICorner
-G2L["34b"] = Instance.new("UICorner", G2L["34a"]);
-G2L["34b"]["CornerRadius"] = UDim.new(0, 999);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Tracer.Swatches.Yellow.SelStroke
+G2L["34b"] = Instance.new("UIStroke", G2L["349"]);
+G2L["34b"]["Transparency"] = 1;
+G2L["34b"]["Thickness"] = 1.5;
+G2L["34b"]["Color"] = Color3.fromRGB(236, 236, 236);
+G2L["34b"]["Name"] = [[SelStroke]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Slider_Walk Speed.Track.Knob
-G2L["34c"] = Instance.new("Frame", G2L["348"]);
-G2L["34c"]["BorderSizePixel"] = 0;
-G2L["34c"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
-G2L["34c"]["AnchorPoint"] = Vector2.new(0.5, 0.5);
-G2L["34c"]["Size"] = UDim2.new(0, 14, 0, 14);
-G2L["34c"]["Position"] = UDim2.new(0, 0, 0.5, 0);
-G2L["34c"]["Name"] = [[Knob]];
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Tracer.Swatches.Green
+G2L["34c"] = Instance.new("TextButton", G2L["33e"]);
+G2L["34c"]["AutoButtonColor"] = false;
+G2L["34c"]["BackgroundColor3"] = Color3.fromRGB(97, 215, 129);
+G2L["34c"]["Size"] = UDim2.new(0, 13, 0, 13);
+G2L["34c"]["LayoutOrder"] = 5;
+G2L["34c"]["Text"] = [[]];
+G2L["34c"]["Name"] = [[Green]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Slider_Walk Speed.Track.Knob.UICorner
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Tracer.Swatches.Green.UICorner
 G2L["34d"] = Instance.new("UICorner", G2L["34c"]);
-G2L["34d"]["CornerRadius"] = UDim.new(0, 999);
+G2L["34d"]["CornerRadius"] = UDim.new(0, 4);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Slider_Jump Power
-G2L["34e"] = Instance.new("Frame", G2L["2ea"]);
-G2L["34e"]["Size"] = UDim2.new(1, 0, 0, 34);
-G2L["34e"]["Name"] = [[Slider_Jump Power]];
-G2L["34e"]["LayoutOrder"] = 9;
-G2L["34e"]["BackgroundTransparency"] = 1;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Tracer.Swatches.Green.SelStroke
+G2L["34e"] = Instance.new("UIStroke", G2L["34c"]);
+G2L["34e"]["Transparency"] = 1;
+G2L["34e"]["Thickness"] = 1.5;
+G2L["34e"]["Color"] = Color3.fromRGB(236, 236, 236);
+G2L["34e"]["Name"] = [[SelStroke]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Slider_Jump Power.Title
-G2L["34f"] = Instance.new("TextLabel", G2L["34e"]);
-G2L["34f"]["TextSize"] = 11;
-G2L["34f"]["TextXAlignment"] = Enum.TextXAlignment.Left;
-G2L["34f"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
-G2L["34f"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
-G2L["34f"]["BackgroundTransparency"] = 1;
-G2L["34f"]["Size"] = UDim2.new(1, -50, 0, 14);
-G2L["34f"]["Text"] = [[Jump Power]];
-G2L["34f"]["Name"] = [[Title]];
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Tracer.Swatches.Cyan
+G2L["34f"] = Instance.new("TextButton", G2L["33e"]);
+G2L["34f"]["AutoButtonColor"] = false;
+G2L["34f"]["BackgroundColor3"] = Color3.fromRGB(65, 225, 209);
+G2L["34f"]["Size"] = UDim2.new(0, 13, 0, 13);
+G2L["34f"]["LayoutOrder"] = 6;
+G2L["34f"]["Text"] = [[]];
+G2L["34f"]["Name"] = [[Cyan]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Slider_Jump Power.ValueLabel
-G2L["350"] = Instance.new("TextLabel", G2L["34e"]);
-G2L["350"]["TextSize"] = 10;
-G2L["350"]["TextXAlignment"] = Enum.TextXAlignment.Right;
-G2L["350"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["350"]["TextColor3"] = Color3.fromRGB(247, 93, 83);
-G2L["350"]["BackgroundTransparency"] = 1;
-G2L["350"]["Size"] = UDim2.new(0, 46, 0, 14);
-G2L["350"]["Text"] = [[50]];
-G2L["350"]["Name"] = [[ValueLabel]];
-G2L["350"]["Position"] = UDim2.new(1, -46, 0, 0);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Tracer.Swatches.Cyan.UICorner
+G2L["350"] = Instance.new("UICorner", G2L["34f"]);
+G2L["350"]["CornerRadius"] = UDim.new(0, 4);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Slider_Jump Power.Track
-G2L["351"] = Instance.new("Frame", G2L["34e"]);
-G2L["351"]["BorderSizePixel"] = 0;
-G2L["351"]["BackgroundColor3"] = Color3.fromRGB(37, 29, 33);
-G2L["351"]["Size"] = UDim2.new(1, 0, 0, 6);
-G2L["351"]["Position"] = UDim2.new(0, 0, 0, 20);
-G2L["351"]["Name"] = [[Track]];
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Tracer.Swatches.Cyan.SelStroke
+G2L["351"] = Instance.new("UIStroke", G2L["34f"]);
+G2L["351"]["Transparency"] = 1;
+G2L["351"]["Thickness"] = 1.5;
+G2L["351"]["Color"] = Color3.fromRGB(236, 236, 236);
+G2L["351"]["Name"] = [[SelStroke]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Slider_Jump Power.Track.UICorner
-G2L["352"] = Instance.new("UICorner", G2L["351"]);
-G2L["352"]["CornerRadius"] = UDim.new(0, 999);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Tracer.Swatches.Blue
+G2L["352"] = Instance.new("TextButton", G2L["33e"]);
+G2L["352"]["AutoButtonColor"] = false;
+G2L["352"]["BackgroundColor3"] = Color3.fromRGB(89, 149, 255);
+G2L["352"]["Size"] = UDim2.new(0, 13, 0, 13);
+G2L["352"]["LayoutOrder"] = 7;
+G2L["352"]["Text"] = [[]];
+G2L["352"]["Name"] = [[Blue]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Slider_Jump Power.Track.Fill
-G2L["353"] = Instance.new("Frame", G2L["351"]);
-G2L["353"]["BorderSizePixel"] = 0;
-G2L["353"]["BackgroundColor3"] = Color3.fromRGB(247, 93, 83);
-G2L["353"]["Size"] = UDim2.new(0, 0, 1, 0);
-G2L["353"]["Name"] = [[Fill]];
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Tracer.Swatches.Blue.UICorner
+G2L["353"] = Instance.new("UICorner", G2L["352"]);
+G2L["353"]["CornerRadius"] = UDim.new(0, 4);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Slider_Jump Power.Track.Fill.UICorner
-G2L["354"] = Instance.new("UICorner", G2L["353"]);
-G2L["354"]["CornerRadius"] = UDim.new(0, 999);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Tracer.Swatches.Blue.SelStroke
+G2L["354"] = Instance.new("UIStroke", G2L["352"]);
+G2L["354"]["Transparency"] = 1;
+G2L["354"]["Thickness"] = 1.5;
+G2L["354"]["Color"] = Color3.fromRGB(236, 236, 236);
+G2L["354"]["Name"] = [[SelStroke]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Slider_Jump Power.Track.Knob
-G2L["355"] = Instance.new("Frame", G2L["351"]);
-G2L["355"]["BorderSizePixel"] = 0;
-G2L["355"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
-G2L["355"]["AnchorPoint"] = Vector2.new(0.5, 0.5);
-G2L["355"]["Size"] = UDim2.new(0, 14, 0, 14);
-G2L["355"]["Position"] = UDim2.new(0, 0, 0.5, 0);
-G2L["355"]["Name"] = [[Knob]];
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Tracer.Swatches.Pink
+G2L["355"] = Instance.new("TextButton", G2L["33e"]);
+G2L["355"]["AutoButtonColor"] = false;
+G2L["355"]["BackgroundColor3"] = Color3.fromRGB(255, 121, 191);
+G2L["355"]["Size"] = UDim2.new(0, 13, 0, 13);
+G2L["355"]["LayoutOrder"] = 8;
+G2L["355"]["Text"] = [[]];
+G2L["355"]["Name"] = [[Pink]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Slider_Jump Power.Track.Knob.UICorner
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Tracer.Swatches.Pink.UICorner
 G2L["356"] = Instance.new("UICorner", G2L["355"]);
-G2L["356"]["CornerRadius"] = UDim.new(0, 999);
+G2L["356"]["CornerRadius"] = UDim.new(0, 4);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col2
-G2L["357"] = Instance.new("ScrollingFrame", G2L["2e7"]);
-G2L["357"]["CanvasSize"] = UDim2.new(0, 0, 0, 0);
-G2L["357"]["Name"] = [[Col2]];
-G2L["357"]["AutomaticCanvasSize"] = Enum.AutomaticSize.Y;
-G2L["357"]["Size"] = UDim2.new(0.485, 0, 1, 0);
-G2L["357"]["Position"] = UDim2.new(0.515, 0, 0, 0);
-G2L["357"]["ScrollBarThickness"] = 0;
-G2L["357"]["BackgroundTransparency"] = 1;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.EspColorsCard.ColorRow_Tracer.Swatches.Pink.SelStroke
+G2L["357"] = Instance.new("UIStroke", G2L["355"]);
+G2L["357"]["Transparency"] = 1;
+G2L["357"]["Thickness"] = 1.5;
+G2L["357"]["Color"] = Color3.fromRGB(236, 236, 236);
+G2L["357"]["Name"] = [[SelStroke]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col2.UIListLayout
-G2L["358"] = Instance.new("UIListLayout", G2L["357"]);
-G2L["358"]["Padding"] = UDim.new(0, 12);
-G2L["358"]["SortOrder"] = Enum.SortOrder.LayoutOrder;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.WorldCard
+G2L["358"] = Instance.new("Frame", G2L["206"]);
+G2L["358"]["BorderSizePixel"] = 0;
+G2L["358"]["BackgroundColor3"] = Color3.fromRGB(19, 14, 17);
+G2L["358"]["AutomaticSize"] = Enum.AutomaticSize.Y;
+G2L["358"]["Size"] = UDim2.new(1, 0, 0, 0);
+G2L["358"]["Name"] = [[WorldCard]];
+G2L["358"]["LayoutOrder"] = 4;
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MiscPage
-G2L["359"] = Instance.new("Frame", G2L["9d"]);
-G2L["359"]["Visible"] = false;
-G2L["359"]["Size"] = UDim2.new(1, 0, 1, 0);
-G2L["359"]["Name"] = [[MiscPage]];
-G2L["359"]["BackgroundTransparency"] = 1;
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MiscPage.Col1
-G2L["35a"] = Instance.new("ScrollingFrame", G2L["359"]);
-G2L["35a"]["CanvasSize"] = UDim2.new(0, 0, 0, 0);
-G2L["35a"]["Name"] = [[Col1]];
-G2L["35a"]["AutomaticCanvasSize"] = Enum.AutomaticSize.Y;
-G2L["35a"]["Size"] = UDim2.new(0.485, 0, 1, 0);
-G2L["35a"]["ScrollBarThickness"] = 0;
-G2L["35a"]["BackgroundTransparency"] = 1;
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MiscPage.Col1.UIListLayout
-G2L["35b"] = Instance.new("UIListLayout", G2L["35a"]);
-G2L["35b"]["Padding"] = UDim.new(0, 12);
-G2L["35b"]["SortOrder"] = Enum.SortOrder.LayoutOrder;
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MiscPage.Col1.StealthCard
-G2L["35c"] = Instance.new("Frame", G2L["35a"]);
-G2L["35c"]["BorderSizePixel"] = 0;
-G2L["35c"]["BackgroundColor3"] = Color3.fromRGB(19, 14, 17);
-G2L["35c"]["AutomaticSize"] = Enum.AutomaticSize.Y;
-G2L["35c"]["Size"] = UDim2.new(1, 0, 0, 0);
-G2L["35c"]["Name"] = [[StealthCard]];
-G2L["35c"]["LayoutOrder"] = 1;
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MiscPage.Col1.StealthCard.UICorner
-G2L["35d"] = Instance.new("UICorner", G2L["35c"]);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.WorldCard.UICorner
+G2L["359"] = Instance.new("UICorner", G2L["358"]);
 
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MiscPage.Col1.StealthCard.UIStroke
-G2L["35e"] = Instance.new("UIStroke", G2L["35c"]);
-G2L["35e"]["Thickness"] = 0.8;
-G2L["35e"]["Color"] = Color3.fromRGB(37, 25, 29);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.WorldCard.UIStroke
+G2L["35a"] = Instance.new("UIStroke", G2L["358"]);
+G2L["35a"]["Thickness"] = 0.8;
+G2L["35a"]["Color"] = Color3.fromRGB(37, 25, 29);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MiscPage.Col1.StealthCard.UIPadding
-G2L["35f"] = Instance.new("UIPadding", G2L["35c"]);
-G2L["35f"]["PaddingTop"] = UDim.new(0, 11);
-G2L["35f"]["PaddingRight"] = UDim.new(0, 12);
-G2L["35f"]["PaddingLeft"] = UDim.new(0, 12);
-G2L["35f"]["PaddingBottom"] = UDim.new(0, 13);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.WorldCard.UIPadding
+G2L["35b"] = Instance.new("UIPadding", G2L["358"]);
+G2L["35b"]["PaddingTop"] = UDim.new(0, 11);
+G2L["35b"]["PaddingRight"] = UDim.new(0, 12);
+G2L["35b"]["PaddingLeft"] = UDim.new(0, 12);
+G2L["35b"]["PaddingBottom"] = UDim.new(0, 13);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MiscPage.Col1.StealthCard.UIListLayout
-G2L["360"] = Instance.new("UIListLayout", G2L["35c"]);
-G2L["360"]["Padding"] = UDim.new(0, 10);
-G2L["360"]["SortOrder"] = Enum.SortOrder.LayoutOrder;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.WorldCard.UIListLayout
+G2L["35c"] = Instance.new("UIListLayout", G2L["358"]);
+G2L["35c"]["Padding"] = UDim.new(0, 10);
+G2L["35c"]["SortOrder"] = Enum.SortOrder.LayoutOrder;
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MiscPage.Col1.StealthCard.Header
-G2L["361"] = Instance.new("Frame", G2L["35c"]);
-G2L["361"]["Active"] = true;
-G2L["361"]["Size"] = UDim2.new(1, 0, 0, 18);
-G2L["361"]["Name"] = [[Header]];
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.WorldCard.Header
+G2L["35d"] = Instance.new("Frame", G2L["358"]);
+G2L["35d"]["Active"] = true;
+G2L["35d"]["Size"] = UDim2.new(1, 0, 0, 18);
+G2L["35d"]["Name"] = [[Header]];
+G2L["35d"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.WorldCard.Header.Title
+G2L["35e"] = Instance.new("TextLabel", G2L["35d"]);
+G2L["35e"]["TextSize"] = 12;
+G2L["35e"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["35e"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["35e"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
+G2L["35e"]["BackgroundTransparency"] = 1;
+G2L["35e"]["Size"] = UDim2.new(1, -20, 1, 0);
+G2L["35e"]["Text"] = [[World]];
+G2L["35e"]["Name"] = [[Title]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.WorldCard.Header.Chevron
+G2L["35f"] = Instance.new("TextLabel", G2L["35d"]);
+G2L["35f"]["TextSize"] = 14;
+G2L["35f"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["35f"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
+G2L["35f"]["BackgroundTransparency"] = 1;
+G2L["35f"]["Size"] = UDim2.new(0, 16, 0, 16);
+G2L["35f"]["Text"] = [[▼]];
+G2L["35f"]["Name"] = [[Chevron]];
+G2L["35f"]["Position"] = UDim2.new(1, -22, 0.5, -8);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.WorldCard.Toggle_Fullbright
+G2L["360"] = Instance.new("Frame", G2L["358"]);
+G2L["360"]["Size"] = UDim2.new(1, 0, 0, 21);
+G2L["360"]["Name"] = [[Toggle_Fullbright]];
+G2L["360"]["LayoutOrder"] = 1;
+G2L["360"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.WorldCard.Toggle_Fullbright.AccentBar
+G2L["361"] = Instance.new("Frame", G2L["360"]);
+G2L["361"]["BorderSizePixel"] = 0;
+G2L["361"]["BackgroundColor3"] = Color3.fromRGB(247, 93, 83);
+G2L["361"]["Size"] = UDim2.new(0, 2, 1, -4);
+G2L["361"]["Position"] = UDim2.new(0, -12, 0, 2);
+G2L["361"]["Name"] = [[AccentBar]];
 G2L["361"]["BackgroundTransparency"] = 1;
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MiscPage.Col1.StealthCard.Header.Title
-G2L["362"] = Instance.new("TextLabel", G2L["361"]);
-G2L["362"]["TextSize"] = 12;
-G2L["362"]["TextXAlignment"] = Enum.TextXAlignment.Left;
-G2L["362"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["362"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
-G2L["362"]["BackgroundTransparency"] = 1;
-G2L["362"]["Size"] = UDim2.new(1, -20, 1, 0);
-G2L["362"]["Text"] = [[Stealth]];
-G2L["362"]["Name"] = [[Title]];
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.WorldCard.Toggle_Fullbright.AccentBar.UICorner
+G2L["362"] = Instance.new("UICorner", G2L["361"]);
+G2L["362"]["CornerRadius"] = UDim.new(0, 999);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MiscPage.Col1.StealthCard.Header.Chevron
-G2L["363"] = Instance.new("TextLabel", G2L["361"]);
-G2L["363"]["TextSize"] = 14;
-G2L["363"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["363"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.WorldCard.Toggle_Fullbright.TextContainer
+G2L["363"] = Instance.new("Frame", G2L["360"]);
+G2L["363"]["Size"] = UDim2.new(1, -80, 1, 0);
+G2L["363"]["Name"] = [[TextContainer]];
 G2L["363"]["BackgroundTransparency"] = 1;
-G2L["363"]["Size"] = UDim2.new(0, 16, 0, 16);
-G2L["363"]["Text"] = [[▼]];
-G2L["363"]["Name"] = [[Chevron]];
-G2L["363"]["Position"] = UDim2.new(1, -22, 0.5, -8);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MiscPage.Col1.StealthCard.Toggle_Stealth Mode
-G2L["364"] = Instance.new("Frame", G2L["35c"]);
-G2L["364"]["Size"] = UDim2.new(1, 0, 0, 21);
-G2L["364"]["Name"] = [[Toggle_Stealth Mode]];
-G2L["364"]["LayoutOrder"] = 1;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.WorldCard.Toggle_Fullbright.TextContainer.Title
+G2L["364"] = Instance.new("TextLabel", G2L["363"]);
+G2L["364"]["TextSize"] = 11;
+G2L["364"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["364"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
+G2L["364"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
 G2L["364"]["BackgroundTransparency"] = 1;
+G2L["364"]["Size"] = UDim2.new(1, 0, 1, 0);
+G2L["364"]["Text"] = [[Fullbright]];
+G2L["364"]["Name"] = [[Title]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MiscPage.Col1.StealthCard.Toggle_Stealth Mode.AccentBar
-G2L["365"] = Instance.new("Frame", G2L["364"]);
-G2L["365"]["BorderSizePixel"] = 0;
-G2L["365"]["BackgroundColor3"] = Color3.fromRGB(247, 93, 83);
-G2L["365"]["Size"] = UDim2.new(0, 2, 1, -4);
-G2L["365"]["Position"] = UDim2.new(0, -12, 0, 2);
-G2L["365"]["Name"] = [[AccentBar]];
-G2L["365"]["BackgroundTransparency"] = 1;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.WorldCard.Toggle_Fullbright.KeyBadge
+G2L["365"] = Instance.new("TextButton", G2L["360"]);
+G2L["365"]["AutoButtonColor"] = false;
+G2L["365"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
+G2L["365"]["BackgroundColor3"] = Color3.fromRGB(26, 19, 23);
+G2L["365"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["365"]["Size"] = UDim2.new(0, 24, 0, 14);
+G2L["365"]["Text"] = [[]];
+G2L["365"]["Name"] = [[KeyBadge]];
+G2L["365"]["Position"] = UDim2.new(1, -92, 0.5, -7);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MiscPage.Col1.StealthCard.Toggle_Stealth Mode.AccentBar.UICorner
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.WorldCard.Toggle_Fullbright.KeyBadge.UICorner
 G2L["366"] = Instance.new("UICorner", G2L["365"]);
-G2L["366"]["CornerRadius"] = UDim.new(0, 999);
+G2L["366"]["CornerRadius"] = UDim.new(0, 3);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MiscPage.Col1.StealthCard.Toggle_Stealth Mode.TextContainer
-G2L["367"] = Instance.new("Frame", G2L["364"]);
-G2L["367"]["Size"] = UDim2.new(1, -80, 1, 0);
-G2L["367"]["Name"] = [[TextContainer]];
-G2L["367"]["BackgroundTransparency"] = 1;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.WorldCard.Toggle_Fullbright.KeyBadge.UIStroke
+G2L["367"] = Instance.new("UIStroke", G2L["365"]);
+G2L["367"]["Thickness"] = 0.8;
+G2L["367"]["Color"] = Color3.fromRGB(37, 25, 29);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MiscPage.Col1.StealthCard.Toggle_Stealth Mode.TextContainer.Title
-G2L["368"] = Instance.new("TextLabel", G2L["367"]);
-G2L["368"]["TextSize"] = 11;
-G2L["368"]["TextXAlignment"] = Enum.TextXAlignment.Left;
-G2L["368"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
-G2L["368"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.WorldCard.Toggle_Fullbright.FavBtn
+G2L["368"] = Instance.new("TextButton", G2L["360"]);
+G2L["368"]["TextSize"] = 14;
+G2L["368"]["AutoButtonColor"] = false;
+G2L["368"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
+G2L["368"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
 G2L["368"]["BackgroundTransparency"] = 1;
-G2L["368"]["Size"] = UDim2.new(1, 0, 1, 0);
-G2L["368"]["Text"] = [[Stealth Mode]];
-G2L["368"]["Name"] = [[Title]];
+G2L["368"]["Size"] = UDim2.new(0, 14, 0, 14);
+G2L["368"]["Text"] = [[☆]];
+G2L["368"]["Name"] = [[FavBtn]];
+G2L["368"]["Position"] = UDim2.new(1, -64, 0.5, -7);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MiscPage.Col1.StealthCard.Toggle_Stealth Mode.KeyBadge
-G2L["369"] = Instance.new("TextButton", G2L["364"]);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.WorldCard.Toggle_Fullbright.HelpBtn
+G2L["369"] = Instance.new("TextButton", G2L["360"]);
+G2L["369"]["TextSize"] = 11;
 G2L["369"]["AutoButtonColor"] = false;
-G2L["369"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
-G2L["369"]["BackgroundColor3"] = Color3.fromRGB(26, 19, 23);
+G2L["369"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
 G2L["369"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["369"]["Size"] = UDim2.new(0, 24, 0, 14);
-G2L["369"]["Text"] = [[-]];
-G2L["369"]["Name"] = [[KeyBadge]];
-G2L["369"]["Position"] = UDim2.new(1, -92, 0.5, -7);
+G2L["369"]["BackgroundTransparency"] = 1;
+G2L["369"]["Size"] = UDim2.new(0, 14, 0, 14);
+G2L["369"]["Text"] = [[?]];
+G2L["369"]["Name"] = [[HelpBtn]];
+G2L["369"]["Position"] = UDim2.new(1, -46, 0.5, -7);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MiscPage.Col1.StealthCard.Toggle_Stealth Mode.KeyBadge.UICorner
-G2L["36a"] = Instance.new("UICorner", G2L["369"]);
-G2L["36a"]["CornerRadius"] = UDim.new(0, 3);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.WorldCard.Toggle_Fullbright.Switch
+G2L["36a"] = Instance.new("TextButton", G2L["360"]);
+G2L["36a"]["AutoButtonColor"] = false;
+G2L["36a"]["BackgroundColor3"] = Color3.fromRGB(247, 93, 83);
+G2L["36a"]["Size"] = UDim2.new(0, 32, 0, 16);
+G2L["36a"]["Text"] = [[]];
+G2L["36a"]["Name"] = [[Switch]];
+G2L["36a"]["Position"] = UDim2.new(1, -16, 0.5, -8);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MiscPage.Col1.StealthCard.Toggle_Stealth Mode.KeyBadge.UIStroke
-G2L["36b"] = Instance.new("UIStroke", G2L["369"]);
-G2L["36b"]["Thickness"] = 0.8;
-G2L["36b"]["Color"] = Color3.fromRGB(37, 25, 29);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.WorldCard.Toggle_Fullbright.Switch.UICorner
+G2L["36b"] = Instance.new("UICorner", G2L["36a"]);
+G2L["36b"]["CornerRadius"] = UDim.new(0, 999);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MiscPage.Col1.StealthCard.Toggle_Stealth Mode.FavBtn
-G2L["36c"] = Instance.new("TextButton", G2L["364"]);
-G2L["36c"]["TextSize"] = 14;
-G2L["36c"]["AutoButtonColor"] = false;
-G2L["36c"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
-G2L["36c"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["36c"]["BackgroundTransparency"] = 1;
-G2L["36c"]["Size"] = UDim2.new(0, 14, 0, 14);
-G2L["36c"]["Text"] = [[☆]];
-G2L["36c"]["Name"] = [[FavBtn]];
-G2L["36c"]["Position"] = UDim2.new(1, -64, 0.5, -7);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.WorldCard.Toggle_Fullbright.Switch.Knob
+G2L["36c"] = Instance.new("Frame", G2L["36a"]);
+G2L["36c"]["BorderSizePixel"] = 0;
+G2L["36c"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["36c"]["Size"] = UDim2.new(0, 12, 0, 12);
+G2L["36c"]["Position"] = UDim2.new(1, -14, 0.5, -6);
+G2L["36c"]["Name"] = [[Knob]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MiscPage.Col1.StealthCard.Toggle_Stealth Mode.HelpBtn
-G2L["36d"] = Instance.new("TextButton", G2L["364"]);
-G2L["36d"]["TextSize"] = 11;
-G2L["36d"]["AutoButtonColor"] = false;
-G2L["36d"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
-G2L["36d"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["36d"]["BackgroundTransparency"] = 1;
-G2L["36d"]["Size"] = UDim2.new(0, 14, 0, 14);
-G2L["36d"]["Text"] = [[?]];
-G2L["36d"]["Name"] = [[HelpBtn]];
-G2L["36d"]["Position"] = UDim2.new(1, -46, 0.5, -7);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.WorldCard.Toggle_Fullbright.Switch.Knob.UICorner
+G2L["36d"] = Instance.new("UICorner", G2L["36c"]);
+G2L["36d"]["CornerRadius"] = UDim.new(0, 999);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MiscPage.Col1.StealthCard.Toggle_Stealth Mode.Switch
-G2L["36e"] = Instance.new("TextButton", G2L["364"]);
-G2L["36e"]["AutoButtonColor"] = false;
-G2L["36e"]["BackgroundColor3"] = Color3.fromRGB(37, 29, 33);
-G2L["36e"]["Size"] = UDim2.new(0, 32, 0, 16);
-G2L["36e"]["Text"] = [[]];
-G2L["36e"]["Name"] = [[Switch]];
-G2L["36e"]["Position"] = UDim2.new(1, -16, 0.5, -8);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.WorldCard.Selector_Skybox
+G2L["36e"] = Instance.new("Frame", G2L["358"]);
+G2L["36e"]["Size"] = UDim2.new(1, 0, 0, 21);
+G2L["36e"]["Name"] = [[Selector_Skybox]];
+G2L["36e"]["LayoutOrder"] = 2;
+G2L["36e"]["BackgroundTransparency"] = 1;
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MiscPage.Col1.StealthCard.Toggle_Stealth Mode.Switch.UICorner
-G2L["36f"] = Instance.new("UICorner", G2L["36e"]);
-G2L["36f"]["CornerRadius"] = UDim.new(0, 999);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.WorldCard.Selector_Skybox.Title
+G2L["36f"] = Instance.new("TextLabel", G2L["36e"]);
+G2L["36f"]["TextSize"] = 11;
+G2L["36f"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["36f"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
+G2L["36f"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
+G2L["36f"]["BackgroundTransparency"] = 1;
+G2L["36f"]["Size"] = UDim2.new(1, -110, 1, 0);
+G2L["36f"]["Text"] = [[Skybox]];
+G2L["36f"]["Name"] = [[Title]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MiscPage.Col1.StealthCard.Toggle_Stealth Mode.Switch.Knob
-G2L["370"] = Instance.new("Frame", G2L["36e"]);
-G2L["370"]["BorderSizePixel"] = 0;
-G2L["370"]["BackgroundColor3"] = Color3.fromRGB(79, 69, 74);
-G2L["370"]["Size"] = UDim2.new(0, 12, 0, 12);
-G2L["370"]["Position"] = UDim2.new(0, 2, 0.5, -6);
-G2L["370"]["Name"] = [[Knob]];
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.WorldCard.Selector_Skybox.SelectBtn
+G2L["370"] = Instance.new("TextButton", G2L["36e"]);
+G2L["370"]["AutoButtonColor"] = false;
+G2L["370"]["BackgroundColor3"] = Color3.fromRGB(26, 19, 23);
+G2L["370"]["Size"] = UDim2.new(0, 100, 0, 17);
+G2L["370"]["Text"] = [[]];
+G2L["370"]["Name"] = [[SelectBtn]];
+G2L["370"]["Position"] = UDim2.new(1, -100, 0.5, -8);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MiscPage.Col1.StealthCard.Toggle_Stealth Mode.Switch.Knob.UICorner
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.WorldCard.Selector_Skybox.SelectBtn.UICorner
 G2L["371"] = Instance.new("UICorner", G2L["370"]);
-G2L["371"]["CornerRadius"] = UDim.new(0, 999);
+G2L["371"]["CornerRadius"] = UDim.new(0, 4);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MiscPage.Col1.StealthCard.Toggle_Noname
-G2L["372"] = Instance.new("Frame", G2L["35c"]);
-G2L["372"]["Size"] = UDim2.new(1, 0, 0, 21);
-G2L["372"]["Name"] = [[Toggle_Noname]];
-G2L["372"]["LayoutOrder"] = 2;
-G2L["372"]["BackgroundTransparency"] = 1;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.WorldCard.Selector_Skybox.SelectBtn.UIStroke
+G2L["372"] = Instance.new("UIStroke", G2L["370"]);
+G2L["372"]["Thickness"] = 0.8;
+G2L["372"]["Color"] = Color3.fromRGB(37, 25, 29);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MiscPage.Col1.StealthCard.Toggle_Noname.AccentBar
-G2L["373"] = Instance.new("Frame", G2L["372"]);
-G2L["373"]["BorderSizePixel"] = 0;
-G2L["373"]["BackgroundColor3"] = Color3.fromRGB(247, 93, 83);
-G2L["373"]["Size"] = UDim2.new(0, 2, 1, -4);
-G2L["373"]["Position"] = UDim2.new(0, -12, 0, 2);
-G2L["373"]["Name"] = [[AccentBar]];
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.WorldCard.Selector_Skybox.SelectBtn.Label
+G2L["373"] = Instance.new("TextLabel", G2L["370"]);
+G2L["373"]["TextSize"] = 9;
+G2L["373"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["373"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["373"]["TextColor3"] = Color3.fromRGB(247, 93, 83);
 G2L["373"]["BackgroundTransparency"] = 1;
+G2L["373"]["Size"] = UDim2.new(1, -16, 1, 0);
+G2L["373"]["Text"] = [[]];
+G2L["373"]["Name"] = [[Label]];
+G2L["373"]["Position"] = UDim2.new(0, 8, 0, 0);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MiscPage.Col1.StealthCard.Toggle_Noname.AccentBar.UICorner
-G2L["374"] = Instance.new("UICorner", G2L["373"]);
-G2L["374"]["CornerRadius"] = UDim.new(0, 999);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.WorldCard.Slider_Time of Day
+G2L["374"] = Instance.new("Frame", G2L["358"]);
+G2L["374"]["Size"] = UDim2.new(1, 0, 0, 34);
+G2L["374"]["Name"] = [[Slider_Time of Day]];
+G2L["374"]["LayoutOrder"] = 3;
+G2L["374"]["BackgroundTransparency"] = 1;
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MiscPage.Col1.StealthCard.Toggle_Noname.TextContainer
-G2L["375"] = Instance.new("Frame", G2L["372"]);
-G2L["375"]["Size"] = UDim2.new(1, -80, 1, 0);
-G2L["375"]["Name"] = [[TextContainer]];
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.WorldCard.Slider_Time of Day.Title
+G2L["375"] = Instance.new("TextLabel", G2L["374"]);
+G2L["375"]["TextSize"] = 11;
+G2L["375"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["375"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
+G2L["375"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
 G2L["375"]["BackgroundTransparency"] = 1;
+G2L["375"]["Size"] = UDim2.new(1, -50, 0, 14);
+G2L["375"]["Text"] = [[Time of Day]];
+G2L["375"]["Name"] = [[Title]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MiscPage.Col1.StealthCard.Toggle_Noname.TextContainer.Title
-G2L["376"] = Instance.new("TextLabel", G2L["375"]);
-G2L["376"]["TextSize"] = 11;
-G2L["376"]["TextXAlignment"] = Enum.TextXAlignment.Left;
-G2L["376"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
-G2L["376"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.WorldCard.Slider_Time of Day.ValueLabel
+G2L["376"] = Instance.new("TextLabel", G2L["374"]);
+G2L["376"]["TextSize"] = 10;
+G2L["376"]["TextXAlignment"] = Enum.TextXAlignment.Right;
+G2L["376"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["376"]["TextColor3"] = Color3.fromRGB(247, 93, 83);
 G2L["376"]["BackgroundTransparency"] = 1;
-G2L["376"]["Size"] = UDim2.new(1, 0, 1, 0);
-G2L["376"]["Text"] = [[Noname]];
-G2L["376"]["Name"] = [[Title]];
+G2L["376"]["Size"] = UDim2.new(0, 46, 0, 14);
+G2L["376"]["Text"] = [[]];
+G2L["376"]["Name"] = [[ValueLabel]];
+G2L["376"]["Position"] = UDim2.new(1, -46, 0, 0);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MiscPage.Col1.StealthCard.Toggle_Noname.KeyBadge
-G2L["377"] = Instance.new("TextButton", G2L["372"]);
-G2L["377"]["AutoButtonColor"] = false;
-G2L["377"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
-G2L["377"]["BackgroundColor3"] = Color3.fromRGB(26, 19, 23);
-G2L["377"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["377"]["Size"] = UDim2.new(0, 24, 0, 14);
-G2L["377"]["Text"] = [[-]];
-G2L["377"]["Name"] = [[KeyBadge]];
-G2L["377"]["Position"] = UDim2.new(1, -92, 0.5, -7);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.WorldCard.Slider_Time of Day.Track
+G2L["377"] = Instance.new("Frame", G2L["374"]);
+G2L["377"]["BorderSizePixel"] = 0;
+G2L["377"]["BackgroundColor3"] = Color3.fromRGB(37, 29, 33);
+G2L["377"]["Size"] = UDim2.new(1, 0, 0, 6);
+G2L["377"]["Position"] = UDim2.new(0, 0, 0, 20);
+G2L["377"]["Name"] = [[Track]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MiscPage.Col1.StealthCard.Toggle_Noname.KeyBadge.UICorner
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.WorldCard.Slider_Time of Day.Track.UICorner
 G2L["378"] = Instance.new("UICorner", G2L["377"]);
-G2L["378"]["CornerRadius"] = UDim.new(0, 3);
+G2L["378"]["CornerRadius"] = UDim.new(0, 999);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MiscPage.Col1.StealthCard.Toggle_Noname.KeyBadge.UIStroke
-G2L["379"] = Instance.new("UIStroke", G2L["377"]);
-G2L["379"]["Thickness"] = 0.8;
-G2L["379"]["Color"] = Color3.fromRGB(37, 25, 29);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.WorldCard.Slider_Time of Day.Track.Fill
+G2L["379"] = Instance.new("Frame", G2L["377"]);
+G2L["379"]["BorderSizePixel"] = 0;
+G2L["379"]["BackgroundColor3"] = Color3.fromRGB(247, 93, 83);
+G2L["379"]["Size"] = UDim2.new(0, 0, 1, 0);
+G2L["379"]["Name"] = [[Fill]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MiscPage.Col1.StealthCard.Toggle_Noname.FavBtn
-G2L["37a"] = Instance.new("TextButton", G2L["372"]);
-G2L["37a"]["TextSize"] = 14;
-G2L["37a"]["AutoButtonColor"] = false;
-G2L["37a"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
-G2L["37a"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["37a"]["BackgroundTransparency"] = 1;
-G2L["37a"]["Size"] = UDim2.new(0, 14, 0, 14);
-G2L["37a"]["Text"] = [[☆]];
-G2L["37a"]["Name"] = [[FavBtn]];
-G2L["37a"]["Position"] = UDim2.new(1, -64, 0.5, -7);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.WorldCard.Slider_Time of Day.Track.Fill.UICorner
+G2L["37a"] = Instance.new("UICorner", G2L["379"]);
+G2L["37a"]["CornerRadius"] = UDim.new(0, 999);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MiscPage.Col1.StealthCard.Toggle_Noname.HelpBtn
-G2L["37b"] = Instance.new("TextButton", G2L["372"]);
-G2L["37b"]["TextSize"] = 11;
-G2L["37b"]["AutoButtonColor"] = false;
-G2L["37b"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
-G2L["37b"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["37b"]["BackgroundTransparency"] = 1;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.WorldCard.Slider_Time of Day.Track.Knob
+G2L["37b"] = Instance.new("Frame", G2L["377"]);
+G2L["37b"]["BorderSizePixel"] = 0;
+G2L["37b"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["37b"]["AnchorPoint"] = Vector2.new(0.5, 0.5);
 G2L["37b"]["Size"] = UDim2.new(0, 14, 0, 14);
-G2L["37b"]["Text"] = [[?]];
-G2L["37b"]["Name"] = [[HelpBtn]];
-G2L["37b"]["Position"] = UDim2.new(1, -46, 0.5, -7);
+G2L["37b"]["Position"] = UDim2.new(0, 0, 0.5, 0);
+G2L["37b"]["Name"] = [[Knob]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MiscPage.Col1.StealthCard.Toggle_Noname.Switch
-G2L["37c"] = Instance.new("TextButton", G2L["372"]);
-G2L["37c"]["AutoButtonColor"] = false;
-G2L["37c"]["BackgroundColor3"] = Color3.fromRGB(37, 29, 33);
-G2L["37c"]["Size"] = UDim2.new(0, 32, 0, 16);
-G2L["37c"]["Text"] = [[]];
-G2L["37c"]["Name"] = [[Switch]];
-G2L["37c"]["Position"] = UDim2.new(1, -16, 0.5, -8);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.WorldCard.Slider_Time of Day.Track.Knob.UICorner
+G2L["37c"] = Instance.new("UICorner", G2L["37b"]);
+G2L["37c"]["CornerRadius"] = UDim.new(0, 999);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MiscPage.Col1.StealthCard.Toggle_Noname.Switch.UICorner
-G2L["37d"] = Instance.new("UICorner", G2L["37c"]);
-G2L["37d"]["CornerRadius"] = UDim.new(0, 999);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.WorldCard.ColorRow_Ambient
+G2L["37d"] = Instance.new("Frame", G2L["358"]);
+G2L["37d"]["Size"] = UDim2.new(1, 0, 0, 21);
+G2L["37d"]["Name"] = [[ColorRow_Ambient]];
+G2L["37d"]["LayoutOrder"] = 4;
+G2L["37d"]["BackgroundTransparency"] = 1;
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MiscPage.Col1.StealthCard.Toggle_Noname.Switch.Knob
-G2L["37e"] = Instance.new("Frame", G2L["37c"]);
-G2L["37e"]["BorderSizePixel"] = 0;
-G2L["37e"]["BackgroundColor3"] = Color3.fromRGB(79, 69, 74);
-G2L["37e"]["Size"] = UDim2.new(0, 12, 0, 12);
-G2L["37e"]["Position"] = UDim2.new(0, 2, 0.5, -6);
-G2L["37e"]["Name"] = [[Knob]];
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.WorldCard.ColorRow_Ambient.Title
+G2L["37e"] = Instance.new("TextLabel", G2L["37d"]);
+G2L["37e"]["TextSize"] = 11;
+G2L["37e"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["37e"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["37e"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
+G2L["37e"]["BackgroundTransparency"] = 1;
+G2L["37e"]["Size"] = UDim2.new(0, 92, 1, 0);
+G2L["37e"]["Text"] = [[Ambient Color]];
+G2L["37e"]["Name"] = [[Title]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MiscPage.Col1.StealthCard.Toggle_Noname.Switch.Knob.UICorner
-G2L["37f"] = Instance.new("UICorner", G2L["37e"]);
-G2L["37f"]["CornerRadius"] = UDim.new(0, 999);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.WorldCard.ColorRow_Ambient.Swatches
+G2L["37f"] = Instance.new("Frame", G2L["37d"]);
+G2L["37f"]["AnchorPoint"] = Vector2.new(1, 0.5);
+G2L["37f"]["AutomaticSize"] = Enum.AutomaticSize.X;
+G2L["37f"]["Size"] = UDim2.new(0, 0, 0, 14);
+G2L["37f"]["Position"] = UDim2.new(1, 0, 0.5, 0);
+G2L["37f"]["Name"] = [[Swatches]];
+G2L["37f"]["BackgroundTransparency"] = 1;
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MiscPage.Col2
-G2L["380"] = Instance.new("ScrollingFrame", G2L["359"]);
-G2L["380"]["CanvasSize"] = UDim2.new(0, 0, 0, 0);
-G2L["380"]["Name"] = [[Col2]];
-G2L["380"]["AutomaticCanvasSize"] = Enum.AutomaticSize.Y;
-G2L["380"]["Size"] = UDim2.new(0.485, 0, 1, 0);
-G2L["380"]["Position"] = UDim2.new(0.515, 0, 0, 0);
-G2L["380"]["ScrollBarThickness"] = 0;
-G2L["380"]["BackgroundTransparency"] = 1;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.WorldCard.ColorRow_Ambient.Swatches.UIListLayout
+G2L["380"] = Instance.new("UIListLayout", G2L["37f"]);
+G2L["380"]["Padding"] = UDim.new(0, 4);
+G2L["380"]["VerticalAlignment"] = Enum.VerticalAlignment.Center;
+G2L["380"]["SortOrder"] = Enum.SortOrder.LayoutOrder;
+G2L["380"]["FillDirection"] = Enum.FillDirection.Horizontal;
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MiscPage.Col2.UIListLayout
-G2L["381"] = Instance.new("UIListLayout", G2L["380"]);
-G2L["381"]["Padding"] = UDim.new(0, 12);
-G2L["381"]["SortOrder"] = Enum.SortOrder.LayoutOrder;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.WorldCard.ColorRow_Ambient.Swatches.White
+G2L["381"] = Instance.new("TextButton", G2L["37f"]);
+G2L["381"]["AutoButtonColor"] = false;
+G2L["381"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["381"]["Size"] = UDim2.new(0, 13, 0, 13);
+G2L["381"]["LayoutOrder"] = 1;
+G2L["381"]["Text"] = [[]];
+G2L["381"]["Name"] = [[White]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.KeybindsPage
-G2L["382"] = Instance.new("Frame", G2L["9d"]);
-G2L["382"]["Visible"] = false;
-G2L["382"]["Size"] = UDim2.new(1, 0, 1, 0);
-G2L["382"]["Name"] = [[KeybindsPage]];
-G2L["382"]["BackgroundTransparency"] = 1;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.WorldCard.ColorRow_Ambient.Swatches.White.UICorner
+G2L["382"] = Instance.new("UICorner", G2L["381"]);
+G2L["382"]["CornerRadius"] = UDim.new(0, 4);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.KeybindsPage.Col1
-G2L["383"] = Instance.new("ScrollingFrame", G2L["382"]);
-G2L["383"]["CanvasSize"] = UDim2.new(0, 0, 0, 0);
-G2L["383"]["Name"] = [[Col1]];
-G2L["383"]["AutomaticCanvasSize"] = Enum.AutomaticSize.Y;
-G2L["383"]["Size"] = UDim2.new(0.485, 0, 1, 0);
-G2L["383"]["ScrollBarThickness"] = 0;
-G2L["383"]["BackgroundTransparency"] = 1;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.WorldCard.ColorRow_Ambient.Swatches.White.SelStroke
+G2L["383"] = Instance.new("UIStroke", G2L["381"]);
+G2L["383"]["Transparency"] = 1;
+G2L["383"]["Thickness"] = 1.5;
+G2L["383"]["Color"] = Color3.fromRGB(236, 236, 236);
+G2L["383"]["Name"] = [[SelStroke]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.KeybindsPage.Col1.UIListLayout
-G2L["384"] = Instance.new("UIListLayout", G2L["383"]);
-G2L["384"]["Padding"] = UDim.new(0, 12);
-G2L["384"]["SortOrder"] = Enum.SortOrder.LayoutOrder;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.WorldCard.ColorRow_Ambient.Swatches.Red
+G2L["384"] = Instance.new("TextButton", G2L["37f"]);
+G2L["384"]["AutoButtonColor"] = false;
+G2L["384"]["BackgroundColor3"] = Color3.fromRGB(247, 93, 83);
+G2L["384"]["Size"] = UDim2.new(0, 13, 0, 13);
+G2L["384"]["LayoutOrder"] = 2;
+G2L["384"]["Text"] = [[]];
+G2L["384"]["Name"] = [[Red]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.KeybindsPage.Col1.FavoritesCard
-G2L["385"] = Instance.new("Frame", G2L["383"]);
-G2L["385"]["BorderSizePixel"] = 0;
-G2L["385"]["BackgroundColor3"] = Color3.fromRGB(19, 14, 17);
-G2L["385"]["AutomaticSize"] = Enum.AutomaticSize.Y;
-G2L["385"]["Size"] = UDim2.new(1, 0, 0, 0);
-G2L["385"]["Name"] = [[FavoritesCard]];
-G2L["385"]["LayoutOrder"] = 1;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.WorldCard.ColorRow_Ambient.Swatches.Red.UICorner
+G2L["385"] = Instance.new("UICorner", G2L["384"]);
+G2L["385"]["CornerRadius"] = UDim.new(0, 4);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.KeybindsPage.Col1.FavoritesCard.UICorner
-G2L["386"] = Instance.new("UICorner", G2L["385"]);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.WorldCard.ColorRow_Ambient.Swatches.Red.SelStroke
+G2L["386"] = Instance.new("UIStroke", G2L["384"]);
+G2L["386"]["Transparency"] = 1;
+G2L["386"]["Thickness"] = 1.5;
+G2L["386"]["Color"] = Color3.fromRGB(236, 236, 236);
+G2L["386"]["Name"] = [[SelStroke]];
 
 
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.KeybindsPage.Col1.FavoritesCard.UIStroke
-G2L["387"] = Instance.new("UIStroke", G2L["385"]);
-G2L["387"]["Thickness"] = 0.8;
-G2L["387"]["Color"] = Color3.fromRGB(37, 25, 29);
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.KeybindsPage.Col1.FavoritesCard.UIPadding
-G2L["388"] = Instance.new("UIPadding", G2L["385"]);
-G2L["388"]["PaddingTop"] = UDim.new(0, 11);
-G2L["388"]["PaddingRight"] = UDim.new(0, 12);
-G2L["388"]["PaddingLeft"] = UDim.new(0, 12);
-G2L["388"]["PaddingBottom"] = UDim.new(0, 13);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.WorldCard.ColorRow_Ambient.Swatches.Orange
+G2L["387"] = Instance.new("TextButton", G2L["37f"]);
+G2L["387"]["AutoButtonColor"] = false;
+G2L["387"]["BackgroundColor3"] = Color3.fromRGB(255, 153, 67);
+G2L["387"]["Size"] = UDim2.new(0, 13, 0, 13);
+G2L["387"]["LayoutOrder"] = 3;
+G2L["387"]["Text"] = [[]];
+G2L["387"]["Name"] = [[Orange]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.KeybindsPage.Col1.FavoritesCard.UIListLayout
-G2L["389"] = Instance.new("UIListLayout", G2L["385"]);
-G2L["389"]["Padding"] = UDim.new(0, 10);
-G2L["389"]["SortOrder"] = Enum.SortOrder.LayoutOrder;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.WorldCard.ColorRow_Ambient.Swatches.Orange.UICorner
+G2L["388"] = Instance.new("UICorner", G2L["387"]);
+G2L["388"]["CornerRadius"] = UDim.new(0, 4);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.KeybindsPage.Col1.FavoritesCard.Header
-G2L["38a"] = Instance.new("Frame", G2L["385"]);
-G2L["38a"]["Active"] = true;
-G2L["38a"]["Size"] = UDim2.new(1, 0, 0, 18);
-G2L["38a"]["Name"] = [[Header]];
-G2L["38a"]["BackgroundTransparency"] = 1;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.WorldCard.ColorRow_Ambient.Swatches.Orange.SelStroke
+G2L["389"] = Instance.new("UIStroke", G2L["387"]);
+G2L["389"]["Transparency"] = 1;
+G2L["389"]["Thickness"] = 1.5;
+G2L["389"]["Color"] = Color3.fromRGB(236, 236, 236);
+G2L["389"]["Name"] = [[SelStroke]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.KeybindsPage.Col1.FavoritesCard.Header.Title
-G2L["38b"] = Instance.new("TextLabel", G2L["38a"]);
-G2L["38b"]["TextSize"] = 12;
-G2L["38b"]["TextXAlignment"] = Enum.TextXAlignment.Left;
-G2L["38b"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["38b"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
-G2L["38b"]["BackgroundTransparency"] = 1;
-G2L["38b"]["Size"] = UDim2.new(1, -20, 1, 0);
-G2L["38b"]["Text"] = [[Favorites]];
-G2L["38b"]["Name"] = [[Title]];
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.WorldCard.ColorRow_Ambient.Swatches.Yellow
+G2L["38a"] = Instance.new("TextButton", G2L["37f"]);
+G2L["38a"]["AutoButtonColor"] = false;
+G2L["38a"]["BackgroundColor3"] = Color3.fromRGB(255, 215, 65);
+G2L["38a"]["Size"] = UDim2.new(0, 13, 0, 13);
+G2L["38a"]["LayoutOrder"] = 4;
+G2L["38a"]["Text"] = [[]];
+G2L["38a"]["Name"] = [[Yellow]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.KeybindsPage.Col1.FavoritesCard.Header.Chevron
-G2L["38c"] = Instance.new("TextLabel", G2L["38a"]);
-G2L["38c"]["TextSize"] = 14;
-G2L["38c"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["38c"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
-G2L["38c"]["BackgroundTransparency"] = 1;
-G2L["38c"]["Size"] = UDim2.new(0, 16, 0, 16);
-G2L["38c"]["Text"] = [[▼]];
-G2L["38c"]["Name"] = [[Chevron]];
-G2L["38c"]["Position"] = UDim2.new(1, -22, 0.5, -8);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.WorldCard.ColorRow_Ambient.Swatches.Yellow.UICorner
+G2L["38b"] = Instance.new("UICorner", G2L["38a"]);
+G2L["38b"]["CornerRadius"] = UDim.new(0, 4);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.KeybindsPage.Col1.FavoritesCard.FavRowsHolder
-G2L["38d"] = Instance.new("Frame", G2L["385"]);
-G2L["38d"]["AutomaticSize"] = Enum.AutomaticSize.Y;
-G2L["38d"]["Size"] = UDim2.new(1, 0, 0, 0);
-G2L["38d"]["Name"] = [[FavRowsHolder]];
-G2L["38d"]["LayoutOrder"] = 1;
-G2L["38d"]["BackgroundTransparency"] = 1;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.WorldCard.ColorRow_Ambient.Swatches.Yellow.SelStroke
+G2L["38c"] = Instance.new("UIStroke", G2L["38a"]);
+G2L["38c"]["Transparency"] = 1;
+G2L["38c"]["Thickness"] = 1.5;
+G2L["38c"]["Color"] = Color3.fromRGB(236, 236, 236);
+G2L["38c"]["Name"] = [[SelStroke]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.KeybindsPage.Col1.FavoritesCard.FavRowsHolder.UIListLayout
-G2L["38e"] = Instance.new("UIListLayout", G2L["38d"]);
-G2L["38e"]["Padding"] = UDim.new(0, 6);
-G2L["38e"]["SortOrder"] = Enum.SortOrder.LayoutOrder;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.WorldCard.ColorRow_Ambient.Swatches.Green
+G2L["38d"] = Instance.new("TextButton", G2L["37f"]);
+G2L["38d"]["AutoButtonColor"] = false;
+G2L["38d"]["BackgroundColor3"] = Color3.fromRGB(97, 215, 129);
+G2L["38d"]["Size"] = UDim2.new(0, 13, 0, 13);
+G2L["38d"]["LayoutOrder"] = 5;
+G2L["38d"]["Text"] = [[]];
+G2L["38d"]["Name"] = [[Green]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.KeybindsPage.Col1.Active KeybindsCard
-G2L["38f"] = Instance.new("Frame", G2L["383"]);
-G2L["38f"]["BorderSizePixel"] = 0;
-G2L["38f"]["BackgroundColor3"] = Color3.fromRGB(19, 14, 17);
-G2L["38f"]["AutomaticSize"] = Enum.AutomaticSize.Y;
-G2L["38f"]["Size"] = UDim2.new(1, 0, 0, 0);
-G2L["38f"]["Name"] = [[Active KeybindsCard]];
-G2L["38f"]["LayoutOrder"] = 2;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.WorldCard.ColorRow_Ambient.Swatches.Green.UICorner
+G2L["38e"] = Instance.new("UICorner", G2L["38d"]);
+G2L["38e"]["CornerRadius"] = UDim.new(0, 4);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.KeybindsPage.Col1.Active KeybindsCard.UICorner
-G2L["390"] = Instance.new("UICorner", G2L["38f"]);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.WorldCard.ColorRow_Ambient.Swatches.Green.SelStroke
+G2L["38f"] = Instance.new("UIStroke", G2L["38d"]);
+G2L["38f"]["Transparency"] = 1;
+G2L["38f"]["Thickness"] = 1.5;
+G2L["38f"]["Color"] = Color3.fromRGB(236, 236, 236);
+G2L["38f"]["Name"] = [[SelStroke]];
 
 
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.KeybindsPage.Col1.Active KeybindsCard.UIStroke
-G2L["391"] = Instance.new("UIStroke", G2L["38f"]);
-G2L["391"]["Thickness"] = 0.8;
-G2L["391"]["Color"] = Color3.fromRGB(37, 25, 29);
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.KeybindsPage.Col1.Active KeybindsCard.UIPadding
-G2L["392"] = Instance.new("UIPadding", G2L["38f"]);
-G2L["392"]["PaddingTop"] = UDim.new(0, 11);
-G2L["392"]["PaddingRight"] = UDim.new(0, 12);
-G2L["392"]["PaddingLeft"] = UDim.new(0, 12);
-G2L["392"]["PaddingBottom"] = UDim.new(0, 13);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.WorldCard.ColorRow_Ambient.Swatches.Cyan
+G2L["390"] = Instance.new("TextButton", G2L["37f"]);
+G2L["390"]["AutoButtonColor"] = false;
+G2L["390"]["BackgroundColor3"] = Color3.fromRGB(65, 225, 209);
+G2L["390"]["Size"] = UDim2.new(0, 13, 0, 13);
+G2L["390"]["LayoutOrder"] = 6;
+G2L["390"]["Text"] = [[]];
+G2L["390"]["Name"] = [[Cyan]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.KeybindsPage.Col1.Active KeybindsCard.UIListLayout
-G2L["393"] = Instance.new("UIListLayout", G2L["38f"]);
-G2L["393"]["Padding"] = UDim.new(0, 10);
-G2L["393"]["SortOrder"] = Enum.SortOrder.LayoutOrder;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.WorldCard.ColorRow_Ambient.Swatches.Cyan.UICorner
+G2L["391"] = Instance.new("UICorner", G2L["390"]);
+G2L["391"]["CornerRadius"] = UDim.new(0, 4);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.KeybindsPage.Col1.Active KeybindsCard.Header
-G2L["394"] = Instance.new("Frame", G2L["38f"]);
-G2L["394"]["Active"] = true;
-G2L["394"]["Size"] = UDim2.new(1, 0, 0, 18);
-G2L["394"]["Name"] = [[Header]];
-G2L["394"]["BackgroundTransparency"] = 1;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.WorldCard.ColorRow_Ambient.Swatches.Cyan.SelStroke
+G2L["392"] = Instance.new("UIStroke", G2L["390"]);
+G2L["392"]["Transparency"] = 1;
+G2L["392"]["Thickness"] = 1.5;
+G2L["392"]["Color"] = Color3.fromRGB(236, 236, 236);
+G2L["392"]["Name"] = [[SelStroke]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.KeybindsPage.Col1.Active KeybindsCard.Header.Title
-G2L["395"] = Instance.new("TextLabel", G2L["394"]);
-G2L["395"]["TextSize"] = 12;
-G2L["395"]["TextXAlignment"] = Enum.TextXAlignment.Left;
-G2L["395"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["395"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
-G2L["395"]["BackgroundTransparency"] = 1;
-G2L["395"]["Size"] = UDim2.new(1, -20, 1, 0);
-G2L["395"]["Text"] = [[Active Keybinds]];
-G2L["395"]["Name"] = [[Title]];
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.WorldCard.ColorRow_Ambient.Swatches.Blue
+G2L["393"] = Instance.new("TextButton", G2L["37f"]);
+G2L["393"]["AutoButtonColor"] = false;
+G2L["393"]["BackgroundColor3"] = Color3.fromRGB(89, 149, 255);
+G2L["393"]["Size"] = UDim2.new(0, 13, 0, 13);
+G2L["393"]["LayoutOrder"] = 7;
+G2L["393"]["Text"] = [[]];
+G2L["393"]["Name"] = [[Blue]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.KeybindsPage.Col1.Active KeybindsCard.Header.Chevron
-G2L["396"] = Instance.new("TextLabel", G2L["394"]);
-G2L["396"]["TextSize"] = 14;
-G2L["396"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["396"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
-G2L["396"]["BackgroundTransparency"] = 1;
-G2L["396"]["Size"] = UDim2.new(0, 16, 0, 16);
-G2L["396"]["Text"] = [[▼]];
-G2L["396"]["Name"] = [[Chevron]];
-G2L["396"]["Position"] = UDim2.new(1, -22, 0.5, -8);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.WorldCard.ColorRow_Ambient.Swatches.Blue.UICorner
+G2L["394"] = Instance.new("UICorner", G2L["393"]);
+G2L["394"]["CornerRadius"] = UDim.new(0, 4);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.KeybindsPage.Col1.Active KeybindsCard.KeybindRowsHolder
-G2L["397"] = Instance.new("Frame", G2L["38f"]);
-G2L["397"]["AutomaticSize"] = Enum.AutomaticSize.Y;
-G2L["397"]["Size"] = UDim2.new(1, 0, 0, 0);
-G2L["397"]["Name"] = [[KeybindRowsHolder]];
-G2L["397"]["LayoutOrder"] = 1;
-G2L["397"]["BackgroundTransparency"] = 1;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.WorldCard.ColorRow_Ambient.Swatches.Blue.SelStroke
+G2L["395"] = Instance.new("UIStroke", G2L["393"]);
+G2L["395"]["Transparency"] = 1;
+G2L["395"]["Thickness"] = 1.5;
+G2L["395"]["Color"] = Color3.fromRGB(236, 236, 236);
+G2L["395"]["Name"] = [[SelStroke]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.KeybindsPage.Col1.Active KeybindsCard.KeybindRowsHolder.UIListLayout
-G2L["398"] = Instance.new("UIListLayout", G2L["397"]);
-G2L["398"]["Padding"] = UDim.new(0, 6);
-G2L["398"]["SortOrder"] = Enum.SortOrder.LayoutOrder;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.WorldCard.ColorRow_Ambient.Swatches.Pink
+G2L["396"] = Instance.new("TextButton", G2L["37f"]);
+G2L["396"]["AutoButtonColor"] = false;
+G2L["396"]["BackgroundColor3"] = Color3.fromRGB(255, 121, 191);
+G2L["396"]["Size"] = UDim2.new(0, 13, 0, 13);
+G2L["396"]["LayoutOrder"] = 8;
+G2L["396"]["Text"] = [[]];
+G2L["396"]["Name"] = [[Pink]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.KeybindsPage.Col2
-G2L["399"] = Instance.new("ScrollingFrame", G2L["382"]);
-G2L["399"]["CanvasSize"] = UDim2.new(0, 0, 0, 0);
-G2L["399"]["Name"] = [[Col2]];
-G2L["399"]["AutomaticCanvasSize"] = Enum.AutomaticSize.Y;
-G2L["399"]["Size"] = UDim2.new(0.485, 0, 1, 0);
-G2L["399"]["Position"] = UDim2.new(0.515, 0, 0, 0);
-G2L["399"]["ScrollBarThickness"] = 0;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.WorldCard.ColorRow_Ambient.Swatches.Pink.UICorner
+G2L["397"] = Instance.new("UICorner", G2L["396"]);
+G2L["397"]["CornerRadius"] = UDim.new(0, 4);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.WorldCard.ColorRow_Ambient.Swatches.Pink.SelStroke
+G2L["398"] = Instance.new("UIStroke", G2L["396"]);
+G2L["398"]["Transparency"] = 1;
+G2L["398"]["Thickness"] = 1.5;
+G2L["398"]["Color"] = Color3.fromRGB(236, 236, 236);
+G2L["398"]["Name"] = [[SelStroke]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.WorldCard.ColorRow_Outdoor Ambient
+G2L["399"] = Instance.new("Frame", G2L["358"]);
+G2L["399"]["Size"] = UDim2.new(1, 0, 0, 21);
+G2L["399"]["Name"] = [[ColorRow_Outdoor Ambient]];
+G2L["399"]["LayoutOrder"] = 5;
 G2L["399"]["BackgroundTransparency"] = 1;
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.KeybindsPage.Col2.UIListLayout
-G2L["39a"] = Instance.new("UIListLayout", G2L["399"]);
-G2L["39a"]["Padding"] = UDim.new(0, 12);
-G2L["39a"]["SortOrder"] = Enum.SortOrder.LayoutOrder;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.WorldCard.ColorRow_Outdoor Ambient.Title
+G2L["39a"] = Instance.new("TextLabel", G2L["399"]);
+G2L["39a"]["TextSize"] = 11;
+G2L["39a"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["39a"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["39a"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
+G2L["39a"]["BackgroundTransparency"] = 1;
+G2L["39a"]["Size"] = UDim2.new(0, 92, 1, 0);
+G2L["39a"]["Text"] = [[Outdoor Ambient]];
+G2L["39a"]["Name"] = [[Title]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage
-G2L["39b"] = Instance.new("Frame", G2L["9d"]);
-G2L["39b"]["Visible"] = false;
-G2L["39b"]["Size"] = UDim2.new(1, 0, 1, 0);
-G2L["39b"]["Name"] = [[AccountPage]];
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.WorldCard.ColorRow_Outdoor Ambient.Swatches
+G2L["39b"] = Instance.new("Frame", G2L["399"]);
+G2L["39b"]["AnchorPoint"] = Vector2.new(1, 0.5);
+G2L["39b"]["AutomaticSize"] = Enum.AutomaticSize.X;
+G2L["39b"]["Size"] = UDim2.new(0, 0, 0, 14);
+G2L["39b"]["Position"] = UDim2.new(1, 0, 0.5, 0);
+G2L["39b"]["Name"] = [[Swatches]];
 G2L["39b"]["BackgroundTransparency"] = 1;
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col1
-G2L["39c"] = Instance.new("ScrollingFrame", G2L["39b"]);
-G2L["39c"]["CanvasSize"] = UDim2.new(0, 0, 0, 0);
-G2L["39c"]["Name"] = [[Col1]];
-G2L["39c"]["AutomaticCanvasSize"] = Enum.AutomaticSize.Y;
-G2L["39c"]["Size"] = UDim2.new(0.485, 0, 1, 0);
-G2L["39c"]["ScrollBarThickness"] = 0;
-G2L["39c"]["BackgroundTransparency"] = 1;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.WorldCard.ColorRow_Outdoor Ambient.Swatches.UIListLayout
+G2L["39c"] = Instance.new("UIListLayout", G2L["39b"]);
+G2L["39c"]["Padding"] = UDim.new(0, 4);
+G2L["39c"]["VerticalAlignment"] = Enum.VerticalAlignment.Center;
+G2L["39c"]["SortOrder"] = Enum.SortOrder.LayoutOrder;
+G2L["39c"]["FillDirection"] = Enum.FillDirection.Horizontal;
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col1.UIListLayout
-G2L["39d"] = Instance.new("UIListLayout", G2L["39c"]);
-G2L["39d"]["Padding"] = UDim.new(0, 12);
-G2L["39d"]["SortOrder"] = Enum.SortOrder.LayoutOrder;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.WorldCard.ColorRow_Outdoor Ambient.Swatches.White
+G2L["39d"] = Instance.new("TextButton", G2L["39b"]);
+G2L["39d"]["AutoButtonColor"] = false;
+G2L["39d"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["39d"]["Size"] = UDim2.new(0, 13, 0, 13);
+G2L["39d"]["LayoutOrder"] = 1;
+G2L["39d"]["Text"] = [[]];
+G2L["39d"]["Name"] = [[White]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col1.Account InfoCard
-G2L["39e"] = Instance.new("Frame", G2L["39c"]);
-G2L["39e"]["BorderSizePixel"] = 0;
-G2L["39e"]["BackgroundColor3"] = Color3.fromRGB(19, 14, 17);
-G2L["39e"]["AutomaticSize"] = Enum.AutomaticSize.Y;
-G2L["39e"]["Size"] = UDim2.new(1, 0, 0, 0);
-G2L["39e"]["Name"] = [[Account InfoCard]];
-G2L["39e"]["LayoutOrder"] = 1;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.WorldCard.ColorRow_Outdoor Ambient.Swatches.White.UICorner
+G2L["39e"] = Instance.new("UICorner", G2L["39d"]);
+G2L["39e"]["CornerRadius"] = UDim.new(0, 4);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col1.Account InfoCard.UICorner
-G2L["39f"] = Instance.new("UICorner", G2L["39e"]);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.WorldCard.ColorRow_Outdoor Ambient.Swatches.White.SelStroke
+G2L["39f"] = Instance.new("UIStroke", G2L["39d"]);
+G2L["39f"]["Transparency"] = 1;
+G2L["39f"]["Thickness"] = 1.5;
+G2L["39f"]["Color"] = Color3.fromRGB(236, 236, 236);
+G2L["39f"]["Name"] = [[SelStroke]];
 
 
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col1.Account InfoCard.UIStroke
-G2L["3a0"] = Instance.new("UIStroke", G2L["39e"]);
-G2L["3a0"]["Thickness"] = 0.8;
-G2L["3a0"]["Color"] = Color3.fromRGB(37, 25, 29);
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col1.Account InfoCard.UIPadding
-G2L["3a1"] = Instance.new("UIPadding", G2L["39e"]);
-G2L["3a1"]["PaddingTop"] = UDim.new(0, 11);
-G2L["3a1"]["PaddingRight"] = UDim.new(0, 12);
-G2L["3a1"]["PaddingLeft"] = UDim.new(0, 12);
-G2L["3a1"]["PaddingBottom"] = UDim.new(0, 13);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.WorldCard.ColorRow_Outdoor Ambient.Swatches.Red
+G2L["3a0"] = Instance.new("TextButton", G2L["39b"]);
+G2L["3a0"]["AutoButtonColor"] = false;
+G2L["3a0"]["BackgroundColor3"] = Color3.fromRGB(247, 93, 83);
+G2L["3a0"]["Size"] = UDim2.new(0, 13, 0, 13);
+G2L["3a0"]["LayoutOrder"] = 2;
+G2L["3a0"]["Text"] = [[]];
+G2L["3a0"]["Name"] = [[Red]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col1.Account InfoCard.UIListLayout
-G2L["3a2"] = Instance.new("UIListLayout", G2L["39e"]);
-G2L["3a2"]["Padding"] = UDim.new(0, 10);
-G2L["3a2"]["SortOrder"] = Enum.SortOrder.LayoutOrder;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.WorldCard.ColorRow_Outdoor Ambient.Swatches.Red.UICorner
+G2L["3a1"] = Instance.new("UICorner", G2L["3a0"]);
+G2L["3a1"]["CornerRadius"] = UDim.new(0, 4);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col1.Account InfoCard.Header
-G2L["3a3"] = Instance.new("Frame", G2L["39e"]);
-G2L["3a3"]["Active"] = true;
-G2L["3a3"]["Size"] = UDim2.new(1, 0, 0, 18);
-G2L["3a3"]["Name"] = [[Header]];
-G2L["3a3"]["BackgroundTransparency"] = 1;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.WorldCard.ColorRow_Outdoor Ambient.Swatches.Red.SelStroke
+G2L["3a2"] = Instance.new("UIStroke", G2L["3a0"]);
+G2L["3a2"]["Transparency"] = 1;
+G2L["3a2"]["Thickness"] = 1.5;
+G2L["3a2"]["Color"] = Color3.fromRGB(236, 236, 236);
+G2L["3a2"]["Name"] = [[SelStroke]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col1.Account InfoCard.Header.Title
-G2L["3a4"] = Instance.new("TextLabel", G2L["3a3"]);
-G2L["3a4"]["TextSize"] = 12;
-G2L["3a4"]["TextXAlignment"] = Enum.TextXAlignment.Left;
-G2L["3a4"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["3a4"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
-G2L["3a4"]["BackgroundTransparency"] = 1;
-G2L["3a4"]["Size"] = UDim2.new(1, -20, 1, 0);
-G2L["3a4"]["Text"] = [[Account Info]];
-G2L["3a4"]["Name"] = [[Title]];
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.WorldCard.ColorRow_Outdoor Ambient.Swatches.Orange
+G2L["3a3"] = Instance.new("TextButton", G2L["39b"]);
+G2L["3a3"]["AutoButtonColor"] = false;
+G2L["3a3"]["BackgroundColor3"] = Color3.fromRGB(255, 153, 67);
+G2L["3a3"]["Size"] = UDim2.new(0, 13, 0, 13);
+G2L["3a3"]["LayoutOrder"] = 3;
+G2L["3a3"]["Text"] = [[]];
+G2L["3a3"]["Name"] = [[Orange]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col1.Account InfoCard.Header.Chevron
-G2L["3a5"] = Instance.new("TextLabel", G2L["3a3"]);
-G2L["3a5"]["TextSize"] = 14;
-G2L["3a5"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["3a5"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
-G2L["3a5"]["BackgroundTransparency"] = 1;
-G2L["3a5"]["Size"] = UDim2.new(0, 16, 0, 16);
-G2L["3a5"]["Text"] = [[▼]];
-G2L["3a5"]["Name"] = [[Chevron]];
-G2L["3a5"]["Position"] = UDim2.new(1, -22, 0.5, -8);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.WorldCard.ColorRow_Outdoor Ambient.Swatches.Orange.UICorner
+G2L["3a4"] = Instance.new("UICorner", G2L["3a3"]);
+G2L["3a4"]["CornerRadius"] = UDim.new(0, 4);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col1.Account InfoCard.AvatarWrap
-G2L["3a6"] = Instance.new("Frame", G2L["39e"]);
-G2L["3a6"]["Size"] = UDim2.new(1, 0, 0, 76);
-G2L["3a6"]["Name"] = [[AvatarWrap]];
-G2L["3a6"]["LayoutOrder"] = 1;
-G2L["3a6"]["BackgroundTransparency"] = 1;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.WorldCard.ColorRow_Outdoor Ambient.Swatches.Orange.SelStroke
+G2L["3a5"] = Instance.new("UIStroke", G2L["3a3"]);
+G2L["3a5"]["Transparency"] = 1;
+G2L["3a5"]["Thickness"] = 1.5;
+G2L["3a5"]["Color"] = Color3.fromRGB(236, 236, 236);
+G2L["3a5"]["Name"] = [[SelStroke]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col1.Account InfoCard.AvatarWrap.AvatarHolder
-G2L["3a7"] = Instance.new("Frame", G2L["3a6"]);
-G2L["3a7"]["BorderSizePixel"] = 0;
-G2L["3a7"]["BackgroundColor3"] = Color3.fromRGB(26, 19, 23);
-G2L["3a7"]["Size"] = UDim2.new(0, 72, 0, 72);
-G2L["3a7"]["Position"] = UDim2.new(0.5, -36, 0, 0);
-G2L["3a7"]["Name"] = [[AvatarHolder]];
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.WorldCard.ColorRow_Outdoor Ambient.Swatches.Yellow
+G2L["3a6"] = Instance.new("TextButton", G2L["39b"]);
+G2L["3a6"]["AutoButtonColor"] = false;
+G2L["3a6"]["BackgroundColor3"] = Color3.fromRGB(255, 215, 65);
+G2L["3a6"]["Size"] = UDim2.new(0, 13, 0, 13);
+G2L["3a6"]["LayoutOrder"] = 4;
+G2L["3a6"]["Text"] = [[]];
+G2L["3a6"]["Name"] = [[Yellow]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col1.Account InfoCard.AvatarWrap.AvatarHolder.UICorner
-G2L["3a8"] = Instance.new("UICorner", G2L["3a7"]);
-G2L["3a8"]["CornerRadius"] = UDim.new(0, 999);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.WorldCard.ColorRow_Outdoor Ambient.Swatches.Yellow.UICorner
+G2L["3a7"] = Instance.new("UICorner", G2L["3a6"]);
+G2L["3a7"]["CornerRadius"] = UDim.new(0, 4);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col1.Account InfoCard.AvatarWrap.AvatarHolder.UIStroke
-G2L["3a9"] = Instance.new("UIStroke", G2L["3a7"]);
-G2L["3a9"]["Thickness"] = 1.5;
-G2L["3a9"]["Color"] = Color3.fromRGB(171, 81, 83);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.WorldCard.ColorRow_Outdoor Ambient.Swatches.Yellow.SelStroke
+G2L["3a8"] = Instance.new("UIStroke", G2L["3a6"]);
+G2L["3a8"]["Transparency"] = 1;
+G2L["3a8"]["Thickness"] = 1.5;
+G2L["3a8"]["Color"] = Color3.fromRGB(236, 236, 236);
+G2L["3a8"]["Name"] = [[SelStroke]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col1.Account InfoCard.AvatarWrap.AvatarHolder.Avatar
-G2L["3aa"] = Instance.new("ImageLabel", G2L["3a7"]);
-G2L["3aa"]["ScaleType"] = Enum.ScaleType.Crop;
-G2L["3aa"]["Size"] = UDim2.new(1, -4, 1, -4);
-G2L["3aa"]["BackgroundTransparency"] = 1;
-G2L["3aa"]["Name"] = [[Avatar]];
-G2L["3aa"]["Position"] = UDim2.new(0, 2, 0, 2);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.WorldCard.ColorRow_Outdoor Ambient.Swatches.Green
+G2L["3a9"] = Instance.new("TextButton", G2L["39b"]);
+G2L["3a9"]["AutoButtonColor"] = false;
+G2L["3a9"]["BackgroundColor3"] = Color3.fromRGB(97, 215, 129);
+G2L["3a9"]["Size"] = UDim2.new(0, 13, 0, 13);
+G2L["3a9"]["LayoutOrder"] = 5;
+G2L["3a9"]["Text"] = [[]];
+G2L["3a9"]["Name"] = [[Green]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col1.Account InfoCard.AvatarWrap.AvatarHolder.Avatar.UICorner
-G2L["3ab"] = Instance.new("UICorner", G2L["3aa"]);
-G2L["3ab"]["CornerRadius"] = UDim.new(0, 999);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.WorldCard.ColorRow_Outdoor Ambient.Swatches.Green.UICorner
+G2L["3aa"] = Instance.new("UICorner", G2L["3a9"]);
+G2L["3aa"]["CornerRadius"] = UDim.new(0, 4);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col1.Account InfoCard.DisplayName
-G2L["3ac"] = Instance.new("TextLabel", G2L["39e"]);
-G2L["3ac"]["TextSize"] = 14;
-G2L["3ac"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["3ac"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
-G2L["3ac"]["BackgroundTransparency"] = 1;
-G2L["3ac"]["Size"] = UDim2.new(1, 0, 0, 18);
-G2L["3ac"]["Text"] = [[Display Name]];
-G2L["3ac"]["LayoutOrder"] = 2;
-G2L["3ac"]["Name"] = [[DisplayName]];
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.WorldCard.ColorRow_Outdoor Ambient.Swatches.Green.SelStroke
+G2L["3ab"] = Instance.new("UIStroke", G2L["3a9"]);
+G2L["3ab"]["Transparency"] = 1;
+G2L["3ab"]["Thickness"] = 1.5;
+G2L["3ab"]["Color"] = Color3.fromRGB(236, 236, 236);
+G2L["3ab"]["Name"] = [[SelStroke]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col1.Account InfoCard.Username
-G2L["3ad"] = Instance.new("TextLabel", G2L["39e"]);
-G2L["3ad"]["TextSize"] = 10;
-G2L["3ad"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
-G2L["3ad"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
-G2L["3ad"]["BackgroundTransparency"] = 1;
-G2L["3ad"]["Size"] = UDim2.new(1, 0, 0, 13);
-G2L["3ad"]["Text"] = [[@username]];
-G2L["3ad"]["LayoutOrder"] = 3;
-G2L["3ad"]["Name"] = [[Username]];
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.WorldCard.ColorRow_Outdoor Ambient.Swatches.Cyan
+G2L["3ac"] = Instance.new("TextButton", G2L["39b"]);
+G2L["3ac"]["AutoButtonColor"] = false;
+G2L["3ac"]["BackgroundColor3"] = Color3.fromRGB(65, 225, 209);
+G2L["3ac"]["Size"] = UDim2.new(0, 13, 0, 13);
+G2L["3ac"]["LayoutOrder"] = 6;
+G2L["3ac"]["Text"] = [[]];
+G2L["3ac"]["Name"] = [[Cyan]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col1.Account InfoCard.Divider
-G2L["3ae"] = Instance.new("Frame", G2L["39e"]);
-G2L["3ae"]["BorderSizePixel"] = 0;
-G2L["3ae"]["BackgroundColor3"] = Color3.fromRGB(37, 29, 33);
-G2L["3ae"]["Size"] = UDim2.new(1, 0, 0, 1);
-G2L["3ae"]["Name"] = [[Divider]];
-G2L["3ae"]["LayoutOrder"] = 4;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.WorldCard.ColorRow_Outdoor Ambient.Swatches.Cyan.UICorner
+G2L["3ad"] = Instance.new("UICorner", G2L["3ac"]);
+G2L["3ad"]["CornerRadius"] = UDim.new(0, 4);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col1.Account InfoCard.Info_Username
-G2L["3af"] = Instance.new("Frame", G2L["39e"]);
-G2L["3af"]["Size"] = UDim2.new(1, 0, 0, 16);
-G2L["3af"]["Name"] = [[Info_Username]];
-G2L["3af"]["LayoutOrder"] = 5;
-G2L["3af"]["BackgroundTransparency"] = 1;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.WorldCard.ColorRow_Outdoor Ambient.Swatches.Cyan.SelStroke
+G2L["3ae"] = Instance.new("UIStroke", G2L["3ac"]);
+G2L["3ae"]["Transparency"] = 1;
+G2L["3ae"]["Thickness"] = 1.5;
+G2L["3ae"]["Color"] = Color3.fromRGB(236, 236, 236);
+G2L["3ae"]["Name"] = [[SelStroke]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col1.Account InfoCard.Info_Username.Label
-G2L["3b0"] = Instance.new("TextLabel", G2L["3af"]);
-G2L["3b0"]["TextSize"] = 10;
-G2L["3b0"]["TextXAlignment"] = Enum.TextXAlignment.Left;
-G2L["3b0"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
-G2L["3b0"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
-G2L["3b0"]["BackgroundTransparency"] = 1;
-G2L["3b0"]["Size"] = UDim2.new(0.5, 0, 1, 0);
-G2L["3b0"]["Text"] = [[Username]];
-G2L["3b0"]["Name"] = [[Label]];
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.WorldCard.ColorRow_Outdoor Ambient.Swatches.Blue
+G2L["3af"] = Instance.new("TextButton", G2L["39b"]);
+G2L["3af"]["AutoButtonColor"] = false;
+G2L["3af"]["BackgroundColor3"] = Color3.fromRGB(89, 149, 255);
+G2L["3af"]["Size"] = UDim2.new(0, 13, 0, 13);
+G2L["3af"]["LayoutOrder"] = 7;
+G2L["3af"]["Text"] = [[]];
+G2L["3af"]["Name"] = [[Blue]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col1.Account InfoCard.Info_Username.Value
-G2L["3b1"] = Instance.new("TextLabel", G2L["3af"]);
-G2L["3b1"]["TextTruncate"] = Enum.TextTruncate.AtEnd;
-G2L["3b1"]["TextSize"] = 10;
-G2L["3b1"]["TextXAlignment"] = Enum.TextXAlignment.Right;
-G2L["3b1"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["3b1"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
-G2L["3b1"]["BackgroundTransparency"] = 1;
-G2L["3b1"]["Size"] = UDim2.new(0.5, 0, 1, 0);
-G2L["3b1"]["Text"] = [[username]];
-G2L["3b1"]["Name"] = [[Value]];
-G2L["3b1"]["Position"] = UDim2.new(0.5, 0, 0, 0);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.WorldCard.ColorRow_Outdoor Ambient.Swatches.Blue.UICorner
+G2L["3b0"] = Instance.new("UICorner", G2L["3af"]);
+G2L["3b0"]["CornerRadius"] = UDim.new(0, 4);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col1.Account InfoCard.Info_User ID
-G2L["3b2"] = Instance.new("Frame", G2L["39e"]);
-G2L["3b2"]["Size"] = UDim2.new(1, 0, 0, 16);
-G2L["3b2"]["Name"] = [[Info_User ID]];
-G2L["3b2"]["LayoutOrder"] = 6;
-G2L["3b2"]["BackgroundTransparency"] = 1;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.WorldCard.ColorRow_Outdoor Ambient.Swatches.Blue.SelStroke
+G2L["3b1"] = Instance.new("UIStroke", G2L["3af"]);
+G2L["3b1"]["Transparency"] = 1;
+G2L["3b1"]["Thickness"] = 1.5;
+G2L["3b1"]["Color"] = Color3.fromRGB(236, 236, 236);
+G2L["3b1"]["Name"] = [[SelStroke]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col1.Account InfoCard.Info_User ID.Label
-G2L["3b3"] = Instance.new("TextLabel", G2L["3b2"]);
-G2L["3b3"]["TextSize"] = 10;
-G2L["3b3"]["TextXAlignment"] = Enum.TextXAlignment.Left;
-G2L["3b3"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
-G2L["3b3"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
-G2L["3b3"]["BackgroundTransparency"] = 1;
-G2L["3b3"]["Size"] = UDim2.new(0.5, 0, 1, 0);
-G2L["3b3"]["Text"] = [[User ID]];
-G2L["3b3"]["Name"] = [[Label]];
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.WorldCard.ColorRow_Outdoor Ambient.Swatches.Pink
+G2L["3b2"] = Instance.new("TextButton", G2L["39b"]);
+G2L["3b2"]["AutoButtonColor"] = false;
+G2L["3b2"]["BackgroundColor3"] = Color3.fromRGB(255, 121, 191);
+G2L["3b2"]["Size"] = UDim2.new(0, 13, 0, 13);
+G2L["3b2"]["LayoutOrder"] = 8;
+G2L["3b2"]["Text"] = [[]];
+G2L["3b2"]["Name"] = [[Pink]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col1.Account InfoCard.Info_User ID.Value
-G2L["3b4"] = Instance.new("TextLabel", G2L["3b2"]);
-G2L["3b4"]["TextTruncate"] = Enum.TextTruncate.AtEnd;
-G2L["3b4"]["TextSize"] = 10;
-G2L["3b4"]["TextXAlignment"] = Enum.TextXAlignment.Right;
-G2L["3b4"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["3b4"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
-G2L["3b4"]["BackgroundTransparency"] = 1;
-G2L["3b4"]["Size"] = UDim2.new(0.5, 0, 1, 0);
-G2L["3b4"]["Text"] = [[0]];
-G2L["3b4"]["Name"] = [[Value]];
-G2L["3b4"]["Position"] = UDim2.new(0.5, 0, 0, 0);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.WorldCard.ColorRow_Outdoor Ambient.Swatches.Pink.UICorner
+G2L["3b3"] = Instance.new("UICorner", G2L["3b2"]);
+G2L["3b3"]["CornerRadius"] = UDim.new(0, 4);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col1.Account InfoCard.Info_Account Age
-G2L["3b5"] = Instance.new("Frame", G2L["39e"]);
-G2L["3b5"]["Size"] = UDim2.new(1, 0, 0, 16);
-G2L["3b5"]["Name"] = [[Info_Account Age]];
-G2L["3b5"]["LayoutOrder"] = 7;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.WorldCard.ColorRow_Outdoor Ambient.Swatches.Pink.SelStroke
+G2L["3b4"] = Instance.new("UIStroke", G2L["3b2"]);
+G2L["3b4"]["Transparency"] = 1;
+G2L["3b4"]["Thickness"] = 1.5;
+G2L["3b4"]["Color"] = Color3.fromRGB(236, 236, 236);
+G2L["3b4"]["Name"] = [[SelStroke]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.WorldCard.Toggle_Remove Textures
+G2L["3b5"] = Instance.new("Frame", G2L["358"]);
+G2L["3b5"]["Size"] = UDim2.new(1, 0, 0, 21);
+G2L["3b5"]["Name"] = [[Toggle_Remove Textures]];
+G2L["3b5"]["LayoutOrder"] = 6;
 G2L["3b5"]["BackgroundTransparency"] = 1;
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col1.Account InfoCard.Info_Account Age.Label
-G2L["3b6"] = Instance.new("TextLabel", G2L["3b5"]);
-G2L["3b6"]["TextSize"] = 10;
-G2L["3b6"]["TextXAlignment"] = Enum.TextXAlignment.Left;
-G2L["3b6"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
-G2L["3b6"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.WorldCard.Toggle_Remove Textures.AccentBar
+G2L["3b6"] = Instance.new("Frame", G2L["3b5"]);
+G2L["3b6"]["BorderSizePixel"] = 0;
+G2L["3b6"]["BackgroundColor3"] = Color3.fromRGB(247, 93, 83);
+G2L["3b6"]["Size"] = UDim2.new(0, 2, 1, -4);
+G2L["3b6"]["Position"] = UDim2.new(0, -12, 0, 2);
+G2L["3b6"]["Name"] = [[AccentBar]];
 G2L["3b6"]["BackgroundTransparency"] = 1;
-G2L["3b6"]["Size"] = UDim2.new(0.5, 0, 1, 0);
-G2L["3b6"]["Text"] = [[Account Age]];
-G2L["3b6"]["Name"] = [[Label]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col1.Account InfoCard.Info_Account Age.Value
-G2L["3b7"] = Instance.new("TextLabel", G2L["3b5"]);
-G2L["3b7"]["TextTruncate"] = Enum.TextTruncate.AtEnd;
-G2L["3b7"]["TextSize"] = 10;
-G2L["3b7"]["TextXAlignment"] = Enum.TextXAlignment.Right;
-G2L["3b7"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["3b7"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
-G2L["3b7"]["BackgroundTransparency"] = 1;
-G2L["3b7"]["Size"] = UDim2.new(0.5, 0, 1, 0);
-G2L["3b7"]["Text"] = [[0 days]];
-G2L["3b7"]["Name"] = [[Value]];
-G2L["3b7"]["Position"] = UDim2.new(0.5, 0, 0, 0);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.WorldCard.Toggle_Remove Textures.AccentBar.UICorner
+G2L["3b7"] = Instance.new("UICorner", G2L["3b6"]);
+G2L["3b7"]["CornerRadius"] = UDim.new(0, 999);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col1.Account InfoCard.Info_Created
-G2L["3b8"] = Instance.new("Frame", G2L["39e"]);
-G2L["3b8"]["Size"] = UDim2.new(1, 0, 0, 16);
-G2L["3b8"]["Name"] = [[Info_Created]];
-G2L["3b8"]["LayoutOrder"] = 8;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.WorldCard.Toggle_Remove Textures.TextContainer
+G2L["3b8"] = Instance.new("Frame", G2L["3b5"]);
+G2L["3b8"]["Size"] = UDim2.new(1, -80, 1, 0);
+G2L["3b8"]["Name"] = [[TextContainer]];
 G2L["3b8"]["BackgroundTransparency"] = 1;
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col1.Account InfoCard.Info_Created.Label
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.WorldCard.Toggle_Remove Textures.TextContainer.Title
 G2L["3b9"] = Instance.new("TextLabel", G2L["3b8"]);
-G2L["3b9"]["TextSize"] = 10;
+G2L["3b9"]["TextSize"] = 11;
 G2L["3b9"]["TextXAlignment"] = Enum.TextXAlignment.Left;
 G2L["3b9"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
-G2L["3b9"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
+G2L["3b9"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
 G2L["3b9"]["BackgroundTransparency"] = 1;
-G2L["3b9"]["Size"] = UDim2.new(0.5, 0, 1, 0);
-G2L["3b9"]["Text"] = [[Created]];
-G2L["3b9"]["Name"] = [[Label]];
+G2L["3b9"]["Size"] = UDim2.new(1, 0, 1, 0);
+G2L["3b9"]["Text"] = [[Remove Textures]];
+G2L["3b9"]["Name"] = [[Title]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col1.Account InfoCard.Info_Created.Value
-G2L["3ba"] = Instance.new("TextLabel", G2L["3b8"]);
-G2L["3ba"]["TextTruncate"] = Enum.TextTruncate.AtEnd;
-G2L["3ba"]["TextSize"] = 10;
-G2L["3ba"]["TextXAlignment"] = Enum.TextXAlignment.Right;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.WorldCard.Toggle_Remove Textures.KeyBadge
+G2L["3ba"] = Instance.new("TextButton", G2L["3b5"]);
+G2L["3ba"]["AutoButtonColor"] = false;
+G2L["3ba"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
+G2L["3ba"]["BackgroundColor3"] = Color3.fromRGB(26, 19, 23);
 G2L["3ba"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["3ba"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
-G2L["3ba"]["BackgroundTransparency"] = 1;
-G2L["3ba"]["Size"] = UDim2.new(0.5, 0, 1, 0);
-G2L["3ba"]["Text"] = [[-]];
-G2L["3ba"]["Name"] = [[Value]];
-G2L["3ba"]["Position"] = UDim2.new(0.5, 0, 0, 0);
+G2L["3ba"]["Size"] = UDim2.new(0, 24, 0, 14);
+G2L["3ba"]["Text"] = [[]];
+G2L["3ba"]["Name"] = [[KeyBadge]];
+G2L["3ba"]["Position"] = UDim2.new(1, -92, 0.5, -7);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col1.Account InfoCard.Info_Membership
-G2L["3bb"] = Instance.new("Frame", G2L["39e"]);
-G2L["3bb"]["Size"] = UDim2.new(1, 0, 0, 16);
-G2L["3bb"]["Name"] = [[Info_Membership]];
-G2L["3bb"]["LayoutOrder"] = 9;
-G2L["3bb"]["BackgroundTransparency"] = 1;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.WorldCard.Toggle_Remove Textures.KeyBadge.UICorner
+G2L["3bb"] = Instance.new("UICorner", G2L["3ba"]);
+G2L["3bb"]["CornerRadius"] = UDim.new(0, 3);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col1.Account InfoCard.Info_Membership.Label
-G2L["3bc"] = Instance.new("TextLabel", G2L["3bb"]);
-G2L["3bc"]["TextSize"] = 10;
-G2L["3bc"]["TextXAlignment"] = Enum.TextXAlignment.Left;
-G2L["3bc"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
-G2L["3bc"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
-G2L["3bc"]["BackgroundTransparency"] = 1;
-G2L["3bc"]["Size"] = UDim2.new(0.5, 0, 1, 0);
-G2L["3bc"]["Text"] = [[Membership]];
-G2L["3bc"]["Name"] = [[Label]];
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.WorldCard.Toggle_Remove Textures.KeyBadge.UIStroke
+G2L["3bc"] = Instance.new("UIStroke", G2L["3ba"]);
+G2L["3bc"]["Thickness"] = 0.8;
+G2L["3bc"]["Color"] = Color3.fromRGB(37, 25, 29);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col1.Account InfoCard.Info_Membership.Value
-G2L["3bd"] = Instance.new("TextLabel", G2L["3bb"]);
-G2L["3bd"]["TextTruncate"] = Enum.TextTruncate.AtEnd;
-G2L["3bd"]["TextSize"] = 10;
-G2L["3bd"]["TextXAlignment"] = Enum.TextXAlignment.Right;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.WorldCard.Toggle_Remove Textures.FavBtn
+G2L["3bd"] = Instance.new("TextButton", G2L["3b5"]);
+G2L["3bd"]["TextSize"] = 14;
+G2L["3bd"]["AutoButtonColor"] = false;
+G2L["3bd"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
 G2L["3bd"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["3bd"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
 G2L["3bd"]["BackgroundTransparency"] = 1;
-G2L["3bd"]["Size"] = UDim2.new(0.5, 0, 1, 0);
-G2L["3bd"]["Text"] = [[No]];
-G2L["3bd"]["Name"] = [[Value]];
-G2L["3bd"]["Position"] = UDim2.new(0.5, 0, 0, 0);
+G2L["3bd"]["Size"] = UDim2.new(0, 14, 0, 14);
+G2L["3bd"]["Text"] = [[☆]];
+G2L["3bd"]["Name"] = [[FavBtn]];
+G2L["3bd"]["Position"] = UDim2.new(1, -64, 0.5, -7);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col1.Account InfoCard.Info_Ping
-G2L["3be"] = Instance.new("Frame", G2L["39e"]);
-G2L["3be"]["Size"] = UDim2.new(1, 0, 0, 16);
-G2L["3be"]["Name"] = [[Info_Ping]];
-G2L["3be"]["LayoutOrder"] = 10;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.WorldCard.Toggle_Remove Textures.HelpBtn
+G2L["3be"] = Instance.new("TextButton", G2L["3b5"]);
+G2L["3be"]["TextSize"] = 11;
+G2L["3be"]["AutoButtonColor"] = false;
+G2L["3be"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
+G2L["3be"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
 G2L["3be"]["BackgroundTransparency"] = 1;
+G2L["3be"]["Size"] = UDim2.new(0, 14, 0, 14);
+G2L["3be"]["Text"] = [[?]];
+G2L["3be"]["Name"] = [[HelpBtn]];
+G2L["3be"]["Position"] = UDim2.new(1, -46, 0.5, -7);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col1.Account InfoCard.Info_Ping.Label
-G2L["3bf"] = Instance.new("TextLabel", G2L["3be"]);
-G2L["3bf"]["TextSize"] = 10;
-G2L["3bf"]["TextXAlignment"] = Enum.TextXAlignment.Left;
-G2L["3bf"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
-G2L["3bf"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
-G2L["3bf"]["BackgroundTransparency"] = 1;
-G2L["3bf"]["Size"] = UDim2.new(0.5, 0, 1, 0);
-G2L["3bf"]["Text"] = [[Ping]];
-G2L["3bf"]["Name"] = [[Label]];
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.WorldCard.Toggle_Remove Textures.Switch
+G2L["3bf"] = Instance.new("TextButton", G2L["3b5"]);
+G2L["3bf"]["AutoButtonColor"] = false;
+G2L["3bf"]["BackgroundColor3"] = Color3.fromRGB(37, 29, 33);
+G2L["3bf"]["Size"] = UDim2.new(0, 32, 0, 16);
+G2L["3bf"]["Text"] = [[]];
+G2L["3bf"]["Name"] = [[Switch]];
+G2L["3bf"]["Position"] = UDim2.new(1, -16, 0.5, -8);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col1.Account InfoCard.Info_Ping.Value
-G2L["3c0"] = Instance.new("TextLabel", G2L["3be"]);
-G2L["3c0"]["TextTruncate"] = Enum.TextTruncate.AtEnd;
-G2L["3c0"]["TextSize"] = 10;
-G2L["3c0"]["TextXAlignment"] = Enum.TextXAlignment.Right;
-G2L["3c0"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["3c0"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
-G2L["3c0"]["BackgroundTransparency"] = 1;
-G2L["3c0"]["Size"] = UDim2.new(0.5, 0, 1, 0);
-G2L["3c0"]["Text"] = [[0 ms]];
-G2L["3c0"]["Name"] = [[Value]];
-G2L["3c0"]["Position"] = UDim2.new(0.5, 0, 0, 0);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.WorldCard.Toggle_Remove Textures.Switch.UICorner
+G2L["3c0"] = Instance.new("UICorner", G2L["3bf"]);
+G2L["3c0"]["CornerRadius"] = UDim.new(0, 999);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col1.Account InfoCard.Info_Friends
-G2L["3c1"] = Instance.new("Frame", G2L["39e"]);
-G2L["3c1"]["Size"] = UDim2.new(1, 0, 0, 16);
-G2L["3c1"]["Name"] = [[Info_Friends]];
-G2L["3c1"]["LayoutOrder"] = 11;
-G2L["3c1"]["BackgroundTransparency"] = 1;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.WorldCard.Toggle_Remove Textures.Switch.Knob
+G2L["3c1"] = Instance.new("Frame", G2L["3bf"]);
+G2L["3c1"]["BorderSizePixel"] = 0;
+G2L["3c1"]["BackgroundColor3"] = Color3.fromRGB(79, 69, 74);
+G2L["3c1"]["Size"] = UDim2.new(0, 12, 0, 12);
+G2L["3c1"]["Position"] = UDim2.new(0, 2, 0.5, -6);
+G2L["3c1"]["Name"] = [[Knob]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col1.Account InfoCard.Info_Friends.Label
-G2L["3c2"] = Instance.new("TextLabel", G2L["3c1"]);
-G2L["3c2"]["TextSize"] = 10;
-G2L["3c2"]["TextXAlignment"] = Enum.TextXAlignment.Left;
-G2L["3c2"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
-G2L["3c2"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
-G2L["3c2"]["BackgroundTransparency"] = 1;
-G2L["3c2"]["Size"] = UDim2.new(0.5, 0, 1, 0);
-G2L["3c2"]["Text"] = [[Friends]];
-G2L["3c2"]["Name"] = [[Label]];
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.WorldCard.Toggle_Remove Textures.Switch.Knob.UICorner
+G2L["3c2"] = Instance.new("UICorner", G2L["3c1"]);
+G2L["3c2"]["CornerRadius"] = UDim.new(0, 999);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col1.Account InfoCard.Info_Friends.Value
-G2L["3c3"] = Instance.new("TextLabel", G2L["3c1"]);
-G2L["3c3"]["TextTruncate"] = Enum.TextTruncate.AtEnd;
-G2L["3c3"]["TextSize"] = 10;
-G2L["3c3"]["TextXAlignment"] = Enum.TextXAlignment.Right;
-G2L["3c3"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["3c3"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
-G2L["3c3"]["BackgroundTransparency"] = 1;
-G2L["3c3"]["Size"] = UDim2.new(0.5, 0, 1, 0);
-G2L["3c3"]["Text"] = [[?]];
-G2L["3c3"]["Name"] = [[Value]];
-G2L["3c3"]["Position"] = UDim2.new(0.5, 0, 0, 0);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.CrosshairCard
+G2L["3c3"] = Instance.new("Frame", G2L["206"]);
+G2L["3c3"]["BorderSizePixel"] = 0;
+G2L["3c3"]["BackgroundColor3"] = Color3.fromRGB(19, 14, 17);
+G2L["3c3"]["AutomaticSize"] = Enum.AutomaticSize.Y;
+G2L["3c3"]["Size"] = UDim2.new(1, 0, 0, 0);
+G2L["3c3"]["Name"] = [[CrosshairCard]];
+G2L["3c3"]["LayoutOrder"] = 5;
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col1.Account InfoCard.Info_Followers
-G2L["3c4"] = Instance.new("Frame", G2L["39e"]);
-G2L["3c4"]["Size"] = UDim2.new(1, 0, 0, 16);
-G2L["3c4"]["Name"] = [[Info_Followers]];
-G2L["3c4"]["LayoutOrder"] = 12;
-G2L["3c4"]["BackgroundTransparency"] = 1;
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col1.Account InfoCard.Info_Followers.Label
-G2L["3c5"] = Instance.new("TextLabel", G2L["3c4"]);
-G2L["3c5"]["TextSize"] = 10;
-G2L["3c5"]["TextXAlignment"] = Enum.TextXAlignment.Left;
-G2L["3c5"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
-G2L["3c5"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
-G2L["3c5"]["BackgroundTransparency"] = 1;
-G2L["3c5"]["Size"] = UDim2.new(0.5, 0, 1, 0);
-G2L["3c5"]["Text"] = [[Followers]];
-G2L["3c5"]["Name"] = [[Label]];
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col1.Account InfoCard.Info_Followers.Value
-G2L["3c6"] = Instance.new("TextLabel", G2L["3c4"]);
-G2L["3c6"]["TextTruncate"] = Enum.TextTruncate.AtEnd;
-G2L["3c6"]["TextSize"] = 10;
-G2L["3c6"]["TextXAlignment"] = Enum.TextXAlignment.Right;
-G2L["3c6"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["3c6"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
-G2L["3c6"]["BackgroundTransparency"] = 1;
-G2L["3c6"]["Size"] = UDim2.new(0.5, 0, 1, 0);
-G2L["3c6"]["Text"] = [[?]];
-G2L["3c6"]["Name"] = [[Value]];
-G2L["3c6"]["Position"] = UDim2.new(0.5, 0, 0, 0);
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col2
-G2L["3c7"] = Instance.new("ScrollingFrame", G2L["39b"]);
-G2L["3c7"]["CanvasSize"] = UDim2.new(0, 0, 0, 0);
-G2L["3c7"]["Name"] = [[Col2]];
-G2L["3c7"]["AutomaticCanvasSize"] = Enum.AutomaticSize.Y;
-G2L["3c7"]["Size"] = UDim2.new(0.485, 0, 1, 0);
-G2L["3c7"]["Position"] = UDim2.new(0.515, 0, 0, 0);
-G2L["3c7"]["ScrollBarThickness"] = 0;
-G2L["3c7"]["BackgroundTransparency"] = 1;
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col2.UIListLayout
-G2L["3c8"] = Instance.new("UIListLayout", G2L["3c7"]);
-G2L["3c8"]["Padding"] = UDim.new(0, 12);
-G2L["3c8"]["SortOrder"] = Enum.SortOrder.LayoutOrder;
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col2.SessionCard
-G2L["3c9"] = Instance.new("Frame", G2L["3c7"]);
-G2L["3c9"]["BorderSizePixel"] = 0;
-G2L["3c9"]["BackgroundColor3"] = Color3.fromRGB(19, 14, 17);
-G2L["3c9"]["AutomaticSize"] = Enum.AutomaticSize.Y;
-G2L["3c9"]["Size"] = UDim2.new(1, 0, 0, 0);
-G2L["3c9"]["Name"] = [[SessionCard]];
-G2L["3c9"]["LayoutOrder"] = 1;
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col2.SessionCard.UICorner
-G2L["3ca"] = Instance.new("UICorner", G2L["3c9"]);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.CrosshairCard.UICorner
+G2L["3c4"] = Instance.new("UICorner", G2L["3c3"]);
 
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col2.SessionCard.UIStroke
-G2L["3cb"] = Instance.new("UIStroke", G2L["3c9"]);
-G2L["3cb"]["Thickness"] = 0.8;
-G2L["3cb"]["Color"] = Color3.fromRGB(37, 25, 29);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.CrosshairCard.UIStroke
+G2L["3c5"] = Instance.new("UIStroke", G2L["3c3"]);
+G2L["3c5"]["Thickness"] = 0.8;
+G2L["3c5"]["Color"] = Color3.fromRGB(37, 25, 29);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col2.SessionCard.UIPadding
-G2L["3cc"] = Instance.new("UIPadding", G2L["3c9"]);
-G2L["3cc"]["PaddingTop"] = UDim.new(0, 11);
-G2L["3cc"]["PaddingRight"] = UDim.new(0, 12);
-G2L["3cc"]["PaddingLeft"] = UDim.new(0, 12);
-G2L["3cc"]["PaddingBottom"] = UDim.new(0, 13);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.CrosshairCard.UIPadding
+G2L["3c6"] = Instance.new("UIPadding", G2L["3c3"]);
+G2L["3c6"]["PaddingTop"] = UDim.new(0, 11);
+G2L["3c6"]["PaddingRight"] = UDim.new(0, 12);
+G2L["3c6"]["PaddingLeft"] = UDim.new(0, 12);
+G2L["3c6"]["PaddingBottom"] = UDim.new(0, 13);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col2.SessionCard.UIListLayout
-G2L["3cd"] = Instance.new("UIListLayout", G2L["3c9"]);
-G2L["3cd"]["Padding"] = UDim.new(0, 10);
-G2L["3cd"]["SortOrder"] = Enum.SortOrder.LayoutOrder;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.CrosshairCard.UIListLayout
+G2L["3c7"] = Instance.new("UIListLayout", G2L["3c3"]);
+G2L["3c7"]["Padding"] = UDim.new(0, 10);
+G2L["3c7"]["SortOrder"] = Enum.SortOrder.LayoutOrder;
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col2.SessionCard.Header
-G2L["3ce"] = Instance.new("Frame", G2L["3c9"]);
-G2L["3ce"]["Active"] = true;
-G2L["3ce"]["Size"] = UDim2.new(1, 0, 0, 18);
-G2L["3ce"]["Name"] = [[Header]];
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.CrosshairCard.Header
+G2L["3c8"] = Instance.new("Frame", G2L["3c3"]);
+G2L["3c8"]["Active"] = true;
+G2L["3c8"]["Size"] = UDim2.new(1, 0, 0, 18);
+G2L["3c8"]["Name"] = [[Header]];
+G2L["3c8"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.CrosshairCard.Header.Title
+G2L["3c9"] = Instance.new("TextLabel", G2L["3c8"]);
+G2L["3c9"]["TextSize"] = 12;
+G2L["3c9"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["3c9"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["3c9"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
+G2L["3c9"]["BackgroundTransparency"] = 1;
+G2L["3c9"]["Size"] = UDim2.new(1, -20, 1, 0);
+G2L["3c9"]["Text"] = [[Crosshair]];
+G2L["3c9"]["Name"] = [[Title]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.CrosshairCard.Header.Chevron
+G2L["3ca"] = Instance.new("TextLabel", G2L["3c8"]);
+G2L["3ca"]["TextSize"] = 14;
+G2L["3ca"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["3ca"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
+G2L["3ca"]["BackgroundTransparency"] = 1;
+G2L["3ca"]["Size"] = UDim2.new(0, 16, 0, 16);
+G2L["3ca"]["Text"] = [[▼]];
+G2L["3ca"]["Name"] = [[Chevron]];
+G2L["3ca"]["Position"] = UDim2.new(1, -22, 0.5, -8);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.CrosshairCard.Toggle_Crosshair
+G2L["3cb"] = Instance.new("Frame", G2L["3c3"]);
+G2L["3cb"]["Size"] = UDim2.new(1, 0, 0, 21);
+G2L["3cb"]["Name"] = [[Toggle_Crosshair]];
+G2L["3cb"]["LayoutOrder"] = 1;
+G2L["3cb"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.CrosshairCard.Toggle_Crosshair.AccentBar
+G2L["3cc"] = Instance.new("Frame", G2L["3cb"]);
+G2L["3cc"]["BorderSizePixel"] = 0;
+G2L["3cc"]["BackgroundColor3"] = Color3.fromRGB(247, 93, 83);
+G2L["3cc"]["Size"] = UDim2.new(0, 2, 1, -4);
+G2L["3cc"]["Position"] = UDim2.new(0, -12, 0, 2);
+G2L["3cc"]["Name"] = [[AccentBar]];
+G2L["3cc"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.CrosshairCard.Toggle_Crosshair.AccentBar.UICorner
+G2L["3cd"] = Instance.new("UICorner", G2L["3cc"]);
+G2L["3cd"]["CornerRadius"] = UDim.new(0, 999);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.CrosshairCard.Toggle_Crosshair.TextContainer
+G2L["3ce"] = Instance.new("Frame", G2L["3cb"]);
+G2L["3ce"]["Size"] = UDim2.new(1, -80, 1, 0);
+G2L["3ce"]["Name"] = [[TextContainer]];
 G2L["3ce"]["BackgroundTransparency"] = 1;
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col2.SessionCard.Header.Title
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.CrosshairCard.Toggle_Crosshair.TextContainer.Title
 G2L["3cf"] = Instance.new("TextLabel", G2L["3ce"]);
-G2L["3cf"]["TextSize"] = 12;
+G2L["3cf"]["TextSize"] = 11;
 G2L["3cf"]["TextXAlignment"] = Enum.TextXAlignment.Left;
-G2L["3cf"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["3cf"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
 G2L["3cf"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
 G2L["3cf"]["BackgroundTransparency"] = 1;
-G2L["3cf"]["Size"] = UDim2.new(1, -20, 1, 0);
-G2L["3cf"]["Text"] = [[Session]];
+G2L["3cf"]["Size"] = UDim2.new(1, 0, 1, 0);
+G2L["3cf"]["Text"] = [[Crosshair]];
 G2L["3cf"]["Name"] = [[Title]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col2.SessionCard.Header.Chevron
-G2L["3d0"] = Instance.new("TextLabel", G2L["3ce"]);
-G2L["3d0"]["TextSize"] = 14;
-G2L["3d0"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.CrosshairCard.Toggle_Crosshair.KeyBadge
+G2L["3d0"] = Instance.new("TextButton", G2L["3cb"]);
+G2L["3d0"]["AutoButtonColor"] = false;
 G2L["3d0"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
-G2L["3d0"]["BackgroundTransparency"] = 1;
-G2L["3d0"]["Size"] = UDim2.new(0, 16, 0, 16);
-G2L["3d0"]["Text"] = [[▼]];
-G2L["3d0"]["Name"] = [[Chevron]];
-G2L["3d0"]["Position"] = UDim2.new(1, -22, 0.5, -8);
+G2L["3d0"]["BackgroundColor3"] = Color3.fromRGB(26, 19, 23);
+G2L["3d0"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["3d0"]["Size"] = UDim2.new(0, 24, 0, 14);
+G2L["3d0"]["Text"] = [[]];
+G2L["3d0"]["Name"] = [[KeyBadge]];
+G2L["3d0"]["Position"] = UDim2.new(1, -92, 0.5, -7);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col2.SessionCard.Info_Uptime
-G2L["3d1"] = Instance.new("Frame", G2L["3c9"]);
-G2L["3d1"]["Size"] = UDim2.new(1, 0, 0, 16);
-G2L["3d1"]["Name"] = [[Info_Uptime]];
-G2L["3d1"]["LayoutOrder"] = 1;
-G2L["3d1"]["BackgroundTransparency"] = 1;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.CrosshairCard.Toggle_Crosshair.KeyBadge.UICorner
+G2L["3d1"] = Instance.new("UICorner", G2L["3d0"]);
+G2L["3d1"]["CornerRadius"] = UDim.new(0, 3);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col2.SessionCard.Info_Uptime.Label
-G2L["3d2"] = Instance.new("TextLabel", G2L["3d1"]);
-G2L["3d2"]["TextSize"] = 10;
-G2L["3d2"]["TextXAlignment"] = Enum.TextXAlignment.Left;
-G2L["3d2"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
-G2L["3d2"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
-G2L["3d2"]["BackgroundTransparency"] = 1;
-G2L["3d2"]["Size"] = UDim2.new(0.5, 0, 1, 0);
-G2L["3d2"]["Text"] = [[Uptime]];
-G2L["3d2"]["Name"] = [[Label]];
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.CrosshairCard.Toggle_Crosshair.KeyBadge.UIStroke
+G2L["3d2"] = Instance.new("UIStroke", G2L["3d0"]);
+G2L["3d2"]["Thickness"] = 0.8;
+G2L["3d2"]["Color"] = Color3.fromRGB(37, 25, 29);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col2.SessionCard.Info_Uptime.Value
-G2L["3d3"] = Instance.new("TextLabel", G2L["3d1"]);
-G2L["3d3"]["TextTruncate"] = Enum.TextTruncate.AtEnd;
-G2L["3d3"]["TextSize"] = 10;
-G2L["3d3"]["TextXAlignment"] = Enum.TextXAlignment.Right;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.CrosshairCard.Toggle_Crosshair.FavBtn
+G2L["3d3"] = Instance.new("TextButton", G2L["3cb"]);
+G2L["3d3"]["TextSize"] = 14;
+G2L["3d3"]["AutoButtonColor"] = false;
+G2L["3d3"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
 G2L["3d3"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["3d3"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
 G2L["3d3"]["BackgroundTransparency"] = 1;
-G2L["3d3"]["Size"] = UDim2.new(0.5, 0, 1, 0);
-G2L["3d3"]["Text"] = [[00:00:00]];
-G2L["3d3"]["Name"] = [[Value]];
-G2L["3d3"]["Position"] = UDim2.new(0.5, 0, 0, 0);
+G2L["3d3"]["Size"] = UDim2.new(0, 14, 0, 14);
+G2L["3d3"]["Text"] = [[☆]];
+G2L["3d3"]["Name"] = [[FavBtn]];
+G2L["3d3"]["Position"] = UDim2.new(1, -64, 0.5, -7);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col2.SessionCard.Info_Place ID
-G2L["3d4"] = Instance.new("Frame", G2L["3c9"]);
-G2L["3d4"]["Size"] = UDim2.new(1, 0, 0, 16);
-G2L["3d4"]["Name"] = [[Info_Place ID]];
-G2L["3d4"]["LayoutOrder"] = 2;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.CrosshairCard.Toggle_Crosshair.HelpBtn
+G2L["3d4"] = Instance.new("TextButton", G2L["3cb"]);
+G2L["3d4"]["TextSize"] = 11;
+G2L["3d4"]["AutoButtonColor"] = false;
+G2L["3d4"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
+G2L["3d4"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
 G2L["3d4"]["BackgroundTransparency"] = 1;
+G2L["3d4"]["Size"] = UDim2.new(0, 14, 0, 14);
+G2L["3d4"]["Text"] = [[?]];
+G2L["3d4"]["Name"] = [[HelpBtn]];
+G2L["3d4"]["Position"] = UDim2.new(1, -46, 0.5, -7);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col2.SessionCard.Info_Place ID.Label
-G2L["3d5"] = Instance.new("TextLabel", G2L["3d4"]);
-G2L["3d5"]["TextSize"] = 10;
-G2L["3d5"]["TextXAlignment"] = Enum.TextXAlignment.Left;
-G2L["3d5"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
-G2L["3d5"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
-G2L["3d5"]["BackgroundTransparency"] = 1;
-G2L["3d5"]["Size"] = UDim2.new(0.5, 0, 1, 0);
-G2L["3d5"]["Text"] = [[Place ID]];
-G2L["3d5"]["Name"] = [[Label]];
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.CrosshairCard.Toggle_Crosshair.Switch
+G2L["3d5"] = Instance.new("TextButton", G2L["3cb"]);
+G2L["3d5"]["AutoButtonColor"] = false;
+G2L["3d5"]["BackgroundColor3"] = Color3.fromRGB(37, 29, 33);
+G2L["3d5"]["Size"] = UDim2.new(0, 32, 0, 16);
+G2L["3d5"]["Text"] = [[]];
+G2L["3d5"]["Name"] = [[Switch]];
+G2L["3d5"]["Position"] = UDim2.new(1, -16, 0.5, -8);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col2.SessionCard.Info_Place ID.Value
-G2L["3d6"] = Instance.new("TextLabel", G2L["3d4"]);
-G2L["3d6"]["TextTruncate"] = Enum.TextTruncate.AtEnd;
-G2L["3d6"]["TextSize"] = 10;
-G2L["3d6"]["TextXAlignment"] = Enum.TextXAlignment.Right;
-G2L["3d6"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["3d6"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
-G2L["3d6"]["BackgroundTransparency"] = 1;
-G2L["3d6"]["Size"] = UDim2.new(0.5, 0, 1, 0);
-G2L["3d6"]["Text"] = [[0]];
-G2L["3d6"]["Name"] = [[Value]];
-G2L["3d6"]["Position"] = UDim2.new(0.5, 0, 0, 0);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.CrosshairCard.Toggle_Crosshair.Switch.UICorner
+G2L["3d6"] = Instance.new("UICorner", G2L["3d5"]);
+G2L["3d6"]["CornerRadius"] = UDim.new(0, 999);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col2.SessionCard.Info_Job ID
-G2L["3d7"] = Instance.new("Frame", G2L["3c9"]);
-G2L["3d7"]["Size"] = UDim2.new(1, 0, 0, 16);
-G2L["3d7"]["Name"] = [[Info_Job ID]];
-G2L["3d7"]["LayoutOrder"] = 3;
-G2L["3d7"]["BackgroundTransparency"] = 1;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.CrosshairCard.Toggle_Crosshair.Switch.Knob
+G2L["3d7"] = Instance.new("Frame", G2L["3d5"]);
+G2L["3d7"]["BorderSizePixel"] = 0;
+G2L["3d7"]["BackgroundColor3"] = Color3.fromRGB(79, 69, 74);
+G2L["3d7"]["Size"] = UDim2.new(0, 12, 0, 12);
+G2L["3d7"]["Position"] = UDim2.new(0, 2, 0.5, -6);
+G2L["3d7"]["Name"] = [[Knob]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col2.SessionCard.Info_Job ID.Label
-G2L["3d8"] = Instance.new("TextLabel", G2L["3d7"]);
-G2L["3d8"]["TextSize"] = 10;
-G2L["3d8"]["TextXAlignment"] = Enum.TextXAlignment.Left;
-G2L["3d8"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
-G2L["3d8"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
-G2L["3d8"]["BackgroundTransparency"] = 1;
-G2L["3d8"]["Size"] = UDim2.new(0.5, 0, 1, 0);
-G2L["3d8"]["Text"] = [[Job ID]];
-G2L["3d8"]["Name"] = [[Label]];
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.CrosshairCard.Toggle_Crosshair.Switch.Knob.UICorner
+G2L["3d8"] = Instance.new("UICorner", G2L["3d7"]);
+G2L["3d8"]["CornerRadius"] = UDim.new(0, 999);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col2.SessionCard.Info_Job ID.Value
-G2L["3d9"] = Instance.new("TextLabel", G2L["3d7"]);
-G2L["3d9"]["TextTruncate"] = Enum.TextTruncate.AtEnd;
-G2L["3d9"]["TextSize"] = 10;
-G2L["3d9"]["TextXAlignment"] = Enum.TextXAlignment.Right;
-G2L["3d9"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["3d9"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.CrosshairCard.Selector_Crosshair Style
+G2L["3d9"] = Instance.new("Frame", G2L["3c3"]);
+G2L["3d9"]["Size"] = UDim2.new(1, 0, 0, 21);
+G2L["3d9"]["Name"] = [[Selector_Crosshair Style]];
+G2L["3d9"]["LayoutOrder"] = 2;
 G2L["3d9"]["BackgroundTransparency"] = 1;
-G2L["3d9"]["Size"] = UDim2.new(0.5, 0, 1, 0);
-G2L["3d9"]["Text"] = [[-]];
-G2L["3d9"]["Name"] = [[Value]];
-G2L["3d9"]["Position"] = UDim2.new(0.5, 0, 0, 0);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col2.CreditsCard
-G2L["3da"] = Instance.new("Frame", G2L["3c7"]);
-G2L["3da"]["BorderSizePixel"] = 0;
-G2L["3da"]["BackgroundColor3"] = Color3.fromRGB(19, 14, 17);
-G2L["3da"]["AutomaticSize"] = Enum.AutomaticSize.Y;
-G2L["3da"]["Size"] = UDim2.new(1, 0, 0, 0);
-G2L["3da"]["Name"] = [[CreditsCard]];
-G2L["3da"]["LayoutOrder"] = 2;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.CrosshairCard.Selector_Crosshair Style.Title
+G2L["3da"] = Instance.new("TextLabel", G2L["3d9"]);
+G2L["3da"]["TextSize"] = 11;
+G2L["3da"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["3da"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
+G2L["3da"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
+G2L["3da"]["BackgroundTransparency"] = 1;
+G2L["3da"]["Size"] = UDim2.new(1, -110, 1, 0);
+G2L["3da"]["Text"] = [[Crosshair Style]];
+G2L["3da"]["Name"] = [[Title]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col2.CreditsCard.UICorner
-G2L["3db"] = Instance.new("UICorner", G2L["3da"]);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.CrosshairCard.Selector_Crosshair Style.SelectBtn
+G2L["3db"] = Instance.new("TextButton", G2L["3d9"]);
+G2L["3db"]["AutoButtonColor"] = false;
+G2L["3db"]["BackgroundColor3"] = Color3.fromRGB(26, 19, 23);
+G2L["3db"]["Size"] = UDim2.new(0, 100, 0, 17);
+G2L["3db"]["Text"] = [[]];
+G2L["3db"]["Name"] = [[SelectBtn]];
+G2L["3db"]["Position"] = UDim2.new(1, -100, 0.5, -8);
 
 
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col2.CreditsCard.UIStroke
-G2L["3dc"] = Instance.new("UIStroke", G2L["3da"]);
-G2L["3dc"]["Thickness"] = 0.8;
-G2L["3dc"]["Color"] = Color3.fromRGB(37, 25, 29);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.CrosshairCard.Selector_Crosshair Style.SelectBtn.UICorner
+G2L["3dc"] = Instance.new("UICorner", G2L["3db"]);
+G2L["3dc"]["CornerRadius"] = UDim.new(0, 4);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col2.CreditsCard.UIPadding
-G2L["3dd"] = Instance.new("UIPadding", G2L["3da"]);
-G2L["3dd"]["PaddingTop"] = UDim.new(0, 11);
-G2L["3dd"]["PaddingRight"] = UDim.new(0, 12);
-G2L["3dd"]["PaddingLeft"] = UDim.new(0, 12);
-G2L["3dd"]["PaddingBottom"] = UDim.new(0, 13);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.CrosshairCard.Selector_Crosshair Style.SelectBtn.UIStroke
+G2L["3dd"] = Instance.new("UIStroke", G2L["3db"]);
+G2L["3dd"]["Thickness"] = 0.8;
+G2L["3dd"]["Color"] = Color3.fromRGB(37, 25, 29);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col2.CreditsCard.UIListLayout
-G2L["3de"] = Instance.new("UIListLayout", G2L["3da"]);
-G2L["3de"]["Padding"] = UDim.new(0, 10);
-G2L["3de"]["SortOrder"] = Enum.SortOrder.LayoutOrder;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.CrosshairCard.Selector_Crosshair Style.SelectBtn.Label
+G2L["3de"] = Instance.new("TextLabel", G2L["3db"]);
+G2L["3de"]["TextSize"] = 9;
+G2L["3de"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["3de"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["3de"]["TextColor3"] = Color3.fromRGB(247, 93, 83);
+G2L["3de"]["BackgroundTransparency"] = 1;
+G2L["3de"]["Size"] = UDim2.new(1, -16, 1, 0);
+G2L["3de"]["Text"] = [[]];
+G2L["3de"]["Name"] = [[Label]];
+G2L["3de"]["Position"] = UDim2.new(0, 8, 0, 0);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col2.CreditsCard.Header
-G2L["3df"] = Instance.new("Frame", G2L["3da"]);
-G2L["3df"]["Active"] = true;
-G2L["3df"]["Size"] = UDim2.new(1, 0, 0, 18);
-G2L["3df"]["Name"] = [[Header]];
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.CrosshairCard.ColorRow_Crosshair
+G2L["3df"] = Instance.new("Frame", G2L["3c3"]);
+G2L["3df"]["Size"] = UDim2.new(1, 0, 0, 21);
+G2L["3df"]["Name"] = [[ColorRow_Crosshair]];
+G2L["3df"]["LayoutOrder"] = 3;
 G2L["3df"]["BackgroundTransparency"] = 1;
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col2.CreditsCard.Header.Title
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.CrosshairCard.ColorRow_Crosshair.Title
 G2L["3e0"] = Instance.new("TextLabel", G2L["3df"]);
-G2L["3e0"]["TextSize"] = 12;
+G2L["3e0"]["TextSize"] = 11;
 G2L["3e0"]["TextXAlignment"] = Enum.TextXAlignment.Left;
-G2L["3e0"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["3e0"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
 G2L["3e0"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
 G2L["3e0"]["BackgroundTransparency"] = 1;
-G2L["3e0"]["Size"] = UDim2.new(1, -20, 1, 0);
-G2L["3e0"]["Text"] = [[Credits]];
+G2L["3e0"]["Size"] = UDim2.new(0, 92, 1, 0);
+G2L["3e0"]["Text"] = [[Crosshair Color]];
 G2L["3e0"]["Name"] = [[Title]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col2.CreditsCard.Header.Chevron
-G2L["3e1"] = Instance.new("TextLabel", G2L["3df"]);
-G2L["3e1"]["TextSize"] = 14;
-G2L["3e1"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["3e1"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.CrosshairCard.ColorRow_Crosshair.Swatches
+G2L["3e1"] = Instance.new("Frame", G2L["3df"]);
+G2L["3e1"]["AnchorPoint"] = Vector2.new(1, 0.5);
+G2L["3e1"]["AutomaticSize"] = Enum.AutomaticSize.X;
+G2L["3e1"]["Size"] = UDim2.new(0, 0, 0, 14);
+G2L["3e1"]["Position"] = UDim2.new(1, 0, 0.5, 0);
+G2L["3e1"]["Name"] = [[Swatches]];
 G2L["3e1"]["BackgroundTransparency"] = 1;
-G2L["3e1"]["Size"] = UDim2.new(0, 16, 0, 16);
-G2L["3e1"]["Text"] = [[▼]];
-G2L["3e1"]["Name"] = [[Chevron]];
-G2L["3e1"]["Position"] = UDim2.new(1, -22, 0.5, -8);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col2.CreditsCard.Info_Made by
-G2L["3e2"] = Instance.new("Frame", G2L["3da"]);
-G2L["3e2"]["Size"] = UDim2.new(1, 0, 0, 16);
-G2L["3e2"]["Name"] = [[Info_Made by]];
-G2L["3e2"]["LayoutOrder"] = 1;
-G2L["3e2"]["BackgroundTransparency"] = 1;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.CrosshairCard.ColorRow_Crosshair.Swatches.UIListLayout
+G2L["3e2"] = Instance.new("UIListLayout", G2L["3e1"]);
+G2L["3e2"]["Padding"] = UDim.new(0, 4);
+G2L["3e2"]["VerticalAlignment"] = Enum.VerticalAlignment.Center;
+G2L["3e2"]["SortOrder"] = Enum.SortOrder.LayoutOrder;
+G2L["3e2"]["FillDirection"] = Enum.FillDirection.Horizontal;
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col2.CreditsCard.Info_Made by.Label
-G2L["3e3"] = Instance.new("TextLabel", G2L["3e2"]);
-G2L["3e3"]["TextSize"] = 10;
-G2L["3e3"]["TextXAlignment"] = Enum.TextXAlignment.Left;
-G2L["3e3"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
-G2L["3e3"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
-G2L["3e3"]["BackgroundTransparency"] = 1;
-G2L["3e3"]["Size"] = UDim2.new(0.5, 0, 1, 0);
-G2L["3e3"]["Text"] = [[Made by]];
-G2L["3e3"]["Name"] = [[Label]];
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.CrosshairCard.ColorRow_Crosshair.Swatches.White
+G2L["3e3"] = Instance.new("TextButton", G2L["3e1"]);
+G2L["3e3"]["AutoButtonColor"] = false;
+G2L["3e3"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["3e3"]["Size"] = UDim2.new(0, 13, 0, 13);
+G2L["3e3"]["LayoutOrder"] = 1;
+G2L["3e3"]["Text"] = [[]];
+G2L["3e3"]["Name"] = [[White]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col2.CreditsCard.Info_Made by.Value
-G2L["3e4"] = Instance.new("TextLabel", G2L["3e2"]);
-G2L["3e4"]["TextTruncate"] = Enum.TextTruncate.AtEnd;
-G2L["3e4"]["TextSize"] = 10;
-G2L["3e4"]["TextXAlignment"] = Enum.TextXAlignment.Right;
-G2L["3e4"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["3e4"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
-G2L["3e4"]["BackgroundTransparency"] = 1;
-G2L["3e4"]["Size"] = UDim2.new(0.5, 0, 1, 0);
-G2L["3e4"]["Text"] = [[juicovss]];
-G2L["3e4"]["Name"] = [[Value]];
-G2L["3e4"]["Position"] = UDim2.new(0.5, 0, 0, 0);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.CrosshairCard.ColorRow_Crosshair.Swatches.White.UICorner
+G2L["3e4"] = Instance.new("UICorner", G2L["3e3"]);
+G2L["3e4"]["CornerRadius"] = UDim.new(0, 4);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col2.CreditsCard.Info_Roblox
-G2L["3e5"] = Instance.new("Frame", G2L["3da"]);
-G2L["3e5"]["Size"] = UDim2.new(1, 0, 0, 16);
-G2L["3e5"]["Name"] = [[Info_Roblox]];
-G2L["3e5"]["LayoutOrder"] = 2;
-G2L["3e5"]["BackgroundTransparency"] = 1;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.CrosshairCard.ColorRow_Crosshair.Swatches.White.SelStroke
+G2L["3e5"] = Instance.new("UIStroke", G2L["3e3"]);
+G2L["3e5"]["Transparency"] = 1;
+G2L["3e5"]["Thickness"] = 1.5;
+G2L["3e5"]["Color"] = Color3.fromRGB(236, 236, 236);
+G2L["3e5"]["Name"] = [[SelStroke]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col2.CreditsCard.Info_Roblox.Label
-G2L["3e6"] = Instance.new("TextLabel", G2L["3e5"]);
-G2L["3e6"]["TextSize"] = 10;
-G2L["3e6"]["TextXAlignment"] = Enum.TextXAlignment.Left;
-G2L["3e6"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
-G2L["3e6"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
-G2L["3e6"]["BackgroundTransparency"] = 1;
-G2L["3e6"]["Size"] = UDim2.new(0.5, 0, 1, 0);
-G2L["3e6"]["Text"] = [[Roblox]];
-G2L["3e6"]["Name"] = [[Label]];
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.CrosshairCard.ColorRow_Crosshair.Swatches.Red
+G2L["3e6"] = Instance.new("TextButton", G2L["3e1"]);
+G2L["3e6"]["AutoButtonColor"] = false;
+G2L["3e6"]["BackgroundColor3"] = Color3.fromRGB(247, 93, 83);
+G2L["3e6"]["Size"] = UDim2.new(0, 13, 0, 13);
+G2L["3e6"]["LayoutOrder"] = 2;
+G2L["3e6"]["Text"] = [[]];
+G2L["3e6"]["Name"] = [[Red]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col2.CreditsCard.Info_Roblox.Value
-G2L["3e7"] = Instance.new("TextLabel", G2L["3e5"]);
-G2L["3e7"]["TextTruncate"] = Enum.TextTruncate.AtEnd;
-G2L["3e7"]["TextSize"] = 10;
-G2L["3e7"]["TextXAlignment"] = Enum.TextXAlignment.Right;
-G2L["3e7"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["3e7"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
-G2L["3e7"]["BackgroundTransparency"] = 1;
-G2L["3e7"]["Size"] = UDim2.new(0.5, 0, 1, 0);
-G2L["3e7"]["Text"] = [[juicovss]];
-G2L["3e7"]["Name"] = [[Value]];
-G2L["3e7"]["Position"] = UDim2.new(0.5, 0, 0, 0);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.CrosshairCard.ColorRow_Crosshair.Swatches.Red.UICorner
+G2L["3e7"] = Instance.new("UICorner", G2L["3e6"]);
+G2L["3e7"]["CornerRadius"] = UDim.new(0, 4);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col2.CreditsCard.Info_TikTok
-G2L["3e8"] = Instance.new("Frame", G2L["3da"]);
-G2L["3e8"]["Size"] = UDim2.new(1, 0, 0, 16);
-G2L["3e8"]["Name"] = [[Info_TikTok]];
-G2L["3e8"]["LayoutOrder"] = 3;
-G2L["3e8"]["BackgroundTransparency"] = 1;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.CrosshairCard.ColorRow_Crosshair.Swatches.Red.SelStroke
+G2L["3e8"] = Instance.new("UIStroke", G2L["3e6"]);
+G2L["3e8"]["Transparency"] = 1;
+G2L["3e8"]["Thickness"] = 1.5;
+G2L["3e8"]["Color"] = Color3.fromRGB(236, 236, 236);
+G2L["3e8"]["Name"] = [[SelStroke]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col2.CreditsCard.Info_TikTok.Label
-G2L["3e9"] = Instance.new("TextLabel", G2L["3e8"]);
-G2L["3e9"]["TextSize"] = 10;
-G2L["3e9"]["TextXAlignment"] = Enum.TextXAlignment.Left;
-G2L["3e9"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
-G2L["3e9"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
-G2L["3e9"]["BackgroundTransparency"] = 1;
-G2L["3e9"]["Size"] = UDim2.new(0.5, 0, 1, 0);
-G2L["3e9"]["Text"] = [[TikTok]];
-G2L["3e9"]["Name"] = [[Label]];
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.CrosshairCard.ColorRow_Crosshair.Swatches.Orange
+G2L["3e9"] = Instance.new("TextButton", G2L["3e1"]);
+G2L["3e9"]["AutoButtonColor"] = false;
+G2L["3e9"]["BackgroundColor3"] = Color3.fromRGB(255, 153, 67);
+G2L["3e9"]["Size"] = UDim2.new(0, 13, 0, 13);
+G2L["3e9"]["LayoutOrder"] = 3;
+G2L["3e9"]["Text"] = [[]];
+G2L["3e9"]["Name"] = [[Orange]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col2.CreditsCard.Info_TikTok.Value
-G2L["3ea"] = Instance.new("TextLabel", G2L["3e8"]);
-G2L["3ea"]["TextTruncate"] = Enum.TextTruncate.AtEnd;
-G2L["3ea"]["TextSize"] = 10;
-G2L["3ea"]["TextXAlignment"] = Enum.TextXAlignment.Right;
-G2L["3ea"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["3ea"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
-G2L["3ea"]["BackgroundTransparency"] = 1;
-G2L["3ea"]["Size"] = UDim2.new(0.5, 0, 1, 0);
-G2L["3ea"]["Text"] = [[c00lbr0_t34mzz]];
-G2L["3ea"]["Name"] = [[Value]];
-G2L["3ea"]["Position"] = UDim2.new(0.5, 0, 0, 0);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.CrosshairCard.ColorRow_Crosshair.Swatches.Orange.UICorner
+G2L["3ea"] = Instance.new("UICorner", G2L["3e9"]);
+G2L["3ea"]["CornerRadius"] = UDim.new(0, 4);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage
-G2L["3eb"] = Instance.new("Frame", G2L["9d"]);
-G2L["3eb"]["Visible"] = false;
-G2L["3eb"]["Size"] = UDim2.new(1, 0, 1, 0);
-G2L["3eb"]["Name"] = [[SettingsPage]];
-G2L["3eb"]["BackgroundTransparency"] = 1;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.CrosshairCard.ColorRow_Crosshair.Swatches.Orange.SelStroke
+G2L["3eb"] = Instance.new("UIStroke", G2L["3e9"]);
+G2L["3eb"]["Transparency"] = 1;
+G2L["3eb"]["Thickness"] = 1.5;
+G2L["3eb"]["Color"] = Color3.fromRGB(236, 236, 236);
+G2L["3eb"]["Name"] = [[SelStroke]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1
-G2L["3ec"] = Instance.new("ScrollingFrame", G2L["3eb"]);
-G2L["3ec"]["CanvasSize"] = UDim2.new(0, 0, 0, 0);
-G2L["3ec"]["Name"] = [[Col1]];
-G2L["3ec"]["AutomaticCanvasSize"] = Enum.AutomaticSize.Y;
-G2L["3ec"]["Size"] = UDim2.new(0.485, 0, 1, 0);
-G2L["3ec"]["ScrollBarThickness"] = 0;
-G2L["3ec"]["BackgroundTransparency"] = 1;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.CrosshairCard.ColorRow_Crosshair.Swatches.Yellow
+G2L["3ec"] = Instance.new("TextButton", G2L["3e1"]);
+G2L["3ec"]["AutoButtonColor"] = false;
+G2L["3ec"]["BackgroundColor3"] = Color3.fromRGB(255, 215, 65);
+G2L["3ec"]["Size"] = UDim2.new(0, 13, 0, 13);
+G2L["3ec"]["LayoutOrder"] = 4;
+G2L["3ec"]["Text"] = [[]];
+G2L["3ec"]["Name"] = [[Yellow]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.UIListLayout
-G2L["3ed"] = Instance.new("UIListLayout", G2L["3ec"]);
-G2L["3ed"]["Padding"] = UDim.new(0, 12);
-G2L["3ed"]["SortOrder"] = Enum.SortOrder.LayoutOrder;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.CrosshairCard.ColorRow_Crosshair.Swatches.Yellow.UICorner
+G2L["3ed"] = Instance.new("UICorner", G2L["3ec"]);
+G2L["3ed"]["CornerRadius"] = UDim.new(0, 4);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard
-G2L["3ee"] = Instance.new("Frame", G2L["3ec"]);
-G2L["3ee"]["BorderSizePixel"] = 0;
-G2L["3ee"]["BackgroundColor3"] = Color3.fromRGB(19, 14, 17);
-G2L["3ee"]["AutomaticSize"] = Enum.AutomaticSize.Y;
-G2L["3ee"]["Size"] = UDim2.new(1, 0, 0, 0);
-G2L["3ee"]["Name"] = [[InterfaceCard]];
-G2L["3ee"]["LayoutOrder"] = 1;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.CrosshairCard.ColorRow_Crosshair.Swatches.Yellow.SelStroke
+G2L["3ee"] = Instance.new("UIStroke", G2L["3ec"]);
+G2L["3ee"]["Transparency"] = 1;
+G2L["3ee"]["Thickness"] = 1.5;
+G2L["3ee"]["Color"] = Color3.fromRGB(236, 236, 236);
+G2L["3ee"]["Name"] = [[SelStroke]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.UICorner
-G2L["3ef"] = Instance.new("UICorner", G2L["3ee"]);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.CrosshairCard.ColorRow_Crosshair.Swatches.Green
+G2L["3ef"] = Instance.new("TextButton", G2L["3e1"]);
+G2L["3ef"]["AutoButtonColor"] = false;
+G2L["3ef"]["BackgroundColor3"] = Color3.fromRGB(97, 215, 129);
+G2L["3ef"]["Size"] = UDim2.new(0, 13, 0, 13);
+G2L["3ef"]["LayoutOrder"] = 5;
+G2L["3ef"]["Text"] = [[]];
+G2L["3ef"]["Name"] = [[Green]];
 
 
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.UIStroke
-G2L["3f0"] = Instance.new("UIStroke", G2L["3ee"]);
-G2L["3f0"]["Thickness"] = 0.8;
-G2L["3f0"]["Color"] = Color3.fromRGB(37, 25, 29);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.CrosshairCard.ColorRow_Crosshair.Swatches.Green.UICorner
+G2L["3f0"] = Instance.new("UICorner", G2L["3ef"]);
+G2L["3f0"]["CornerRadius"] = UDim.new(0, 4);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.UIPadding
-G2L["3f1"] = Instance.new("UIPadding", G2L["3ee"]);
-G2L["3f1"]["PaddingTop"] = UDim.new(0, 11);
-G2L["3f1"]["PaddingRight"] = UDim.new(0, 12);
-G2L["3f1"]["PaddingLeft"] = UDim.new(0, 12);
-G2L["3f1"]["PaddingBottom"] = UDim.new(0, 13);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.CrosshairCard.ColorRow_Crosshair.Swatches.Green.SelStroke
+G2L["3f1"] = Instance.new("UIStroke", G2L["3ef"]);
+G2L["3f1"]["Transparency"] = 1;
+G2L["3f1"]["Thickness"] = 1.5;
+G2L["3f1"]["Color"] = Color3.fromRGB(236, 236, 236);
+G2L["3f1"]["Name"] = [[SelStroke]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.UIListLayout
-G2L["3f2"] = Instance.new("UIListLayout", G2L["3ee"]);
-G2L["3f2"]["Padding"] = UDim.new(0, 10);
-G2L["3f2"]["SortOrder"] = Enum.SortOrder.LayoutOrder;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.CrosshairCard.ColorRow_Crosshair.Swatches.Cyan
+G2L["3f2"] = Instance.new("TextButton", G2L["3e1"]);
+G2L["3f2"]["AutoButtonColor"] = false;
+G2L["3f2"]["BackgroundColor3"] = Color3.fromRGB(65, 225, 209);
+G2L["3f2"]["Size"] = UDim2.new(0, 13, 0, 13);
+G2L["3f2"]["LayoutOrder"] = 6;
+G2L["3f2"]["Text"] = [[]];
+G2L["3f2"]["Name"] = [[Cyan]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Header
-G2L["3f3"] = Instance.new("Frame", G2L["3ee"]);
-G2L["3f3"]["Active"] = true;
-G2L["3f3"]["Size"] = UDim2.new(1, 0, 0, 18);
-G2L["3f3"]["Name"] = [[Header]];
-G2L["3f3"]["BackgroundTransparency"] = 1;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.CrosshairCard.ColorRow_Crosshair.Swatches.Cyan.UICorner
+G2L["3f3"] = Instance.new("UICorner", G2L["3f2"]);
+G2L["3f3"]["CornerRadius"] = UDim.new(0, 4);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Header.Title
-G2L["3f4"] = Instance.new("TextLabel", G2L["3f3"]);
-G2L["3f4"]["TextSize"] = 12;
-G2L["3f4"]["TextXAlignment"] = Enum.TextXAlignment.Left;
-G2L["3f4"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["3f4"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
-G2L["3f4"]["BackgroundTransparency"] = 1;
-G2L["3f4"]["Size"] = UDim2.new(1, -20, 1, 0);
-G2L["3f4"]["Text"] = [[Interface]];
-G2L["3f4"]["Name"] = [[Title]];
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.CrosshairCard.ColorRow_Crosshair.Swatches.Cyan.SelStroke
+G2L["3f4"] = Instance.new("UIStroke", G2L["3f2"]);
+G2L["3f4"]["Transparency"] = 1;
+G2L["3f4"]["Thickness"] = 1.5;
+G2L["3f4"]["Color"] = Color3.fromRGB(236, 236, 236);
+G2L["3f4"]["Name"] = [[SelStroke]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Header.Chevron
-G2L["3f5"] = Instance.new("TextLabel", G2L["3f3"]);
-G2L["3f5"]["TextSize"] = 14;
-G2L["3f5"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["3f5"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
-G2L["3f5"]["BackgroundTransparency"] = 1;
-G2L["3f5"]["Size"] = UDim2.new(0, 16, 0, 16);
-G2L["3f5"]["Text"] = [[▼]];
-G2L["3f5"]["Name"] = [[Chevron]];
-G2L["3f5"]["Position"] = UDim2.new(1, -22, 0.5, -8);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.CrosshairCard.ColorRow_Crosshair.Swatches.Blue
+G2L["3f5"] = Instance.new("TextButton", G2L["3e1"]);
+G2L["3f5"]["AutoButtonColor"] = false;
+G2L["3f5"]["BackgroundColor3"] = Color3.fromRGB(89, 149, 255);
+G2L["3f5"]["Size"] = UDim2.new(0, 13, 0, 13);
+G2L["3f5"]["LayoutOrder"] = 7;
+G2L["3f5"]["Text"] = [[]];
+G2L["3f5"]["Name"] = [[Blue]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Btn_Toggle Key
-G2L["3f6"] = Instance.new("TextButton", G2L["3ee"]);
-G2L["3f6"]["AutoButtonColor"] = false;
-G2L["3f6"]["BackgroundTransparency"] = 1;
-G2L["3f6"]["Size"] = UDim2.new(1, 0, 0, 30);
-G2L["3f6"]["LayoutOrder"] = 1;
-G2L["3f6"]["Text"] = [[]];
-G2L["3f6"]["Name"] = [[Btn_Toggle Key]];
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.CrosshairCard.ColorRow_Crosshair.Swatches.Blue.UICorner
+G2L["3f6"] = Instance.new("UICorner", G2L["3f5"]);
+G2L["3f6"]["CornerRadius"] = UDim.new(0, 4);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Btn_Toggle Key.Title
-G2L["3f7"] = Instance.new("TextLabel", G2L["3f6"]);
-G2L["3f7"]["TextSize"] = 11;
-G2L["3f7"]["TextXAlignment"] = Enum.TextXAlignment.Left;
-G2L["3f7"]["TextYAlignment"] = Enum.TextYAlignment.Top;
-G2L["3f7"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
-G2L["3f7"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
-G2L["3f7"]["BackgroundTransparency"] = 1;
-G2L["3f7"]["Size"] = UDim2.new(1, -90, 0, 14);
-G2L["3f7"]["Text"] = [[Toggle Key]];
-G2L["3f7"]["Name"] = [[Title]];
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.CrosshairCard.ColorRow_Crosshair.Swatches.Blue.SelStroke
+G2L["3f7"] = Instance.new("UIStroke", G2L["3f5"]);
+G2L["3f7"]["Transparency"] = 1;
+G2L["3f7"]["Thickness"] = 1.5;
+G2L["3f7"]["Color"] = Color3.fromRGB(236, 236, 236);
+G2L["3f7"]["Name"] = [[SelStroke]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Btn_Toggle Key.Desc
-G2L["3f8"] = Instance.new("TextLabel", G2L["3f6"]);
-G2L["3f8"]["TextSize"] = 9;
-G2L["3f8"]["TextXAlignment"] = Enum.TextXAlignment.Left;
-G2L["3f8"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
-G2L["3f8"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
-G2L["3f8"]["BackgroundTransparency"] = 1;
-G2L["3f8"]["Size"] = UDim2.new(1, -90, 0, 12);
-G2L["3f8"]["Text"] = [[Current: RightControl]];
-G2L["3f8"]["Name"] = [[Desc]];
-G2L["3f8"]["Position"] = UDim2.new(0, 0, 0, 15);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.CrosshairCard.ColorRow_Crosshair.Swatches.Pink
+G2L["3f8"] = Instance.new("TextButton", G2L["3e1"]);
+G2L["3f8"]["AutoButtonColor"] = false;
+G2L["3f8"]["BackgroundColor3"] = Color3.fromRGB(255, 121, 191);
+G2L["3f8"]["Size"] = UDim2.new(0, 13, 0, 13);
+G2L["3f8"]["LayoutOrder"] = 8;
+G2L["3f8"]["Text"] = [[]];
+G2L["3f8"]["Name"] = [[Pink]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Btn_Toggle Key.KeyBadge
-G2L["3f9"] = Instance.new("TextLabel", G2L["3f6"]);
-G2L["3f9"]["TextSize"] = 9;
-G2L["3f9"]["BackgroundColor3"] = Color3.fromRGB(26, 19, 23);
-G2L["3f9"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["3f9"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
-G2L["3f9"]["Size"] = UDim2.new(0, 70, 0, 16);
-G2L["3f9"]["Text"] = [[RightControl]];
-G2L["3f9"]["Name"] = [[KeyBadge]];
-G2L["3f9"]["Position"] = UDim2.new(1, -86, 0.5, -8);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.CrosshairCard.ColorRow_Crosshair.Swatches.Pink.UICorner
+G2L["3f9"] = Instance.new("UICorner", G2L["3f8"]);
+G2L["3f9"]["CornerRadius"] = UDim.new(0, 4);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Btn_Toggle Key.KeyBadge.UICorner
-G2L["3fa"] = Instance.new("UICorner", G2L["3f9"]);
-G2L["3fa"]["CornerRadius"] = UDim.new(0, 3);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.CrosshairCard.ColorRow_Crosshair.Swatches.Pink.SelStroke
+G2L["3fa"] = Instance.new("UIStroke", G2L["3f8"]);
+G2L["3fa"]["Transparency"] = 1;
+G2L["3fa"]["Thickness"] = 1.5;
+G2L["3fa"]["Color"] = Color3.fromRGB(236, 236, 236);
+G2L["3fa"]["Name"] = [[SelStroke]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Btn_Toggle Key.KeyBadge.UIStroke
-G2L["3fb"] = Instance.new("UIStroke", G2L["3f9"]);
-G2L["3fb"]["Thickness"] = 0.8;
-G2L["3fb"]["Color"] = Color3.fromRGB(37, 25, 29);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.CrosshairCard.Slider_Crosshair Size
+G2L["3fb"] = Instance.new("Frame", G2L["3c3"]);
+G2L["3fb"]["Size"] = UDim2.new(1, 0, 0, 34);
+G2L["3fb"]["Name"] = [[Slider_Crosshair Size]];
+G2L["3fb"]["LayoutOrder"] = 4;
+G2L["3fb"]["BackgroundTransparency"] = 1;
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Btn_Reset UI Position
-G2L["3fc"] = Instance.new("TextButton", G2L["3ee"]);
-G2L["3fc"]["AutoButtonColor"] = false;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.CrosshairCard.Slider_Crosshair Size.Title
+G2L["3fc"] = Instance.new("TextLabel", G2L["3fb"]);
+G2L["3fc"]["TextSize"] = 11;
+G2L["3fc"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["3fc"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
+G2L["3fc"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
 G2L["3fc"]["BackgroundTransparency"] = 1;
-G2L["3fc"]["Size"] = UDim2.new(1, 0, 0, 30);
-G2L["3fc"]["LayoutOrder"] = 2;
-G2L["3fc"]["Text"] = [[]];
-G2L["3fc"]["Name"] = [[Btn_Reset UI Position]];
+G2L["3fc"]["Size"] = UDim2.new(1, -50, 0, 14);
+G2L["3fc"]["Text"] = [[Crosshair Size]];
+G2L["3fc"]["Name"] = [[Title]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Btn_Reset UI Position.Title
-G2L["3fd"] = Instance.new("TextLabel", G2L["3fc"]);
-G2L["3fd"]["TextSize"] = 11;
-G2L["3fd"]["TextXAlignment"] = Enum.TextXAlignment.Left;
-G2L["3fd"]["TextYAlignment"] = Enum.TextYAlignment.Top;
-G2L["3fd"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
-G2L["3fd"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.CrosshairCard.Slider_Crosshair Size.ValueLabel
+G2L["3fd"] = Instance.new("TextLabel", G2L["3fb"]);
+G2L["3fd"]["TextSize"] = 10;
+G2L["3fd"]["TextXAlignment"] = Enum.TextXAlignment.Right;
+G2L["3fd"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["3fd"]["TextColor3"] = Color3.fromRGB(247, 93, 83);
 G2L["3fd"]["BackgroundTransparency"] = 1;
-G2L["3fd"]["Size"] = UDim2.new(1, -90, 0, 14);
-G2L["3fd"]["Text"] = [[Reset UI Position]];
-G2L["3fd"]["Name"] = [[Title]];
+G2L["3fd"]["Size"] = UDim2.new(0, 46, 0, 14);
+G2L["3fd"]["Text"] = [[]];
+G2L["3fd"]["Name"] = [[ValueLabel]];
+G2L["3fd"]["Position"] = UDim2.new(1, -46, 0, 0);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Btn_Reset UI Position.Desc
-G2L["3fe"] = Instance.new("TextLabel", G2L["3fc"]);
-G2L["3fe"]["TextSize"] = 9;
-G2L["3fe"]["TextXAlignment"] = Enum.TextXAlignment.Left;
-G2L["3fe"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
-G2L["3fe"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
-G2L["3fe"]["BackgroundTransparency"] = 1;
-G2L["3fe"]["Size"] = UDim2.new(1, -90, 0, 12);
-G2L["3fe"]["Text"] = [[Center the window]];
-G2L["3fe"]["Name"] = [[Desc]];
-G2L["3fe"]["Position"] = UDim2.new(0, 0, 0, 15);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.CrosshairCard.Slider_Crosshair Size.Track
+G2L["3fe"] = Instance.new("Frame", G2L["3fb"]);
+G2L["3fe"]["BorderSizePixel"] = 0;
+G2L["3fe"]["BackgroundColor3"] = Color3.fromRGB(37, 29, 33);
+G2L["3fe"]["Size"] = UDim2.new(1, 0, 0, 6);
+G2L["3fe"]["Position"] = UDim2.new(0, 0, 0, 20);
+G2L["3fe"]["Name"] = [[Track]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Toggle_Light Mode
-G2L["3ff"] = Instance.new("Frame", G2L["3ee"]);
-G2L["3ff"]["Size"] = UDim2.new(1, 0, 0, 21);
-G2L["3ff"]["Name"] = [[Toggle_Light Mode]];
-G2L["3ff"]["LayoutOrder"] = 10;
-G2L["3ff"]["BackgroundTransparency"] = 1;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.CrosshairCard.Slider_Crosshair Size.Track.UICorner
+G2L["3ff"] = Instance.new("UICorner", G2L["3fe"]);
+G2L["3ff"]["CornerRadius"] = UDim.new(0, 999);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Toggle_Light Mode.AccentBar
-G2L["400"] = Instance.new("Frame", G2L["3ff"]);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.CrosshairCard.Slider_Crosshair Size.Track.Fill
+G2L["400"] = Instance.new("Frame", G2L["3fe"]);
 G2L["400"]["BorderSizePixel"] = 0;
 G2L["400"]["BackgroundColor3"] = Color3.fromRGB(247, 93, 83);
-G2L["400"]["Size"] = UDim2.new(0, 2, 1, -4);
-G2L["400"]["Position"] = UDim2.new(0, -12, 0, 2);
-G2L["400"]["Name"] = [[AccentBar]];
-G2L["400"]["BackgroundTransparency"] = 1;
+G2L["400"]["Size"] = UDim2.new(0, 0, 1, 0);
+G2L["400"]["Name"] = [[Fill]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Toggle_Light Mode.AccentBar.UICorner
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.CrosshairCard.Slider_Crosshair Size.Track.Fill.UICorner
 G2L["401"] = Instance.new("UICorner", G2L["400"]);
 G2L["401"]["CornerRadius"] = UDim.new(0, 999);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Toggle_Light Mode.TextContainer
-G2L["402"] = Instance.new("Frame", G2L["3ff"]);
-G2L["402"]["Size"] = UDim2.new(1, -80, 1, 0);
-G2L["402"]["Name"] = [[TextContainer]];
-G2L["402"]["BackgroundTransparency"] = 1;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.CrosshairCard.Slider_Crosshair Size.Track.Knob
+G2L["402"] = Instance.new("Frame", G2L["3fe"]);
+G2L["402"]["BorderSizePixel"] = 0;
+G2L["402"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["402"]["AnchorPoint"] = Vector2.new(0.5, 0.5);
+G2L["402"]["Size"] = UDim2.new(0, 14, 0, 14);
+G2L["402"]["Position"] = UDim2.new(0, 0, 0.5, 0);
+G2L["402"]["Name"] = [[Knob]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Toggle_Light Mode.TextContainer.Title
-G2L["403"] = Instance.new("TextLabel", G2L["402"]);
-G2L["403"]["TextSize"] = 11;
-G2L["403"]["TextXAlignment"] = Enum.TextXAlignment.Left;
-G2L["403"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
-G2L["403"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
-G2L["403"]["BackgroundTransparency"] = 1;
-G2L["403"]["Size"] = UDim2.new(1, 0, 1, 0);
-G2L["403"]["Text"] = [[Light Mode]];
-G2L["403"]["Name"] = [[Title]];
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.CrosshairCard.Slider_Crosshair Size.Track.Knob.UICorner
+G2L["403"] = Instance.new("UICorner", G2L["402"]);
+G2L["403"]["CornerRadius"] = UDim.new(0, 999);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Toggle_Light Mode.KeyBadge
-G2L["404"] = Instance.new("TextButton", G2L["3ff"]);
-G2L["404"]["AutoButtonColor"] = false;
-G2L["404"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
-G2L["404"]["BackgroundColor3"] = Color3.fromRGB(26, 19, 23);
-G2L["404"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["404"]["Size"] = UDim2.new(0, 24, 0, 14);
-G2L["404"]["Text"] = [[]];
-G2L["404"]["Name"] = [[KeyBadge]];
-G2L["404"]["Position"] = UDim2.new(1, -92, 0.5, -7);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.CrosshairCard.Slider_Crosshair Transparency
+G2L["404"] = Instance.new("Frame", G2L["3c3"]);
+G2L["404"]["Size"] = UDim2.new(1, 0, 0, 34);
+G2L["404"]["Name"] = [[Slider_Crosshair Transparency]];
+G2L["404"]["LayoutOrder"] = 5;
+G2L["404"]["BackgroundTransparency"] = 1;
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Toggle_Light Mode.KeyBadge.UICorner
-G2L["405"] = Instance.new("UICorner", G2L["404"]);
-G2L["405"]["CornerRadius"] = UDim.new(0, 3);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.CrosshairCard.Slider_Crosshair Transparency.Title
+G2L["405"] = Instance.new("TextLabel", G2L["404"]);
+G2L["405"]["TextSize"] = 11;
+G2L["405"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["405"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
+G2L["405"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
+G2L["405"]["BackgroundTransparency"] = 1;
+G2L["405"]["Size"] = UDim2.new(1, -50, 0, 14);
+G2L["405"]["Text"] = [[Crosshair Transparency]];
+G2L["405"]["Name"] = [[Title]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Toggle_Light Mode.KeyBadge.UIStroke
-G2L["406"] = Instance.new("UIStroke", G2L["404"]);
-G2L["406"]["Thickness"] = 0.8;
-G2L["406"]["Color"] = Color3.fromRGB(37, 25, 29);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.CrosshairCard.Slider_Crosshair Transparency.ValueLabel
+G2L["406"] = Instance.new("TextLabel", G2L["404"]);
+G2L["406"]["TextSize"] = 10;
+G2L["406"]["TextXAlignment"] = Enum.TextXAlignment.Right;
+G2L["406"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["406"]["TextColor3"] = Color3.fromRGB(247, 93, 83);
+G2L["406"]["BackgroundTransparency"] = 1;
+G2L["406"]["Size"] = UDim2.new(0, 46, 0, 14);
+G2L["406"]["Text"] = [[]];
+G2L["406"]["Name"] = [[ValueLabel]];
+G2L["406"]["Position"] = UDim2.new(1, -46, 0, 0);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Toggle_Light Mode.FavBtn
-G2L["407"] = Instance.new("TextButton", G2L["3ff"]);
-G2L["407"]["TextSize"] = 14;
-G2L["407"]["AutoButtonColor"] = false;
-G2L["407"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
-G2L["407"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["407"]["BackgroundTransparency"] = 1;
-G2L["407"]["Size"] = UDim2.new(0, 14, 0, 14);
-G2L["407"]["Text"] = [[☆]];
-G2L["407"]["Name"] = [[FavBtn]];
-G2L["407"]["Position"] = UDim2.new(1, -64, 0.5, -7);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.CrosshairCard.Slider_Crosshair Transparency.Track
+G2L["407"] = Instance.new("Frame", G2L["404"]);
+G2L["407"]["BorderSizePixel"] = 0;
+G2L["407"]["BackgroundColor3"] = Color3.fromRGB(37, 29, 33);
+G2L["407"]["Size"] = UDim2.new(1, 0, 0, 6);
+G2L["407"]["Position"] = UDim2.new(0, 0, 0, 20);
+G2L["407"]["Name"] = [[Track]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Toggle_Light Mode.HelpBtn
-G2L["408"] = Instance.new("TextButton", G2L["3ff"]);
-G2L["408"]["TextSize"] = 11;
-G2L["408"]["AutoButtonColor"] = false;
-G2L["408"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
-G2L["408"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["408"]["BackgroundTransparency"] = 1;
-G2L["408"]["Size"] = UDim2.new(0, 14, 0, 14);
-G2L["408"]["Text"] = [[?]];
-G2L["408"]["Name"] = [[HelpBtn]];
-G2L["408"]["Position"] = UDim2.new(1, -46, 0.5, -7);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.CrosshairCard.Slider_Crosshair Transparency.Track.UICorner
+G2L["408"] = Instance.new("UICorner", G2L["407"]);
+G2L["408"]["CornerRadius"] = UDim.new(0, 999);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Toggle_Light Mode.Switch
-G2L["409"] = Instance.new("TextButton", G2L["3ff"]);
-G2L["409"]["AutoButtonColor"] = false;
-G2L["409"]["BackgroundColor3"] = Color3.fromRGB(37, 29, 33);
-G2L["409"]["Size"] = UDim2.new(0, 32, 0, 16);
-G2L["409"]["Text"] = [[]];
-G2L["409"]["Name"] = [[Switch]];
-G2L["409"]["Position"] = UDim2.new(1, -16, 0.5, -8);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.CrosshairCard.Slider_Crosshair Transparency.Track.Fill
+G2L["409"] = Instance.new("Frame", G2L["407"]);
+G2L["409"]["BorderSizePixel"] = 0;
+G2L["409"]["BackgroundColor3"] = Color3.fromRGB(247, 93, 83);
+G2L["409"]["Size"] = UDim2.new(0, 0, 1, 0);
+G2L["409"]["Name"] = [[Fill]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Toggle_Light Mode.Switch.UICorner
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.CrosshairCard.Slider_Crosshair Transparency.Track.Fill.UICorner
 G2L["40a"] = Instance.new("UICorner", G2L["409"]);
 G2L["40a"]["CornerRadius"] = UDim.new(0, 999);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Toggle_Light Mode.Switch.Knob
-G2L["40b"] = Instance.new("Frame", G2L["409"]);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.CrosshairCard.Slider_Crosshair Transparency.Track.Knob
+G2L["40b"] = Instance.new("Frame", G2L["407"]);
 G2L["40b"]["BorderSizePixel"] = 0;
-G2L["40b"]["BackgroundColor3"] = Color3.fromRGB(79, 69, 74);
-G2L["40b"]["Size"] = UDim2.new(0, 12, 0, 12);
-G2L["40b"]["Position"] = UDim2.new(0, 2, 0.5, -6);
+G2L["40b"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["40b"]["AnchorPoint"] = Vector2.new(0.5, 0.5);
+G2L["40b"]["Size"] = UDim2.new(0, 14, 0, 14);
+G2L["40b"]["Position"] = UDim2.new(0, 0, 0.5, 0);
 G2L["40b"]["Name"] = [[Knob]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Toggle_Light Mode.Switch.Knob.UICorner
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.CrosshairCard.Slider_Crosshair Transparency.Track.Knob.UICorner
 G2L["40c"] = Instance.new("UICorner", G2L["40b"]);
 G2L["40c"]["CornerRadius"] = UDim.new(0, 999);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Toggle_Show GIF
-G2L["40d"] = Instance.new("Frame", G2L["3ee"]);
-G2L["40d"]["Size"] = UDim2.new(1, 0, 0, 21);
-G2L["40d"]["Name"] = [[Toggle_Show GIF]];
-G2L["40d"]["LayoutOrder"] = 11;
-G2L["40d"]["BackgroundTransparency"] = 1;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.FeedbackCard
+G2L["40d"] = Instance.new("Frame", G2L["206"]);
+G2L["40d"]["BorderSizePixel"] = 0;
+G2L["40d"]["BackgroundColor3"] = Color3.fromRGB(19, 14, 17);
+G2L["40d"]["AutomaticSize"] = Enum.AutomaticSize.Y;
+G2L["40d"]["Size"] = UDim2.new(1, 0, 0, 0);
+G2L["40d"]["Name"] = [[FeedbackCard]];
+G2L["40d"]["LayoutOrder"] = 6;
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Toggle_Show GIF.AccentBar
-G2L["40e"] = Instance.new("Frame", G2L["40d"]);
-G2L["40e"]["BorderSizePixel"] = 0;
-G2L["40e"]["BackgroundColor3"] = Color3.fromRGB(247, 93, 83);
-G2L["40e"]["Size"] = UDim2.new(0, 2, 1, -4);
-G2L["40e"]["Position"] = UDim2.new(0, -12, 0, 2);
-G2L["40e"]["Name"] = [[AccentBar]];
-G2L["40e"]["BackgroundTransparency"] = 1;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.FeedbackCard.UICorner
+G2L["40e"] = Instance.new("UICorner", G2L["40d"]);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Toggle_Show GIF.AccentBar.UICorner
-G2L["40f"] = Instance.new("UICorner", G2L["40e"]);
-G2L["40f"]["CornerRadius"] = UDim.new(0, 999);
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.FeedbackCard.UIStroke
+G2L["40f"] = Instance.new("UIStroke", G2L["40d"]);
+G2L["40f"]["Thickness"] = 0.8;
+G2L["40f"]["Color"] = Color3.fromRGB(37, 25, 29);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Toggle_Show GIF.TextContainer
-G2L["410"] = Instance.new("Frame", G2L["40d"]);
-G2L["410"]["Size"] = UDim2.new(1, -80, 1, 0);
-G2L["410"]["Name"] = [[TextContainer]];
-G2L["410"]["BackgroundTransparency"] = 1;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.FeedbackCard.UIPadding
+G2L["410"] = Instance.new("UIPadding", G2L["40d"]);
+G2L["410"]["PaddingTop"] = UDim.new(0, 11);
+G2L["410"]["PaddingRight"] = UDim.new(0, 12);
+G2L["410"]["PaddingLeft"] = UDim.new(0, 12);
+G2L["410"]["PaddingBottom"] = UDim.new(0, 13);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Toggle_Show GIF.TextContainer.Title
-G2L["411"] = Instance.new("TextLabel", G2L["410"]);
-G2L["411"]["TextSize"] = 11;
-G2L["411"]["TextXAlignment"] = Enum.TextXAlignment.Left;
-G2L["411"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
-G2L["411"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
-G2L["411"]["BackgroundTransparency"] = 1;
-G2L["411"]["Size"] = UDim2.new(1, 0, 1, 0);
-G2L["411"]["Text"] = [[Show GIF]];
-G2L["411"]["Name"] = [[Title]];
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.FeedbackCard.UIListLayout
+G2L["411"] = Instance.new("UIListLayout", G2L["40d"]);
+G2L["411"]["Padding"] = UDim.new(0, 10);
+G2L["411"]["SortOrder"] = Enum.SortOrder.LayoutOrder;
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Toggle_Show GIF.KeyBadge
-G2L["412"] = Instance.new("TextButton", G2L["40d"]);
-G2L["412"]["AutoButtonColor"] = false;
-G2L["412"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
-G2L["412"]["BackgroundColor3"] = Color3.fromRGB(26, 19, 23);
-G2L["412"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["412"]["Size"] = UDim2.new(0, 24, 0, 14);
-G2L["412"]["Text"] = [[]];
-G2L["412"]["Name"] = [[KeyBadge]];
-G2L["412"]["Position"] = UDim2.new(1, -92, 0.5, -7);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.FeedbackCard.Header
+G2L["412"] = Instance.new("Frame", G2L["40d"]);
+G2L["412"]["Active"] = true;
+G2L["412"]["Size"] = UDim2.new(1, 0, 0, 18);
+G2L["412"]["Name"] = [[Header]];
+G2L["412"]["BackgroundTransparency"] = 1;
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Toggle_Show GIF.KeyBadge.UICorner
-G2L["413"] = Instance.new("UICorner", G2L["412"]);
-G2L["413"]["CornerRadius"] = UDim.new(0, 3);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.FeedbackCard.Header.Title
+G2L["413"] = Instance.new("TextLabel", G2L["412"]);
+G2L["413"]["TextSize"] = 12;
+G2L["413"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["413"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["413"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
+G2L["413"]["BackgroundTransparency"] = 1;
+G2L["413"]["Size"] = UDim2.new(1, -20, 1, 0);
+G2L["413"]["Text"] = [[Feedback]];
+G2L["413"]["Name"] = [[Title]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Toggle_Show GIF.KeyBadge.UIStroke
-G2L["414"] = Instance.new("UIStroke", G2L["412"]);
-G2L["414"]["Thickness"] = 0.8;
-G2L["414"]["Color"] = Color3.fromRGB(37, 25, 29);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.FeedbackCard.Header.Chevron
+G2L["414"] = Instance.new("TextLabel", G2L["412"]);
+G2L["414"]["TextSize"] = 14;
+G2L["414"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["414"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
+G2L["414"]["BackgroundTransparency"] = 1;
+G2L["414"]["Size"] = UDim2.new(0, 16, 0, 16);
+G2L["414"]["Text"] = [[▼]];
+G2L["414"]["Name"] = [[Chevron]];
+G2L["414"]["Position"] = UDim2.new(1, -22, 0.5, -8);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Toggle_Show GIF.FavBtn
-G2L["415"] = Instance.new("TextButton", G2L["40d"]);
-G2L["415"]["TextSize"] = 14;
-G2L["415"]["AutoButtonColor"] = false;
-G2L["415"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
-G2L["415"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.FeedbackCard.Toggle_Hitmarker
+G2L["415"] = Instance.new("Frame", G2L["40d"]);
+G2L["415"]["Size"] = UDim2.new(1, 0, 0, 21);
+G2L["415"]["Name"] = [[Toggle_Hitmarker]];
+G2L["415"]["LayoutOrder"] = 1;
 G2L["415"]["BackgroundTransparency"] = 1;
-G2L["415"]["Size"] = UDim2.new(0, 14, 0, 14);
-G2L["415"]["Text"] = [[☆]];
-G2L["415"]["Name"] = [[FavBtn]];
-G2L["415"]["Position"] = UDim2.new(1, -64, 0.5, -7);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Toggle_Show GIF.HelpBtn
-G2L["416"] = Instance.new("TextButton", G2L["40d"]);
-G2L["416"]["TextSize"] = 11;
-G2L["416"]["AutoButtonColor"] = false;
-G2L["416"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
-G2L["416"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.FeedbackCard.Toggle_Hitmarker.AccentBar
+G2L["416"] = Instance.new("Frame", G2L["415"]);
+G2L["416"]["BorderSizePixel"] = 0;
+G2L["416"]["BackgroundColor3"] = Color3.fromRGB(247, 93, 83);
+G2L["416"]["Size"] = UDim2.new(0, 2, 1, -4);
+G2L["416"]["Position"] = UDim2.new(0, -12, 0, 2);
+G2L["416"]["Name"] = [[AccentBar]];
 G2L["416"]["BackgroundTransparency"] = 1;
-G2L["416"]["Size"] = UDim2.new(0, 14, 0, 14);
-G2L["416"]["Text"] = [[?]];
-G2L["416"]["Name"] = [[HelpBtn]];
-G2L["416"]["Position"] = UDim2.new(1, -46, 0.5, -7);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Toggle_Show GIF.Switch
-G2L["417"] = Instance.new("TextButton", G2L["40d"]);
-G2L["417"]["AutoButtonColor"] = false;
-G2L["417"]["BackgroundColor3"] = Color3.fromRGB(37, 29, 33);
-G2L["417"]["Size"] = UDim2.new(0, 32, 0, 16);
-G2L["417"]["Text"] = [[]];
-G2L["417"]["Name"] = [[Switch]];
-G2L["417"]["Position"] = UDim2.new(1, -16, 0.5, -8);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.FeedbackCard.Toggle_Hitmarker.AccentBar.UICorner
+G2L["417"] = Instance.new("UICorner", G2L["416"]);
+G2L["417"]["CornerRadius"] = UDim.new(0, 999);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Toggle_Show GIF.Switch.UICorner
-G2L["418"] = Instance.new("UICorner", G2L["417"]);
-G2L["418"]["CornerRadius"] = UDim.new(0, 999);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.FeedbackCard.Toggle_Hitmarker.TextContainer
+G2L["418"] = Instance.new("Frame", G2L["415"]);
+G2L["418"]["Size"] = UDim2.new(1, -80, 1, 0);
+G2L["418"]["Name"] = [[TextContainer]];
+G2L["418"]["BackgroundTransparency"] = 1;
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Toggle_Show GIF.Switch.Knob
-G2L["419"] = Instance.new("Frame", G2L["417"]);
-G2L["419"]["BorderSizePixel"] = 0;
-G2L["419"]["BackgroundColor3"] = Color3.fromRGB(79, 69, 74);
-G2L["419"]["Size"] = UDim2.new(0, 12, 0, 12);
-G2L["419"]["Position"] = UDim2.new(0, 2, 0.5, -6);
-G2L["419"]["Name"] = [[Knob]];
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.FeedbackCard.Toggle_Hitmarker.TextContainer.Title
+G2L["419"] = Instance.new("TextLabel", G2L["418"]);
+G2L["419"]["TextSize"] = 11;
+G2L["419"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["419"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
+G2L["419"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
+G2L["419"]["BackgroundTransparency"] = 1;
+G2L["419"]["Size"] = UDim2.new(1, 0, 1, 0);
+G2L["419"]["Text"] = [[Hitmarker]];
+G2L["419"]["Name"] = [[Title]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Toggle_Show GIF.Switch.Knob.UICorner
-G2L["41a"] = Instance.new("UICorner", G2L["419"]);
-G2L["41a"]["CornerRadius"] = UDim.new(0, 999);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.FeedbackCard.Toggle_Hitmarker.KeyBadge
+G2L["41a"] = Instance.new("TextButton", G2L["415"]);
+G2L["41a"]["AutoButtonColor"] = false;
+G2L["41a"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
+G2L["41a"]["BackgroundColor3"] = Color3.fromRGB(26, 19, 23);
+G2L["41a"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["41a"]["Size"] = UDim2.new(0, 24, 0, 14);
+G2L["41a"]["Text"] = [[]];
+G2L["41a"]["Name"] = [[KeyBadge]];
+G2L["41a"]["Position"] = UDim2.new(1, -92, 0.5, -7);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Selector_GIF
-G2L["41b"] = Instance.new("Frame", G2L["3ee"]);
-G2L["41b"]["Size"] = UDim2.new(1, 0, 0, 21);
-G2L["41b"]["Name"] = [[Selector_GIF]];
-G2L["41b"]["LayoutOrder"] = 12;
-G2L["41b"]["BackgroundTransparency"] = 1;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.FeedbackCard.Toggle_Hitmarker.KeyBadge.UICorner
+G2L["41b"] = Instance.new("UICorner", G2L["41a"]);
+G2L["41b"]["CornerRadius"] = UDim.new(0, 3);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Selector_GIF.Title
-G2L["41c"] = Instance.new("TextLabel", G2L["41b"]);
-G2L["41c"]["TextSize"] = 11;
-G2L["41c"]["TextXAlignment"] = Enum.TextXAlignment.Left;
-G2L["41c"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
-G2L["41c"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
-G2L["41c"]["BackgroundTransparency"] = 1;
-G2L["41c"]["Size"] = UDim2.new(1, -110, 1, 0);
-G2L["41c"]["Text"] = [[GIF]];
-G2L["41c"]["Name"] = [[Title]];
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.FeedbackCard.Toggle_Hitmarker.KeyBadge.UIStroke
+G2L["41c"] = Instance.new("UIStroke", G2L["41a"]);
+G2L["41c"]["Thickness"] = 0.8;
+G2L["41c"]["Color"] = Color3.fromRGB(37, 25, 29);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Selector_GIF.SelectBtn
-G2L["41d"] = Instance.new("TextButton", G2L["41b"]);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.FeedbackCard.Toggle_Hitmarker.FavBtn
+G2L["41d"] = Instance.new("TextButton", G2L["415"]);
+G2L["41d"]["TextSize"] = 14;
 G2L["41d"]["AutoButtonColor"] = false;
-G2L["41d"]["BackgroundColor3"] = Color3.fromRGB(26, 19, 23);
-G2L["41d"]["Size"] = UDim2.new(0, 100, 0, 17);
-G2L["41d"]["Text"] = [[]];
-G2L["41d"]["Name"] = [[SelectBtn]];
-G2L["41d"]["Position"] = UDim2.new(1, -100, 0.5, -8);
+G2L["41d"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
+G2L["41d"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["41d"]["BackgroundTransparency"] = 1;
+G2L["41d"]["Size"] = UDim2.new(0, 14, 0, 14);
+G2L["41d"]["Text"] = [[☆]];
+G2L["41d"]["Name"] = [[FavBtn]];
+G2L["41d"]["Position"] = UDim2.new(1, -64, 0.5, -7);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Selector_GIF.SelectBtn.UICorner
-G2L["41e"] = Instance.new("UICorner", G2L["41d"]);
-G2L["41e"]["CornerRadius"] = UDim.new(0, 4);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.FeedbackCard.Toggle_Hitmarker.HelpBtn
+G2L["41e"] = Instance.new("TextButton", G2L["415"]);
+G2L["41e"]["TextSize"] = 11;
+G2L["41e"]["AutoButtonColor"] = false;
+G2L["41e"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
+G2L["41e"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["41e"]["BackgroundTransparency"] = 1;
+G2L["41e"]["Size"] = UDim2.new(0, 14, 0, 14);
+G2L["41e"]["Text"] = [[?]];
+G2L["41e"]["Name"] = [[HelpBtn]];
+G2L["41e"]["Position"] = UDim2.new(1, -46, 0.5, -7);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Selector_GIF.SelectBtn.UIStroke
-G2L["41f"] = Instance.new("UIStroke", G2L["41d"]);
-G2L["41f"]["Thickness"] = 0.8;
-G2L["41f"]["Color"] = Color3.fromRGB(37, 25, 29);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.FeedbackCard.Toggle_Hitmarker.Switch
+G2L["41f"] = Instance.new("TextButton", G2L["415"]);
+G2L["41f"]["AutoButtonColor"] = false;
+G2L["41f"]["BackgroundColor3"] = Color3.fromRGB(37, 29, 33);
+G2L["41f"]["Size"] = UDim2.new(0, 32, 0, 16);
+G2L["41f"]["Text"] = [[]];
+G2L["41f"]["Name"] = [[Switch]];
+G2L["41f"]["Position"] = UDim2.new(1, -16, 0.5, -8);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Selector_GIF.SelectBtn.Label
-G2L["420"] = Instance.new("TextLabel", G2L["41d"]);
-G2L["420"]["TextSize"] = 9;
-G2L["420"]["TextXAlignment"] = Enum.TextXAlignment.Left;
-G2L["420"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["420"]["TextColor3"] = Color3.fromRGB(247, 93, 83);
-G2L["420"]["BackgroundTransparency"] = 1;
-G2L["420"]["Size"] = UDim2.new(1, -16, 1, 0);
-G2L["420"]["Text"] = [[GIF 1]];
-G2L["420"]["Name"] = [[Label]];
-G2L["420"]["Position"] = UDim2.new(0, 8, 0, 0);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.FeedbackCard.Toggle_Hitmarker.Switch.UICorner
+G2L["420"] = Instance.new("UICorner", G2L["41f"]);
+G2L["420"]["CornerRadius"] = UDim.new(0, 999);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Slider_GIF Speed
-G2L["421"] = Instance.new("Frame", G2L["3ee"]);
-G2L["421"]["Size"] = UDim2.new(1, 0, 0, 34);
-G2L["421"]["Name"] = [[Slider_GIF Speed]];
-G2L["421"]["LayoutOrder"] = 13;
-G2L["421"]["BackgroundTransparency"] = 1;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.FeedbackCard.Toggle_Hitmarker.Switch.Knob
+G2L["421"] = Instance.new("Frame", G2L["41f"]);
+G2L["421"]["BorderSizePixel"] = 0;
+G2L["421"]["BackgroundColor3"] = Color3.fromRGB(79, 69, 74);
+G2L["421"]["Size"] = UDim2.new(0, 12, 0, 12);
+G2L["421"]["Position"] = UDim2.new(0, 2, 0.5, -6);
+G2L["421"]["Name"] = [[Knob]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Slider_GIF Speed.Title
-G2L["422"] = Instance.new("TextLabel", G2L["421"]);
-G2L["422"]["TextSize"] = 11;
-G2L["422"]["TextXAlignment"] = Enum.TextXAlignment.Left;
-G2L["422"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
-G2L["422"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
-G2L["422"]["BackgroundTransparency"] = 1;
-G2L["422"]["Size"] = UDim2.new(1, -50, 0, 14);
-G2L["422"]["Text"] = [[GIF Speed]];
-G2L["422"]["Name"] = [[Title]];
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.FeedbackCard.Toggle_Hitmarker.Switch.Knob.UICorner
+G2L["422"] = Instance.new("UICorner", G2L["421"]);
+G2L["422"]["CornerRadius"] = UDim.new(0, 999);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Slider_GIF Speed.ValueLabel
-G2L["423"] = Instance.new("TextLabel", G2L["421"]);
-G2L["423"]["TextSize"] = 10;
-G2L["423"]["TextXAlignment"] = Enum.TextXAlignment.Right;
-G2L["423"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["423"]["TextColor3"] = Color3.fromRGB(247, 93, 83);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.FeedbackCard.Selector_Hitmarker Sound
+G2L["423"] = Instance.new("Frame", G2L["40d"]);
+G2L["423"]["Size"] = UDim2.new(1, 0, 0, 21);
+G2L["423"]["Name"] = [[Selector_Hitmarker Sound]];
+G2L["423"]["LayoutOrder"] = 2;
 G2L["423"]["BackgroundTransparency"] = 1;
-G2L["423"]["Size"] = UDim2.new(0, 46, 0, 14);
-G2L["423"]["Text"] = [[10]];
-G2L["423"]["Name"] = [[ValueLabel]];
-G2L["423"]["Position"] = UDim2.new(1, -46, 0, 0);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Slider_GIF Speed.Track
-G2L["424"] = Instance.new("Frame", G2L["421"]);
-G2L["424"]["BorderSizePixel"] = 0;
-G2L["424"]["BackgroundColor3"] = Color3.fromRGB(37, 29, 33);
-G2L["424"]["Size"] = UDim2.new(1, 0, 0, 6);
-G2L["424"]["Position"] = UDim2.new(0, 0, 0, 20);
-G2L["424"]["Name"] = [[Track]];
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.FeedbackCard.Selector_Hitmarker Sound.Title
+G2L["424"] = Instance.new("TextLabel", G2L["423"]);
+G2L["424"]["TextSize"] = 11;
+G2L["424"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["424"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
+G2L["424"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
+G2L["424"]["BackgroundTransparency"] = 1;
+G2L["424"]["Size"] = UDim2.new(1, -110, 1, 0);
+G2L["424"]["Text"] = [[Hitmarker Sound]];
+G2L["424"]["Name"] = [[Title]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.FeedbackCard.Selector_Hitmarker Sound.SelectBtn
+G2L["425"] = Instance.new("TextButton", G2L["423"]);
+G2L["425"]["AutoButtonColor"] = false;
+G2L["425"]["BackgroundColor3"] = Color3.fromRGB(26, 19, 23);
+G2L["425"]["Size"] = UDim2.new(0, 100, 0, 17);
+G2L["425"]["Text"] = [[]];
+G2L["425"]["Name"] = [[SelectBtn]];
+G2L["425"]["Position"] = UDim2.new(1, -100, 0.5, -8);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.FeedbackCard.Selector_Hitmarker Sound.SelectBtn.UICorner
+G2L["426"] = Instance.new("UICorner", G2L["425"]);
+G2L["426"]["CornerRadius"] = UDim.new(0, 4);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.FeedbackCard.Selector_Hitmarker Sound.SelectBtn.UIStroke
+G2L["427"] = Instance.new("UIStroke", G2L["425"]);
+G2L["427"]["Thickness"] = 0.8;
+G2L["427"]["Color"] = Color3.fromRGB(37, 25, 29);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.FeedbackCard.Selector_Hitmarker Sound.SelectBtn.Label
+G2L["428"] = Instance.new("TextLabel", G2L["425"]);
+G2L["428"]["TextSize"] = 9;
+G2L["428"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["428"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["428"]["TextColor3"] = Color3.fromRGB(247, 93, 83);
+G2L["428"]["BackgroundTransparency"] = 1;
+G2L["428"]["Size"] = UDim2.new(1, -16, 1, 0);
+G2L["428"]["Text"] = [[]];
+G2L["428"]["Name"] = [[Label]];
+G2L["428"]["Position"] = UDim2.new(0, 8, 0, 0);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.FeedbackCard.ColorRow_Hitmarker
+G2L["429"] = Instance.new("Frame", G2L["40d"]);
+G2L["429"]["Size"] = UDim2.new(1, 0, 0, 21);
+G2L["429"]["Name"] = [[ColorRow_Hitmarker]];
+G2L["429"]["LayoutOrder"] = 3;
+G2L["429"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.FeedbackCard.ColorRow_Hitmarker.Title
+G2L["42a"] = Instance.new("TextLabel", G2L["429"]);
+G2L["42a"]["TextSize"] = 11;
+G2L["42a"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["42a"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["42a"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
+G2L["42a"]["BackgroundTransparency"] = 1;
+G2L["42a"]["Size"] = UDim2.new(0, 92, 1, 0);
+G2L["42a"]["Text"] = [[Hitmarker Color]];
+G2L["42a"]["Name"] = [[Title]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.FeedbackCard.ColorRow_Hitmarker.Swatches
+G2L["42b"] = Instance.new("Frame", G2L["429"]);
+G2L["42b"]["AnchorPoint"] = Vector2.new(1, 0.5);
+G2L["42b"]["AutomaticSize"] = Enum.AutomaticSize.X;
+G2L["42b"]["Size"] = UDim2.new(0, 0, 0, 14);
+G2L["42b"]["Position"] = UDim2.new(1, 0, 0.5, 0);
+G2L["42b"]["Name"] = [[Swatches]];
+G2L["42b"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.FeedbackCard.ColorRow_Hitmarker.Swatches.UIListLayout
+G2L["42c"] = Instance.new("UIListLayout", G2L["42b"]);
+G2L["42c"]["Padding"] = UDim.new(0, 4);
+G2L["42c"]["VerticalAlignment"] = Enum.VerticalAlignment.Center;
+G2L["42c"]["SortOrder"] = Enum.SortOrder.LayoutOrder;
+G2L["42c"]["FillDirection"] = Enum.FillDirection.Horizontal;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.FeedbackCard.ColorRow_Hitmarker.Swatches.White
+G2L["42d"] = Instance.new("TextButton", G2L["42b"]);
+G2L["42d"]["AutoButtonColor"] = false;
+G2L["42d"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["42d"]["Size"] = UDim2.new(0, 13, 0, 13);
+G2L["42d"]["LayoutOrder"] = 1;
+G2L["42d"]["Text"] = [[]];
+G2L["42d"]["Name"] = [[White]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.FeedbackCard.ColorRow_Hitmarker.Swatches.White.UICorner
+G2L["42e"] = Instance.new("UICorner", G2L["42d"]);
+G2L["42e"]["CornerRadius"] = UDim.new(0, 4);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.FeedbackCard.ColorRow_Hitmarker.Swatches.White.SelStroke
+G2L["42f"] = Instance.new("UIStroke", G2L["42d"]);
+G2L["42f"]["Transparency"] = 1;
+G2L["42f"]["Thickness"] = 1.5;
+G2L["42f"]["Color"] = Color3.fromRGB(236, 236, 236);
+G2L["42f"]["Name"] = [[SelStroke]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Slider_GIF Speed.Track.UICorner
-G2L["425"] = Instance.new("UICorner", G2L["424"]);
-G2L["425"]["CornerRadius"] = UDim.new(0, 999);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.FeedbackCard.ColorRow_Hitmarker.Swatches.Red
+G2L["430"] = Instance.new("TextButton", G2L["42b"]);
+G2L["430"]["AutoButtonColor"] = false;
+G2L["430"]["BackgroundColor3"] = Color3.fromRGB(247, 93, 83);
+G2L["430"]["Size"] = UDim2.new(0, 13, 0, 13);
+G2L["430"]["LayoutOrder"] = 2;
+G2L["430"]["Text"] = [[]];
+G2L["430"]["Name"] = [[Red]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Slider_GIF Speed.Track.Fill
-G2L["426"] = Instance.new("Frame", G2L["424"]);
-G2L["426"]["BorderSizePixel"] = 0;
-G2L["426"]["BackgroundColor3"] = Color3.fromRGB(247, 93, 83);
-G2L["426"]["Size"] = UDim2.new(0.28571, 0, 1, 0);
-G2L["426"]["Name"] = [[Fill]];
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.FeedbackCard.ColorRow_Hitmarker.Swatches.Red.UICorner
+G2L["431"] = Instance.new("UICorner", G2L["430"]);
+G2L["431"]["CornerRadius"] = UDim.new(0, 4);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Slider_GIF Speed.Track.Fill.UICorner
-G2L["427"] = Instance.new("UICorner", G2L["426"]);
-G2L["427"]["CornerRadius"] = UDim.new(0, 999);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.FeedbackCard.ColorRow_Hitmarker.Swatches.Red.SelStroke
+G2L["432"] = Instance.new("UIStroke", G2L["430"]);
+G2L["432"]["Transparency"] = 1;
+G2L["432"]["Thickness"] = 1.5;
+G2L["432"]["Color"] = Color3.fromRGB(236, 236, 236);
+G2L["432"]["Name"] = [[SelStroke]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Slider_GIF Speed.Track.Knob
-G2L["428"] = Instance.new("Frame", G2L["424"]);
-G2L["428"]["BorderSizePixel"] = 0;
-G2L["428"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
-G2L["428"]["AnchorPoint"] = Vector2.new(0.5, 0.5);
-G2L["428"]["Size"] = UDim2.new(0, 14, 0, 14);
-G2L["428"]["Position"] = UDim2.new(0.28571, 0, 0.5, 0);
-G2L["428"]["Name"] = [[Knob]];
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.FeedbackCard.ColorRow_Hitmarker.Swatches.Orange
+G2L["433"] = Instance.new("TextButton", G2L["42b"]);
+G2L["433"]["AutoButtonColor"] = false;
+G2L["433"]["BackgroundColor3"] = Color3.fromRGB(255, 153, 67);
+G2L["433"]["Size"] = UDim2.new(0, 13, 0, 13);
+G2L["433"]["LayoutOrder"] = 3;
+G2L["433"]["Text"] = [[]];
+G2L["433"]["Name"] = [[Orange]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Slider_GIF Speed.Track.Knob.UICorner
-G2L["429"] = Instance.new("UICorner", G2L["428"]);
-G2L["429"]["CornerRadius"] = UDim.new(0, 999);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.FeedbackCard.ColorRow_Hitmarker.Swatches.Orange.UICorner
+G2L["434"] = Instance.new("UICorner", G2L["433"]);
+G2L["434"]["CornerRadius"] = UDim.new(0, 4);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.ThemeCard
-G2L["42a"] = Instance.new("Frame", G2L["3ec"]);
-G2L["42a"]["BorderSizePixel"] = 0;
-G2L["42a"]["BackgroundColor3"] = Color3.fromRGB(19, 14, 17);
-G2L["42a"]["AutomaticSize"] = Enum.AutomaticSize.Y;
-G2L["42a"]["Size"] = UDim2.new(1, 0, 0, 0);
-G2L["42a"]["Name"] = [[ThemeCard]];
-G2L["42a"]["LayoutOrder"] = 2;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.FeedbackCard.ColorRow_Hitmarker.Swatches.Orange.SelStroke
+G2L["435"] = Instance.new("UIStroke", G2L["433"]);
+G2L["435"]["Transparency"] = 1;
+G2L["435"]["Thickness"] = 1.5;
+G2L["435"]["Color"] = Color3.fromRGB(236, 236, 236);
+G2L["435"]["Name"] = [[SelStroke]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.ThemeCard.UICorner
-G2L["42b"] = Instance.new("UICorner", G2L["42a"]);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.FeedbackCard.ColorRow_Hitmarker.Swatches.Yellow
+G2L["436"] = Instance.new("TextButton", G2L["42b"]);
+G2L["436"]["AutoButtonColor"] = false;
+G2L["436"]["BackgroundColor3"] = Color3.fromRGB(255, 215, 65);
+G2L["436"]["Size"] = UDim2.new(0, 13, 0, 13);
+G2L["436"]["LayoutOrder"] = 4;
+G2L["436"]["Text"] = [[]];
+G2L["436"]["Name"] = [[Yellow]];
 
 
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.FeedbackCard.ColorRow_Hitmarker.Swatches.Yellow.UICorner
+G2L["437"] = Instance.new("UICorner", G2L["436"]);
+G2L["437"]["CornerRadius"] = UDim.new(0, 4);
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.ThemeCard.UIStroke
-G2L["42c"] = Instance.new("UIStroke", G2L["42a"]);
-G2L["42c"]["Thickness"] = 0.8;
-G2L["42c"]["Color"] = Color3.fromRGB(37, 25, 29);
 
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.FeedbackCard.ColorRow_Hitmarker.Swatches.Yellow.SelStroke
+G2L["438"] = Instance.new("UIStroke", G2L["436"]);
+G2L["438"]["Transparency"] = 1;
+G2L["438"]["Thickness"] = 1.5;
+G2L["438"]["Color"] = Color3.fromRGB(236, 236, 236);
+G2L["438"]["Name"] = [[SelStroke]];
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.ThemeCard.UIPadding
-G2L["42d"] = Instance.new("UIPadding", G2L["42a"]);
-G2L["42d"]["PaddingTop"] = UDim.new(0, 11);
-G2L["42d"]["PaddingRight"] = UDim.new(0, 12);
-G2L["42d"]["PaddingLeft"] = UDim.new(0, 12);
-G2L["42d"]["PaddingBottom"] = UDim.new(0, 13);
 
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.FeedbackCard.ColorRow_Hitmarker.Swatches.Green
+G2L["439"] = Instance.new("TextButton", G2L["42b"]);
+G2L["439"]["AutoButtonColor"] = false;
+G2L["439"]["BackgroundColor3"] = Color3.fromRGB(97, 215, 129);
+G2L["439"]["Size"] = UDim2.new(0, 13, 0, 13);
+G2L["439"]["LayoutOrder"] = 5;
+G2L["439"]["Text"] = [[]];
+G2L["439"]["Name"] = [[Green]];
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.ThemeCard.UIListLayout
-G2L["42e"] = Instance.new("UIListLayout", G2L["42a"]);
-G2L["42e"]["Padding"] = UDim.new(0, 10);
-G2L["42e"]["SortOrder"] = Enum.SortOrder.LayoutOrder;
 
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.FeedbackCard.ColorRow_Hitmarker.Swatches.Green.UICorner
+G2L["43a"] = Instance.new("UICorner", G2L["439"]);
+G2L["43a"]["CornerRadius"] = UDim.new(0, 4);
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.ThemeCard.Header
-G2L["42f"] = Instance.new("Frame", G2L["42a"]);
-G2L["42f"]["Active"] = true;
-G2L["42f"]["Size"] = UDim2.new(1, 0, 0, 18);
-G2L["42f"]["Name"] = [[Header]];
-G2L["42f"]["BackgroundTransparency"] = 1;
 
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.FeedbackCard.ColorRow_Hitmarker.Swatches.Green.SelStroke
+G2L["43b"] = Instance.new("UIStroke", G2L["439"]);
+G2L["43b"]["Transparency"] = 1;
+G2L["43b"]["Thickness"] = 1.5;
+G2L["43b"]["Color"] = Color3.fromRGB(236, 236, 236);
+G2L["43b"]["Name"] = [[SelStroke]];
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.ThemeCard.Header.Title
-G2L["430"] = Instance.new("TextLabel", G2L["42f"]);
-G2L["430"]["TextSize"] = 12;
-G2L["430"]["TextXAlignment"] = Enum.TextXAlignment.Left;
-G2L["430"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["430"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
-G2L["430"]["BackgroundTransparency"] = 1;
-G2L["430"]["Size"] = UDim2.new(1, -20, 1, 0);
-G2L["430"]["Text"] = [[Theme]];
-G2L["430"]["Name"] = [[Title]];
 
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.FeedbackCard.ColorRow_Hitmarker.Swatches.Cyan
+G2L["43c"] = Instance.new("TextButton", G2L["42b"]);
+G2L["43c"]["AutoButtonColor"] = false;
+G2L["43c"]["BackgroundColor3"] = Color3.fromRGB(65, 225, 209);
+G2L["43c"]["Size"] = UDim2.new(0, 13, 0, 13);
+G2L["43c"]["LayoutOrder"] = 6;
+G2L["43c"]["Text"] = [[]];
+G2L["43c"]["Name"] = [[Cyan]];
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.ThemeCard.Header.Chevron
-G2L["431"] = Instance.new("TextLabel", G2L["42f"]);
-G2L["431"]["TextSize"] = 14;
-G2L["431"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["431"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
-G2L["431"]["BackgroundTransparency"] = 1;
-G2L["431"]["Size"] = UDim2.new(0, 16, 0, 16);
-G2L["431"]["Text"] = [[▼]];
-G2L["431"]["Name"] = [[Chevron]];
-G2L["431"]["Position"] = UDim2.new(1, -22, 0.5, -8);
 
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.FeedbackCard.ColorRow_Hitmarker.Swatches.Cyan.UICorner
+G2L["43d"] = Instance.new("UICorner", G2L["43c"]);
+G2L["43d"]["CornerRadius"] = UDim.new(0, 4);
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.ThemeCard.ColorRow
-G2L["432"] = Instance.new("Frame", G2L["42a"]);
-G2L["432"]["Size"] = UDim2.new(1, 0, 0, 24);
-G2L["432"]["Name"] = [[ColorRow]];
-G2L["432"]["LayoutOrder"] = 1;
-G2L["432"]["BackgroundTransparency"] = 1;
 
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.FeedbackCard.ColorRow_Hitmarker.Swatches.Cyan.SelStroke
+G2L["43e"] = Instance.new("UIStroke", G2L["43c"]);
+G2L["43e"]["Transparency"] = 1;
+G2L["43e"]["Thickness"] = 1.5;
+G2L["43e"]["Color"] = Color3.fromRGB(236, 236, 236);
+G2L["43e"]["Name"] = [[SelStroke]];
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.ThemeCard.ColorRow.UIListLayout
-G2L["433"] = Instance.new("UIListLayout", G2L["432"]);
-G2L["433"]["Padding"] = UDim.new(0, 6);
-G2L["433"]["VerticalAlignment"] = Enum.VerticalAlignment.Center;
-G2L["433"]["SortOrder"] = Enum.SortOrder.LayoutOrder;
-G2L["433"]["FillDirection"] = Enum.FillDirection.Horizontal;
 
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.FeedbackCard.ColorRow_Hitmarker.Swatches.Blue
+G2L["43f"] = Instance.new("TextButton", G2L["42b"]);
+G2L["43f"]["AutoButtonColor"] = false;
+G2L["43f"]["BackgroundColor3"] = Color3.fromRGB(89, 149, 255);
+G2L["43f"]["Size"] = UDim2.new(0, 13, 0, 13);
+G2L["43f"]["LayoutOrder"] = 7;
+G2L["43f"]["Text"] = [[]];
+G2L["43f"]["Name"] = [[Blue]];
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.ThemeCard.ColorRow.Red
-G2L["434"] = Instance.new("TextButton", G2L["432"]);
-G2L["434"]["AutoButtonColor"] = false;
-G2L["434"]["BackgroundColor3"] = Color3.fromRGB(247, 93, 83);
-G2L["434"]["Size"] = UDim2.new(0, 22, 0, 22);
-G2L["434"]["LayoutOrder"] = 1;
-G2L["434"]["Text"] = [[]];
-G2L["434"]["Name"] = [[Red]];
 
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.FeedbackCard.ColorRow_Hitmarker.Swatches.Blue.UICorner
+G2L["440"] = Instance.new("UICorner", G2L["43f"]);
+G2L["440"]["CornerRadius"] = UDim.new(0, 4);
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.ThemeCard.ColorRow.Red.UICorner
-G2L["435"] = Instance.new("UICorner", G2L["434"]);
-G2L["435"]["CornerRadius"] = UDim.new(0, 999);
 
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.FeedbackCard.ColorRow_Hitmarker.Swatches.Blue.SelStroke
+G2L["441"] = Instance.new("UIStroke", G2L["43f"]);
+G2L["441"]["Transparency"] = 1;
+G2L["441"]["Thickness"] = 1.5;
+G2L["441"]["Color"] = Color3.fromRGB(236, 236, 236);
+G2L["441"]["Name"] = [[SelStroke]];
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.ThemeCard.ColorRow.Red.UIStroke
-G2L["436"] = Instance.new("UIStroke", G2L["434"]);
-G2L["436"]["Thickness"] = 1.5;
-G2L["436"]["Color"] = Color3.fromRGB(28, 43, 54);
 
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.FeedbackCard.ColorRow_Hitmarker.Swatches.Pink
+G2L["442"] = Instance.new("TextButton", G2L["42b"]);
+G2L["442"]["AutoButtonColor"] = false;
+G2L["442"]["BackgroundColor3"] = Color3.fromRGB(255, 121, 191);
+G2L["442"]["Size"] = UDim2.new(0, 13, 0, 13);
+G2L["442"]["LayoutOrder"] = 8;
+G2L["442"]["Text"] = [[]];
+G2L["442"]["Name"] = [[Pink]];
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.ThemeCard.ColorRow.Blue
-G2L["437"] = Instance.new("TextButton", G2L["432"]);
-G2L["437"]["AutoButtonColor"] = false;
-G2L["437"]["BackgroundColor3"] = Color3.fromRGB(75, 145, 247);
-G2L["437"]["Size"] = UDim2.new(0, 22, 0, 22);
-G2L["437"]["LayoutOrder"] = 2;
-G2L["437"]["Text"] = [[]];
-G2L["437"]["Name"] = [[Blue]];
 
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.FeedbackCard.ColorRow_Hitmarker.Swatches.Pink.UICorner
+G2L["443"] = Instance.new("UICorner", G2L["442"]);
+G2L["443"]["CornerRadius"] = UDim.new(0, 4);
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.ThemeCard.ColorRow.Blue.UICorner
-G2L["438"] = Instance.new("UICorner", G2L["437"]);
-G2L["438"]["CornerRadius"] = UDim.new(0, 999);
 
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.FeedbackCard.ColorRow_Hitmarker.Swatches.Pink.SelStroke
+G2L["444"] = Instance.new("UIStroke", G2L["442"]);
+G2L["444"]["Transparency"] = 1;
+G2L["444"]["Thickness"] = 1.5;
+G2L["444"]["Color"] = Color3.fromRGB(236, 236, 236);
+G2L["444"]["Name"] = [[SelStroke]];
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.ThemeCard.ColorRow.Blue.UIStroke
-G2L["439"] = Instance.new("UIStroke", G2L["437"]);
-G2L["439"]["Thickness"] = 1.5;
-G2L["439"]["Color"] = Color3.fromRGB(28, 43, 54);
 
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.FeedbackCard.Toggle_Damage Indicator
+G2L["445"] = Instance.new("Frame", G2L["40d"]);
+G2L["445"]["Size"] = UDim2.new(1, 0, 0, 21);
+G2L["445"]["Name"] = [[Toggle_Damage Indicator]];
+G2L["445"]["LayoutOrder"] = 4;
+G2L["445"]["BackgroundTransparency"] = 1;
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.ThemeCard.ColorRow.Green
-G2L["43a"] = Instance.new("TextButton", G2L["432"]);
-G2L["43a"]["AutoButtonColor"] = false;
-G2L["43a"]["BackgroundColor3"] = Color3.fromRGB(83, 201, 111);
-G2L["43a"]["Size"] = UDim2.new(0, 22, 0, 22);
-G2L["43a"]["LayoutOrder"] = 3;
-G2L["43a"]["Text"] = [[]];
-G2L["43a"]["Name"] = [[Green]];
 
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.ThemeCard.ColorRow.Green.UICorner
-G2L["43b"] = Instance.new("UICorner", G2L["43a"]);
-G2L["43b"]["CornerRadius"] = UDim.new(0, 999);
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.ThemeCard.ColorRow.Green.UIStroke
-G2L["43c"] = Instance.new("UIStroke", G2L["43a"]);
-G2L["43c"]["Thickness"] = 1.5;
-G2L["43c"]["Color"] = Color3.fromRGB(28, 43, 54);
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.ThemeCard.ColorRow.Purple
-G2L["43d"] = Instance.new("TextButton", G2L["432"]);
-G2L["43d"]["AutoButtonColor"] = false;
-G2L["43d"]["BackgroundColor3"] = Color3.fromRGB(161, 93, 247);
-G2L["43d"]["Size"] = UDim2.new(0, 22, 0, 22);
-G2L["43d"]["LayoutOrder"] = 4;
-G2L["43d"]["Text"] = [[]];
-G2L["43d"]["Name"] = [[Purple]];
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.ThemeCard.ColorRow.Purple.UICorner
-G2L["43e"] = Instance.new("UICorner", G2L["43d"]);
-G2L["43e"]["CornerRadius"] = UDim.new(0, 999);
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.ThemeCard.ColorRow.Purple.UIStroke
-G2L["43f"] = Instance.new("UIStroke", G2L["43d"]);
-G2L["43f"]["Thickness"] = 1.5;
-G2L["43f"]["Color"] = Color3.fromRGB(28, 43, 54);
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.ThemeCard.ColorRow.Pink
-G2L["440"] = Instance.new("TextButton", G2L["432"]);
-G2L["440"]["AutoButtonColor"] = false;
-G2L["440"]["BackgroundColor3"] = Color3.fromRGB(247, 93, 181);
-G2L["440"]["Size"] = UDim2.new(0, 22, 0, 22);
-G2L["440"]["LayoutOrder"] = 5;
-G2L["440"]["Text"] = [[]];
-G2L["440"]["Name"] = [[Pink]];
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.ThemeCard.ColorRow.Pink.UICorner
-G2L["441"] = Instance.new("UICorner", G2L["440"]);
-G2L["441"]["CornerRadius"] = UDim.new(0, 999);
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.ThemeCard.ColorRow.Pink.UIStroke
-G2L["442"] = Instance.new("UIStroke", G2L["440"]);
-G2L["442"]["Thickness"] = 1.5;
-G2L["442"]["Color"] = Color3.fromRGB(28, 43, 54);
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.ThemeCard.ColorRow.Orange
-G2L["443"] = Instance.new("TextButton", G2L["432"]);
-G2L["443"]["AutoButtonColor"] = false;
-G2L["443"]["BackgroundColor3"] = Color3.fromRGB(247, 151, 61);
-G2L["443"]["Size"] = UDim2.new(0, 22, 0, 22);
-G2L["443"]["LayoutOrder"] = 6;
-G2L["443"]["Text"] = [[]];
-G2L["443"]["Name"] = [[Orange]];
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.ThemeCard.ColorRow.Orange.UICorner
-G2L["444"] = Instance.new("UICorner", G2L["443"]);
-G2L["444"]["CornerRadius"] = UDim.new(0, 999);
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.ThemeCard.ColorRow.Orange.UIStroke
-G2L["445"] = Instance.new("UIStroke", G2L["443"]);
-G2L["445"]["Thickness"] = 1.5;
-G2L["445"]["Color"] = Color3.fromRGB(28, 43, 54);
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2
-G2L["446"] = Instance.new("ScrollingFrame", G2L["3eb"]);
-G2L["446"]["CanvasSize"] = UDim2.new(0, 0, 0, 0);
-G2L["446"]["Name"] = [[Col2]];
-G2L["446"]["AutomaticCanvasSize"] = Enum.AutomaticSize.Y;
-G2L["446"]["Size"] = UDim2.new(0.485, 0, 1, 0);
-G2L["446"]["Position"] = UDim2.new(0.515, 0, 0, 0);
-G2L["446"]["ScrollBarThickness"] = 0;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.FeedbackCard.Toggle_Damage Indicator.AccentBar
+G2L["446"] = Instance.new("Frame", G2L["445"]);
+G2L["446"]["BorderSizePixel"] = 0;
+G2L["446"]["BackgroundColor3"] = Color3.fromRGB(247, 93, 83);
+G2L["446"]["Size"] = UDim2.new(0, 2, 1, -4);
+G2L["446"]["Position"] = UDim2.new(0, -12, 0, 2);
+G2L["446"]["Name"] = [[AccentBar]];
 G2L["446"]["BackgroundTransparency"] = 1;
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.UIListLayout
-G2L["447"] = Instance.new("UIListLayout", G2L["446"]);
-G2L["447"]["Padding"] = UDim.new(0, 12);
-G2L["447"]["SortOrder"] = Enum.SortOrder.LayoutOrder;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.FeedbackCard.Toggle_Damage Indicator.AccentBar.UICorner
+G2L["447"] = Instance.new("UICorner", G2L["446"]);
+G2L["447"]["CornerRadius"] = UDim.new(0, 999);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.ConfigCard
-G2L["448"] = Instance.new("Frame", G2L["446"]);
-G2L["448"]["BorderSizePixel"] = 0;
-G2L["448"]["BackgroundColor3"] = Color3.fromRGB(19, 14, 17);
-G2L["448"]["AutomaticSize"] = Enum.AutomaticSize.Y;
-G2L["448"]["Size"] = UDim2.new(1, 0, 0, 0);
-G2L["448"]["Name"] = [[ConfigCard]];
-G2L["448"]["LayoutOrder"] = 1;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.FeedbackCard.Toggle_Damage Indicator.TextContainer
+G2L["448"] = Instance.new("Frame", G2L["445"]);
+G2L["448"]["Size"] = UDim2.new(1, -80, 1, 0);
+G2L["448"]["Name"] = [[TextContainer]];
+G2L["448"]["BackgroundTransparency"] = 1;
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.ConfigCard.UICorner
-G2L["449"] = Instance.new("UICorner", G2L["448"]);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.FeedbackCard.Toggle_Damage Indicator.TextContainer.Title
+G2L["449"] = Instance.new("TextLabel", G2L["448"]);
+G2L["449"]["TextSize"] = 11;
+G2L["449"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["449"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
+G2L["449"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
+G2L["449"]["BackgroundTransparency"] = 1;
+G2L["449"]["Size"] = UDim2.new(1, 0, 1, 0);
+G2L["449"]["Text"] = [[Damage Indicator]];
+G2L["449"]["Name"] = [[Title]];
 
 
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.ConfigCard.UIStroke
-G2L["44a"] = Instance.new("UIStroke", G2L["448"]);
-G2L["44a"]["Thickness"] = 0.8;
-G2L["44a"]["Color"] = Color3.fromRGB(37, 25, 29);
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.ConfigCard.UIPadding
-G2L["44b"] = Instance.new("UIPadding", G2L["448"]);
-G2L["44b"]["PaddingTop"] = UDim.new(0, 11);
-G2L["44b"]["PaddingRight"] = UDim.new(0, 12);
-G2L["44b"]["PaddingLeft"] = UDim.new(0, 12);
-G2L["44b"]["PaddingBottom"] = UDim.new(0, 13);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.FeedbackCard.Toggle_Damage Indicator.KeyBadge
+G2L["44a"] = Instance.new("TextButton", G2L["445"]);
+G2L["44a"]["AutoButtonColor"] = false;
+G2L["44a"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
+G2L["44a"]["BackgroundColor3"] = Color3.fromRGB(26, 19, 23);
+G2L["44a"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["44a"]["Size"] = UDim2.new(0, 24, 0, 14);
+G2L["44a"]["Text"] = [[]];
+G2L["44a"]["Name"] = [[KeyBadge]];
+G2L["44a"]["Position"] = UDim2.new(1, -92, 0.5, -7);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.ConfigCard.UIListLayout
-G2L["44c"] = Instance.new("UIListLayout", G2L["448"]);
-G2L["44c"]["Padding"] = UDim.new(0, 10);
-G2L["44c"]["SortOrder"] = Enum.SortOrder.LayoutOrder;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.FeedbackCard.Toggle_Damage Indicator.KeyBadge.UICorner
+G2L["44b"] = Instance.new("UICorner", G2L["44a"]);
+G2L["44b"]["CornerRadius"] = UDim.new(0, 3);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.ConfigCard.Header
-G2L["44d"] = Instance.new("Frame", G2L["448"]);
-G2L["44d"]["Active"] = true;
-G2L["44d"]["Size"] = UDim2.new(1, 0, 0, 18);
-G2L["44d"]["Name"] = [[Header]];
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.FeedbackCard.Toggle_Damage Indicator.KeyBadge.UIStroke
+G2L["44c"] = Instance.new("UIStroke", G2L["44a"]);
+G2L["44c"]["Thickness"] = 0.8;
+G2L["44c"]["Color"] = Color3.fromRGB(37, 25, 29);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.FeedbackCard.Toggle_Damage Indicator.FavBtn
+G2L["44d"] = Instance.new("TextButton", G2L["445"]);
+G2L["44d"]["TextSize"] = 14;
+G2L["44d"]["AutoButtonColor"] = false;
+G2L["44d"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
+G2L["44d"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
 G2L["44d"]["BackgroundTransparency"] = 1;
+G2L["44d"]["Size"] = UDim2.new(0, 14, 0, 14);
+G2L["44d"]["Text"] = [[☆]];
+G2L["44d"]["Name"] = [[FavBtn]];
+G2L["44d"]["Position"] = UDim2.new(1, -64, 0.5, -7);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.ConfigCard.Header.Title
-G2L["44e"] = Instance.new("TextLabel", G2L["44d"]);
-G2L["44e"]["TextSize"] = 12;
-G2L["44e"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.FeedbackCard.Toggle_Damage Indicator.HelpBtn
+G2L["44e"] = Instance.new("TextButton", G2L["445"]);
+G2L["44e"]["TextSize"] = 11;
+G2L["44e"]["AutoButtonColor"] = false;
+G2L["44e"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
 G2L["44e"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["44e"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
 G2L["44e"]["BackgroundTransparency"] = 1;
-G2L["44e"]["Size"] = UDim2.new(1, -20, 1, 0);
-G2L["44e"]["Text"] = [[Config]];
-G2L["44e"]["Name"] = [[Title]];
+G2L["44e"]["Size"] = UDim2.new(0, 14, 0, 14);
+G2L["44e"]["Text"] = [[?]];
+G2L["44e"]["Name"] = [[HelpBtn]];
+G2L["44e"]["Position"] = UDim2.new(1, -46, 0.5, -7);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.ConfigCard.Header.Chevron
-G2L["44f"] = Instance.new("TextLabel", G2L["44d"]);
-G2L["44f"]["TextSize"] = 14;
-G2L["44f"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["44f"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
-G2L["44f"]["BackgroundTransparency"] = 1;
-G2L["44f"]["Size"] = UDim2.new(0, 16, 0, 16);
-G2L["44f"]["Text"] = [[▼]];
-G2L["44f"]["Name"] = [[Chevron]];
-G2L["44f"]["Position"] = UDim2.new(1, -22, 0.5, -8);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.FeedbackCard.Toggle_Damage Indicator.Switch
+G2L["44f"] = Instance.new("TextButton", G2L["445"]);
+G2L["44f"]["AutoButtonColor"] = false;
+G2L["44f"]["BackgroundColor3"] = Color3.fromRGB(37, 29, 33);
+G2L["44f"]["Size"] = UDim2.new(0, 32, 0, 16);
+G2L["44f"]["Text"] = [[]];
+G2L["44f"]["Name"] = [[Switch]];
+G2L["44f"]["Position"] = UDim2.new(1, -16, 0.5, -8);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.ConfigCard.Btn_Save Config
-G2L["450"] = Instance.new("TextButton", G2L["448"]);
-G2L["450"]["AutoButtonColor"] = false;
-G2L["450"]["BackgroundTransparency"] = 1;
-G2L["450"]["Size"] = UDim2.new(1, 0, 0, 30);
-G2L["450"]["LayoutOrder"] = 1;
-G2L["450"]["Text"] = [[]];
-G2L["450"]["Name"] = [[Btn_Save Config]];
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.FeedbackCard.Toggle_Damage Indicator.Switch.UICorner
+G2L["450"] = Instance.new("UICorner", G2L["44f"]);
+G2L["450"]["CornerRadius"] = UDim.new(0, 999);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.ConfigCard.Btn_Save Config.Title
-G2L["451"] = Instance.new("TextLabel", G2L["450"]);
-G2L["451"]["TextSize"] = 11;
-G2L["451"]["TextXAlignment"] = Enum.TextXAlignment.Left;
-G2L["451"]["TextYAlignment"] = Enum.TextYAlignment.Top;
-G2L["451"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
-G2L["451"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
-G2L["451"]["BackgroundTransparency"] = 1;
-G2L["451"]["Size"] = UDim2.new(1, -90, 0, 14);
-G2L["451"]["Text"] = [[Save Config]];
-G2L["451"]["Name"] = [[Title]];
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.FeedbackCard.Toggle_Damage Indicator.Switch.Knob
+G2L["451"] = Instance.new("Frame", G2L["44f"]);
+G2L["451"]["BorderSizePixel"] = 0;
+G2L["451"]["BackgroundColor3"] = Color3.fromRGB(79, 69, 74);
+G2L["451"]["Size"] = UDim2.new(0, 12, 0, 12);
+G2L["451"]["Position"] = UDim2.new(0, 2, 0.5, -6);
+G2L["451"]["Name"] = [[Knob]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.ConfigCard.Btn_Save Config.Desc
-G2L["452"] = Instance.new("TextLabel", G2L["450"]);
-G2L["452"]["TextSize"] = 9;
-G2L["452"]["TextXAlignment"] = Enum.TextXAlignment.Left;
-G2L["452"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
-G2L["452"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
-G2L["452"]["BackgroundTransparency"] = 1;
-G2L["452"]["Size"] = UDim2.new(1, -90, 0, 12);
-G2L["452"]["Text"] = [[Save current settings]];
-G2L["452"]["Name"] = [[Desc]];
-G2L["452"]["Position"] = UDim2.new(0, 0, 0, 15);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.FeedbackCard.Toggle_Damage Indicator.Switch.Knob.UICorner
+G2L["452"] = Instance.new("UICorner", G2L["451"]);
+G2L["452"]["CornerRadius"] = UDim.new(0, 999);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.ConfigCard.Btn_Load Config
-G2L["453"] = Instance.new("TextButton", G2L["448"]);
-G2L["453"]["AutoButtonColor"] = false;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.FeedbackCard.Toggle_Bullet Tracer
+G2L["453"] = Instance.new("Frame", G2L["40d"]);
+G2L["453"]["Size"] = UDim2.new(1, 0, 0, 21);
+G2L["453"]["Name"] = [[Toggle_Bullet Tracer]];
+G2L["453"]["LayoutOrder"] = 5;
 G2L["453"]["BackgroundTransparency"] = 1;
-G2L["453"]["Size"] = UDim2.new(1, 0, 0, 30);
-G2L["453"]["LayoutOrder"] = 2;
-G2L["453"]["Text"] = [[]];
-G2L["453"]["Name"] = [[Btn_Load Config]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.ConfigCard.Btn_Load Config.Title
-G2L["454"] = Instance.new("TextLabel", G2L["453"]);
-G2L["454"]["TextSize"] = 11;
-G2L["454"]["TextXAlignment"] = Enum.TextXAlignment.Left;
-G2L["454"]["TextYAlignment"] = Enum.TextYAlignment.Top;
-G2L["454"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
-G2L["454"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.FeedbackCard.Toggle_Bullet Tracer.AccentBar
+G2L["454"] = Instance.new("Frame", G2L["453"]);
+G2L["454"]["BorderSizePixel"] = 0;
+G2L["454"]["BackgroundColor3"] = Color3.fromRGB(247, 93, 83);
+G2L["454"]["Size"] = UDim2.new(0, 2, 1, -4);
+G2L["454"]["Position"] = UDim2.new(0, -12, 0, 2);
+G2L["454"]["Name"] = [[AccentBar]];
 G2L["454"]["BackgroundTransparency"] = 1;
-G2L["454"]["Size"] = UDim2.new(1, -90, 0, 14);
-G2L["454"]["Text"] = [[Load Config]];
-G2L["454"]["Name"] = [[Title]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.ConfigCard.Btn_Load Config.Desc
-G2L["455"] = Instance.new("TextLabel", G2L["453"]);
-G2L["455"]["TextSize"] = 9;
-G2L["455"]["TextXAlignment"] = Enum.TextXAlignment.Left;
-G2L["455"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
-G2L["455"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
-G2L["455"]["BackgroundTransparency"] = 1;
-G2L["455"]["Size"] = UDim2.new(1, -90, 0, 12);
-G2L["455"]["Text"] = [[Apply saved settings]];
-G2L["455"]["Name"] = [[Desc]];
-G2L["455"]["Position"] = UDim2.new(0, 0, 0, 15);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.FeedbackCard.Toggle_Bullet Tracer.AccentBar.UICorner
+G2L["455"] = Instance.new("UICorner", G2L["454"]);
+G2L["455"]["CornerRadius"] = UDim.new(0, 999);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.ConfigCard.Btn_Reset Config
-G2L["456"] = Instance.new("TextButton", G2L["448"]);
-G2L["456"]["AutoButtonColor"] = false;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.FeedbackCard.Toggle_Bullet Tracer.TextContainer
+G2L["456"] = Instance.new("Frame", G2L["453"]);
+G2L["456"]["Size"] = UDim2.new(1, -80, 1, 0);
+G2L["456"]["Name"] = [[TextContainer]];
 G2L["456"]["BackgroundTransparency"] = 1;
-G2L["456"]["Size"] = UDim2.new(1, 0, 0, 30);
-G2L["456"]["LayoutOrder"] = 3;
-G2L["456"]["Text"] = [[]];
-G2L["456"]["Name"] = [[Btn_Reset Config]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.ConfigCard.Btn_Reset Config.Title
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.FeedbackCard.Toggle_Bullet Tracer.TextContainer.Title
 G2L["457"] = Instance.new("TextLabel", G2L["456"]);
 G2L["457"]["TextSize"] = 11;
 G2L["457"]["TextXAlignment"] = Enum.TextXAlignment.Left;
-G2L["457"]["TextYAlignment"] = Enum.TextYAlignment.Top;
 G2L["457"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
 G2L["457"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
 G2L["457"]["BackgroundTransparency"] = 1;
-G2L["457"]["Size"] = UDim2.new(1, -90, 0, 14);
-G2L["457"]["Text"] = [[Reset Config]];
+G2L["457"]["Size"] = UDim2.new(1, 0, 1, 0);
+G2L["457"]["Text"] = [[Bullet Tracer]];
 G2L["457"]["Name"] = [[Title]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.ConfigCard.Btn_Reset Config.Desc
-G2L["458"] = Instance.new("TextLabel", G2L["456"]);
-G2L["458"]["TextSize"] = 9;
-G2L["458"]["TextXAlignment"] = Enum.TextXAlignment.Left;
-G2L["458"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.FeedbackCard.Toggle_Bullet Tracer.KeyBadge
+G2L["458"] = Instance.new("TextButton", G2L["453"]);
+G2L["458"]["AutoButtonColor"] = false;
 G2L["458"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
-G2L["458"]["BackgroundTransparency"] = 1;
-G2L["458"]["Size"] = UDim2.new(1, -90, 0, 12);
-G2L["458"]["Text"] = [[Clear saved config]];
-G2L["458"]["Name"] = [[Desc]];
-G2L["458"]["Position"] = UDim2.new(0, 0, 0, 15);
+G2L["458"]["BackgroundColor3"] = Color3.fromRGB(26, 19, 23);
+G2L["458"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["458"]["Size"] = UDim2.new(0, 24, 0, 14);
+G2L["458"]["Text"] = [[]];
+G2L["458"]["Name"] = [[KeyBadge]];
+G2L["458"]["Position"] = UDim2.new(1, -92, 0.5, -7);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.ConfigCard.ConfigNameRow
-G2L["459"] = Instance.new("Frame", G2L["448"]);
-G2L["459"]["Size"] = UDim2.new(1, 0, 0, 21);
-G2L["459"]["Name"] = [[ConfigNameRow]];
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.FeedbackCard.Toggle_Bullet Tracer.KeyBadge.UICorner
+G2L["459"] = Instance.new("UICorner", G2L["458"]);
+G2L["459"]["CornerRadius"] = UDim.new(0, 3);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.ConfigCard.ConfigNameRow.Title
-G2L["45a"] = Instance.new("TextLabel", G2L["459"]);
-G2L["45a"]["TextSize"] = 11;
-G2L["45a"]["TextXAlignment"] = Enum.TextXAlignment.Left;
-G2L["45a"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
-G2L["45a"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
-G2L["45a"]["BackgroundTransparency"] = 1;
-G2L["45a"]["Size"] = UDim2.new(0, 90, 1, 0);
-G2L["45a"]["Text"] = [[Config Name]];
-G2L["45a"]["Name"] = [[Title]];
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.FeedbackCard.Toggle_Bullet Tracer.KeyBadge.UIStroke
+G2L["45a"] = Instance.new("UIStroke", G2L["458"]);
+G2L["45a"]["Thickness"] = 0.8;
+G2L["45a"]["Color"] = Color3.fromRGB(37, 25, 29);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.ConfigCard.ConfigNameRow.NameInput
-G2L["45b"] = Instance.new("TextBox", G2L["459"]);
-G2L["45b"]["Name"] = [[NameInput]];
-G2L["45b"]["TextXAlignment"] = Enum.TextXAlignment.Left;
-G2L["45b"]["PlaceholderColor3"] = Color3.fromRGB(121, 111, 116);
-G2L["45b"]["BorderSizePixel"] = 0;
-G2L["45b"]["TextSize"] = 11;
-G2L["45b"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
-G2L["45b"]["BackgroundColor3"] = Color3.fromRGB(26, 19, 23);
-G2L["45b"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
-G2L["45b"]["ClearTextOnFocus"] = false;
-G2L["45b"]["ClipsDescendants"] = true;
-G2L["45b"]["PlaceholderText"] = [[My config]];
-G2L["45b"]["Size"] = UDim2.new(0, 120, 0, 19);
-G2L["45b"]["Position"] = UDim2.new(1, -122, 0.5, -9);
-G2L["45b"]["Text"] = [[]];
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.FeedbackCard.Toggle_Bullet Tracer.FavBtn
+G2L["45b"] = Instance.new("TextButton", G2L["453"]);
+G2L["45b"]["TextSize"] = 14;
+G2L["45b"]["AutoButtonColor"] = false;
+G2L["45b"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
+G2L["45b"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["45b"]["BackgroundTransparency"] = 1;
+G2L["45b"]["Size"] = UDim2.new(0, 14, 0, 14);
+G2L["45b"]["Text"] = [[☆]];
+G2L["45b"]["Name"] = [[FavBtn]];
+G2L["45b"]["Position"] = UDim2.new(1, -64, 0.5, -7);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.ConfigCard.ConfigNameRow.NameInput.UICorner
-G2L["45c"] = Instance.new("UICorner", G2L["45b"]);
-G2L["45c"]["CornerRadius"] = UDim.new(0, 6);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.FeedbackCard.Toggle_Bullet Tracer.HelpBtn
+G2L["45c"] = Instance.new("TextButton", G2L["453"]);
+G2L["45c"]["TextSize"] = 11;
+G2L["45c"]["AutoButtonColor"] = false;
+G2L["45c"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
+G2L["45c"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["45c"]["BackgroundTransparency"] = 1;
+G2L["45c"]["Size"] = UDim2.new(0, 14, 0, 14);
+G2L["45c"]["Text"] = [[?]];
+G2L["45c"]["Name"] = [[HelpBtn]];
+G2L["45c"]["Position"] = UDim2.new(1, -46, 0.5, -7);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.ConfigCard.ConfigNameRow.NameInput.UIPadding
-G2L["45d"] = Instance.new("UIPadding", G2L["45b"]);
-G2L["45d"]["PaddingLeft"] = UDim.new(0, 8);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.FeedbackCard.Toggle_Bullet Tracer.Switch
+G2L["45d"] = Instance.new("TextButton", G2L["453"]);
+G2L["45d"]["AutoButtonColor"] = false;
+G2L["45d"]["BackgroundColor3"] = Color3.fromRGB(37, 29, 33);
+G2L["45d"]["Size"] = UDim2.new(0, 32, 0, 16);
+G2L["45d"]["Text"] = [[]];
+G2L["45d"]["Name"] = [[Switch]];
+G2L["45d"]["Position"] = UDim2.new(1, -16, 0.5, -8);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.HUDCard
-G2L["45e"] = Instance.new("Frame", G2L["446"]);
-G2L["45e"]["BorderSizePixel"] = 0;
-G2L["45e"]["BackgroundColor3"] = Color3.fromRGB(19, 14, 17);
-G2L["45e"]["AutomaticSize"] = Enum.AutomaticSize.Y;
-G2L["45e"]["Size"] = UDim2.new(1, 0, 0, 0);
-G2L["45e"]["Name"] = [[HUDCard]];
-G2L["45e"]["LayoutOrder"] = 2;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.FeedbackCard.Toggle_Bullet Tracer.Switch.UICorner
+G2L["45e"] = Instance.new("UICorner", G2L["45d"]);
+G2L["45e"]["CornerRadius"] = UDim.new(0, 999);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.HUDCard.UICorner
-G2L["45f"] = Instance.new("UICorner", G2L["45e"]);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.FeedbackCard.Toggle_Bullet Tracer.Switch.Knob
+G2L["45f"] = Instance.new("Frame", G2L["45d"]);
+G2L["45f"]["BorderSizePixel"] = 0;
+G2L["45f"]["BackgroundColor3"] = Color3.fromRGB(79, 69, 74);
+G2L["45f"]["Size"] = UDim2.new(0, 12, 0, 12);
+G2L["45f"]["Position"] = UDim2.new(0, 2, 0.5, -6);
+G2L["45f"]["Name"] = [[Knob]];
 
 
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.HUDCard.UIStroke
-G2L["460"] = Instance.new("UIStroke", G2L["45e"]);
-G2L["460"]["Thickness"] = 0.8;
-G2L["460"]["Color"] = Color3.fromRGB(37, 25, 29);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.FeedbackCard.Toggle_Bullet Tracer.Switch.Knob.UICorner
+G2L["460"] = Instance.new("UICorner", G2L["45f"]);
+G2L["460"]["CornerRadius"] = UDim.new(0, 999);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.HUDCard.UIPadding
-G2L["461"] = Instance.new("UIPadding", G2L["45e"]);
-G2L["461"]["PaddingTop"] = UDim.new(0, 11);
-G2L["461"]["PaddingRight"] = UDim.new(0, 12);
-G2L["461"]["PaddingLeft"] = UDim.new(0, 12);
-G2L["461"]["PaddingBottom"] = UDim.new(0, 13);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.FeedbackCard.ColorRow_Tracer Color
+G2L["461"] = Instance.new("Frame", G2L["40d"]);
+G2L["461"]["Size"] = UDim2.new(1, 0, 0, 21);
+G2L["461"]["Name"] = [[ColorRow_Tracer Color]];
+G2L["461"]["LayoutOrder"] = 6;
+G2L["461"]["BackgroundTransparency"] = 1;
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.HUDCard.UIListLayout
-G2L["462"] = Instance.new("UIListLayout", G2L["45e"]);
-G2L["462"]["Padding"] = UDim.new(0, 10);
-G2L["462"]["SortOrder"] = Enum.SortOrder.LayoutOrder;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.FeedbackCard.ColorRow_Tracer Color.Title
+G2L["462"] = Instance.new("TextLabel", G2L["461"]);
+G2L["462"]["TextSize"] = 11;
+G2L["462"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["462"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["462"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
+G2L["462"]["BackgroundTransparency"] = 1;
+G2L["462"]["Size"] = UDim2.new(0, 92, 1, 0);
+G2L["462"]["Text"] = [[Tracer Color]];
+G2L["462"]["Name"] = [[Title]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.HUDCard.Header
-G2L["463"] = Instance.new("Frame", G2L["45e"]);
-G2L["463"]["Active"] = true;
-G2L["463"]["Size"] = UDim2.new(1, 0, 0, 18);
-G2L["463"]["Name"] = [[Header]];
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.FeedbackCard.ColorRow_Tracer Color.Swatches
+G2L["463"] = Instance.new("Frame", G2L["461"]);
+G2L["463"]["AnchorPoint"] = Vector2.new(1, 0.5);
+G2L["463"]["AutomaticSize"] = Enum.AutomaticSize.X;
+G2L["463"]["Size"] = UDim2.new(0, 0, 0, 14);
+G2L["463"]["Position"] = UDim2.new(1, 0, 0.5, 0);
+G2L["463"]["Name"] = [[Swatches]];
 G2L["463"]["BackgroundTransparency"] = 1;
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.HUDCard.Header.Title
-G2L["464"] = Instance.new("TextLabel", G2L["463"]);
-G2L["464"]["TextSize"] = 12;
-G2L["464"]["TextXAlignment"] = Enum.TextXAlignment.Left;
-G2L["464"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["464"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
-G2L["464"]["BackgroundTransparency"] = 1;
-G2L["464"]["Size"] = UDim2.new(1, -20, 1, 0);
-G2L["464"]["Text"] = [[HUD]];
-G2L["464"]["Name"] = [[Title]];
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.FeedbackCard.ColorRow_Tracer Color.Swatches.UIListLayout
+G2L["464"] = Instance.new("UIListLayout", G2L["463"]);
+G2L["464"]["Padding"] = UDim.new(0, 4);
+G2L["464"]["VerticalAlignment"] = Enum.VerticalAlignment.Center;
+G2L["464"]["SortOrder"] = Enum.SortOrder.LayoutOrder;
+G2L["464"]["FillDirection"] = Enum.FillDirection.Horizontal;
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.HUDCard.Header.Chevron
-G2L["465"] = Instance.new("TextLabel", G2L["463"]);
-G2L["465"]["TextSize"] = 14;
-G2L["465"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["465"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
-G2L["465"]["BackgroundTransparency"] = 1;
-G2L["465"]["Size"] = UDim2.new(0, 16, 0, 16);
-G2L["465"]["Text"] = [[▼]];
-G2L["465"]["Name"] = [[Chevron]];
-G2L["465"]["Position"] = UDim2.new(1, -22, 0.5, -8);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.FeedbackCard.ColorRow_Tracer Color.Swatches.White
+G2L["465"] = Instance.new("TextButton", G2L["463"]);
+G2L["465"]["AutoButtonColor"] = false;
+G2L["465"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["465"]["Size"] = UDim2.new(0, 13, 0, 13);
+G2L["465"]["LayoutOrder"] = 1;
+G2L["465"]["Text"] = [[]];
+G2L["465"]["Name"] = [[White]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.HUDCard.Toggle_HUD Visible
-G2L["466"] = Instance.new("Frame", G2L["45e"]);
-G2L["466"]["Size"] = UDim2.new(1, 0, 0, 21);
-G2L["466"]["Name"] = [[Toggle_HUD Visible]];
-G2L["466"]["LayoutOrder"] = 1;
-G2L["466"]["BackgroundTransparency"] = 1;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.FeedbackCard.ColorRow_Tracer Color.Swatches.White.UICorner
+G2L["466"] = Instance.new("UICorner", G2L["465"]);
+G2L["466"]["CornerRadius"] = UDim.new(0, 4);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.HUDCard.Toggle_HUD Visible.AccentBar
-G2L["467"] = Instance.new("Frame", G2L["466"]);
-G2L["467"]["BorderSizePixel"] = 0;
-G2L["467"]["BackgroundColor3"] = Color3.fromRGB(247, 93, 83);
-G2L["467"]["Size"] = UDim2.new(0, 2, 1, -4);
-G2L["467"]["Position"] = UDim2.new(0, -12, 0, 2);
-G2L["467"]["Name"] = [[AccentBar]];
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.FeedbackCard.ColorRow_Tracer Color.Swatches.White.SelStroke
+G2L["467"] = Instance.new("UIStroke", G2L["465"]);
+G2L["467"]["Transparency"] = 1;
+G2L["467"]["Thickness"] = 1.5;
+G2L["467"]["Color"] = Color3.fromRGB(236, 236, 236);
+G2L["467"]["Name"] = [[SelStroke]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.HUDCard.Toggle_HUD Visible.AccentBar.UICorner
-G2L["468"] = Instance.new("UICorner", G2L["467"]);
-G2L["468"]["CornerRadius"] = UDim.new(0, 999);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.FeedbackCard.ColorRow_Tracer Color.Swatches.Red
+G2L["468"] = Instance.new("TextButton", G2L["463"]);
+G2L["468"]["AutoButtonColor"] = false;
+G2L["468"]["BackgroundColor3"] = Color3.fromRGB(247, 93, 83);
+G2L["468"]["Size"] = UDim2.new(0, 13, 0, 13);
+G2L["468"]["LayoutOrder"] = 2;
+G2L["468"]["Text"] = [[]];
+G2L["468"]["Name"] = [[Red]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.HUDCard.Toggle_HUD Visible.TextContainer
-G2L["469"] = Instance.new("Frame", G2L["466"]);
-G2L["469"]["Size"] = UDim2.new(1, -80, 1, 0);
-G2L["469"]["Name"] = [[TextContainer]];
-G2L["469"]["BackgroundTransparency"] = 1;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.FeedbackCard.ColorRow_Tracer Color.Swatches.Red.UICorner
+G2L["469"] = Instance.new("UICorner", G2L["468"]);
+G2L["469"]["CornerRadius"] = UDim.new(0, 4);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.HUDCard.Toggle_HUD Visible.TextContainer.Title
-G2L["46a"] = Instance.new("TextLabel", G2L["469"]);
-G2L["46a"]["TextSize"] = 11;
-G2L["46a"]["TextXAlignment"] = Enum.TextXAlignment.Left;
-G2L["46a"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
-G2L["46a"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
-G2L["46a"]["BackgroundTransparency"] = 1;
-G2L["46a"]["Size"] = UDim2.new(1, 0, 1, 0);
-G2L["46a"]["Text"] = [[HUD Visible]];
-G2L["46a"]["Name"] = [[Title]];
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.FeedbackCard.ColorRow_Tracer Color.Swatches.Red.SelStroke
+G2L["46a"] = Instance.new("UIStroke", G2L["468"]);
+G2L["46a"]["Transparency"] = 1;
+G2L["46a"]["Thickness"] = 1.5;
+G2L["46a"]["Color"] = Color3.fromRGB(236, 236, 236);
+G2L["46a"]["Name"] = [[SelStroke]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.HUDCard.Toggle_HUD Visible.KeyBadge
-G2L["46b"] = Instance.new("TextButton", G2L["466"]);
-G2L["46b"]["BorderSizePixel"] = 0;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.FeedbackCard.ColorRow_Tracer Color.Swatches.Orange
+G2L["46b"] = Instance.new("TextButton", G2L["463"]);
 G2L["46b"]["AutoButtonColor"] = false;
-G2L["46b"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
-G2L["46b"]["BackgroundColor3"] = Color3.fromRGB(26, 19, 23);
-G2L["46b"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["46b"]["Size"] = UDim2.new(0, 24, 0, 14);
+G2L["46b"]["BackgroundColor3"] = Color3.fromRGB(255, 153, 67);
+G2L["46b"]["Size"] = UDim2.new(0, 13, 0, 13);
+G2L["46b"]["LayoutOrder"] = 3;
 G2L["46b"]["Text"] = [[]];
-G2L["46b"]["Name"] = [[KeyBadge]];
-G2L["46b"]["Position"] = UDim2.new(1, -92, 0.5, -7);
+G2L["46b"]["Name"] = [[Orange]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.HUDCard.Toggle_HUD Visible.KeyBadge.UICorner
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.FeedbackCard.ColorRow_Tracer Color.Swatches.Orange.UICorner
 G2L["46c"] = Instance.new("UICorner", G2L["46b"]);
-G2L["46c"]["CornerRadius"] = UDim.new(0, 3);
+G2L["46c"]["CornerRadius"] = UDim.new(0, 4);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.HUDCard.Toggle_HUD Visible.KeyBadge.UIStroke
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.FeedbackCard.ColorRow_Tracer Color.Swatches.Orange.SelStroke
 G2L["46d"] = Instance.new("UIStroke", G2L["46b"]);
-G2L["46d"]["Thickness"] = 0.8;
-G2L["46d"]["Color"] = Color3.fromRGB(37, 25, 29);
+G2L["46d"]["Transparency"] = 1;
+G2L["46d"]["Thickness"] = 1.5;
+G2L["46d"]["Color"] = Color3.fromRGB(236, 236, 236);
+G2L["46d"]["Name"] = [[SelStroke]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.HUDCard.Toggle_HUD Visible.FavBtn
-G2L["46e"] = Instance.new("TextButton", G2L["466"]);
-G2L["46e"]["TextSize"] = 14;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.FeedbackCard.ColorRow_Tracer Color.Swatches.Yellow
+G2L["46e"] = Instance.new("TextButton", G2L["463"]);
 G2L["46e"]["AutoButtonColor"] = false;
-G2L["46e"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
-G2L["46e"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["46e"]["BackgroundTransparency"] = 1;
-G2L["46e"]["Size"] = UDim2.new(0, 14, 0, 14);
-G2L["46e"]["Text"] = [[☆]];
-G2L["46e"]["Name"] = [[FavBtn]];
-G2L["46e"]["Position"] = UDim2.new(1, -64, 0.5, -7);
+G2L["46e"]["BackgroundColor3"] = Color3.fromRGB(255, 215, 65);
+G2L["46e"]["Size"] = UDim2.new(0, 13, 0, 13);
+G2L["46e"]["LayoutOrder"] = 4;
+G2L["46e"]["Text"] = [[]];
+G2L["46e"]["Name"] = [[Yellow]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.HUDCard.Toggle_HUD Visible.HelpBtn
-G2L["46f"] = Instance.new("TextButton", G2L["466"]);
-G2L["46f"]["TextSize"] = 11;
-G2L["46f"]["AutoButtonColor"] = false;
-G2L["46f"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
-G2L["46f"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["46f"]["BackgroundTransparency"] = 1;
-G2L["46f"]["Size"] = UDim2.new(0, 14, 0, 14);
-G2L["46f"]["Text"] = [[?]];
-G2L["46f"]["Name"] = [[HelpBtn]];
-G2L["46f"]["Position"] = UDim2.new(1, -46, 0.5, -7);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.FeedbackCard.ColorRow_Tracer Color.Swatches.Yellow.UICorner
+G2L["46f"] = Instance.new("UICorner", G2L["46e"]);
+G2L["46f"]["CornerRadius"] = UDim.new(0, 4);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.HUDCard.Toggle_HUD Visible.Switch
-G2L["470"] = Instance.new("TextButton", G2L["466"]);
-G2L["470"]["BorderSizePixel"] = 0;
-G2L["470"]["AutoButtonColor"] = false;
-G2L["470"]["BackgroundColor3"] = Color3.fromRGB(247, 93, 83);
-G2L["470"]["Size"] = UDim2.new(0, 32, 0, 16);
-G2L["470"]["Text"] = [[]];
-G2L["470"]["Name"] = [[Switch]];
-G2L["470"]["Position"] = UDim2.new(1, -16, 0.5, -8);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.FeedbackCard.ColorRow_Tracer Color.Swatches.Yellow.SelStroke
+G2L["470"] = Instance.new("UIStroke", G2L["46e"]);
+G2L["470"]["Transparency"] = 1;
+G2L["470"]["Thickness"] = 1.5;
+G2L["470"]["Color"] = Color3.fromRGB(236, 236, 236);
+G2L["470"]["Name"] = [[SelStroke]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.HUDCard.Toggle_HUD Visible.Switch.UICorner
-G2L["471"] = Instance.new("UICorner", G2L["470"]);
-G2L["471"]["CornerRadius"] = UDim.new(0, 999);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.FeedbackCard.ColorRow_Tracer Color.Swatches.Green
+G2L["471"] = Instance.new("TextButton", G2L["463"]);
+G2L["471"]["AutoButtonColor"] = false;
+G2L["471"]["BackgroundColor3"] = Color3.fromRGB(97, 215, 129);
+G2L["471"]["Size"] = UDim2.new(0, 13, 0, 13);
+G2L["471"]["LayoutOrder"] = 5;
+G2L["471"]["Text"] = [[]];
+G2L["471"]["Name"] = [[Green]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.HUDCard.Toggle_HUD Visible.Switch.Knob
-G2L["472"] = Instance.new("Frame", G2L["470"]);
-G2L["472"]["BorderSizePixel"] = 0;
-G2L["472"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
-G2L["472"]["Size"] = UDim2.new(0, 12, 0, 12);
-G2L["472"]["Position"] = UDim2.new(1, -14, 0.5, -6);
-G2L["472"]["Name"] = [[Knob]];
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.FeedbackCard.ColorRow_Tracer Color.Swatches.Green.UICorner
+G2L["472"] = Instance.new("UICorner", G2L["471"]);
+G2L["472"]["CornerRadius"] = UDim.new(0, 4);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.HUDCard.Toggle_HUD Visible.Switch.Knob.UICorner
-G2L["473"] = Instance.new("UICorner", G2L["472"]);
-G2L["473"]["CornerRadius"] = UDim.new(0, 999);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.FeedbackCard.ColorRow_Tracer Color.Swatches.Green.SelStroke
+G2L["473"] = Instance.new("UIStroke", G2L["471"]);
+G2L["473"]["Transparency"] = 1;
+G2L["473"]["Thickness"] = 1.5;
+G2L["473"]["Color"] = Color3.fromRGB(236, 236, 236);
+G2L["473"]["Name"] = [[SelStroke]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.HUDCard.Toggle_Watermark
-G2L["474"] = Instance.new("Frame", G2L["45e"]);
-G2L["474"]["Size"] = UDim2.new(1, 0, 0, 21);
-G2L["474"]["Name"] = [[Toggle_Watermark]];
-G2L["474"]["LayoutOrder"] = 2;
-G2L["474"]["BackgroundTransparency"] = 1;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.FeedbackCard.ColorRow_Tracer Color.Swatches.Cyan
+G2L["474"] = Instance.new("TextButton", G2L["463"]);
+G2L["474"]["AutoButtonColor"] = false;
+G2L["474"]["BackgroundColor3"] = Color3.fromRGB(65, 225, 209);
+G2L["474"]["Size"] = UDim2.new(0, 13, 0, 13);
+G2L["474"]["LayoutOrder"] = 6;
+G2L["474"]["Text"] = [[]];
+G2L["474"]["Name"] = [[Cyan]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.HUDCard.Toggle_Watermark.AccentBar
-G2L["475"] = Instance.new("Frame", G2L["474"]);
-G2L["475"]["BorderSizePixel"] = 0;
-G2L["475"]["BackgroundColor3"] = Color3.fromRGB(247, 93, 83);
-G2L["475"]["Size"] = UDim2.new(0, 2, 1, -4);
-G2L["475"]["Position"] = UDim2.new(0, -12, 0, 2);
-G2L["475"]["Name"] = [[AccentBar]];
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.FeedbackCard.ColorRow_Tracer Color.Swatches.Cyan.UICorner
+G2L["475"] = Instance.new("UICorner", G2L["474"]);
+G2L["475"]["CornerRadius"] = UDim.new(0, 4);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.HUDCard.Toggle_Watermark.AccentBar.UICorner
-G2L["476"] = Instance.new("UICorner", G2L["475"]);
-G2L["476"]["CornerRadius"] = UDim.new(0, 999);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.FeedbackCard.ColorRow_Tracer Color.Swatches.Cyan.SelStroke
+G2L["476"] = Instance.new("UIStroke", G2L["474"]);
+G2L["476"]["Transparency"] = 1;
+G2L["476"]["Thickness"] = 1.5;
+G2L["476"]["Color"] = Color3.fromRGB(236, 236, 236);
+G2L["476"]["Name"] = [[SelStroke]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.HUDCard.Toggle_Watermark.TextContainer
-G2L["477"] = Instance.new("Frame", G2L["474"]);
-G2L["477"]["Size"] = UDim2.new(1, -80, 1, 0);
-G2L["477"]["Name"] = [[TextContainer]];
-G2L["477"]["BackgroundTransparency"] = 1;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.FeedbackCard.ColorRow_Tracer Color.Swatches.Blue
+G2L["477"] = Instance.new("TextButton", G2L["463"]);
+G2L["477"]["AutoButtonColor"] = false;
+G2L["477"]["BackgroundColor3"] = Color3.fromRGB(89, 149, 255);
+G2L["477"]["Size"] = UDim2.new(0, 13, 0, 13);
+G2L["477"]["LayoutOrder"] = 7;
+G2L["477"]["Text"] = [[]];
+G2L["477"]["Name"] = [[Blue]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.HUDCard.Toggle_Watermark.TextContainer.Title
-G2L["478"] = Instance.new("TextLabel", G2L["477"]);
-G2L["478"]["TextSize"] = 11;
-G2L["478"]["TextXAlignment"] = Enum.TextXAlignment.Left;
-G2L["478"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
-G2L["478"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
-G2L["478"]["BackgroundTransparency"] = 1;
-G2L["478"]["Size"] = UDim2.new(1, 0, 1, 0);
-G2L["478"]["Text"] = [[Watermark]];
-G2L["478"]["Name"] = [[Title]];
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.FeedbackCard.ColorRow_Tracer Color.Swatches.Blue.UICorner
+G2L["478"] = Instance.new("UICorner", G2L["477"]);
+G2L["478"]["CornerRadius"] = UDim.new(0, 4);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.HUDCard.Toggle_Watermark.KeyBadge
-G2L["479"] = Instance.new("TextButton", G2L["474"]);
-G2L["479"]["BorderSizePixel"] = 0;
-G2L["479"]["AutoButtonColor"] = false;
-G2L["479"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
-G2L["479"]["BackgroundColor3"] = Color3.fromRGB(26, 19, 23);
-G2L["479"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["479"]["Size"] = UDim2.new(0, 24, 0, 14);
-G2L["479"]["Text"] = [[]];
-G2L["479"]["Name"] = [[KeyBadge]];
-G2L["479"]["Position"] = UDim2.new(1, -92, 0.5, -7);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.FeedbackCard.ColorRow_Tracer Color.Swatches.Blue.SelStroke
+G2L["479"] = Instance.new("UIStroke", G2L["477"]);
+G2L["479"]["Transparency"] = 1;
+G2L["479"]["Thickness"] = 1.5;
+G2L["479"]["Color"] = Color3.fromRGB(236, 236, 236);
+G2L["479"]["Name"] = [[SelStroke]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.HUDCard.Toggle_Watermark.KeyBadge.UICorner
-G2L["47a"] = Instance.new("UICorner", G2L["479"]);
-G2L["47a"]["CornerRadius"] = UDim.new(0, 3);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.FeedbackCard.ColorRow_Tracer Color.Swatches.Pink
+G2L["47a"] = Instance.new("TextButton", G2L["463"]);
+G2L["47a"]["AutoButtonColor"] = false;
+G2L["47a"]["BackgroundColor3"] = Color3.fromRGB(255, 121, 191);
+G2L["47a"]["Size"] = UDim2.new(0, 13, 0, 13);
+G2L["47a"]["LayoutOrder"] = 8;
+G2L["47a"]["Text"] = [[]];
+G2L["47a"]["Name"] = [[Pink]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.HUDCard.Toggle_Watermark.KeyBadge.UIStroke
-G2L["47b"] = Instance.new("UIStroke", G2L["479"]);
-G2L["47b"]["Thickness"] = 0.8;
-G2L["47b"]["Color"] = Color3.fromRGB(37, 25, 29);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.FeedbackCard.ColorRow_Tracer Color.Swatches.Pink.UICorner
+G2L["47b"] = Instance.new("UICorner", G2L["47a"]);
+G2L["47b"]["CornerRadius"] = UDim.new(0, 4);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.HUDCard.Toggle_Watermark.FavBtn
-G2L["47c"] = Instance.new("TextButton", G2L["474"]);
-G2L["47c"]["TextSize"] = 14;
-G2L["47c"]["AutoButtonColor"] = false;
-G2L["47c"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
-G2L["47c"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["47c"]["BackgroundTransparency"] = 1;
-G2L["47c"]["Size"] = UDim2.new(0, 14, 0, 14);
-G2L["47c"]["Text"] = [[☆]];
-G2L["47c"]["Name"] = [[FavBtn]];
-G2L["47c"]["Position"] = UDim2.new(1, -64, 0.5, -7);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.FeedbackCard.ColorRow_Tracer Color.Swatches.Pink.SelStroke
+G2L["47c"] = Instance.new("UIStroke", G2L["47a"]);
+G2L["47c"]["Transparency"] = 1;
+G2L["47c"]["Thickness"] = 1.5;
+G2L["47c"]["Color"] = Color3.fromRGB(236, 236, 236);
+G2L["47c"]["Name"] = [[SelStroke]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.HUDCard.Toggle_Watermark.HelpBtn
-G2L["47d"] = Instance.new("TextButton", G2L["474"]);
-G2L["47d"]["TextSize"] = 11;
-G2L["47d"]["AutoButtonColor"] = false;
-G2L["47d"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
-G2L["47d"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.FeedbackCard.Slider_Tracer Thickness
+G2L["47d"] = Instance.new("Frame", G2L["40d"]);
+G2L["47d"]["Size"] = UDim2.new(1, 0, 0, 34);
+G2L["47d"]["Name"] = [[Slider_Tracer Thickness]];
+G2L["47d"]["LayoutOrder"] = 7;
 G2L["47d"]["BackgroundTransparency"] = 1;
-G2L["47d"]["Size"] = UDim2.new(0, 14, 0, 14);
-G2L["47d"]["Text"] = [[?]];
-G2L["47d"]["Name"] = [[HelpBtn]];
-G2L["47d"]["Position"] = UDim2.new(1, -46, 0.5, -7);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.HUDCard.Toggle_Watermark.Switch
-G2L["47e"] = Instance.new("TextButton", G2L["474"]);
-G2L["47e"]["BorderSizePixel"] = 0;
-G2L["47e"]["AutoButtonColor"] = false;
-G2L["47e"]["BackgroundColor3"] = Color3.fromRGB(247, 93, 83);
-G2L["47e"]["Size"] = UDim2.new(0, 32, 0, 16);
-G2L["47e"]["Text"] = [[]];
-G2L["47e"]["Name"] = [[Switch]];
-G2L["47e"]["Position"] = UDim2.new(1, -16, 0.5, -8);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.FeedbackCard.Slider_Tracer Thickness.Title
+G2L["47e"] = Instance.new("TextLabel", G2L["47d"]);
+G2L["47e"]["TextSize"] = 11;
+G2L["47e"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["47e"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
+G2L["47e"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
+G2L["47e"]["BackgroundTransparency"] = 1;
+G2L["47e"]["Size"] = UDim2.new(1, -50, 0, 14);
+G2L["47e"]["Text"] = [[Tracer Thickness]];
+G2L["47e"]["Name"] = [[Title]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.HUDCard.Toggle_Watermark.Switch.UICorner
-G2L["47f"] = Instance.new("UICorner", G2L["47e"]);
-G2L["47f"]["CornerRadius"] = UDim.new(0, 999);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.FeedbackCard.Slider_Tracer Thickness.ValueLabel
+G2L["47f"] = Instance.new("TextLabel", G2L["47d"]);
+G2L["47f"]["TextSize"] = 10;
+G2L["47f"]["TextXAlignment"] = Enum.TextXAlignment.Right;
+G2L["47f"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["47f"]["TextColor3"] = Color3.fromRGB(247, 93, 83);
+G2L["47f"]["BackgroundTransparency"] = 1;
+G2L["47f"]["Size"] = UDim2.new(0, 46, 0, 14);
+G2L["47f"]["Text"] = [[]];
+G2L["47f"]["Name"] = [[ValueLabel]];
+G2L["47f"]["Position"] = UDim2.new(1, -46, 0, 0);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.HUDCard.Toggle_Watermark.Switch.Knob
-G2L["480"] = Instance.new("Frame", G2L["47e"]);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.FeedbackCard.Slider_Tracer Thickness.Track
+G2L["480"] = Instance.new("Frame", G2L["47d"]);
 G2L["480"]["BorderSizePixel"] = 0;
-G2L["480"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
-G2L["480"]["Size"] = UDim2.new(0, 12, 0, 12);
-G2L["480"]["Position"] = UDim2.new(1, -14, 0.5, -6);
-G2L["480"]["Name"] = [[Knob]];
+G2L["480"]["BackgroundColor3"] = Color3.fromRGB(37, 29, 33);
+G2L["480"]["Size"] = UDim2.new(1, 0, 0, 6);
+G2L["480"]["Position"] = UDim2.new(0, 0, 0, 20);
+G2L["480"]["Name"] = [[Track]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.HUDCard.Toggle_Watermark.Switch.Knob.UICorner
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.FeedbackCard.Slider_Tracer Thickness.Track.UICorner
 G2L["481"] = Instance.new("UICorner", G2L["480"]);
 G2L["481"]["CornerRadius"] = UDim.new(0, 999);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.MiscCard
-G2L["482"] = Instance.new("Frame", G2L["446"]);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.FeedbackCard.Slider_Tracer Thickness.Track.Fill
+G2L["482"] = Instance.new("Frame", G2L["480"]);
 G2L["482"]["BorderSizePixel"] = 0;
-G2L["482"]["BackgroundColor3"] = Color3.fromRGB(19, 14, 17);
-G2L["482"]["AutomaticSize"] = Enum.AutomaticSize.Y;
-G2L["482"]["Size"] = UDim2.new(1, 0, 0, 0);
-G2L["482"]["Name"] = [[MiscCard]];
-G2L["482"]["LayoutOrder"] = 3;
+G2L["482"]["BackgroundColor3"] = Color3.fromRGB(247, 93, 83);
+G2L["482"]["Size"] = UDim2.new(0, 0, 1, 0);
+G2L["482"]["Name"] = [[Fill]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.MiscCard.UICorner
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.FeedbackCard.Slider_Tracer Thickness.Track.Fill.UICorner
 G2L["483"] = Instance.new("UICorner", G2L["482"]);
+G2L["483"]["CornerRadius"] = UDim.new(0, 999);
 
 
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.MiscCard.UIStroke
-G2L["484"] = Instance.new("UIStroke", G2L["482"]);
-G2L["484"]["Thickness"] = 0.8;
-G2L["484"]["Color"] = Color3.fromRGB(37, 25, 29);
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.MiscCard.UIPadding
-G2L["485"] = Instance.new("UIPadding", G2L["482"]);
-G2L["485"]["PaddingTop"] = UDim.new(0, 11);
-G2L["485"]["PaddingRight"] = UDim.new(0, 12);
-G2L["485"]["PaddingLeft"] = UDim.new(0, 12);
-G2L["485"]["PaddingBottom"] = UDim.new(0, 13);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.FeedbackCard.Slider_Tracer Thickness.Track.Knob
+G2L["484"] = Instance.new("Frame", G2L["480"]);
+G2L["484"]["BorderSizePixel"] = 0;
+G2L["484"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["484"]["AnchorPoint"] = Vector2.new(0.5, 0.5);
+G2L["484"]["Size"] = UDim2.new(0, 14, 0, 14);
+G2L["484"]["Position"] = UDim2.new(0, 0, 0.5, 0);
+G2L["484"]["Name"] = [[Knob]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.MiscCard.UIListLayout
-G2L["486"] = Instance.new("UIListLayout", G2L["482"]);
-G2L["486"]["Padding"] = UDim.new(0, 10);
-G2L["486"]["SortOrder"] = Enum.SortOrder.LayoutOrder;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.FeedbackCard.Slider_Tracer Thickness.Track.Knob.UICorner
+G2L["485"] = Instance.new("UICorner", G2L["484"]);
+G2L["485"]["CornerRadius"] = UDim.new(0, 999);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.MiscCard.Header
-G2L["487"] = Instance.new("Frame", G2L["482"]);
-G2L["487"]["Active"] = true;
-G2L["487"]["Size"] = UDim2.new(1, 0, 0, 18);
-G2L["487"]["Name"] = [[Header]];
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.FeedbackCard.Slider_Tracer Fade Time
+G2L["486"] = Instance.new("Frame", G2L["40d"]);
+G2L["486"]["Size"] = UDim2.new(1, 0, 0, 34);
+G2L["486"]["Name"] = [[Slider_Tracer Fade Time]];
+G2L["486"]["LayoutOrder"] = 8;
+G2L["486"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.FeedbackCard.Slider_Tracer Fade Time.Title
+G2L["487"] = Instance.new("TextLabel", G2L["486"]);
+G2L["487"]["TextSize"] = 11;
+G2L["487"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["487"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
+G2L["487"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
 G2L["487"]["BackgroundTransparency"] = 1;
+G2L["487"]["Size"] = UDim2.new(1, -50, 0, 14);
+G2L["487"]["Text"] = [[Tracer Fade Time]];
+G2L["487"]["Name"] = [[Title]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.MiscCard.Header.Title
-G2L["488"] = Instance.new("TextLabel", G2L["487"]);
-G2L["488"]["TextSize"] = 12;
-G2L["488"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.FeedbackCard.Slider_Tracer Fade Time.ValueLabel
+G2L["488"] = Instance.new("TextLabel", G2L["486"]);
+G2L["488"]["TextSize"] = 10;
+G2L["488"]["TextXAlignment"] = Enum.TextXAlignment.Right;
 G2L["488"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["488"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
+G2L["488"]["TextColor3"] = Color3.fromRGB(247, 93, 83);
 G2L["488"]["BackgroundTransparency"] = 1;
-G2L["488"]["Size"] = UDim2.new(1, -20, 1, 0);
-G2L["488"]["Text"] = [[Misc]];
-G2L["488"]["Name"] = [[Title]];
+G2L["488"]["Size"] = UDim2.new(0, 46, 0, 14);
+G2L["488"]["Text"] = [[]];
+G2L["488"]["Name"] = [[ValueLabel]];
+G2L["488"]["Position"] = UDim2.new(1, -46, 0, 0);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.MiscCard.Header.Chevron
-G2L["489"] = Instance.new("TextLabel", G2L["487"]);
-G2L["489"]["TextSize"] = 14;
-G2L["489"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["489"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
-G2L["489"]["BackgroundTransparency"] = 1;
-G2L["489"]["Size"] = UDim2.new(0, 16, 0, 16);
-G2L["489"]["Text"] = [[▼]];
-G2L["489"]["Name"] = [[Chevron]];
-G2L["489"]["Position"] = UDim2.new(1, -22, 0.5, -8);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.FeedbackCard.Slider_Tracer Fade Time.Track
+G2L["489"] = Instance.new("Frame", G2L["486"]);
+G2L["489"]["BorderSizePixel"] = 0;
+G2L["489"]["BackgroundColor3"] = Color3.fromRGB(37, 29, 33);
+G2L["489"]["Size"] = UDim2.new(1, 0, 0, 6);
+G2L["489"]["Position"] = UDim2.new(0, 0, 0, 20);
+G2L["489"]["Name"] = [[Track]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.MiscCard.Btn_Test Notification
-G2L["48a"] = Instance.new("TextButton", G2L["482"]);
-G2L["48a"]["AutoButtonColor"] = false;
-G2L["48a"]["BackgroundTransparency"] = 1;
-G2L["48a"]["Size"] = UDim2.new(1, 0, 0, 30);
-G2L["48a"]["LayoutOrder"] = 1;
-G2L["48a"]["Text"] = [[]];
-G2L["48a"]["Name"] = [[Btn_Test Notification]];
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.FeedbackCard.Slider_Tracer Fade Time.Track.UICorner
+G2L["48a"] = Instance.new("UICorner", G2L["489"]);
+G2L["48a"]["CornerRadius"] = UDim.new(0, 999);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.MiscCard.Btn_Test Notification.Title
-G2L["48b"] = Instance.new("TextLabel", G2L["48a"]);
-G2L["48b"]["TextSize"] = 11;
-G2L["48b"]["TextXAlignment"] = Enum.TextXAlignment.Left;
-G2L["48b"]["TextYAlignment"] = Enum.TextYAlignment.Top;
-G2L["48b"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
-G2L["48b"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
-G2L["48b"]["BackgroundTransparency"] = 1;
-G2L["48b"]["Size"] = UDim2.new(1, -90, 0, 14);
-G2L["48b"]["Text"] = [[Test Notification]];
-G2L["48b"]["Name"] = [[Title]];
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.FeedbackCard.Slider_Tracer Fade Time.Track.Fill
+G2L["48b"] = Instance.new("Frame", G2L["489"]);
+G2L["48b"]["BorderSizePixel"] = 0;
+G2L["48b"]["BackgroundColor3"] = Color3.fromRGB(247, 93, 83);
+G2L["48b"]["Size"] = UDim2.new(0, 0, 1, 0);
+G2L["48b"]["Name"] = [[Fill]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.MiscCard.Btn_Test Notification.Desc
-G2L["48c"] = Instance.new("TextLabel", G2L["48a"]);
-G2L["48c"]["TextSize"] = 9;
-G2L["48c"]["TextXAlignment"] = Enum.TextXAlignment.Left;
-G2L["48c"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
-G2L["48c"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
-G2L["48c"]["BackgroundTransparency"] = 1;
-G2L["48c"]["Size"] = UDim2.new(1, -90, 0, 12);
-G2L["48c"]["Text"] = [[Show a sample notification]];
-G2L["48c"]["Name"] = [[Desc]];
-G2L["48c"]["Position"] = UDim2.new(0, 0, 0, 15);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.FeedbackCard.Slider_Tracer Fade Time.Track.Fill.UICorner
+G2L["48c"] = Instance.new("UICorner", G2L["48b"]);
+G2L["48c"]["CornerRadius"] = UDim.new(0, 999);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.MiscCard.Btn_Unload UI
-G2L["48d"] = Instance.new("TextButton", G2L["482"]);
-G2L["48d"]["AutoButtonColor"] = false;
-G2L["48d"]["BackgroundTransparency"] = 1;
-G2L["48d"]["Size"] = UDim2.new(1, 0, 0, 30);
-G2L["48d"]["LayoutOrder"] = 2;
-G2L["48d"]["Text"] = [[]];
-G2L["48d"]["Name"] = [[Btn_Unload UI]];
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.FeedbackCard.Slider_Tracer Fade Time.Track.Knob
+G2L["48d"] = Instance.new("Frame", G2L["489"]);
+G2L["48d"]["BorderSizePixel"] = 0;
+G2L["48d"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["48d"]["AnchorPoint"] = Vector2.new(0.5, 0.5);
+G2L["48d"]["Size"] = UDim2.new(0, 14, 0, 14);
+G2L["48d"]["Position"] = UDim2.new(0, 0, 0.5, 0);
+G2L["48d"]["Name"] = [[Knob]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.MiscCard.Btn_Unload UI.Title
-G2L["48e"] = Instance.new("TextLabel", G2L["48d"]);
-G2L["48e"]["TextSize"] = 11;
-G2L["48e"]["TextXAlignment"] = Enum.TextXAlignment.Left;
-G2L["48e"]["TextYAlignment"] = Enum.TextYAlignment.Top;
-G2L["48e"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
-G2L["48e"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
-G2L["48e"]["BackgroundTransparency"] = 1;
-G2L["48e"]["Size"] = UDim2.new(1, -90, 0, 14);
-G2L["48e"]["Text"] = [[Unload UI]];
-G2L["48e"]["Name"] = [[Title]];
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.FeedbackCard.Slider_Tracer Fade Time.Track.Knob.UICorner
+G2L["48e"] = Instance.new("UICorner", G2L["48d"]);
+G2L["48e"]["CornerRadius"] = UDim.new(0, 999);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.MiscCard.Btn_Unload UI.Desc
-G2L["48f"] = Instance.new("TextLabel", G2L["48d"]);
-G2L["48f"]["TextSize"] = 9;
-G2L["48f"]["TextXAlignment"] = Enum.TextXAlignment.Left;
-G2L["48f"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
-G2L["48f"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
-G2L["48f"]["BackgroundTransparency"] = 1;
-G2L["48f"]["Size"] = UDim2.new(1, -90, 0, 12);
-G2L["48f"]["Text"] = [[Removes the GUI completely]];
-G2L["48f"]["Name"] = [[Desc]];
-G2L["48f"]["Position"] = UDim2.new(0, 0, 0, 15);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.BacktrackCard
+G2L["48f"] = Instance.new("Frame", G2L["206"]);
+G2L["48f"]["BorderSizePixel"] = 0;
+G2L["48f"]["BackgroundColor3"] = Color3.fromRGB(19, 14, 17);
+G2L["48f"]["AutomaticSize"] = Enum.AutomaticSize.Y;
+G2L["48f"]["Size"] = UDim2.new(1, 0, 0, 0);
+G2L["48f"]["Name"] = [[BacktrackCard]];
+G2L["48f"]["LayoutOrder"] = 7;
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.MiscCard.Info_Version
-G2L["490"] = Instance.new("Frame", G2L["482"]);
-G2L["490"]["Size"] = UDim2.new(1, 0, 0, 16);
-G2L["490"]["Name"] = [[Info_Version]];
-G2L["490"]["LayoutOrder"] = 3;
-G2L["490"]["BackgroundTransparency"] = 1;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.BacktrackCard.UICorner
+G2L["490"] = Instance.new("UICorner", G2L["48f"]);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.MiscCard.Info_Version.Label
-G2L["491"] = Instance.new("TextLabel", G2L["490"]);
-G2L["491"]["TextSize"] = 10;
-G2L["491"]["TextXAlignment"] = Enum.TextXAlignment.Left;
-G2L["491"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
-G2L["491"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
-G2L["491"]["BackgroundTransparency"] = 1;
-G2L["491"]["Size"] = UDim2.new(0.5, 0, 1, 0);
-G2L["491"]["Text"] = [[Version]];
-G2L["491"]["Name"] = [[Label]];
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.BacktrackCard.UIStroke
+G2L["491"] = Instance.new("UIStroke", G2L["48f"]);
+G2L["491"]["Thickness"] = 0.8;
+G2L["491"]["Color"] = Color3.fromRGB(37, 25, 29);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.MiscCard.Info_Version.Value
-G2L["492"] = Instance.new("TextLabel", G2L["490"]);
-G2L["492"]["TextTruncate"] = Enum.TextTruncate.AtEnd;
-G2L["492"]["TextSize"] = 10;
-G2L["492"]["TextXAlignment"] = Enum.TextXAlignment.Right;
-G2L["492"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["492"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
-G2L["492"]["BackgroundTransparency"] = 1;
-G2L["492"]["Size"] = UDim2.new(0.5, 0, 1, 0);
-G2L["492"]["Text"] = [[nursultan v1.8]];
-G2L["492"]["Name"] = [[Value]];
-G2L["492"]["Position"] = UDim2.new(0.5, 0, 0, 0);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.BacktrackCard.UIPadding
+G2L["492"] = Instance.new("UIPadding", G2L["48f"]);
+G2L["492"]["PaddingTop"] = UDim.new(0, 11);
+G2L["492"]["PaddingRight"] = UDim.new(0, 12);
+G2L["492"]["PaddingLeft"] = UDim.new(0, 12);
+G2L["492"]["PaddingBottom"] = UDim.new(0, 13);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.MiscCard.Info_Build
-G2L["493"] = Instance.new("Frame", G2L["482"]);
-G2L["493"]["Size"] = UDim2.new(1, 0, 0, 16);
-G2L["493"]["Name"] = [[Info_Build]];
-G2L["493"]["LayoutOrder"] = 4;
-G2L["493"]["BackgroundTransparency"] = 1;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.BacktrackCard.UIListLayout
+G2L["493"] = Instance.new("UIListLayout", G2L["48f"]);
+G2L["493"]["Padding"] = UDim.new(0, 10);
+G2L["493"]["SortOrder"] = Enum.SortOrder.LayoutOrder;
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.MiscCard.Info_Build.Label
-G2L["494"] = Instance.new("TextLabel", G2L["493"]);
-G2L["494"]["TextSize"] = 10;
-G2L["494"]["TextXAlignment"] = Enum.TextXAlignment.Left;
-G2L["494"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
-G2L["494"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.BacktrackCard.Header
+G2L["494"] = Instance.new("Frame", G2L["48f"]);
+G2L["494"]["Active"] = true;
+G2L["494"]["Size"] = UDim2.new(1, 0, 0, 18);
+G2L["494"]["Name"] = [[Header]];
 G2L["494"]["BackgroundTransparency"] = 1;
-G2L["494"]["Size"] = UDim2.new(0.5, 0, 1, 0);
-G2L["494"]["Text"] = [[Build]];
-G2L["494"]["Name"] = [[Label]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.MiscCard.Info_Build.Value
-G2L["495"] = Instance.new("TextLabel", G2L["493"]);
-G2L["495"]["TextTruncate"] = Enum.TextTruncate.AtEnd;
-G2L["495"]["TextSize"] = 10;
-G2L["495"]["TextXAlignment"] = Enum.TextXAlignment.Right;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.BacktrackCard.Header.Title
+G2L["495"] = Instance.new("TextLabel", G2L["494"]);
+G2L["495"]["TextSize"] = 12;
+G2L["495"]["TextXAlignment"] = Enum.TextXAlignment.Left;
 G2L["495"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
 G2L["495"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
 G2L["495"]["BackgroundTransparency"] = 1;
-G2L["495"]["Size"] = UDim2.new(0.5, 0, 1, 0);
-G2L["495"]["Text"] = [[stable]];
-G2L["495"]["Name"] = [[Value]];
-G2L["495"]["Position"] = UDim2.new(0.5, 0, 0, 0);
+G2L["495"]["Size"] = UDim2.new(1, -20, 1, 0);
+G2L["495"]["Text"] = [[Backtrack]];
+G2L["495"]["Name"] = [[Title]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PresetsPage
-G2L["496"] = Instance.new("Frame", G2L["9d"]);
-G2L["496"]["Visible"] = false;
-G2L["496"]["Size"] = UDim2.new(1, 0, 1, 0);
-G2L["496"]["Name"] = [[PresetsPage]];
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.BacktrackCard.Header.Chevron
+G2L["496"] = Instance.new("TextLabel", G2L["494"]);
+G2L["496"]["TextSize"] = 14;
+G2L["496"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["496"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
 G2L["496"]["BackgroundTransparency"] = 1;
+G2L["496"]["Size"] = UDim2.new(0, 16, 0, 16);
+G2L["496"]["Text"] = [[▼]];
+G2L["496"]["Name"] = [[Chevron]];
+G2L["496"]["Position"] = UDim2.new(1, -22, 0.5, -8);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PresetsPage.Col1
-G2L["497"] = Instance.new("ScrollingFrame", G2L["496"]);
-G2L["497"]["BorderSizePixel"] = 0;
-G2L["497"]["CanvasSize"] = UDim2.new(0, 0, 0, 0);
-G2L["497"]["Name"] = [[Col1]];
-G2L["497"]["AutomaticCanvasSize"] = Enum.AutomaticSize.Y;
-G2L["497"]["Size"] = UDim2.new(0.485, 0, 1, 0);
-G2L["497"]["ScrollBarThickness"] = 0;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.BacktrackCard.Toggle_Backtrack
+G2L["497"] = Instance.new("Frame", G2L["48f"]);
+G2L["497"]["Size"] = UDim2.new(1, 0, 0, 21);
+G2L["497"]["Name"] = [[Toggle_Backtrack]];
+G2L["497"]["LayoutOrder"] = 1;
 G2L["497"]["BackgroundTransparency"] = 1;
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PresetsPage.Col1.UIListLayout
-G2L["498"] = Instance.new("UIListLayout", G2L["497"]);
-G2L["498"]["Padding"] = UDim.new(0, 12);
-G2L["498"]["SortOrder"] = Enum.SortOrder.LayoutOrder;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.BacktrackCard.Toggle_Backtrack.AccentBar
+G2L["498"] = Instance.new("Frame", G2L["497"]);
+G2L["498"]["BorderSizePixel"] = 0;
+G2L["498"]["BackgroundColor3"] = Color3.fromRGB(247, 93, 83);
+G2L["498"]["Size"] = UDim2.new(0, 2, 1, -4);
+G2L["498"]["Position"] = UDim2.new(0, -12, 0, 2);
+G2L["498"]["Name"] = [[AccentBar]];
+G2L["498"]["BackgroundTransparency"] = 1;
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PresetsPage.Col1.PresetsCard
-G2L["499"] = Instance.new("Frame", G2L["497"]);
-G2L["499"]["BorderSizePixel"] = 0;
-G2L["499"]["BackgroundColor3"] = Color3.fromRGB(19, 14, 17);
-G2L["499"]["AutomaticSize"] = Enum.AutomaticSize.Y;
-G2L["499"]["Size"] = UDim2.new(1, 0, 0, 0);
-G2L["499"]["Name"] = [[PresetsCard]];
-G2L["499"]["LayoutOrder"] = 1;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.BacktrackCard.Toggle_Backtrack.AccentBar.UICorner
+G2L["499"] = Instance.new("UICorner", G2L["498"]);
+G2L["499"]["CornerRadius"] = UDim.new(0, 999);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PresetsPage.Col1.PresetsCard.UICorner
-G2L["49a"] = Instance.new("UICorner", G2L["499"]);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.BacktrackCard.Toggle_Backtrack.TextContainer
+G2L["49a"] = Instance.new("Frame", G2L["497"]);
+G2L["49a"]["Size"] = UDim2.new(1, -80, 1, 0);
+G2L["49a"]["Name"] = [[TextContainer]];
+G2L["49a"]["BackgroundTransparency"] = 1;
 
 
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PresetsPage.Col1.PresetsCard.UIStroke
-G2L["49b"] = Instance.new("UIStroke", G2L["499"]);
-G2L["49b"]["Thickness"] = 0.8;
-G2L["49b"]["Color"] = Color3.fromRGB(37, 25, 29);
-
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PresetsPage.Col1.PresetsCard.UIPadding
-G2L["49c"] = Instance.new("UIPadding", G2L["499"]);
-G2L["49c"]["PaddingTop"] = UDim.new(0, 11);
-G2L["49c"]["PaddingRight"] = UDim.new(0, 12);
-G2L["49c"]["PaddingLeft"] = UDim.new(0, 12);
-G2L["49c"]["PaddingBottom"] = UDim.new(0, 13);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.BacktrackCard.Toggle_Backtrack.TextContainer.Title
+G2L["49b"] = Instance.new("TextLabel", G2L["49a"]);
+G2L["49b"]["TextSize"] = 11;
+G2L["49b"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["49b"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
+G2L["49b"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
+G2L["49b"]["BackgroundTransparency"] = 1;
+G2L["49b"]["Size"] = UDim2.new(1, 0, 1, 0);
+G2L["49b"]["Text"] = [[Backtrack]];
+G2L["49b"]["Name"] = [[Title]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PresetsPage.Col1.PresetsCard.UIListLayout
-G2L["49d"] = Instance.new("UIListLayout", G2L["499"]);
-G2L["49d"]["Padding"] = UDim.new(0, 10);
-G2L["49d"]["SortOrder"] = Enum.SortOrder.LayoutOrder;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.BacktrackCard.Toggle_Backtrack.KeyBadge
+G2L["49c"] = Instance.new("TextButton", G2L["497"]);
+G2L["49c"]["AutoButtonColor"] = false;
+G2L["49c"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
+G2L["49c"]["BackgroundColor3"] = Color3.fromRGB(26, 19, 23);
+G2L["49c"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["49c"]["Size"] = UDim2.new(0, 24, 0, 14);
+G2L["49c"]["Text"] = [[]];
+G2L["49c"]["Name"] = [[KeyBadge]];
+G2L["49c"]["Position"] = UDim2.new(1, -92, 0.5, -7);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PresetsPage.Col1.PresetsCard.Header
-G2L["49e"] = Instance.new("Frame", G2L["499"]);
-G2L["49e"]["Active"] = true;
-G2L["49e"]["Size"] = UDim2.new(1, 0, 0, 18);
-G2L["49e"]["Name"] = [[Header]];
-G2L["49e"]["BackgroundTransparency"] = 1;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.BacktrackCard.Toggle_Backtrack.KeyBadge.UICorner
+G2L["49d"] = Instance.new("UICorner", G2L["49c"]);
+G2L["49d"]["CornerRadius"] = UDim.new(0, 3);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PresetsPage.Col1.PresetsCard.Header.Title
-G2L["49f"] = Instance.new("TextLabel", G2L["49e"]);
-G2L["49f"]["TextSize"] = 12;
-G2L["49f"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.BacktrackCard.Toggle_Backtrack.KeyBadge.UIStroke
+G2L["49e"] = Instance.new("UIStroke", G2L["49c"]);
+G2L["49e"]["Thickness"] = 0.8;
+G2L["49e"]["Color"] = Color3.fromRGB(37, 25, 29);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.BacktrackCard.Toggle_Backtrack.FavBtn
+G2L["49f"] = Instance.new("TextButton", G2L["497"]);
+G2L["49f"]["TextSize"] = 14;
+G2L["49f"]["AutoButtonColor"] = false;
+G2L["49f"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
 G2L["49f"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["49f"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
 G2L["49f"]["BackgroundTransparency"] = 1;
-G2L["49f"]["Size"] = UDim2.new(1, -20, 1, 0);
-G2L["49f"]["Text"] = [[Presets]];
-G2L["49f"]["Name"] = [[Title]];
+G2L["49f"]["Size"] = UDim2.new(0, 14, 0, 14);
+G2L["49f"]["Text"] = [[☆]];
+G2L["49f"]["Name"] = [[FavBtn]];
+G2L["49f"]["Position"] = UDim2.new(1, -64, 0.5, -7);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PresetsPage.Col1.PresetsCard.Header.Chevron
-G2L["4a0"] = Instance.new("TextLabel", G2L["49e"]);
-G2L["4a0"]["TextSize"] = 14;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.BacktrackCard.Toggle_Backtrack.HelpBtn
+G2L["4a0"] = Instance.new("TextButton", G2L["497"]);
+G2L["4a0"]["TextSize"] = 11;
+G2L["4a0"]["AutoButtonColor"] = false;
+G2L["4a0"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
 G2L["4a0"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["4a0"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
 G2L["4a0"]["BackgroundTransparency"] = 1;
-G2L["4a0"]["Size"] = UDim2.new(0, 16, 0, 16);
-G2L["4a0"]["Text"] = [[▼]];
-G2L["4a0"]["Name"] = [[Chevron]];
-G2L["4a0"]["Position"] = UDim2.new(1, -22, 0.5, -8);
+G2L["4a0"]["Size"] = UDim2.new(0, 14, 0, 14);
+G2L["4a0"]["Text"] = [[?]];
+G2L["4a0"]["Name"] = [[HelpBtn]];
+G2L["4a0"]["Position"] = UDim2.new(1, -46, 0.5, -7);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PresetsPage.Col1.PresetsCard.Note
-G2L["4a1"] = Instance.new("TextLabel", G2L["499"]);
-G2L["4a1"]["TextSize"] = 10;
-G2L["4a1"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
-G2L["4a1"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
-G2L["4a1"]["BackgroundTransparency"] = 1;
-G2L["4a1"]["Size"] = UDim2.new(1, 0, 0, 16);
-G2L["4a1"]["Text"] = [[Coming soon]];
-G2L["4a1"]["LayoutOrder"] = 1;
-G2L["4a1"]["Name"] = [[Note]];
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.BacktrackCard.Toggle_Backtrack.Switch
+G2L["4a1"] = Instance.new("TextButton", G2L["497"]);
+G2L["4a1"]["AutoButtonColor"] = false;
+G2L["4a1"]["BackgroundColor3"] = Color3.fromRGB(37, 29, 33);
+G2L["4a1"]["Size"] = UDim2.new(0, 32, 0, 16);
+G2L["4a1"]["Text"] = [[]];
+G2L["4a1"]["Name"] = [[Switch]];
+G2L["4a1"]["Position"] = UDim2.new(1, -16, 0.5, -8);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PresetsPage.Col2
-G2L["4a2"] = Instance.new("ScrollingFrame", G2L["496"]);
-G2L["4a2"]["BorderSizePixel"] = 0;
-G2L["4a2"]["CanvasSize"] = UDim2.new(0, 0, 0, 0);
-G2L["4a2"]["Name"] = [[Col2]];
-G2L["4a2"]["AutomaticCanvasSize"] = Enum.AutomaticSize.Y;
-G2L["4a2"]["Size"] = UDim2.new(0.485, 0, 1, 0);
-G2L["4a2"]["Position"] = UDim2.new(0.515, 0, 0, 0);
-G2L["4a2"]["ScrollBarThickness"] = 0;
-G2L["4a2"]["BackgroundTransparency"] = 1;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.BacktrackCard.Toggle_Backtrack.Switch.UICorner
+G2L["4a2"] = Instance.new("UICorner", G2L["4a1"]);
+G2L["4a2"]["CornerRadius"] = UDim.new(0, 999);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PresetsPage.Col2.UIListLayout
-G2L["4a3"] = Instance.new("UIListLayout", G2L["4a2"]);
-G2L["4a3"]["Padding"] = UDim.new(0, 12);
-G2L["4a3"]["SortOrder"] = Enum.SortOrder.LayoutOrder;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.BacktrackCard.Toggle_Backtrack.Switch.Knob
+G2L["4a3"] = Instance.new("Frame", G2L["4a1"]);
+G2L["4a3"]["BorderSizePixel"] = 0;
+G2L["4a3"]["BackgroundColor3"] = Color3.fromRGB(79, 69, 74);
+G2L["4a3"]["Size"] = UDim2.new(0, 12, 0, 12);
+G2L["4a3"]["Position"] = UDim2.new(0, 2, 0.5, -6);
+G2L["4a3"]["Name"] = [[Knob]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AutoBuyPage
-G2L["4a4"] = Instance.new("Frame", G2L["9d"]);
-G2L["4a4"]["Visible"] = false;
-G2L["4a4"]["Size"] = UDim2.new(1, 0, 1, 0);
-G2L["4a4"]["Name"] = [[AutoBuyPage]];
-G2L["4a4"]["BackgroundTransparency"] = 1;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.BacktrackCard.Toggle_Backtrack.Switch.Knob.UICorner
+G2L["4a4"] = Instance.new("UICorner", G2L["4a3"]);
+G2L["4a4"]["CornerRadius"] = UDim.new(0, 999);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AutoBuyPage.Col1
-G2L["4a5"] = Instance.new("ScrollingFrame", G2L["4a4"]);
-G2L["4a5"]["BorderSizePixel"] = 0;
-G2L["4a5"]["CanvasSize"] = UDim2.new(0, 0, 0, 0);
-G2L["4a5"]["Name"] = [[Col1]];
-G2L["4a5"]["AutomaticCanvasSize"] = Enum.AutomaticSize.Y;
-G2L["4a5"]["Size"] = UDim2.new(0.485, 0, 1, 0);
-G2L["4a5"]["ScrollBarThickness"] = 0;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.BacktrackCard.Slider_Backtrack Trails
+G2L["4a5"] = Instance.new("Frame", G2L["48f"]);
+G2L["4a5"]["Size"] = UDim2.new(1, 0, 0, 34);
+G2L["4a5"]["Name"] = [[Slider_Backtrack Trails]];
+G2L["4a5"]["LayoutOrder"] = 2;
 G2L["4a5"]["BackgroundTransparency"] = 1;
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AutoBuyPage.Col1.UIListLayout
-G2L["4a6"] = Instance.new("UIListLayout", G2L["4a5"]);
-G2L["4a6"]["Padding"] = UDim.new(0, 12);
-G2L["4a6"]["SortOrder"] = Enum.SortOrder.LayoutOrder;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.BacktrackCard.Slider_Backtrack Trails.Title
+G2L["4a6"] = Instance.new("TextLabel", G2L["4a5"]);
+G2L["4a6"]["TextSize"] = 11;
+G2L["4a6"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["4a6"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
+G2L["4a6"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
+G2L["4a6"]["BackgroundTransparency"] = 1;
+G2L["4a6"]["Size"] = UDim2.new(1, -50, 0, 14);
+G2L["4a6"]["Text"] = [[Backtrack Trails]];
+G2L["4a6"]["Name"] = [[Title]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AutoBuyPage.Col1.Auto BuyCard
-G2L["4a7"] = Instance.new("Frame", G2L["4a5"]);
-G2L["4a7"]["BorderSizePixel"] = 0;
-G2L["4a7"]["BackgroundColor3"] = Color3.fromRGB(19, 14, 17);
-G2L["4a7"]["AutomaticSize"] = Enum.AutomaticSize.Y;
-G2L["4a7"]["Size"] = UDim2.new(1, 0, 0, 0);
-G2L["4a7"]["Name"] = [[Auto BuyCard]];
-G2L["4a7"]["LayoutOrder"] = 1;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.BacktrackCard.Slider_Backtrack Trails.ValueLabel
+G2L["4a7"] = Instance.new("TextLabel", G2L["4a5"]);
+G2L["4a7"]["TextSize"] = 10;
+G2L["4a7"]["TextXAlignment"] = Enum.TextXAlignment.Right;
+G2L["4a7"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["4a7"]["TextColor3"] = Color3.fromRGB(247, 93, 83);
+G2L["4a7"]["BackgroundTransparency"] = 1;
+G2L["4a7"]["Size"] = UDim2.new(0, 46, 0, 14);
+G2L["4a7"]["Text"] = [[]];
+G2L["4a7"]["Name"] = [[ValueLabel]];
+G2L["4a7"]["Position"] = UDim2.new(1, -46, 0, 0);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AutoBuyPage.Col1.Auto BuyCard.UICorner
-G2L["4a8"] = Instance.new("UICorner", G2L["4a7"]);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.BacktrackCard.Slider_Backtrack Trails.Track
+G2L["4a8"] = Instance.new("Frame", G2L["4a5"]);
+G2L["4a8"]["BorderSizePixel"] = 0;
+G2L["4a8"]["BackgroundColor3"] = Color3.fromRGB(37, 29, 33);
+G2L["4a8"]["Size"] = UDim2.new(1, 0, 0, 6);
+G2L["4a8"]["Position"] = UDim2.new(0, 0, 0, 20);
+G2L["4a8"]["Name"] = [[Track]];
 
 
-
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AutoBuyPage.Col1.Auto BuyCard.UIStroke
-G2L["4a9"] = Instance.new("UIStroke", G2L["4a7"]);
-G2L["4a9"]["Thickness"] = 0.8;
-G2L["4a9"]["Color"] = Color3.fromRGB(37, 25, 29);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.BacktrackCard.Slider_Backtrack Trails.Track.UICorner
+G2L["4a9"] = Instance.new("UICorner", G2L["4a8"]);
+G2L["4a9"]["CornerRadius"] = UDim.new(0, 999);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AutoBuyPage.Col1.Auto BuyCard.UIPadding
-G2L["4aa"] = Instance.new("UIPadding", G2L["4a7"]);
-G2L["4aa"]["PaddingTop"] = UDim.new(0, 11);
-G2L["4aa"]["PaddingRight"] = UDim.new(0, 12);
-G2L["4aa"]["PaddingLeft"] = UDim.new(0, 12);
-G2L["4aa"]["PaddingBottom"] = UDim.new(0, 13);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.BacktrackCard.Slider_Backtrack Trails.Track.Fill
+G2L["4aa"] = Instance.new("Frame", G2L["4a8"]);
+G2L["4aa"]["BorderSizePixel"] = 0;
+G2L["4aa"]["BackgroundColor3"] = Color3.fromRGB(247, 93, 83);
+G2L["4aa"]["Size"] = UDim2.new(0, 0, 1, 0);
+G2L["4aa"]["Name"] = [[Fill]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AutoBuyPage.Col1.Auto BuyCard.UIListLayout
-G2L["4ab"] = Instance.new("UIListLayout", G2L["4a7"]);
-G2L["4ab"]["Padding"] = UDim.new(0, 10);
-G2L["4ab"]["SortOrder"] = Enum.SortOrder.LayoutOrder;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.BacktrackCard.Slider_Backtrack Trails.Track.Fill.UICorner
+G2L["4ab"] = Instance.new("UICorner", G2L["4aa"]);
+G2L["4ab"]["CornerRadius"] = UDim.new(0, 999);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AutoBuyPage.Col1.Auto BuyCard.Header
-G2L["4ac"] = Instance.new("Frame", G2L["4a7"]);
-G2L["4ac"]["Active"] = true;
-G2L["4ac"]["Size"] = UDim2.new(1, 0, 0, 18);
-G2L["4ac"]["Name"] = [[Header]];
-G2L["4ac"]["BackgroundTransparency"] = 1;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.BacktrackCard.Slider_Backtrack Trails.Track.Knob
+G2L["4ac"] = Instance.new("Frame", G2L["4a8"]);
+G2L["4ac"]["BorderSizePixel"] = 0;
+G2L["4ac"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["4ac"]["AnchorPoint"] = Vector2.new(0.5, 0.5);
+G2L["4ac"]["Size"] = UDim2.new(0, 14, 0, 14);
+G2L["4ac"]["Position"] = UDim2.new(0, 0, 0.5, 0);
+G2L["4ac"]["Name"] = [[Knob]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AutoBuyPage.Col1.Auto BuyCard.Header.Title
-G2L["4ad"] = Instance.new("TextLabel", G2L["4ac"]);
-G2L["4ad"]["TextSize"] = 12;
-G2L["4ad"]["TextXAlignment"] = Enum.TextXAlignment.Left;
-G2L["4ad"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["4ad"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
-G2L["4ad"]["BackgroundTransparency"] = 1;
-G2L["4ad"]["Size"] = UDim2.new(1, -20, 1, 0);
-G2L["4ad"]["Text"] = [[Auto Buy]];
-G2L["4ad"]["Name"] = [[Title]];
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.BacktrackCard.Slider_Backtrack Trails.Track.Knob.UICorner
+G2L["4ad"] = Instance.new("UICorner", G2L["4ac"]);
+G2L["4ad"]["CornerRadius"] = UDim.new(0, 999);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AutoBuyPage.Col1.Auto BuyCard.Header.Chevron
-G2L["4ae"] = Instance.new("TextLabel", G2L["4ac"]);
-G2L["4ae"]["TextSize"] = 14;
-G2L["4ae"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["4ae"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.BacktrackCard.Slider_Backtrack Delay
+G2L["4ae"] = Instance.new("Frame", G2L["48f"]);
+G2L["4ae"]["Size"] = UDim2.new(1, 0, 0, 34);
+G2L["4ae"]["Name"] = [[Slider_Backtrack Delay]];
+G2L["4ae"]["LayoutOrder"] = 3;
 G2L["4ae"]["BackgroundTransparency"] = 1;
-G2L["4ae"]["Size"] = UDim2.new(0, 16, 0, 16);
-G2L["4ae"]["Text"] = [[▼]];
-G2L["4ae"]["Name"] = [[Chevron]];
-G2L["4ae"]["Position"] = UDim2.new(1, -22, 0.5, -8);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AutoBuyPage.Col1.Auto BuyCard.Note
-G2L["4af"] = Instance.new("TextLabel", G2L["4a7"]);
-G2L["4af"]["TextSize"] = 10;
-G2L["4af"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
-G2L["4af"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.BacktrackCard.Slider_Backtrack Delay.Title
+G2L["4af"] = Instance.new("TextLabel", G2L["4ae"]);
+G2L["4af"]["TextSize"] = 11;
+G2L["4af"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["4af"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
+G2L["4af"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
 G2L["4af"]["BackgroundTransparency"] = 1;
-G2L["4af"]["Size"] = UDim2.new(1, 0, 0, 16);
-G2L["4af"]["Text"] = [[Coming soon]];
-G2L["4af"]["LayoutOrder"] = 1;
-G2L["4af"]["Name"] = [[Note]];
+G2L["4af"]["Size"] = UDim2.new(1, -50, 0, 14);
+G2L["4af"]["Text"] = [[Backtrack Delay]];
+G2L["4af"]["Name"] = [[Title]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AutoBuyPage.Col2
-G2L["4b0"] = Instance.new("ScrollingFrame", G2L["4a4"]);
-G2L["4b0"]["BorderSizePixel"] = 0;
-G2L["4b0"]["CanvasSize"] = UDim2.new(0, 0, 0, 0);
-G2L["4b0"]["Name"] = [[Col2]];
-G2L["4b0"]["AutomaticCanvasSize"] = Enum.AutomaticSize.Y;
-G2L["4b0"]["Size"] = UDim2.new(0.485, 0, 1, 0);
-G2L["4b0"]["Position"] = UDim2.new(0.515, 0, 0, 0);
-G2L["4b0"]["ScrollBarThickness"] = 0;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.BacktrackCard.Slider_Backtrack Delay.ValueLabel
+G2L["4b0"] = Instance.new("TextLabel", G2L["4ae"]);
+G2L["4b0"]["TextSize"] = 10;
+G2L["4b0"]["TextXAlignment"] = Enum.TextXAlignment.Right;
+G2L["4b0"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["4b0"]["TextColor3"] = Color3.fromRGB(247, 93, 83);
 G2L["4b0"]["BackgroundTransparency"] = 1;
+G2L["4b0"]["Size"] = UDim2.new(0, 46, 0, 14);
+G2L["4b0"]["Text"] = [[]];
+G2L["4b0"]["Name"] = [[ValueLabel]];
+G2L["4b0"]["Position"] = UDim2.new(1, -46, 0, 0);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AutoBuyPage.Col2.UIListLayout
-G2L["4b1"] = Instance.new("UIListLayout", G2L["4b0"]);
-G2L["4b1"]["Padding"] = UDim.new(0, 12);
-G2L["4b1"]["SortOrder"] = Enum.SortOrder.LayoutOrder;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.BacktrackCard.Slider_Backtrack Delay.Track
+G2L["4b1"] = Instance.new("Frame", G2L["4ae"]);
+G2L["4b1"]["BorderSizePixel"] = 0;
+G2L["4b1"]["BackgroundColor3"] = Color3.fromRGB(37, 29, 33);
+G2L["4b1"]["Size"] = UDim2.new(1, 0, 0, 6);
+G2L["4b1"]["Position"] = UDim2.new(0, 0, 0, 20);
+G2L["4b1"]["Name"] = [[Track]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.Footer
-G2L["4b2"] = Instance.new("Frame", G2L["59"]);
-G2L["4b2"]["Size"] = UDim2.new(0, 170, 0, 34);
-G2L["4b2"]["Position"] = UDim2.new(0, 16, 1, -46);
-G2L["4b2"]["Name"] = [[Footer]];
-G2L["4b2"]["BackgroundTransparency"] = 1;
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.BacktrackCard.Slider_Backtrack Delay.Track.UICorner
+G2L["4b2"] = Instance.new("UICorner", G2L["4b1"]);
+G2L["4b2"]["CornerRadius"] = UDim.new(0, 999);
 
 
--- StarterGui.PastaCompleteUI.MainFrame.Footer.AvatarHolder
-G2L["4b3"] = Instance.new("Frame", G2L["4b2"]);
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.BacktrackCard.Slider_Backtrack Delay.Track.Fill
+G2L["4b3"] = Instance.new("Frame", G2L["4b1"]);
 G2L["4b3"]["BorderSizePixel"] = 0;
-G2L["4b3"]["BackgroundColor3"] = Color3.fromRGB(17, 13, 15);
-G2L["4b3"]["Size"] = UDim2.new(0, 26, 0, 26);
-G2L["4b3"]["Position"] = UDim2.new(0, 0, 0.5, -13);
-G2L["4b3"]["Name"] = [[AvatarHolder]];
+G2L["4b3"]["BackgroundColor3"] = Color3.fromRGB(247, 93, 83);
+G2L["4b3"]["Size"] = UDim2.new(0, 0, 1, 0);
+G2L["4b3"]["Name"] = [[Fill]];
 
 
--- StarterGui.PastaCompleteUI.MainFrame.Footer.AvatarHolder.UICorner
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.BacktrackCard.Slider_Backtrack Delay.Track.Fill.UICorner
 G2L["4b4"] = Instance.new("UICorner", G2L["4b3"]);
 G2L["4b4"]["CornerRadius"] = UDim.new(0, 999);
 
 
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.BacktrackCard.Slider_Backtrack Delay.Track.Knob
+G2L["4b5"] = Instance.new("Frame", G2L["4b1"]);
+G2L["4b5"]["BorderSizePixel"] = 0;
+G2L["4b5"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["4b5"]["AnchorPoint"] = Vector2.new(0.5, 0.5);
+G2L["4b5"]["Size"] = UDim2.new(0, 14, 0, 14);
+G2L["4b5"]["Position"] = UDim2.new(0, 0, 0.5, 0);
+G2L["4b5"]["Name"] = [[Knob]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.BacktrackCard.Slider_Backtrack Delay.Track.Knob.UICorner
+G2L["4b6"] = Instance.new("UICorner", G2L["4b5"]);
+G2L["4b6"]["CornerRadius"] = UDim.new(0, 999);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.PlayersCard
+G2L["4b7"] = Instance.new("Frame", G2L["206"]);
+G2L["4b7"]["BorderSizePixel"] = 0;
+G2L["4b7"]["BackgroundColor3"] = Color3.fromRGB(19, 14, 17);
+G2L["4b7"]["AutomaticSize"] = Enum.AutomaticSize.Y;
+G2L["4b7"]["Size"] = UDim2.new(1, 0, 0, 0);
+G2L["4b7"]["Name"] = [[PlayersCard]];
+G2L["4b7"]["LayoutOrder"] = 8;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.PlayersCard.UICorner
+G2L["4b8"] = Instance.new("UICorner", G2L["4b7"]);
+
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.PlayersCard.UIStroke
+G2L["4b9"] = Instance.new("UIStroke", G2L["4b7"]);
+G2L["4b9"]["Thickness"] = 0.8;
+G2L["4b9"]["Color"] = Color3.fromRGB(37, 25, 29);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.PlayersCard.UIPadding
+G2L["4ba"] = Instance.new("UIPadding", G2L["4b7"]);
+G2L["4ba"]["PaddingTop"] = UDim.new(0, 11);
+G2L["4ba"]["PaddingRight"] = UDim.new(0, 12);
+G2L["4ba"]["PaddingLeft"] = UDim.new(0, 12);
+G2L["4ba"]["PaddingBottom"] = UDim.new(0, 13);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.PlayersCard.UIListLayout
+G2L["4bb"] = Instance.new("UIListLayout", G2L["4b7"]);
+G2L["4bb"]["Padding"] = UDim.new(0, 10);
+G2L["4bb"]["SortOrder"] = Enum.SortOrder.LayoutOrder;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.PlayersCard.Header
+G2L["4bc"] = Instance.new("Frame", G2L["4b7"]);
+G2L["4bc"]["Active"] = true;
+G2L["4bc"]["Size"] = UDim2.new(1, 0, 0, 18);
+G2L["4bc"]["Name"] = [[Header]];
+G2L["4bc"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.PlayersCard.Header.Title
+G2L["4bd"] = Instance.new("TextLabel", G2L["4bc"]);
+G2L["4bd"]["TextSize"] = 12;
+G2L["4bd"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["4bd"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["4bd"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
+G2L["4bd"]["BackgroundTransparency"] = 1;
+G2L["4bd"]["Size"] = UDim2.new(1, -20, 1, 0);
+G2L["4bd"]["Text"] = [[Player List]];
+G2L["4bd"]["Name"] = [[Title]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.PlayersCard.Header.Chevron
+G2L["4be"] = Instance.new("TextLabel", G2L["4bc"]);
+G2L["4be"]["TextSize"] = 14;
+G2L["4be"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["4be"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
+G2L["4be"]["BackgroundTransparency"] = 1;
+G2L["4be"]["Size"] = UDim2.new(0, 16, 0, 16);
+G2L["4be"]["Text"] = [[▼]];
+G2L["4be"]["Name"] = [[Chevron]];
+G2L["4be"]["Position"] = UDim2.new(1, -22, 0.5, -8);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col1.PlayersCard.PlayerList
+G2L["4bf"] = Instance.new("Frame", G2L["4b7"]);
+G2L["4bf"]["AutomaticSize"] = Enum.AutomaticSize.Y;
+G2L["4bf"]["Size"] = UDim2.new(1, 0, 0, 200);
+G2L["4bf"]["Position"] = UDim2.new(0, 0, 0, 40);
+G2L["4bf"]["Name"] = [[PlayerList]];
+G2L["4bf"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col2
+G2L["4c0"] = Instance.new("ScrollingFrame", G2L["205"]);
+G2L["4c0"]["CanvasSize"] = UDim2.new(0, 0, 0, 0);
+G2L["4c0"]["Name"] = [[Col2]];
+G2L["4c0"]["AutomaticCanvasSize"] = Enum.AutomaticSize.Y;
+G2L["4c0"]["Size"] = UDim2.new(0.485, 0, 1, 0);
+G2L["4c0"]["Position"] = UDim2.new(0.515, 0, 0, 0);
+G2L["4c0"]["ScrollBarThickness"] = 0;
+G2L["4c0"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col2.UIListLayout
+G2L["4c1"] = Instance.new("UIListLayout", G2L["4c0"]);
+G2L["4c1"]["Padding"] = UDim.new(0, 12);
+G2L["4c1"]["SortOrder"] = Enum.SortOrder.LayoutOrder;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col2.IgnoreCard
+G2L["4c2"] = Instance.new("Frame", G2L["4c0"]);
+G2L["4c2"]["BorderSizePixel"] = 0;
+G2L["4c2"]["BackgroundColor3"] = Color3.fromRGB(19, 14, 17);
+G2L["4c2"]["AutomaticSize"] = Enum.AutomaticSize.Y;
+G2L["4c2"]["Size"] = UDim2.new(1, 0, 0, 0);
+G2L["4c2"]["Name"] = [[IgnoreCard]];
+G2L["4c2"]["LayoutOrder"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col2.IgnoreCard.UICorner
+G2L["4c3"] = Instance.new("UICorner", G2L["4c2"]);
+
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col2.IgnoreCard.UIStroke
+G2L["4c4"] = Instance.new("UIStroke", G2L["4c2"]);
+G2L["4c4"]["Thickness"] = 0.8;
+G2L["4c4"]["Color"] = Color3.fromRGB(37, 25, 29);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col2.IgnoreCard.UIPadding
+G2L["4c5"] = Instance.new("UIPadding", G2L["4c2"]);
+G2L["4c5"]["PaddingTop"] = UDim.new(0, 11);
+G2L["4c5"]["PaddingRight"] = UDim.new(0, 12);
+G2L["4c5"]["PaddingLeft"] = UDim.new(0, 12);
+G2L["4c5"]["PaddingBottom"] = UDim.new(0, 13);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col2.IgnoreCard.UIListLayout
+G2L["4c6"] = Instance.new("UIListLayout", G2L["4c2"]);
+G2L["4c6"]["Padding"] = UDim.new(0, 10);
+G2L["4c6"]["SortOrder"] = Enum.SortOrder.LayoutOrder;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col2.IgnoreCard.Header
+G2L["4c7"] = Instance.new("Frame", G2L["4c2"]);
+G2L["4c7"]["Active"] = true;
+G2L["4c7"]["Size"] = UDim2.new(1, 0, 0, 18);
+G2L["4c7"]["Name"] = [[Header]];
+G2L["4c7"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col2.IgnoreCard.Header.Title
+G2L["4c8"] = Instance.new("TextLabel", G2L["4c7"]);
+G2L["4c8"]["TextSize"] = 12;
+G2L["4c8"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["4c8"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["4c8"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
+G2L["4c8"]["BackgroundTransparency"] = 1;
+G2L["4c8"]["Size"] = UDim2.new(1, -20, 1, 0);
+G2L["4c8"]["Text"] = [[Ignored]];
+G2L["4c8"]["Name"] = [[Title]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col2.IgnoreCard.Header.Chevron
+G2L["4c9"] = Instance.new("TextLabel", G2L["4c7"]);
+G2L["4c9"]["TextSize"] = 14;
+G2L["4c9"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["4c9"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
+G2L["4c9"]["BackgroundTransparency"] = 1;
+G2L["4c9"]["Size"] = UDim2.new(0, 16, 0, 16);
+G2L["4c9"]["Text"] = [[▼]];
+G2L["4c9"]["Name"] = [[Chevron]];
+G2L["4c9"]["Position"] = UDim2.new(1, -22, 0.5, -8);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col2.IgnoreCard.Toggle_Ignore Friends
+G2L["4ca"] = Instance.new("Frame", G2L["4c2"]);
+G2L["4ca"]["Size"] = UDim2.new(1, 0, 0, 21);
+G2L["4ca"]["Name"] = [[Toggle_Ignore Friends]];
+G2L["4ca"]["LayoutOrder"] = 1;
+G2L["4ca"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col2.IgnoreCard.Toggle_Ignore Friends.AccentBar
+G2L["4cb"] = Instance.new("Frame", G2L["4ca"]);
+G2L["4cb"]["BorderSizePixel"] = 0;
+G2L["4cb"]["BackgroundColor3"] = Color3.fromRGB(247, 93, 83);
+G2L["4cb"]["Size"] = UDim2.new(0, 2, 1, -4);
+G2L["4cb"]["Position"] = UDim2.new(0, -12, 0, 2);
+G2L["4cb"]["Name"] = [[AccentBar]];
+G2L["4cb"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col2.IgnoreCard.Toggle_Ignore Friends.AccentBar.UICorner
+G2L["4cc"] = Instance.new("UICorner", G2L["4cb"]);
+G2L["4cc"]["CornerRadius"] = UDim.new(0, 999);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col2.IgnoreCard.Toggle_Ignore Friends.TextContainer
+G2L["4cd"] = Instance.new("Frame", G2L["4ca"]);
+G2L["4cd"]["Size"] = UDim2.new(1, -80, 1, 0);
+G2L["4cd"]["Name"] = [[TextContainer]];
+G2L["4cd"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col2.IgnoreCard.Toggle_Ignore Friends.TextContainer.Title
+G2L["4ce"] = Instance.new("TextLabel", G2L["4cd"]);
+G2L["4ce"]["TextSize"] = 11;
+G2L["4ce"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["4ce"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
+G2L["4ce"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
+G2L["4ce"]["BackgroundTransparency"] = 1;
+G2L["4ce"]["Size"] = UDim2.new(1, 0, 1, 0);
+G2L["4ce"]["Text"] = [[Ignore Friends]];
+G2L["4ce"]["Name"] = [[Title]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col2.IgnoreCard.Toggle_Ignore Friends.KeyBadge
+G2L["4cf"] = Instance.new("TextButton", G2L["4ca"]);
+G2L["4cf"]["AutoButtonColor"] = false;
+G2L["4cf"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
+G2L["4cf"]["BackgroundColor3"] = Color3.fromRGB(26, 19, 23);
+G2L["4cf"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["4cf"]["Size"] = UDim2.new(0, 24, 0, 14);
+G2L["4cf"]["Text"] = [[-]];
+G2L["4cf"]["Name"] = [[KeyBadge]];
+G2L["4cf"]["Position"] = UDim2.new(1, -92, 0.5, -7);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col2.IgnoreCard.Toggle_Ignore Friends.KeyBadge.UICorner
+G2L["4d0"] = Instance.new("UICorner", G2L["4cf"]);
+G2L["4d0"]["CornerRadius"] = UDim.new(0, 3);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col2.IgnoreCard.Toggle_Ignore Friends.KeyBadge.UIStroke
+G2L["4d1"] = Instance.new("UIStroke", G2L["4cf"]);
+G2L["4d1"]["Thickness"] = 0.8;
+G2L["4d1"]["Color"] = Color3.fromRGB(37, 25, 29);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col2.IgnoreCard.Toggle_Ignore Friends.FavBtn
+G2L["4d2"] = Instance.new("TextButton", G2L["4ca"]);
+G2L["4d2"]["TextSize"] = 14;
+G2L["4d2"]["AutoButtonColor"] = false;
+G2L["4d2"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
+G2L["4d2"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["4d2"]["BackgroundTransparency"] = 1;
+G2L["4d2"]["Size"] = UDim2.new(0, 14, 0, 14);
+G2L["4d2"]["Text"] = [[☆]];
+G2L["4d2"]["Name"] = [[FavBtn]];
+G2L["4d2"]["Position"] = UDim2.new(1, -64, 0.5, -7);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col2.IgnoreCard.Toggle_Ignore Friends.HelpBtn
+G2L["4d3"] = Instance.new("TextButton", G2L["4ca"]);
+G2L["4d3"]["TextSize"] = 11;
+G2L["4d3"]["AutoButtonColor"] = false;
+G2L["4d3"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
+G2L["4d3"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["4d3"]["BackgroundTransparency"] = 1;
+G2L["4d3"]["Size"] = UDim2.new(0, 14, 0, 14);
+G2L["4d3"]["Text"] = [[?]];
+G2L["4d3"]["Name"] = [[HelpBtn]];
+G2L["4d3"]["Position"] = UDim2.new(1, -46, 0.5, -7);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col2.IgnoreCard.Toggle_Ignore Friends.Switch
+G2L["4d4"] = Instance.new("TextButton", G2L["4ca"]);
+G2L["4d4"]["AutoButtonColor"] = false;
+G2L["4d4"]["BackgroundColor3"] = Color3.fromRGB(247, 93, 83);
+G2L["4d4"]["Size"] = UDim2.new(0, 32, 0, 16);
+G2L["4d4"]["Text"] = [[]];
+G2L["4d4"]["Name"] = [[Switch]];
+G2L["4d4"]["Position"] = UDim2.new(1, -16, 0.5, -8);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col2.IgnoreCard.Toggle_Ignore Friends.Switch.UICorner
+G2L["4d5"] = Instance.new("UICorner", G2L["4d4"]);
+G2L["4d5"]["CornerRadius"] = UDim.new(0, 999);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col2.IgnoreCard.Toggle_Ignore Friends.Switch.Knob
+G2L["4d6"] = Instance.new("Frame", G2L["4d4"]);
+G2L["4d6"]["BorderSizePixel"] = 0;
+G2L["4d6"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["4d6"]["Size"] = UDim2.new(0, 12, 0, 12);
+G2L["4d6"]["Position"] = UDim2.new(1, -14, 0.5, -6);
+G2L["4d6"]["Name"] = [[Knob]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col2.IgnoreCard.Toggle_Ignore Friends.Switch.Knob.UICorner
+G2L["4d7"] = Instance.new("UICorner", G2L["4d6"]);
+G2L["4d7"]["CornerRadius"] = UDim.new(0, 999);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col2.IgnoreCard.Toggle_Ignore Dead
+G2L["4d8"] = Instance.new("Frame", G2L["4c2"]);
+G2L["4d8"]["Size"] = UDim2.new(1, 0, 0, 21);
+G2L["4d8"]["Name"] = [[Toggle_Ignore Dead]];
+G2L["4d8"]["LayoutOrder"] = 2;
+G2L["4d8"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col2.IgnoreCard.Toggle_Ignore Dead.AccentBar
+G2L["4d9"] = Instance.new("Frame", G2L["4d8"]);
+G2L["4d9"]["BorderSizePixel"] = 0;
+G2L["4d9"]["BackgroundColor3"] = Color3.fromRGB(247, 93, 83);
+G2L["4d9"]["Size"] = UDim2.new(0, 2, 1, -4);
+G2L["4d9"]["Position"] = UDim2.new(0, -12, 0, 2);
+G2L["4d9"]["Name"] = [[AccentBar]];
+G2L["4d9"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col2.IgnoreCard.Toggle_Ignore Dead.AccentBar.UICorner
+G2L["4da"] = Instance.new("UICorner", G2L["4d9"]);
+G2L["4da"]["CornerRadius"] = UDim.new(0, 999);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col2.IgnoreCard.Toggle_Ignore Dead.TextContainer
+G2L["4db"] = Instance.new("Frame", G2L["4d8"]);
+G2L["4db"]["Size"] = UDim2.new(1, -80, 1, 0);
+G2L["4db"]["Name"] = [[TextContainer]];
+G2L["4db"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col2.IgnoreCard.Toggle_Ignore Dead.TextContainer.Title
+G2L["4dc"] = Instance.new("TextLabel", G2L["4db"]);
+G2L["4dc"]["TextSize"] = 11;
+G2L["4dc"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["4dc"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
+G2L["4dc"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
+G2L["4dc"]["BackgroundTransparency"] = 1;
+G2L["4dc"]["Size"] = UDim2.new(1, 0, 1, 0);
+G2L["4dc"]["Text"] = [[Ignore Dead]];
+G2L["4dc"]["Name"] = [[Title]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col2.IgnoreCard.Toggle_Ignore Dead.KeyBadge
+G2L["4dd"] = Instance.new("TextButton", G2L["4d8"]);
+G2L["4dd"]["AutoButtonColor"] = false;
+G2L["4dd"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
+G2L["4dd"]["BackgroundColor3"] = Color3.fromRGB(26, 19, 23);
+G2L["4dd"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["4dd"]["Size"] = UDim2.new(0, 24, 0, 14);
+G2L["4dd"]["Text"] = [[-]];
+G2L["4dd"]["Name"] = [[KeyBadge]];
+G2L["4dd"]["Position"] = UDim2.new(1, -92, 0.5, -7);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col2.IgnoreCard.Toggle_Ignore Dead.KeyBadge.UICorner
+G2L["4de"] = Instance.new("UICorner", G2L["4dd"]);
+G2L["4de"]["CornerRadius"] = UDim.new(0, 3);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col2.IgnoreCard.Toggle_Ignore Dead.KeyBadge.UIStroke
+G2L["4df"] = Instance.new("UIStroke", G2L["4dd"]);
+G2L["4df"]["Thickness"] = 0.8;
+G2L["4df"]["Color"] = Color3.fromRGB(37, 25, 29);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col2.IgnoreCard.Toggle_Ignore Dead.FavBtn
+G2L["4e0"] = Instance.new("TextButton", G2L["4d8"]);
+G2L["4e0"]["TextSize"] = 14;
+G2L["4e0"]["AutoButtonColor"] = false;
+G2L["4e0"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
+G2L["4e0"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["4e0"]["BackgroundTransparency"] = 1;
+G2L["4e0"]["Size"] = UDim2.new(0, 14, 0, 14);
+G2L["4e0"]["Text"] = [[☆]];
+G2L["4e0"]["Name"] = [[FavBtn]];
+G2L["4e0"]["Position"] = UDim2.new(1, -64, 0.5, -7);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col2.IgnoreCard.Toggle_Ignore Dead.HelpBtn
+G2L["4e1"] = Instance.new("TextButton", G2L["4d8"]);
+G2L["4e1"]["TextSize"] = 11;
+G2L["4e1"]["AutoButtonColor"] = false;
+G2L["4e1"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
+G2L["4e1"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["4e1"]["BackgroundTransparency"] = 1;
+G2L["4e1"]["Size"] = UDim2.new(0, 14, 0, 14);
+G2L["4e1"]["Text"] = [[?]];
+G2L["4e1"]["Name"] = [[HelpBtn]];
+G2L["4e1"]["Position"] = UDim2.new(1, -46, 0.5, -7);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col2.IgnoreCard.Toggle_Ignore Dead.Switch
+G2L["4e2"] = Instance.new("TextButton", G2L["4d8"]);
+G2L["4e2"]["AutoButtonColor"] = false;
+G2L["4e2"]["BackgroundColor3"] = Color3.fromRGB(247, 93, 83);
+G2L["4e2"]["Size"] = UDim2.new(0, 32, 0, 16);
+G2L["4e2"]["Text"] = [[]];
+G2L["4e2"]["Name"] = [[Switch]];
+G2L["4e2"]["Position"] = UDim2.new(1, -16, 0.5, -8);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col2.IgnoreCard.Toggle_Ignore Dead.Switch.UICorner
+G2L["4e3"] = Instance.new("UICorner", G2L["4e2"]);
+G2L["4e3"]["CornerRadius"] = UDim.new(0, 999);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col2.IgnoreCard.Toggle_Ignore Dead.Switch.Knob
+G2L["4e4"] = Instance.new("Frame", G2L["4e2"]);
+G2L["4e4"]["BorderSizePixel"] = 0;
+G2L["4e4"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["4e4"]["Size"] = UDim2.new(0, 12, 0, 12);
+G2L["4e4"]["Position"] = UDim2.new(1, -14, 0.5, -6);
+G2L["4e4"]["Name"] = [[Knob]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col2.IgnoreCard.Toggle_Ignore Dead.Switch.Knob.UICorner
+G2L["4e5"] = Instance.new("UICorner", G2L["4e4"]);
+G2L["4e5"]["CornerRadius"] = UDim.new(0, 999);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col2.IgnoreCard.Toggle_Ignore NPC
+G2L["4e6"] = Instance.new("Frame", G2L["4c2"]);
+G2L["4e6"]["Size"] = UDim2.new(1, 0, 0, 21);
+G2L["4e6"]["Name"] = [[Toggle_Ignore NPC]];
+G2L["4e6"]["LayoutOrder"] = 3;
+G2L["4e6"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col2.IgnoreCard.Toggle_Ignore NPC.AccentBar
+G2L["4e7"] = Instance.new("Frame", G2L["4e6"]);
+G2L["4e7"]["BorderSizePixel"] = 0;
+G2L["4e7"]["BackgroundColor3"] = Color3.fromRGB(247, 93, 83);
+G2L["4e7"]["Size"] = UDim2.new(0, 2, 1, -4);
+G2L["4e7"]["Position"] = UDim2.new(0, -12, 0, 2);
+G2L["4e7"]["Name"] = [[AccentBar]];
+G2L["4e7"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col2.IgnoreCard.Toggle_Ignore NPC.AccentBar.UICorner
+G2L["4e8"] = Instance.new("UICorner", G2L["4e7"]);
+G2L["4e8"]["CornerRadius"] = UDim.new(0, 999);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col2.IgnoreCard.Toggle_Ignore NPC.TextContainer
+G2L["4e9"] = Instance.new("Frame", G2L["4e6"]);
+G2L["4e9"]["Size"] = UDim2.new(1, -80, 1, 0);
+G2L["4e9"]["Name"] = [[TextContainer]];
+G2L["4e9"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col2.IgnoreCard.Toggle_Ignore NPC.TextContainer.Title
+G2L["4ea"] = Instance.new("TextLabel", G2L["4e9"]);
+G2L["4ea"]["TextSize"] = 11;
+G2L["4ea"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["4ea"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
+G2L["4ea"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
+G2L["4ea"]["BackgroundTransparency"] = 1;
+G2L["4ea"]["Size"] = UDim2.new(1, 0, 1, 0);
+G2L["4ea"]["Text"] = [[Ignore NPC]];
+G2L["4ea"]["Name"] = [[Title]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col2.IgnoreCard.Toggle_Ignore NPC.KeyBadge
+G2L["4eb"] = Instance.new("TextButton", G2L["4e6"]);
+G2L["4eb"]["AutoButtonColor"] = false;
+G2L["4eb"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
+G2L["4eb"]["BackgroundColor3"] = Color3.fromRGB(26, 19, 23);
+G2L["4eb"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["4eb"]["Size"] = UDim2.new(0, 24, 0, 14);
+G2L["4eb"]["Text"] = [[-]];
+G2L["4eb"]["Name"] = [[KeyBadge]];
+G2L["4eb"]["Position"] = UDim2.new(1, -92, 0.5, -7);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col2.IgnoreCard.Toggle_Ignore NPC.KeyBadge.UICorner
+G2L["4ec"] = Instance.new("UICorner", G2L["4eb"]);
+G2L["4ec"]["CornerRadius"] = UDim.new(0, 3);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col2.IgnoreCard.Toggle_Ignore NPC.KeyBadge.UIStroke
+G2L["4ed"] = Instance.new("UIStroke", G2L["4eb"]);
+G2L["4ed"]["Thickness"] = 0.8;
+G2L["4ed"]["Color"] = Color3.fromRGB(37, 25, 29);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col2.IgnoreCard.Toggle_Ignore NPC.FavBtn
+G2L["4ee"] = Instance.new("TextButton", G2L["4e6"]);
+G2L["4ee"]["TextSize"] = 14;
+G2L["4ee"]["AutoButtonColor"] = false;
+G2L["4ee"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
+G2L["4ee"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["4ee"]["BackgroundTransparency"] = 1;
+G2L["4ee"]["Size"] = UDim2.new(0, 14, 0, 14);
+G2L["4ee"]["Text"] = [[☆]];
+G2L["4ee"]["Name"] = [[FavBtn]];
+G2L["4ee"]["Position"] = UDim2.new(1, -64, 0.5, -7);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col2.IgnoreCard.Toggle_Ignore NPC.HelpBtn
+G2L["4ef"] = Instance.new("TextButton", G2L["4e6"]);
+G2L["4ef"]["TextSize"] = 11;
+G2L["4ef"]["AutoButtonColor"] = false;
+G2L["4ef"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
+G2L["4ef"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["4ef"]["BackgroundTransparency"] = 1;
+G2L["4ef"]["Size"] = UDim2.new(0, 14, 0, 14);
+G2L["4ef"]["Text"] = [[?]];
+G2L["4ef"]["Name"] = [[HelpBtn]];
+G2L["4ef"]["Position"] = UDim2.new(1, -46, 0.5, -7);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col2.IgnoreCard.Toggle_Ignore NPC.Switch
+G2L["4f0"] = Instance.new("TextButton", G2L["4e6"]);
+G2L["4f0"]["AutoButtonColor"] = false;
+G2L["4f0"]["BackgroundColor3"] = Color3.fromRGB(37, 29, 33);
+G2L["4f0"]["Size"] = UDim2.new(0, 32, 0, 16);
+G2L["4f0"]["Text"] = [[]];
+G2L["4f0"]["Name"] = [[Switch]];
+G2L["4f0"]["Position"] = UDim2.new(1, -16, 0.5, -8);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col2.IgnoreCard.Toggle_Ignore NPC.Switch.UICorner
+G2L["4f1"] = Instance.new("UICorner", G2L["4f0"]);
+G2L["4f1"]["CornerRadius"] = UDim.new(0, 999);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col2.IgnoreCard.Toggle_Ignore NPC.Switch.Knob
+G2L["4f2"] = Instance.new("Frame", G2L["4f0"]);
+G2L["4f2"]["BorderSizePixel"] = 0;
+G2L["4f2"]["BackgroundColor3"] = Color3.fromRGB(79, 69, 74);
+G2L["4f2"]["Size"] = UDim2.new(0, 12, 0, 12);
+G2L["4f2"]["Position"] = UDim2.new(0, 2, 0.5, -6);
+G2L["4f2"]["Name"] = [[Knob]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.VisualsPage.Col2.IgnoreCard.Toggle_Ignore NPC.Switch.Knob.UICorner
+G2L["4f3"] = Instance.new("UICorner", G2L["4f2"]);
+G2L["4f3"]["CornerRadius"] = UDim.new(0, 999);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage
+G2L["4f4"] = Instance.new("Frame", G2L["9d"]);
+G2L["4f4"]["Visible"] = false;
+G2L["4f4"]["Size"] = UDim2.new(1, 0, 1, 0);
+G2L["4f4"]["Name"] = [[PlayerPage]];
+G2L["4f4"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1
+G2L["4f5"] = Instance.new("ScrollingFrame", G2L["4f4"]);
+G2L["4f5"]["CanvasSize"] = UDim2.new(0, 0, 0, 0);
+G2L["4f5"]["Name"] = [[Col1]];
+G2L["4f5"]["AutomaticCanvasSize"] = Enum.AutomaticSize.Y;
+G2L["4f5"]["Size"] = UDim2.new(0.485, 0, 1, 0);
+G2L["4f5"]["ScrollBarThickness"] = 0;
+G2L["4f5"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.UIListLayout
+G2L["4f6"] = Instance.new("UIListLayout", G2L["4f5"]);
+G2L["4f6"]["Padding"] = UDim.new(0, 12);
+G2L["4f6"]["SortOrder"] = Enum.SortOrder.LayoutOrder;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard
+G2L["4f7"] = Instance.new("Frame", G2L["4f5"]);
+G2L["4f7"]["BorderSizePixel"] = 0;
+G2L["4f7"]["BackgroundColor3"] = Color3.fromRGB(19, 14, 17);
+G2L["4f7"]["AutomaticSize"] = Enum.AutomaticSize.Y;
+G2L["4f7"]["Size"] = UDim2.new(1, 0, 0, 0);
+G2L["4f7"]["Name"] = [[PlayerCard]];
+G2L["4f7"]["LayoutOrder"] = 2;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.UICorner
+G2L["4f8"] = Instance.new("UICorner", G2L["4f7"]);
+
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.UIStroke
+G2L["4f9"] = Instance.new("UIStroke", G2L["4f7"]);
+G2L["4f9"]["Thickness"] = 0.8;
+G2L["4f9"]["Color"] = Color3.fromRGB(37, 25, 29);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.UIPadding
+G2L["4fa"] = Instance.new("UIPadding", G2L["4f7"]);
+G2L["4fa"]["PaddingTop"] = UDim.new(0, 11);
+G2L["4fa"]["PaddingRight"] = UDim.new(0, 12);
+G2L["4fa"]["PaddingLeft"] = UDim.new(0, 12);
+G2L["4fa"]["PaddingBottom"] = UDim.new(0, 13);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.UIListLayout
+G2L["4fb"] = Instance.new("UIListLayout", G2L["4f7"]);
+G2L["4fb"]["Padding"] = UDim.new(0, 10);
+G2L["4fb"]["SortOrder"] = Enum.SortOrder.LayoutOrder;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Header
+G2L["4fc"] = Instance.new("Frame", G2L["4f7"]);
+G2L["4fc"]["Active"] = true;
+G2L["4fc"]["Size"] = UDim2.new(1, 0, 0, 18);
+G2L["4fc"]["Name"] = [[Header]];
+G2L["4fc"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Header.Title
+G2L["4fd"] = Instance.new("TextLabel", G2L["4fc"]);
+G2L["4fd"]["TextSize"] = 12;
+G2L["4fd"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["4fd"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["4fd"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
+G2L["4fd"]["BackgroundTransparency"] = 1;
+G2L["4fd"]["Size"] = UDim2.new(1, -20, 1, 0);
+G2L["4fd"]["Text"] = [[Player]];
+G2L["4fd"]["Name"] = [[Title]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Header.Chevron
+G2L["4fe"] = Instance.new("TextLabel", G2L["4fc"]);
+G2L["4fe"]["TextSize"] = 14;
+G2L["4fe"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["4fe"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
+G2L["4fe"]["BackgroundTransparency"] = 1;
+G2L["4fe"]["Size"] = UDim2.new(0, 16, 0, 16);
+G2L["4fe"]["Text"] = [[▼]];
+G2L["4fe"]["Name"] = [[Chevron]];
+G2L["4fe"]["Position"] = UDim2.new(1, -22, 0.5, -8);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Toggle_FOV Changer
+G2L["4ff"] = Instance.new("Frame", G2L["4f7"]);
+G2L["4ff"]["Size"] = UDim2.new(1, 0, 0, 21);
+G2L["4ff"]["Name"] = [[Toggle_FOV Changer]];
+G2L["4ff"]["LayoutOrder"] = 1;
+G2L["4ff"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Toggle_FOV Changer.AccentBar
+G2L["500"] = Instance.new("Frame", G2L["4ff"]);
+G2L["500"]["BorderSizePixel"] = 0;
+G2L["500"]["BackgroundColor3"] = Color3.fromRGB(247, 93, 83);
+G2L["500"]["Size"] = UDim2.new(0, 2, 1, -4);
+G2L["500"]["Position"] = UDim2.new(0, -12, 0, 2);
+G2L["500"]["Name"] = [[AccentBar]];
+G2L["500"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Toggle_FOV Changer.AccentBar.UICorner
+G2L["501"] = Instance.new("UICorner", G2L["500"]);
+G2L["501"]["CornerRadius"] = UDim.new(0, 999);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Toggle_FOV Changer.TextContainer
+G2L["502"] = Instance.new("Frame", G2L["4ff"]);
+G2L["502"]["Size"] = UDim2.new(1, -80, 1, 0);
+G2L["502"]["Name"] = [[TextContainer]];
+G2L["502"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Toggle_FOV Changer.TextContainer.Title
+G2L["503"] = Instance.new("TextLabel", G2L["502"]);
+G2L["503"]["TextSize"] = 11;
+G2L["503"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["503"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
+G2L["503"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
+G2L["503"]["BackgroundTransparency"] = 1;
+G2L["503"]["Size"] = UDim2.new(1, 0, 1, 0);
+G2L["503"]["Text"] = [[FOV Changer]];
+G2L["503"]["Name"] = [[Title]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Toggle_FOV Changer.KeyBadge
+G2L["504"] = Instance.new("TextButton", G2L["4ff"]);
+G2L["504"]["AutoButtonColor"] = false;
+G2L["504"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
+G2L["504"]["BackgroundColor3"] = Color3.fromRGB(26, 19, 23);
+G2L["504"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["504"]["Size"] = UDim2.new(0, 24, 0, 14);
+G2L["504"]["Text"] = [[]];
+G2L["504"]["Name"] = [[KeyBadge]];
+G2L["504"]["Position"] = UDim2.new(1, -92, 0.5, -7);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Toggle_FOV Changer.KeyBadge.UICorner
+G2L["505"] = Instance.new("UICorner", G2L["504"]);
+G2L["505"]["CornerRadius"] = UDim.new(0, 3);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Toggle_FOV Changer.KeyBadge.UIStroke
+G2L["506"] = Instance.new("UIStroke", G2L["504"]);
+G2L["506"]["Thickness"] = 0.8;
+G2L["506"]["Color"] = Color3.fromRGB(37, 25, 29);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Toggle_FOV Changer.FavBtn
+G2L["507"] = Instance.new("TextButton", G2L["4ff"]);
+G2L["507"]["TextSize"] = 14;
+G2L["507"]["AutoButtonColor"] = false;
+G2L["507"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
+G2L["507"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["507"]["BackgroundTransparency"] = 1;
+G2L["507"]["Size"] = UDim2.new(0, 14, 0, 14);
+G2L["507"]["Text"] = [[☆]];
+G2L["507"]["Name"] = [[FavBtn]];
+G2L["507"]["Position"] = UDim2.new(1, -64, 0.5, -7);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Toggle_FOV Changer.HelpBtn
+G2L["508"] = Instance.new("TextButton", G2L["4ff"]);
+G2L["508"]["TextSize"] = 11;
+G2L["508"]["AutoButtonColor"] = false;
+G2L["508"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
+G2L["508"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["508"]["BackgroundTransparency"] = 1;
+G2L["508"]["Size"] = UDim2.new(0, 14, 0, 14);
+G2L["508"]["Text"] = [[?]];
+G2L["508"]["Name"] = [[HelpBtn]];
+G2L["508"]["Position"] = UDim2.new(1, -46, 0.5, -7);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Toggle_FOV Changer.Switch
+G2L["509"] = Instance.new("TextButton", G2L["4ff"]);
+G2L["509"]["AutoButtonColor"] = false;
+G2L["509"]["BackgroundColor3"] = Color3.fromRGB(247, 93, 83);
+G2L["509"]["Size"] = UDim2.new(0, 32, 0, 16);
+G2L["509"]["Text"] = [[]];
+G2L["509"]["Name"] = [[Switch]];
+G2L["509"]["Position"] = UDim2.new(1, -16, 0.5, -8);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Toggle_FOV Changer.Switch.UICorner
+G2L["50a"] = Instance.new("UICorner", G2L["509"]);
+G2L["50a"]["CornerRadius"] = UDim.new(0, 999);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Toggle_FOV Changer.Switch.Knob
+G2L["50b"] = Instance.new("Frame", G2L["509"]);
+G2L["50b"]["BorderSizePixel"] = 0;
+G2L["50b"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["50b"]["Size"] = UDim2.new(0, 12, 0, 12);
+G2L["50b"]["Position"] = UDim2.new(1, -14, 0.5, -6);
+G2L["50b"]["Name"] = [[Knob]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Toggle_FOV Changer.Switch.Knob.UICorner
+G2L["50c"] = Instance.new("UICorner", G2L["50b"]);
+G2L["50c"]["CornerRadius"] = UDim.new(0, 999);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Slider_Camera FOV
+G2L["50d"] = Instance.new("Frame", G2L["4f7"]);
+G2L["50d"]["Size"] = UDim2.new(1, 0, 0, 34);
+G2L["50d"]["Name"] = [[Slider_Camera FOV]];
+G2L["50d"]["LayoutOrder"] = 2;
+G2L["50d"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Slider_Camera FOV.Title
+G2L["50e"] = Instance.new("TextLabel", G2L["50d"]);
+G2L["50e"]["TextSize"] = 11;
+G2L["50e"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["50e"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
+G2L["50e"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
+G2L["50e"]["BackgroundTransparency"] = 1;
+G2L["50e"]["Size"] = UDim2.new(1, -50, 0, 14);
+G2L["50e"]["Text"] = [[Camera FOV]];
+G2L["50e"]["Name"] = [[Title]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Slider_Camera FOV.ValueLabel
+G2L["50f"] = Instance.new("TextLabel", G2L["50d"]);
+G2L["50f"]["TextSize"] = 10;
+G2L["50f"]["TextXAlignment"] = Enum.TextXAlignment.Right;
+G2L["50f"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["50f"]["TextColor3"] = Color3.fromRGB(247, 93, 83);
+G2L["50f"]["BackgroundTransparency"] = 1;
+G2L["50f"]["Size"] = UDim2.new(0, 46, 0, 14);
+G2L["50f"]["Text"] = [[0.25]];
+G2L["50f"]["Name"] = [[ValueLabel]];
+G2L["50f"]["Position"] = UDim2.new(1, -46, 0, 0);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Slider_Camera FOV.Track
+G2L["510"] = Instance.new("Frame", G2L["50d"]);
+G2L["510"]["BorderSizePixel"] = 0;
+G2L["510"]["BackgroundColor3"] = Color3.fromRGB(37, 29, 33);
+G2L["510"]["Size"] = UDim2.new(1, 0, 0, 6);
+G2L["510"]["Position"] = UDim2.new(0, 0, 0, 20);
+G2L["510"]["Name"] = [[Track]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Slider_Camera FOV.Track.UICorner
+G2L["511"] = Instance.new("UICorner", G2L["510"]);
+G2L["511"]["CornerRadius"] = UDim.new(0, 999);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Slider_Camera FOV.Track.Fill
+G2L["512"] = Instance.new("Frame", G2L["510"]);
+G2L["512"]["BorderSizePixel"] = 0;
+G2L["512"]["BackgroundColor3"] = Color3.fromRGB(247, 93, 83);
+G2L["512"]["Size"] = UDim2.new(0.21053, 0, 1, 0);
+G2L["512"]["Name"] = [[Fill]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Slider_Camera FOV.Track.Fill.UICorner
+G2L["513"] = Instance.new("UICorner", G2L["512"]);
+G2L["513"]["CornerRadius"] = UDim.new(0, 999);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Slider_Camera FOV.Track.Knob
+G2L["514"] = Instance.new("Frame", G2L["510"]);
+G2L["514"]["BorderSizePixel"] = 0;
+G2L["514"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["514"]["AnchorPoint"] = Vector2.new(0.5, 0.5);
+G2L["514"]["Size"] = UDim2.new(0, 14, 0, 14);
+G2L["514"]["Position"] = UDim2.new(0.21053, 0, 0.5, 0);
+G2L["514"]["Name"] = [[Knob]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Slider_Camera FOV.Track.Knob.UICorner
+G2L["515"] = Instance.new("UICorner", G2L["514"]);
+G2L["515"]["CornerRadius"] = UDim.new(0, 999);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Slider_Zoom Distance
+G2L["516"] = Instance.new("Frame", G2L["4f7"]);
+G2L["516"]["Size"] = UDim2.new(1, 0, 0, 34);
+G2L["516"]["Name"] = [[Slider_Zoom Distance]];
+G2L["516"]["LayoutOrder"] = 3;
+G2L["516"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Slider_Zoom Distance.Title
+G2L["517"] = Instance.new("TextLabel", G2L["516"]);
+G2L["517"]["TextSize"] = 11;
+G2L["517"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["517"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
+G2L["517"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
+G2L["517"]["BackgroundTransparency"] = 1;
+G2L["517"]["Size"] = UDim2.new(1, -50, 0, 14);
+G2L["517"]["Text"] = [[Zoom Distance]];
+G2L["517"]["Name"] = [[Title]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Slider_Zoom Distance.ValueLabel
+G2L["518"] = Instance.new("TextLabel", G2L["516"]);
+G2L["518"]["TextSize"] = 10;
+G2L["518"]["TextXAlignment"] = Enum.TextXAlignment.Right;
+G2L["518"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["518"]["TextColor3"] = Color3.fromRGB(247, 93, 83);
+G2L["518"]["BackgroundTransparency"] = 1;
+G2L["518"]["Size"] = UDim2.new(0, 46, 0, 14);
+G2L["518"]["Text"] = [[0.25]];
+G2L["518"]["Name"] = [[ValueLabel]];
+G2L["518"]["Position"] = UDim2.new(1, -46, 0, 0);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Slider_Zoom Distance.Track
+G2L["519"] = Instance.new("Frame", G2L["516"]);
+G2L["519"]["BorderSizePixel"] = 0;
+G2L["519"]["BackgroundColor3"] = Color3.fromRGB(37, 29, 33);
+G2L["519"]["Size"] = UDim2.new(1, 0, 0, 6);
+G2L["519"]["Position"] = UDim2.new(0, 0, 0, 20);
+G2L["519"]["Name"] = [[Track]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Slider_Zoom Distance.Track.UICorner
+G2L["51a"] = Instance.new("UICorner", G2L["519"]);
+G2L["51a"]["CornerRadius"] = UDim.new(0, 999);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Slider_Zoom Distance.Track.Fill
+G2L["51b"] = Instance.new("Frame", G2L["519"]);
+G2L["51b"]["BorderSizePixel"] = 0;
+G2L["51b"]["BackgroundColor3"] = Color3.fromRGB(247, 93, 83);
+G2L["51b"]["Size"] = UDim2.new(0.21053, 0, 1, 0);
+G2L["51b"]["Name"] = [[Fill]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Slider_Zoom Distance.Track.Fill.UICorner
+G2L["51c"] = Instance.new("UICorner", G2L["51b"]);
+G2L["51c"]["CornerRadius"] = UDim.new(0, 999);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Slider_Zoom Distance.Track.Knob
+G2L["51d"] = Instance.new("Frame", G2L["519"]);
+G2L["51d"]["BorderSizePixel"] = 0;
+G2L["51d"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["51d"]["AnchorPoint"] = Vector2.new(0.5, 0.5);
+G2L["51d"]["Size"] = UDim2.new(0, 14, 0, 14);
+G2L["51d"]["Position"] = UDim2.new(0.21053, 0, 0.5, 0);
+G2L["51d"]["Name"] = [[Knob]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Slider_Zoom Distance.Track.Knob.UICorner
+G2L["51e"] = Instance.new("UICorner", G2L["51d"]);
+G2L["51e"]["CornerRadius"] = UDim.new(0, 999);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Toggle_Animated Nametag
+G2L["51f"] = Instance.new("Frame", G2L["4f7"]);
+G2L["51f"]["Size"] = UDim2.new(1, 0, 0, 21);
+G2L["51f"]["Name"] = [[Toggle_Animated Nametag]];
+G2L["51f"]["LayoutOrder"] = 4;
+G2L["51f"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Toggle_Animated Nametag.AccentBar
+G2L["520"] = Instance.new("Frame", G2L["51f"]);
+G2L["520"]["BorderSizePixel"] = 0;
+G2L["520"]["BackgroundColor3"] = Color3.fromRGB(247, 93, 83);
+G2L["520"]["Size"] = UDim2.new(0, 2, 1, -4);
+G2L["520"]["Position"] = UDim2.new(0, -12, 0, 2);
+G2L["520"]["Name"] = [[AccentBar]];
+G2L["520"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Toggle_Animated Nametag.AccentBar.UICorner
+G2L["521"] = Instance.new("UICorner", G2L["520"]);
+G2L["521"]["CornerRadius"] = UDim.new(0, 999);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Toggle_Animated Nametag.TextContainer
+G2L["522"] = Instance.new("Frame", G2L["51f"]);
+G2L["522"]["Size"] = UDim2.new(1, -80, 1, 0);
+G2L["522"]["Name"] = [[TextContainer]];
+G2L["522"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Toggle_Animated Nametag.TextContainer.Title
+G2L["523"] = Instance.new("TextLabel", G2L["522"]);
+G2L["523"]["TextSize"] = 11;
+G2L["523"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["523"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
+G2L["523"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
+G2L["523"]["BackgroundTransparency"] = 1;
+G2L["523"]["Size"] = UDim2.new(1, 0, 1, 0);
+G2L["523"]["Text"] = [[Animated Nametag]];
+G2L["523"]["Name"] = [[Title]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Toggle_Animated Nametag.KeyBadge
+G2L["524"] = Instance.new("TextButton", G2L["51f"]);
+G2L["524"]["AutoButtonColor"] = false;
+G2L["524"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
+G2L["524"]["BackgroundColor3"] = Color3.fromRGB(26, 19, 23);
+G2L["524"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["524"]["Size"] = UDim2.new(0, 24, 0, 14);
+G2L["524"]["Text"] = [[]];
+G2L["524"]["Name"] = [[KeyBadge]];
+G2L["524"]["Position"] = UDim2.new(1, -92, 0.5, -7);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Toggle_Animated Nametag.KeyBadge.UICorner
+G2L["525"] = Instance.new("UICorner", G2L["524"]);
+G2L["525"]["CornerRadius"] = UDim.new(0, 3);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Toggle_Animated Nametag.KeyBadge.UIStroke
+G2L["526"] = Instance.new("UIStroke", G2L["524"]);
+G2L["526"]["Thickness"] = 0.8;
+G2L["526"]["Color"] = Color3.fromRGB(37, 25, 29);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Toggle_Animated Nametag.FavBtn
+G2L["527"] = Instance.new("TextButton", G2L["51f"]);
+G2L["527"]["TextSize"] = 14;
+G2L["527"]["AutoButtonColor"] = false;
+G2L["527"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
+G2L["527"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["527"]["BackgroundTransparency"] = 1;
+G2L["527"]["Size"] = UDim2.new(0, 14, 0, 14);
+G2L["527"]["Text"] = [[☆]];
+G2L["527"]["Name"] = [[FavBtn]];
+G2L["527"]["Position"] = UDim2.new(1, -64, 0.5, -7);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Toggle_Animated Nametag.HelpBtn
+G2L["528"] = Instance.new("TextButton", G2L["51f"]);
+G2L["528"]["TextSize"] = 11;
+G2L["528"]["AutoButtonColor"] = false;
+G2L["528"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
+G2L["528"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["528"]["BackgroundTransparency"] = 1;
+G2L["528"]["Size"] = UDim2.new(0, 14, 0, 14);
+G2L["528"]["Text"] = [[?]];
+G2L["528"]["Name"] = [[HelpBtn]];
+G2L["528"]["Position"] = UDim2.new(1, -46, 0.5, -7);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Toggle_Animated Nametag.Switch
+G2L["529"] = Instance.new("TextButton", G2L["51f"]);
+G2L["529"]["AutoButtonColor"] = false;
+G2L["529"]["BackgroundColor3"] = Color3.fromRGB(37, 29, 33);
+G2L["529"]["Size"] = UDim2.new(0, 32, 0, 16);
+G2L["529"]["Text"] = [[]];
+G2L["529"]["Name"] = [[Switch]];
+G2L["529"]["Position"] = UDim2.new(1, -16, 0.5, -8);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Toggle_Animated Nametag.Switch.UICorner
+G2L["52a"] = Instance.new("UICorner", G2L["529"]);
+G2L["52a"]["CornerRadius"] = UDim.new(0, 999);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Toggle_Animated Nametag.Switch.Knob
+G2L["52b"] = Instance.new("Frame", G2L["529"]);
+G2L["52b"]["BorderSizePixel"] = 0;
+G2L["52b"]["BackgroundColor3"] = Color3.fromRGB(79, 69, 74);
+G2L["52b"]["Size"] = UDim2.new(0, 12, 0, 12);
+G2L["52b"]["Position"] = UDim2.new(0, 2, 0.5, -6);
+G2L["52b"]["Name"] = [[Knob]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col1.PlayerCard.Toggle_Animated Nametag.Switch.Knob.UICorner
+G2L["52c"] = Instance.new("UICorner", G2L["52b"]);
+G2L["52c"]["CornerRadius"] = UDim.new(0, 999);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col2
+G2L["52d"] = Instance.new("ScrollingFrame", G2L["4f4"]);
+G2L["52d"]["CanvasSize"] = UDim2.new(0, 0, 0, 0);
+G2L["52d"]["Name"] = [[Col2]];
+G2L["52d"]["AutomaticCanvasSize"] = Enum.AutomaticSize.Y;
+G2L["52d"]["Size"] = UDim2.new(0.485, 0, 1, 0);
+G2L["52d"]["Position"] = UDim2.new(0.515, 0, 0, 0);
+G2L["52d"]["ScrollBarThickness"] = 0;
+G2L["52d"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PlayerPage.Col2.UIListLayout
+G2L["52e"] = Instance.new("UIListLayout", G2L["52d"]);
+G2L["52e"]["Padding"] = UDim.new(0, 12);
+G2L["52e"]["SortOrder"] = Enum.SortOrder.LayoutOrder;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MiscPage
+G2L["52f"] = Instance.new("Frame", G2L["9d"]);
+G2L["52f"]["Visible"] = false;
+G2L["52f"]["Size"] = UDim2.new(1, 0, 1, 0);
+G2L["52f"]["Name"] = [[MiscPage]];
+G2L["52f"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MiscPage.Col1
+G2L["530"] = Instance.new("ScrollingFrame", G2L["52f"]);
+G2L["530"]["CanvasSize"] = UDim2.new(0, 0, 0, 0);
+G2L["530"]["Name"] = [[Col1]];
+G2L["530"]["AutomaticCanvasSize"] = Enum.AutomaticSize.Y;
+G2L["530"]["Size"] = UDim2.new(0.485, 0, 1, 0);
+G2L["530"]["ScrollBarThickness"] = 0;
+G2L["530"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MiscPage.Col1.UIListLayout
+G2L["531"] = Instance.new("UIListLayout", G2L["530"]);
+G2L["531"]["Padding"] = UDim.new(0, 12);
+G2L["531"]["SortOrder"] = Enum.SortOrder.LayoutOrder;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MiscPage.Col1.StealthCard
+G2L["532"] = Instance.new("Frame", G2L["530"]);
+G2L["532"]["BorderSizePixel"] = 0;
+G2L["532"]["BackgroundColor3"] = Color3.fromRGB(19, 14, 17);
+G2L["532"]["AutomaticSize"] = Enum.AutomaticSize.Y;
+G2L["532"]["Size"] = UDim2.new(1, 0, 0, 0);
+G2L["532"]["Name"] = [[StealthCard]];
+G2L["532"]["LayoutOrder"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MiscPage.Col1.StealthCard.UICorner
+G2L["533"] = Instance.new("UICorner", G2L["532"]);
+
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MiscPage.Col1.StealthCard.UIStroke
+G2L["534"] = Instance.new("UIStroke", G2L["532"]);
+G2L["534"]["Thickness"] = 0.8;
+G2L["534"]["Color"] = Color3.fromRGB(37, 25, 29);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MiscPage.Col1.StealthCard.UIPadding
+G2L["535"] = Instance.new("UIPadding", G2L["532"]);
+G2L["535"]["PaddingTop"] = UDim.new(0, 11);
+G2L["535"]["PaddingRight"] = UDim.new(0, 12);
+G2L["535"]["PaddingLeft"] = UDim.new(0, 12);
+G2L["535"]["PaddingBottom"] = UDim.new(0, 13);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MiscPage.Col1.StealthCard.UIListLayout
+G2L["536"] = Instance.new("UIListLayout", G2L["532"]);
+G2L["536"]["Padding"] = UDim.new(0, 10);
+G2L["536"]["SortOrder"] = Enum.SortOrder.LayoutOrder;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MiscPage.Col1.StealthCard.Header
+G2L["537"] = Instance.new("Frame", G2L["532"]);
+G2L["537"]["Active"] = true;
+G2L["537"]["Size"] = UDim2.new(1, 0, 0, 18);
+G2L["537"]["Name"] = [[Header]];
+G2L["537"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MiscPage.Col1.StealthCard.Header.Title
+G2L["538"] = Instance.new("TextLabel", G2L["537"]);
+G2L["538"]["TextSize"] = 12;
+G2L["538"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["538"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["538"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
+G2L["538"]["BackgroundTransparency"] = 1;
+G2L["538"]["Size"] = UDim2.new(1, -20, 1, 0);
+G2L["538"]["Text"] = [[Stealth]];
+G2L["538"]["Name"] = [[Title]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MiscPage.Col1.StealthCard.Header.Chevron
+G2L["539"] = Instance.new("TextLabel", G2L["537"]);
+G2L["539"]["TextSize"] = 14;
+G2L["539"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["539"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
+G2L["539"]["BackgroundTransparency"] = 1;
+G2L["539"]["Size"] = UDim2.new(0, 16, 0, 16);
+G2L["539"]["Text"] = [[▼]];
+G2L["539"]["Name"] = [[Chevron]];
+G2L["539"]["Position"] = UDim2.new(1, -22, 0.5, -8);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MiscPage.Col1.StealthCard.Toggle_Stealth Mode
+G2L["53a"] = Instance.new("Frame", G2L["532"]);
+G2L["53a"]["Size"] = UDim2.new(1, 0, 0, 21);
+G2L["53a"]["Name"] = [[Toggle_Stealth Mode]];
+G2L["53a"]["LayoutOrder"] = 1;
+G2L["53a"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MiscPage.Col1.StealthCard.Toggle_Stealth Mode.AccentBar
+G2L["53b"] = Instance.new("Frame", G2L["53a"]);
+G2L["53b"]["BorderSizePixel"] = 0;
+G2L["53b"]["BackgroundColor3"] = Color3.fromRGB(247, 93, 83);
+G2L["53b"]["Size"] = UDim2.new(0, 2, 1, -4);
+G2L["53b"]["Position"] = UDim2.new(0, -12, 0, 2);
+G2L["53b"]["Name"] = [[AccentBar]];
+G2L["53b"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MiscPage.Col1.StealthCard.Toggle_Stealth Mode.AccentBar.UICorner
+G2L["53c"] = Instance.new("UICorner", G2L["53b"]);
+G2L["53c"]["CornerRadius"] = UDim.new(0, 999);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MiscPage.Col1.StealthCard.Toggle_Stealth Mode.TextContainer
+G2L["53d"] = Instance.new("Frame", G2L["53a"]);
+G2L["53d"]["Size"] = UDim2.new(1, -80, 1, 0);
+G2L["53d"]["Name"] = [[TextContainer]];
+G2L["53d"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MiscPage.Col1.StealthCard.Toggle_Stealth Mode.TextContainer.Title
+G2L["53e"] = Instance.new("TextLabel", G2L["53d"]);
+G2L["53e"]["TextSize"] = 11;
+G2L["53e"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["53e"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
+G2L["53e"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
+G2L["53e"]["BackgroundTransparency"] = 1;
+G2L["53e"]["Size"] = UDim2.new(1, 0, 1, 0);
+G2L["53e"]["Text"] = [[Stealth Mode]];
+G2L["53e"]["Name"] = [[Title]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MiscPage.Col1.StealthCard.Toggle_Stealth Mode.KeyBadge
+G2L["53f"] = Instance.new("TextButton", G2L["53a"]);
+G2L["53f"]["AutoButtonColor"] = false;
+G2L["53f"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
+G2L["53f"]["BackgroundColor3"] = Color3.fromRGB(26, 19, 23);
+G2L["53f"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["53f"]["Size"] = UDim2.new(0, 24, 0, 14);
+G2L["53f"]["Text"] = [[-]];
+G2L["53f"]["Name"] = [[KeyBadge]];
+G2L["53f"]["Position"] = UDim2.new(1, -92, 0.5, -7);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MiscPage.Col1.StealthCard.Toggle_Stealth Mode.KeyBadge.UICorner
+G2L["540"] = Instance.new("UICorner", G2L["53f"]);
+G2L["540"]["CornerRadius"] = UDim.new(0, 3);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MiscPage.Col1.StealthCard.Toggle_Stealth Mode.KeyBadge.UIStroke
+G2L["541"] = Instance.new("UIStroke", G2L["53f"]);
+G2L["541"]["Thickness"] = 0.8;
+G2L["541"]["Color"] = Color3.fromRGB(37, 25, 29);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MiscPage.Col1.StealthCard.Toggle_Stealth Mode.FavBtn
+G2L["542"] = Instance.new("TextButton", G2L["53a"]);
+G2L["542"]["TextSize"] = 14;
+G2L["542"]["AutoButtonColor"] = false;
+G2L["542"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
+G2L["542"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["542"]["BackgroundTransparency"] = 1;
+G2L["542"]["Size"] = UDim2.new(0, 14, 0, 14);
+G2L["542"]["Text"] = [[☆]];
+G2L["542"]["Name"] = [[FavBtn]];
+G2L["542"]["Position"] = UDim2.new(1, -64, 0.5, -7);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MiscPage.Col1.StealthCard.Toggle_Stealth Mode.HelpBtn
+G2L["543"] = Instance.new("TextButton", G2L["53a"]);
+G2L["543"]["TextSize"] = 11;
+G2L["543"]["AutoButtonColor"] = false;
+G2L["543"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
+G2L["543"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["543"]["BackgroundTransparency"] = 1;
+G2L["543"]["Size"] = UDim2.new(0, 14, 0, 14);
+G2L["543"]["Text"] = [[?]];
+G2L["543"]["Name"] = [[HelpBtn]];
+G2L["543"]["Position"] = UDim2.new(1, -46, 0.5, -7);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MiscPage.Col1.StealthCard.Toggle_Stealth Mode.Switch
+G2L["544"] = Instance.new("TextButton", G2L["53a"]);
+G2L["544"]["AutoButtonColor"] = false;
+G2L["544"]["BackgroundColor3"] = Color3.fromRGB(37, 29, 33);
+G2L["544"]["Size"] = UDim2.new(0, 32, 0, 16);
+G2L["544"]["Text"] = [[]];
+G2L["544"]["Name"] = [[Switch]];
+G2L["544"]["Position"] = UDim2.new(1, -16, 0.5, -8);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MiscPage.Col1.StealthCard.Toggle_Stealth Mode.Switch.UICorner
+G2L["545"] = Instance.new("UICorner", G2L["544"]);
+G2L["545"]["CornerRadius"] = UDim.new(0, 999);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MiscPage.Col1.StealthCard.Toggle_Stealth Mode.Switch.Knob
+G2L["546"] = Instance.new("Frame", G2L["544"]);
+G2L["546"]["BorderSizePixel"] = 0;
+G2L["546"]["BackgroundColor3"] = Color3.fromRGB(79, 69, 74);
+G2L["546"]["Size"] = UDim2.new(0, 12, 0, 12);
+G2L["546"]["Position"] = UDim2.new(0, 2, 0.5, -6);
+G2L["546"]["Name"] = [[Knob]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MiscPage.Col1.StealthCard.Toggle_Stealth Mode.Switch.Knob.UICorner
+G2L["547"] = Instance.new("UICorner", G2L["546"]);
+G2L["547"]["CornerRadius"] = UDim.new(0, 999);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MiscPage.Col1.StealthCard.Toggle_Noname
+G2L["548"] = Instance.new("Frame", G2L["532"]);
+G2L["548"]["Size"] = UDim2.new(1, 0, 0, 21);
+G2L["548"]["Name"] = [[Toggle_Noname]];
+G2L["548"]["LayoutOrder"] = 2;
+G2L["548"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MiscPage.Col1.StealthCard.Toggle_Noname.AccentBar
+G2L["549"] = Instance.new("Frame", G2L["548"]);
+G2L["549"]["BorderSizePixel"] = 0;
+G2L["549"]["BackgroundColor3"] = Color3.fromRGB(247, 93, 83);
+G2L["549"]["Size"] = UDim2.new(0, 2, 1, -4);
+G2L["549"]["Position"] = UDim2.new(0, -12, 0, 2);
+G2L["549"]["Name"] = [[AccentBar]];
+G2L["549"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MiscPage.Col1.StealthCard.Toggle_Noname.AccentBar.UICorner
+G2L["54a"] = Instance.new("UICorner", G2L["549"]);
+G2L["54a"]["CornerRadius"] = UDim.new(0, 999);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MiscPage.Col1.StealthCard.Toggle_Noname.TextContainer
+G2L["54b"] = Instance.new("Frame", G2L["548"]);
+G2L["54b"]["Size"] = UDim2.new(1, -80, 1, 0);
+G2L["54b"]["Name"] = [[TextContainer]];
+G2L["54b"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MiscPage.Col1.StealthCard.Toggle_Noname.TextContainer.Title
+G2L["54c"] = Instance.new("TextLabel", G2L["54b"]);
+G2L["54c"]["TextSize"] = 11;
+G2L["54c"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["54c"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
+G2L["54c"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
+G2L["54c"]["BackgroundTransparency"] = 1;
+G2L["54c"]["Size"] = UDim2.new(1, 0, 1, 0);
+G2L["54c"]["Text"] = [[Noname]];
+G2L["54c"]["Name"] = [[Title]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MiscPage.Col1.StealthCard.Toggle_Noname.KeyBadge
+G2L["54d"] = Instance.new("TextButton", G2L["548"]);
+G2L["54d"]["AutoButtonColor"] = false;
+G2L["54d"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
+G2L["54d"]["BackgroundColor3"] = Color3.fromRGB(26, 19, 23);
+G2L["54d"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["54d"]["Size"] = UDim2.new(0, 24, 0, 14);
+G2L["54d"]["Text"] = [[-]];
+G2L["54d"]["Name"] = [[KeyBadge]];
+G2L["54d"]["Position"] = UDim2.new(1, -92, 0.5, -7);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MiscPage.Col1.StealthCard.Toggle_Noname.KeyBadge.UICorner
+G2L["54e"] = Instance.new("UICorner", G2L["54d"]);
+G2L["54e"]["CornerRadius"] = UDim.new(0, 3);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MiscPage.Col1.StealthCard.Toggle_Noname.KeyBadge.UIStroke
+G2L["54f"] = Instance.new("UIStroke", G2L["54d"]);
+G2L["54f"]["Thickness"] = 0.8;
+G2L["54f"]["Color"] = Color3.fromRGB(37, 25, 29);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MiscPage.Col1.StealthCard.Toggle_Noname.FavBtn
+G2L["550"] = Instance.new("TextButton", G2L["548"]);
+G2L["550"]["TextSize"] = 14;
+G2L["550"]["AutoButtonColor"] = false;
+G2L["550"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
+G2L["550"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["550"]["BackgroundTransparency"] = 1;
+G2L["550"]["Size"] = UDim2.new(0, 14, 0, 14);
+G2L["550"]["Text"] = [[☆]];
+G2L["550"]["Name"] = [[FavBtn]];
+G2L["550"]["Position"] = UDim2.new(1, -64, 0.5, -7);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MiscPage.Col1.StealthCard.Toggle_Noname.HelpBtn
+G2L["551"] = Instance.new("TextButton", G2L["548"]);
+G2L["551"]["TextSize"] = 11;
+G2L["551"]["AutoButtonColor"] = false;
+G2L["551"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
+G2L["551"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["551"]["BackgroundTransparency"] = 1;
+G2L["551"]["Size"] = UDim2.new(0, 14, 0, 14);
+G2L["551"]["Text"] = [[?]];
+G2L["551"]["Name"] = [[HelpBtn]];
+G2L["551"]["Position"] = UDim2.new(1, -46, 0.5, -7);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MiscPage.Col1.StealthCard.Toggle_Noname.Switch
+G2L["552"] = Instance.new("TextButton", G2L["548"]);
+G2L["552"]["AutoButtonColor"] = false;
+G2L["552"]["BackgroundColor3"] = Color3.fromRGB(37, 29, 33);
+G2L["552"]["Size"] = UDim2.new(0, 32, 0, 16);
+G2L["552"]["Text"] = [[]];
+G2L["552"]["Name"] = [[Switch]];
+G2L["552"]["Position"] = UDim2.new(1, -16, 0.5, -8);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MiscPage.Col1.StealthCard.Toggle_Noname.Switch.UICorner
+G2L["553"] = Instance.new("UICorner", G2L["552"]);
+G2L["553"]["CornerRadius"] = UDim.new(0, 999);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MiscPage.Col1.StealthCard.Toggle_Noname.Switch.Knob
+G2L["554"] = Instance.new("Frame", G2L["552"]);
+G2L["554"]["BorderSizePixel"] = 0;
+G2L["554"]["BackgroundColor3"] = Color3.fromRGB(79, 69, 74);
+G2L["554"]["Size"] = UDim2.new(0, 12, 0, 12);
+G2L["554"]["Position"] = UDim2.new(0, 2, 0.5, -6);
+G2L["554"]["Name"] = [[Knob]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MiscPage.Col1.StealthCard.Toggle_Noname.Switch.Knob.UICorner
+G2L["555"] = Instance.new("UICorner", G2L["554"]);
+G2L["555"]["CornerRadius"] = UDim.new(0, 999);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MiscPage.Col1.StealthCard.Toggle_NoSkin
+G2L["556"] = Instance.new("Frame", G2L["532"]);
+G2L["556"]["Size"] = UDim2.new(1, 0, 0, 21);
+G2L["556"]["Name"] = [[Toggle_NoSkin]];
+G2L["556"]["LayoutOrder"] = 3;
+G2L["556"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MiscPage.Col1.StealthCard.Toggle_NoSkin.AccentBar
+G2L["557"] = Instance.new("Frame", G2L["556"]);
+G2L["557"]["BorderSizePixel"] = 0;
+G2L["557"]["BackgroundColor3"] = Color3.fromRGB(247, 93, 83);
+G2L["557"]["Size"] = UDim2.new(0, 2, 1, -4);
+G2L["557"]["Position"] = UDim2.new(0, -12, 0, 2);
+G2L["557"]["Name"] = [[AccentBar]];
+G2L["557"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MiscPage.Col1.StealthCard.Toggle_NoSkin.AccentBar.UICorner
+G2L["558"] = Instance.new("UICorner", G2L["557"]);
+G2L["558"]["CornerRadius"] = UDim.new(0, 999);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MiscPage.Col1.StealthCard.Toggle_NoSkin.TextContainer
+G2L["559"] = Instance.new("Frame", G2L["556"]);
+G2L["559"]["Size"] = UDim2.new(1, -80, 1, 0);
+G2L["559"]["Name"] = [[TextContainer]];
+G2L["559"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MiscPage.Col1.StealthCard.Toggle_NoSkin.TextContainer.Title
+G2L["55a"] = Instance.new("TextLabel", G2L["559"]);
+G2L["55a"]["TextSize"] = 11;
+G2L["55a"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["55a"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
+G2L["55a"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
+G2L["55a"]["BackgroundTransparency"] = 1;
+G2L["55a"]["Size"] = UDim2.new(1, 0, 1, 0);
+G2L["55a"]["Text"] = [[NoSkin]];
+G2L["55a"]["Name"] = [[Title]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MiscPage.Col1.StealthCard.Toggle_NoSkin.KeyBadge
+G2L["55b"] = Instance.new("TextButton", G2L["556"]);
+G2L["55b"]["AutoButtonColor"] = false;
+G2L["55b"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
+G2L["55b"]["BackgroundColor3"] = Color3.fromRGB(26, 19, 23);
+G2L["55b"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["55b"]["Size"] = UDim2.new(0, 24, 0, 14);
+G2L["55b"]["Text"] = [[]];
+G2L["55b"]["Name"] = [[KeyBadge]];
+G2L["55b"]["Position"] = UDim2.new(1, -92, 0.5, -7);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MiscPage.Col1.StealthCard.Toggle_NoSkin.KeyBadge.UICorner
+G2L["55c"] = Instance.new("UICorner", G2L["55b"]);
+G2L["55c"]["CornerRadius"] = UDim.new(0, 3);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MiscPage.Col1.StealthCard.Toggle_NoSkin.KeyBadge.UIStroke
+G2L["55d"] = Instance.new("UIStroke", G2L["55b"]);
+G2L["55d"]["Thickness"] = 0.8;
+G2L["55d"]["Color"] = Color3.fromRGB(37, 25, 29);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MiscPage.Col1.StealthCard.Toggle_NoSkin.FavBtn
+G2L["55e"] = Instance.new("TextButton", G2L["556"]);
+G2L["55e"]["TextSize"] = 14;
+G2L["55e"]["AutoButtonColor"] = false;
+G2L["55e"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
+G2L["55e"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["55e"]["BackgroundTransparency"] = 1;
+G2L["55e"]["Size"] = UDim2.new(0, 14, 0, 14);
+G2L["55e"]["Text"] = [[☆]];
+G2L["55e"]["Name"] = [[FavBtn]];
+G2L["55e"]["Position"] = UDim2.new(1, -64, 0.5, -7);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MiscPage.Col1.StealthCard.Toggle_NoSkin.HelpBtn
+G2L["55f"] = Instance.new("TextButton", G2L["556"]);
+G2L["55f"]["TextSize"] = 11;
+G2L["55f"]["AutoButtonColor"] = false;
+G2L["55f"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
+G2L["55f"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["55f"]["BackgroundTransparency"] = 1;
+G2L["55f"]["Size"] = UDim2.new(0, 14, 0, 14);
+G2L["55f"]["Text"] = [[?]];
+G2L["55f"]["Name"] = [[HelpBtn]];
+G2L["55f"]["Position"] = UDim2.new(1, -46, 0.5, -7);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MiscPage.Col1.StealthCard.Toggle_NoSkin.Switch
+G2L["560"] = Instance.new("TextButton", G2L["556"]);
+G2L["560"]["AutoButtonColor"] = false;
+G2L["560"]["BackgroundColor3"] = Color3.fromRGB(37, 29, 33);
+G2L["560"]["Size"] = UDim2.new(0, 32, 0, 16);
+G2L["560"]["Text"] = [[]];
+G2L["560"]["Name"] = [[Switch]];
+G2L["560"]["Position"] = UDim2.new(1, -16, 0.5, -8);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MiscPage.Col1.StealthCard.Toggle_NoSkin.Switch.UICorner
+G2L["561"] = Instance.new("UICorner", G2L["560"]);
+G2L["561"]["CornerRadius"] = UDim.new(0, 999);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MiscPage.Col1.StealthCard.Toggle_NoSkin.Switch.Knob
+G2L["562"] = Instance.new("Frame", G2L["560"]);
+G2L["562"]["BorderSizePixel"] = 0;
+G2L["562"]["BackgroundColor3"] = Color3.fromRGB(79, 69, 74);
+G2L["562"]["Size"] = UDim2.new(0, 12, 0, 12);
+G2L["562"]["Position"] = UDim2.new(0, 2, 0.5, -6);
+G2L["562"]["Name"] = [[Knob]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MiscPage.Col1.StealthCard.Toggle_NoSkin.Switch.Knob.UICorner
+G2L["563"] = Instance.new("UICorner", G2L["562"]);
+G2L["563"]["CornerRadius"] = UDim.new(0, 999);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MiscPage.Col1.ServerCard
+G2L["564"] = Instance.new("Frame", G2L["530"]);
+G2L["564"]["BorderSizePixel"] = 0;
+G2L["564"]["BackgroundColor3"] = Color3.fromRGB(19, 14, 17);
+G2L["564"]["AutomaticSize"] = Enum.AutomaticSize.Y;
+G2L["564"]["Size"] = UDim2.new(1, 0, 0, 0);
+G2L["564"]["Name"] = [[ServerCard]];
+G2L["564"]["LayoutOrder"] = 2;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MiscPage.Col1.ServerCard.UICorner
+G2L["565"] = Instance.new("UICorner", G2L["564"]);
+
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MiscPage.Col1.ServerCard.UIStroke
+G2L["566"] = Instance.new("UIStroke", G2L["564"]);
+G2L["566"]["Thickness"] = 0.8;
+G2L["566"]["Color"] = Color3.fromRGB(37, 25, 29);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MiscPage.Col1.ServerCard.UIPadding
+G2L["567"] = Instance.new("UIPadding", G2L["564"]);
+G2L["567"]["PaddingTop"] = UDim.new(0, 11);
+G2L["567"]["PaddingRight"] = UDim.new(0, 12);
+G2L["567"]["PaddingLeft"] = UDim.new(0, 12);
+G2L["567"]["PaddingBottom"] = UDim.new(0, 13);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MiscPage.Col1.ServerCard.UIListLayout
+G2L["568"] = Instance.new("UIListLayout", G2L["564"]);
+G2L["568"]["Padding"] = UDim.new(0, 10);
+G2L["568"]["SortOrder"] = Enum.SortOrder.LayoutOrder;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MiscPage.Col1.ServerCard.Header
+G2L["569"] = Instance.new("Frame", G2L["564"]);
+G2L["569"]["Active"] = true;
+G2L["569"]["Size"] = UDim2.new(1, 0, 0, 18);
+G2L["569"]["Name"] = [[Header]];
+G2L["569"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MiscPage.Col1.ServerCard.Header.Title
+G2L["56a"] = Instance.new("TextLabel", G2L["569"]);
+G2L["56a"]["TextSize"] = 12;
+G2L["56a"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["56a"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["56a"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
+G2L["56a"]["BackgroundTransparency"] = 1;
+G2L["56a"]["Size"] = UDim2.new(1, -20, 1, 0);
+G2L["56a"]["Text"] = [[Server]];
+G2L["56a"]["Name"] = [[Title]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MiscPage.Col1.ServerCard.Header.Chevron
+G2L["56b"] = Instance.new("TextLabel", G2L["569"]);
+G2L["56b"]["TextSize"] = 14;
+G2L["56b"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["56b"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
+G2L["56b"]["BackgroundTransparency"] = 1;
+G2L["56b"]["Size"] = UDim2.new(0, 16, 0, 16);
+G2L["56b"]["Text"] = [[▼]];
+G2L["56b"]["Name"] = [[Chevron]];
+G2L["56b"]["Position"] = UDim2.new(1, -22, 0.5, -8);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MiscPage.Col1.ServerCard.Btn_Server Hop
+G2L["56c"] = Instance.new("TextButton", G2L["564"]);
+G2L["56c"]["AutoButtonColor"] = false;
+G2L["56c"]["BackgroundTransparency"] = 1;
+G2L["56c"]["Size"] = UDim2.new(1, 0, 0, 30);
+G2L["56c"]["LayoutOrder"] = 1;
+G2L["56c"]["Text"] = [[]];
+G2L["56c"]["Name"] = [[Btn_Server Hop]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MiscPage.Col1.ServerCard.Btn_Server Hop.Title
+G2L["56d"] = Instance.new("TextLabel", G2L["56c"]);
+G2L["56d"]["TextSize"] = 11;
+G2L["56d"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["56d"]["TextYAlignment"] = Enum.TextYAlignment.Top;
+G2L["56d"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
+G2L["56d"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
+G2L["56d"]["BackgroundTransparency"] = 1;
+G2L["56d"]["Size"] = UDim2.new(1, -90, 0, 14);
+G2L["56d"]["Text"] = [[Server Hop]];
+G2L["56d"]["Name"] = [[Title]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MiscPage.Col1.ServerCard.Btn_Server Hop.Desc
+G2L["56e"] = Instance.new("TextLabel", G2L["56c"]);
+G2L["56e"]["TextSize"] = 9;
+G2L["56e"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["56e"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["56e"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
+G2L["56e"]["BackgroundTransparency"] = 1;
+G2L["56e"]["Size"] = UDim2.new(1, -90, 0, 12);
+G2L["56e"]["Text"] = [[Teleport to another server]];
+G2L["56e"]["Name"] = [[Desc]];
+G2L["56e"]["Position"] = UDim2.new(0, 0, 0, 15);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MiscPage.Col1.ServerCard.Btn_Rejoin
+G2L["56f"] = Instance.new("TextButton", G2L["564"]);
+G2L["56f"]["AutoButtonColor"] = false;
+G2L["56f"]["BackgroundTransparency"] = 1;
+G2L["56f"]["Size"] = UDim2.new(1, 0, 0, 30);
+G2L["56f"]["LayoutOrder"] = 2;
+G2L["56f"]["Text"] = [[]];
+G2L["56f"]["Name"] = [[Btn_Rejoin]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MiscPage.Col1.ServerCard.Btn_Rejoin.Title
+G2L["570"] = Instance.new("TextLabel", G2L["56f"]);
+G2L["570"]["TextSize"] = 11;
+G2L["570"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["570"]["TextYAlignment"] = Enum.TextYAlignment.Top;
+G2L["570"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
+G2L["570"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
+G2L["570"]["BackgroundTransparency"] = 1;
+G2L["570"]["Size"] = UDim2.new(1, -90, 0, 14);
+G2L["570"]["Text"] = [[Rejoin]];
+G2L["570"]["Name"] = [[Title]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MiscPage.Col1.ServerCard.Btn_Rejoin.Desc
+G2L["571"] = Instance.new("TextLabel", G2L["56f"]);
+G2L["571"]["TextSize"] = 9;
+G2L["571"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["571"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["571"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
+G2L["571"]["BackgroundTransparency"] = 1;
+G2L["571"]["Size"] = UDim2.new(1, -90, 0, 12);
+G2L["571"]["Text"] = [[Reconnect to this server]];
+G2L["571"]["Name"] = [[Desc]];
+G2L["571"]["Position"] = UDim2.new(0, 0, 0, 15);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MiscPage.Col2
+G2L["572"] = Instance.new("ScrollingFrame", G2L["52f"]);
+G2L["572"]["CanvasSize"] = UDim2.new(0, 0, 0, 0);
+G2L["572"]["Name"] = [[Col2]];
+G2L["572"]["AutomaticCanvasSize"] = Enum.AutomaticSize.Y;
+G2L["572"]["Size"] = UDim2.new(0.485, 0, 1, 0);
+G2L["572"]["Position"] = UDim2.new(0.515, 0, 0, 0);
+G2L["572"]["ScrollBarThickness"] = 0;
+G2L["572"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.MiscPage.Col2.UIListLayout
+G2L["573"] = Instance.new("UIListLayout", G2L["572"]);
+G2L["573"]["Padding"] = UDim.new(0, 12);
+G2L["573"]["SortOrder"] = Enum.SortOrder.LayoutOrder;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.KeybindsPage
+G2L["574"] = Instance.new("Frame", G2L["9d"]);
+G2L["574"]["Visible"] = false;
+G2L["574"]["Size"] = UDim2.new(1, 0, 1, 0);
+G2L["574"]["Name"] = [[KeybindsPage]];
+G2L["574"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.KeybindsPage.Col1
+G2L["575"] = Instance.new("ScrollingFrame", G2L["574"]);
+G2L["575"]["CanvasSize"] = UDim2.new(0, 0, 0, 0);
+G2L["575"]["Name"] = [[Col1]];
+G2L["575"]["AutomaticCanvasSize"] = Enum.AutomaticSize.Y;
+G2L["575"]["Size"] = UDim2.new(0.485, 0, 1, 0);
+G2L["575"]["ScrollBarThickness"] = 0;
+G2L["575"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.KeybindsPage.Col1.UIListLayout
+G2L["576"] = Instance.new("UIListLayout", G2L["575"]);
+G2L["576"]["Padding"] = UDim.new(0, 12);
+G2L["576"]["SortOrder"] = Enum.SortOrder.LayoutOrder;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.KeybindsPage.Col1.FavoritesCard
+G2L["577"] = Instance.new("Frame", G2L["575"]);
+G2L["577"]["BorderSizePixel"] = 0;
+G2L["577"]["BackgroundColor3"] = Color3.fromRGB(19, 14, 17);
+G2L["577"]["AutomaticSize"] = Enum.AutomaticSize.Y;
+G2L["577"]["Size"] = UDim2.new(1, 0, 0, 0);
+G2L["577"]["Name"] = [[FavoritesCard]];
+G2L["577"]["LayoutOrder"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.KeybindsPage.Col1.FavoritesCard.UICorner
+G2L["578"] = Instance.new("UICorner", G2L["577"]);
+
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.KeybindsPage.Col1.FavoritesCard.UIStroke
+G2L["579"] = Instance.new("UIStroke", G2L["577"]);
+G2L["579"]["Thickness"] = 0.8;
+G2L["579"]["Color"] = Color3.fromRGB(37, 25, 29);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.KeybindsPage.Col1.FavoritesCard.UIPadding
+G2L["57a"] = Instance.new("UIPadding", G2L["577"]);
+G2L["57a"]["PaddingTop"] = UDim.new(0, 11);
+G2L["57a"]["PaddingRight"] = UDim.new(0, 12);
+G2L["57a"]["PaddingLeft"] = UDim.new(0, 12);
+G2L["57a"]["PaddingBottom"] = UDim.new(0, 13);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.KeybindsPage.Col1.FavoritesCard.UIListLayout
+G2L["57b"] = Instance.new("UIListLayout", G2L["577"]);
+G2L["57b"]["Padding"] = UDim.new(0, 10);
+G2L["57b"]["SortOrder"] = Enum.SortOrder.LayoutOrder;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.KeybindsPage.Col1.FavoritesCard.Header
+G2L["57c"] = Instance.new("Frame", G2L["577"]);
+G2L["57c"]["Active"] = true;
+G2L["57c"]["Size"] = UDim2.new(1, 0, 0, 18);
+G2L["57c"]["Name"] = [[Header]];
+G2L["57c"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.KeybindsPage.Col1.FavoritesCard.Header.Title
+G2L["57d"] = Instance.new("TextLabel", G2L["57c"]);
+G2L["57d"]["TextSize"] = 12;
+G2L["57d"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["57d"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["57d"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
+G2L["57d"]["BackgroundTransparency"] = 1;
+G2L["57d"]["Size"] = UDim2.new(1, -20, 1, 0);
+G2L["57d"]["Text"] = [[Favorites]];
+G2L["57d"]["Name"] = [[Title]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.KeybindsPage.Col1.FavoritesCard.Header.Chevron
+G2L["57e"] = Instance.new("TextLabel", G2L["57c"]);
+G2L["57e"]["TextSize"] = 14;
+G2L["57e"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["57e"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
+G2L["57e"]["BackgroundTransparency"] = 1;
+G2L["57e"]["Size"] = UDim2.new(0, 16, 0, 16);
+G2L["57e"]["Text"] = [[▼]];
+G2L["57e"]["Name"] = [[Chevron]];
+G2L["57e"]["Position"] = UDim2.new(1, -22, 0.5, -8);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.KeybindsPage.Col1.FavoritesCard.FavRowsHolder
+G2L["57f"] = Instance.new("Frame", G2L["577"]);
+G2L["57f"]["AutomaticSize"] = Enum.AutomaticSize.Y;
+G2L["57f"]["Size"] = UDim2.new(1, 0, 0, 0);
+G2L["57f"]["Name"] = [[FavRowsHolder]];
+G2L["57f"]["LayoutOrder"] = 1;
+G2L["57f"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.KeybindsPage.Col1.FavoritesCard.FavRowsHolder.UIListLayout
+G2L["580"] = Instance.new("UIListLayout", G2L["57f"]);
+G2L["580"]["Padding"] = UDim.new(0, 6);
+G2L["580"]["SortOrder"] = Enum.SortOrder.LayoutOrder;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.KeybindsPage.Col1.Active KeybindsCard
+G2L["581"] = Instance.new("Frame", G2L["575"]);
+G2L["581"]["BorderSizePixel"] = 0;
+G2L["581"]["BackgroundColor3"] = Color3.fromRGB(19, 14, 17);
+G2L["581"]["AutomaticSize"] = Enum.AutomaticSize.Y;
+G2L["581"]["Size"] = UDim2.new(1, 0, 0, 0);
+G2L["581"]["Name"] = [[Active KeybindsCard]];
+G2L["581"]["LayoutOrder"] = 2;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.KeybindsPage.Col1.Active KeybindsCard.UICorner
+G2L["582"] = Instance.new("UICorner", G2L["581"]);
+
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.KeybindsPage.Col1.Active KeybindsCard.UIStroke
+G2L["583"] = Instance.new("UIStroke", G2L["581"]);
+G2L["583"]["Thickness"] = 0.8;
+G2L["583"]["Color"] = Color3.fromRGB(37, 25, 29);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.KeybindsPage.Col1.Active KeybindsCard.UIPadding
+G2L["584"] = Instance.new("UIPadding", G2L["581"]);
+G2L["584"]["PaddingTop"] = UDim.new(0, 11);
+G2L["584"]["PaddingRight"] = UDim.new(0, 12);
+G2L["584"]["PaddingLeft"] = UDim.new(0, 12);
+G2L["584"]["PaddingBottom"] = UDim.new(0, 13);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.KeybindsPage.Col1.Active KeybindsCard.UIListLayout
+G2L["585"] = Instance.new("UIListLayout", G2L["581"]);
+G2L["585"]["Padding"] = UDim.new(0, 10);
+G2L["585"]["SortOrder"] = Enum.SortOrder.LayoutOrder;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.KeybindsPage.Col1.Active KeybindsCard.Header
+G2L["586"] = Instance.new("Frame", G2L["581"]);
+G2L["586"]["Active"] = true;
+G2L["586"]["Size"] = UDim2.new(1, 0, 0, 18);
+G2L["586"]["Name"] = [[Header]];
+G2L["586"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.KeybindsPage.Col1.Active KeybindsCard.Header.Title
+G2L["587"] = Instance.new("TextLabel", G2L["586"]);
+G2L["587"]["TextSize"] = 12;
+G2L["587"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["587"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["587"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
+G2L["587"]["BackgroundTransparency"] = 1;
+G2L["587"]["Size"] = UDim2.new(1, -20, 1, 0);
+G2L["587"]["Text"] = [[Active Keybinds]];
+G2L["587"]["Name"] = [[Title]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.KeybindsPage.Col1.Active KeybindsCard.Header.Chevron
+G2L["588"] = Instance.new("TextLabel", G2L["586"]);
+G2L["588"]["TextSize"] = 14;
+G2L["588"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["588"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
+G2L["588"]["BackgroundTransparency"] = 1;
+G2L["588"]["Size"] = UDim2.new(0, 16, 0, 16);
+G2L["588"]["Text"] = [[▼]];
+G2L["588"]["Name"] = [[Chevron]];
+G2L["588"]["Position"] = UDim2.new(1, -22, 0.5, -8);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.KeybindsPage.Col1.Active KeybindsCard.KeybindRowsHolder
+G2L["589"] = Instance.new("Frame", G2L["581"]);
+G2L["589"]["AutomaticSize"] = Enum.AutomaticSize.Y;
+G2L["589"]["Size"] = UDim2.new(1, 0, 0, 0);
+G2L["589"]["Name"] = [[KeybindRowsHolder]];
+G2L["589"]["LayoutOrder"] = 1;
+G2L["589"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.KeybindsPage.Col1.Active KeybindsCard.KeybindRowsHolder.UIListLayout
+G2L["58a"] = Instance.new("UIListLayout", G2L["589"]);
+G2L["58a"]["Padding"] = UDim.new(0, 6);
+G2L["58a"]["SortOrder"] = Enum.SortOrder.LayoutOrder;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.KeybindsPage.Col2
+G2L["58b"] = Instance.new("ScrollingFrame", G2L["574"]);
+G2L["58b"]["CanvasSize"] = UDim2.new(0, 0, 0, 0);
+G2L["58b"]["Name"] = [[Col2]];
+G2L["58b"]["AutomaticCanvasSize"] = Enum.AutomaticSize.Y;
+G2L["58b"]["Size"] = UDim2.new(0.485, 0, 1, 0);
+G2L["58b"]["Position"] = UDim2.new(0.515, 0, 0, 0);
+G2L["58b"]["ScrollBarThickness"] = 0;
+G2L["58b"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.KeybindsPage.Col2.UIListLayout
+G2L["58c"] = Instance.new("UIListLayout", G2L["58b"]);
+G2L["58c"]["Padding"] = UDim.new(0, 12);
+G2L["58c"]["SortOrder"] = Enum.SortOrder.LayoutOrder;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage
+G2L["58d"] = Instance.new("Frame", G2L["9d"]);
+G2L["58d"]["Visible"] = false;
+G2L["58d"]["Size"] = UDim2.new(1, 0, 1, 0);
+G2L["58d"]["Name"] = [[AccountPage]];
+G2L["58d"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col1
+G2L["58e"] = Instance.new("ScrollingFrame", G2L["58d"]);
+G2L["58e"]["CanvasSize"] = UDim2.new(0, 0, 0, 0);
+G2L["58e"]["Name"] = [[Col1]];
+G2L["58e"]["AutomaticCanvasSize"] = Enum.AutomaticSize.Y;
+G2L["58e"]["Size"] = UDim2.new(0.485, 0, 1, 0);
+G2L["58e"]["ScrollBarThickness"] = 0;
+G2L["58e"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col1.UIListLayout
+G2L["58f"] = Instance.new("UIListLayout", G2L["58e"]);
+G2L["58f"]["Padding"] = UDim.new(0, 12);
+G2L["58f"]["SortOrder"] = Enum.SortOrder.LayoutOrder;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col1.Account InfoCard
+G2L["590"] = Instance.new("Frame", G2L["58e"]);
+G2L["590"]["BorderSizePixel"] = 0;
+G2L["590"]["BackgroundColor3"] = Color3.fromRGB(19, 14, 17);
+G2L["590"]["AutomaticSize"] = Enum.AutomaticSize.Y;
+G2L["590"]["Size"] = UDim2.new(1, 0, 0, 0);
+G2L["590"]["Name"] = [[Account InfoCard]];
+G2L["590"]["LayoutOrder"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col1.Account InfoCard.UICorner
+G2L["591"] = Instance.new("UICorner", G2L["590"]);
+
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col1.Account InfoCard.UIStroke
+G2L["592"] = Instance.new("UIStroke", G2L["590"]);
+G2L["592"]["Thickness"] = 0.8;
+G2L["592"]["Color"] = Color3.fromRGB(37, 25, 29);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col1.Account InfoCard.UIPadding
+G2L["593"] = Instance.new("UIPadding", G2L["590"]);
+G2L["593"]["PaddingTop"] = UDim.new(0, 11);
+G2L["593"]["PaddingRight"] = UDim.new(0, 12);
+G2L["593"]["PaddingLeft"] = UDim.new(0, 12);
+G2L["593"]["PaddingBottom"] = UDim.new(0, 13);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col1.Account InfoCard.UIListLayout
+G2L["594"] = Instance.new("UIListLayout", G2L["590"]);
+G2L["594"]["Padding"] = UDim.new(0, 10);
+G2L["594"]["SortOrder"] = Enum.SortOrder.LayoutOrder;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col1.Account InfoCard.Header
+G2L["595"] = Instance.new("Frame", G2L["590"]);
+G2L["595"]["Active"] = true;
+G2L["595"]["Size"] = UDim2.new(1, 0, 0, 18);
+G2L["595"]["Name"] = [[Header]];
+G2L["595"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col1.Account InfoCard.Header.Title
+G2L["596"] = Instance.new("TextLabel", G2L["595"]);
+G2L["596"]["TextSize"] = 12;
+G2L["596"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["596"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["596"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
+G2L["596"]["BackgroundTransparency"] = 1;
+G2L["596"]["Size"] = UDim2.new(1, -20, 1, 0);
+G2L["596"]["Text"] = [[Account Info]];
+G2L["596"]["Name"] = [[Title]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col1.Account InfoCard.Header.Chevron
+G2L["597"] = Instance.new("TextLabel", G2L["595"]);
+G2L["597"]["TextSize"] = 14;
+G2L["597"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["597"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
+G2L["597"]["BackgroundTransparency"] = 1;
+G2L["597"]["Size"] = UDim2.new(0, 16, 0, 16);
+G2L["597"]["Text"] = [[▼]];
+G2L["597"]["Name"] = [[Chevron]];
+G2L["597"]["Position"] = UDim2.new(1, -22, 0.5, -8);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col1.Account InfoCard.AvatarWrap
+G2L["598"] = Instance.new("Frame", G2L["590"]);
+G2L["598"]["Size"] = UDim2.new(1, 0, 0, 76);
+G2L["598"]["Name"] = [[AvatarWrap]];
+G2L["598"]["LayoutOrder"] = 1;
+G2L["598"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col1.Account InfoCard.AvatarWrap.AvatarHolder
+G2L["599"] = Instance.new("Frame", G2L["598"]);
+G2L["599"]["BorderSizePixel"] = 0;
+G2L["599"]["BackgroundColor3"] = Color3.fromRGB(26, 19, 23);
+G2L["599"]["Size"] = UDim2.new(0, 72, 0, 72);
+G2L["599"]["Position"] = UDim2.new(0.5, -36, 0, 0);
+G2L["599"]["Name"] = [[AvatarHolder]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col1.Account InfoCard.AvatarWrap.AvatarHolder.UICorner
+G2L["59a"] = Instance.new("UICorner", G2L["599"]);
+G2L["59a"]["CornerRadius"] = UDim.new(0, 999);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col1.Account InfoCard.AvatarWrap.AvatarHolder.UIStroke
+G2L["59b"] = Instance.new("UIStroke", G2L["599"]);
+G2L["59b"]["Thickness"] = 1.5;
+G2L["59b"]["Color"] = Color3.fromRGB(171, 81, 83);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col1.Account InfoCard.AvatarWrap.AvatarHolder.Avatar
+G2L["59c"] = Instance.new("ImageLabel", G2L["599"]);
+G2L["59c"]["ScaleType"] = Enum.ScaleType.Crop;
+G2L["59c"]["Size"] = UDim2.new(1, -4, 1, -4);
+G2L["59c"]["BackgroundTransparency"] = 1;
+G2L["59c"]["Name"] = [[Avatar]];
+G2L["59c"]["Position"] = UDim2.new(0, 2, 0, 2);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col1.Account InfoCard.AvatarWrap.AvatarHolder.Avatar.UICorner
+G2L["59d"] = Instance.new("UICorner", G2L["59c"]);
+G2L["59d"]["CornerRadius"] = UDim.new(0, 999);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col1.Account InfoCard.DisplayName
+G2L["59e"] = Instance.new("TextLabel", G2L["590"]);
+G2L["59e"]["TextSize"] = 14;
+G2L["59e"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["59e"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
+G2L["59e"]["BackgroundTransparency"] = 1;
+G2L["59e"]["Size"] = UDim2.new(1, 0, 0, 18);
+G2L["59e"]["Text"] = [[Display Name]];
+G2L["59e"]["LayoutOrder"] = 2;
+G2L["59e"]["Name"] = [[DisplayName]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col1.Account InfoCard.Username
+G2L["59f"] = Instance.new("TextLabel", G2L["590"]);
+G2L["59f"]["TextSize"] = 10;
+G2L["59f"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["59f"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
+G2L["59f"]["BackgroundTransparency"] = 1;
+G2L["59f"]["Size"] = UDim2.new(1, 0, 0, 13);
+G2L["59f"]["Text"] = [[@username]];
+G2L["59f"]["LayoutOrder"] = 3;
+G2L["59f"]["Name"] = [[Username]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col1.Account InfoCard.Divider
+G2L["5a0"] = Instance.new("Frame", G2L["590"]);
+G2L["5a0"]["BorderSizePixel"] = 0;
+G2L["5a0"]["BackgroundColor3"] = Color3.fromRGB(37, 29, 33);
+G2L["5a0"]["Size"] = UDim2.new(1, 0, 0, 1);
+G2L["5a0"]["Name"] = [[Divider]];
+G2L["5a0"]["LayoutOrder"] = 4;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col1.Account InfoCard.Info_Username
+G2L["5a1"] = Instance.new("Frame", G2L["590"]);
+G2L["5a1"]["Size"] = UDim2.new(1, 0, 0, 16);
+G2L["5a1"]["Name"] = [[Info_Username]];
+G2L["5a1"]["LayoutOrder"] = 5;
+G2L["5a1"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col1.Account InfoCard.Info_Username.Label
+G2L["5a2"] = Instance.new("TextLabel", G2L["5a1"]);
+G2L["5a2"]["TextSize"] = 10;
+G2L["5a2"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["5a2"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
+G2L["5a2"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
+G2L["5a2"]["BackgroundTransparency"] = 1;
+G2L["5a2"]["Size"] = UDim2.new(0.5, 0, 1, 0);
+G2L["5a2"]["Text"] = [[Username]];
+G2L["5a2"]["Name"] = [[Label]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col1.Account InfoCard.Info_Username.Value
+G2L["5a3"] = Instance.new("TextLabel", G2L["5a1"]);
+G2L["5a3"]["TextTruncate"] = Enum.TextTruncate.AtEnd;
+G2L["5a3"]["TextSize"] = 10;
+G2L["5a3"]["TextXAlignment"] = Enum.TextXAlignment.Right;
+G2L["5a3"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["5a3"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
+G2L["5a3"]["BackgroundTransparency"] = 1;
+G2L["5a3"]["Size"] = UDim2.new(0.5, 0, 1, 0);
+G2L["5a3"]["Text"] = [[username]];
+G2L["5a3"]["Name"] = [[Value]];
+G2L["5a3"]["Position"] = UDim2.new(0.5, 0, 0, 0);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col1.Account InfoCard.Info_User ID
+G2L["5a4"] = Instance.new("Frame", G2L["590"]);
+G2L["5a4"]["Size"] = UDim2.new(1, 0, 0, 16);
+G2L["5a4"]["Name"] = [[Info_User ID]];
+G2L["5a4"]["LayoutOrder"] = 6;
+G2L["5a4"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col1.Account InfoCard.Info_User ID.Label
+G2L["5a5"] = Instance.new("TextLabel", G2L["5a4"]);
+G2L["5a5"]["TextSize"] = 10;
+G2L["5a5"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["5a5"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
+G2L["5a5"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
+G2L["5a5"]["BackgroundTransparency"] = 1;
+G2L["5a5"]["Size"] = UDim2.new(0.5, 0, 1, 0);
+G2L["5a5"]["Text"] = [[User ID]];
+G2L["5a5"]["Name"] = [[Label]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col1.Account InfoCard.Info_User ID.Value
+G2L["5a6"] = Instance.new("TextLabel", G2L["5a4"]);
+G2L["5a6"]["TextTruncate"] = Enum.TextTruncate.AtEnd;
+G2L["5a6"]["TextSize"] = 10;
+G2L["5a6"]["TextXAlignment"] = Enum.TextXAlignment.Right;
+G2L["5a6"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["5a6"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
+G2L["5a6"]["BackgroundTransparency"] = 1;
+G2L["5a6"]["Size"] = UDim2.new(0.5, 0, 1, 0);
+G2L["5a6"]["Text"] = [[0]];
+G2L["5a6"]["Name"] = [[Value]];
+G2L["5a6"]["Position"] = UDim2.new(0.5, 0, 0, 0);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col1.Account InfoCard.Info_Account Age
+G2L["5a7"] = Instance.new("Frame", G2L["590"]);
+G2L["5a7"]["Size"] = UDim2.new(1, 0, 0, 16);
+G2L["5a7"]["Name"] = [[Info_Account Age]];
+G2L["5a7"]["LayoutOrder"] = 7;
+G2L["5a7"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col1.Account InfoCard.Info_Account Age.Label
+G2L["5a8"] = Instance.new("TextLabel", G2L["5a7"]);
+G2L["5a8"]["TextSize"] = 10;
+G2L["5a8"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["5a8"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
+G2L["5a8"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
+G2L["5a8"]["BackgroundTransparency"] = 1;
+G2L["5a8"]["Size"] = UDim2.new(0.5, 0, 1, 0);
+G2L["5a8"]["Text"] = [[Account Age]];
+G2L["5a8"]["Name"] = [[Label]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col1.Account InfoCard.Info_Account Age.Value
+G2L["5a9"] = Instance.new("TextLabel", G2L["5a7"]);
+G2L["5a9"]["TextTruncate"] = Enum.TextTruncate.AtEnd;
+G2L["5a9"]["TextSize"] = 10;
+G2L["5a9"]["TextXAlignment"] = Enum.TextXAlignment.Right;
+G2L["5a9"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["5a9"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
+G2L["5a9"]["BackgroundTransparency"] = 1;
+G2L["5a9"]["Size"] = UDim2.new(0.5, 0, 1, 0);
+G2L["5a9"]["Text"] = [[0 days]];
+G2L["5a9"]["Name"] = [[Value]];
+G2L["5a9"]["Position"] = UDim2.new(0.5, 0, 0, 0);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col1.Account InfoCard.Info_Created
+G2L["5aa"] = Instance.new("Frame", G2L["590"]);
+G2L["5aa"]["Size"] = UDim2.new(1, 0, 0, 16);
+G2L["5aa"]["Name"] = [[Info_Created]];
+G2L["5aa"]["LayoutOrder"] = 8;
+G2L["5aa"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col1.Account InfoCard.Info_Created.Label
+G2L["5ab"] = Instance.new("TextLabel", G2L["5aa"]);
+G2L["5ab"]["TextSize"] = 10;
+G2L["5ab"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["5ab"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
+G2L["5ab"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
+G2L["5ab"]["BackgroundTransparency"] = 1;
+G2L["5ab"]["Size"] = UDim2.new(0.5, 0, 1, 0);
+G2L["5ab"]["Text"] = [[Created]];
+G2L["5ab"]["Name"] = [[Label]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col1.Account InfoCard.Info_Created.Value
+G2L["5ac"] = Instance.new("TextLabel", G2L["5aa"]);
+G2L["5ac"]["TextTruncate"] = Enum.TextTruncate.AtEnd;
+G2L["5ac"]["TextSize"] = 10;
+G2L["5ac"]["TextXAlignment"] = Enum.TextXAlignment.Right;
+G2L["5ac"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["5ac"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
+G2L["5ac"]["BackgroundTransparency"] = 1;
+G2L["5ac"]["Size"] = UDim2.new(0.5, 0, 1, 0);
+G2L["5ac"]["Text"] = [[-]];
+G2L["5ac"]["Name"] = [[Value]];
+G2L["5ac"]["Position"] = UDim2.new(0.5, 0, 0, 0);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col1.Account InfoCard.Info_Membership
+G2L["5ad"] = Instance.new("Frame", G2L["590"]);
+G2L["5ad"]["Size"] = UDim2.new(1, 0, 0, 16);
+G2L["5ad"]["Name"] = [[Info_Membership]];
+G2L["5ad"]["LayoutOrder"] = 9;
+G2L["5ad"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col1.Account InfoCard.Info_Membership.Label
+G2L["5ae"] = Instance.new("TextLabel", G2L["5ad"]);
+G2L["5ae"]["TextSize"] = 10;
+G2L["5ae"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["5ae"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
+G2L["5ae"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
+G2L["5ae"]["BackgroundTransparency"] = 1;
+G2L["5ae"]["Size"] = UDim2.new(0.5, 0, 1, 0);
+G2L["5ae"]["Text"] = [[Membership]];
+G2L["5ae"]["Name"] = [[Label]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col1.Account InfoCard.Info_Membership.Value
+G2L["5af"] = Instance.new("TextLabel", G2L["5ad"]);
+G2L["5af"]["TextTruncate"] = Enum.TextTruncate.AtEnd;
+G2L["5af"]["TextSize"] = 10;
+G2L["5af"]["TextXAlignment"] = Enum.TextXAlignment.Right;
+G2L["5af"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["5af"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
+G2L["5af"]["BackgroundTransparency"] = 1;
+G2L["5af"]["Size"] = UDim2.new(0.5, 0, 1, 0);
+G2L["5af"]["Text"] = [[No]];
+G2L["5af"]["Name"] = [[Value]];
+G2L["5af"]["Position"] = UDim2.new(0.5, 0, 0, 0);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col1.Account InfoCard.Info_Ping
+G2L["5b0"] = Instance.new("Frame", G2L["590"]);
+G2L["5b0"]["Size"] = UDim2.new(1, 0, 0, 16);
+G2L["5b0"]["Name"] = [[Info_Ping]];
+G2L["5b0"]["LayoutOrder"] = 10;
+G2L["5b0"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col1.Account InfoCard.Info_Ping.Label
+G2L["5b1"] = Instance.new("TextLabel", G2L["5b0"]);
+G2L["5b1"]["TextSize"] = 10;
+G2L["5b1"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["5b1"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
+G2L["5b1"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
+G2L["5b1"]["BackgroundTransparency"] = 1;
+G2L["5b1"]["Size"] = UDim2.new(0.5, 0, 1, 0);
+G2L["5b1"]["Text"] = [[Ping]];
+G2L["5b1"]["Name"] = [[Label]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col1.Account InfoCard.Info_Ping.Value
+G2L["5b2"] = Instance.new("TextLabel", G2L["5b0"]);
+G2L["5b2"]["TextTruncate"] = Enum.TextTruncate.AtEnd;
+G2L["5b2"]["TextSize"] = 10;
+G2L["5b2"]["TextXAlignment"] = Enum.TextXAlignment.Right;
+G2L["5b2"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["5b2"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
+G2L["5b2"]["BackgroundTransparency"] = 1;
+G2L["5b2"]["Size"] = UDim2.new(0.5, 0, 1, 0);
+G2L["5b2"]["Text"] = [[0 ms]];
+G2L["5b2"]["Name"] = [[Value]];
+G2L["5b2"]["Position"] = UDim2.new(0.5, 0, 0, 0);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col1.Account InfoCard.Info_Friends
+G2L["5b3"] = Instance.new("Frame", G2L["590"]);
+G2L["5b3"]["Size"] = UDim2.new(1, 0, 0, 16);
+G2L["5b3"]["Name"] = [[Info_Friends]];
+G2L["5b3"]["LayoutOrder"] = 11;
+G2L["5b3"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col1.Account InfoCard.Info_Friends.Label
+G2L["5b4"] = Instance.new("TextLabel", G2L["5b3"]);
+G2L["5b4"]["TextSize"] = 10;
+G2L["5b4"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["5b4"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
+G2L["5b4"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
+G2L["5b4"]["BackgroundTransparency"] = 1;
+G2L["5b4"]["Size"] = UDim2.new(0.5, 0, 1, 0);
+G2L["5b4"]["Text"] = [[Friends]];
+G2L["5b4"]["Name"] = [[Label]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col1.Account InfoCard.Info_Friends.Value
+G2L["5b5"] = Instance.new("TextLabel", G2L["5b3"]);
+G2L["5b5"]["TextTruncate"] = Enum.TextTruncate.AtEnd;
+G2L["5b5"]["TextSize"] = 10;
+G2L["5b5"]["TextXAlignment"] = Enum.TextXAlignment.Right;
+G2L["5b5"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["5b5"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
+G2L["5b5"]["BackgroundTransparency"] = 1;
+G2L["5b5"]["Size"] = UDim2.new(0.5, 0, 1, 0);
+G2L["5b5"]["Text"] = [[?]];
+G2L["5b5"]["Name"] = [[Value]];
+G2L["5b5"]["Position"] = UDim2.new(0.5, 0, 0, 0);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col1.Account InfoCard.Info_Followers
+G2L["5b6"] = Instance.new("Frame", G2L["590"]);
+G2L["5b6"]["Size"] = UDim2.new(1, 0, 0, 16);
+G2L["5b6"]["Name"] = [[Info_Followers]];
+G2L["5b6"]["LayoutOrder"] = 12;
+G2L["5b6"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col1.Account InfoCard.Info_Followers.Label
+G2L["5b7"] = Instance.new("TextLabel", G2L["5b6"]);
+G2L["5b7"]["TextSize"] = 10;
+G2L["5b7"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["5b7"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
+G2L["5b7"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
+G2L["5b7"]["BackgroundTransparency"] = 1;
+G2L["5b7"]["Size"] = UDim2.new(0.5, 0, 1, 0);
+G2L["5b7"]["Text"] = [[Followers]];
+G2L["5b7"]["Name"] = [[Label]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col1.Account InfoCard.Info_Followers.Value
+G2L["5b8"] = Instance.new("TextLabel", G2L["5b6"]);
+G2L["5b8"]["TextTruncate"] = Enum.TextTruncate.AtEnd;
+G2L["5b8"]["TextSize"] = 10;
+G2L["5b8"]["TextXAlignment"] = Enum.TextXAlignment.Right;
+G2L["5b8"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["5b8"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
+G2L["5b8"]["BackgroundTransparency"] = 1;
+G2L["5b8"]["Size"] = UDim2.new(0.5, 0, 1, 0);
+G2L["5b8"]["Text"] = [[?]];
+G2L["5b8"]["Name"] = [[Value]];
+G2L["5b8"]["Position"] = UDim2.new(0.5, 0, 0, 0);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col2
+G2L["5b9"] = Instance.new("ScrollingFrame", G2L["58d"]);
+G2L["5b9"]["CanvasSize"] = UDim2.new(0, 0, 0, 0);
+G2L["5b9"]["Name"] = [[Col2]];
+G2L["5b9"]["AutomaticCanvasSize"] = Enum.AutomaticSize.Y;
+G2L["5b9"]["Size"] = UDim2.new(0.485, 0, 1, 0);
+G2L["5b9"]["Position"] = UDim2.new(0.515, 0, 0, 0);
+G2L["5b9"]["ScrollBarThickness"] = 0;
+G2L["5b9"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col2.UIListLayout
+G2L["5ba"] = Instance.new("UIListLayout", G2L["5b9"]);
+G2L["5ba"]["Padding"] = UDim.new(0, 12);
+G2L["5ba"]["SortOrder"] = Enum.SortOrder.LayoutOrder;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col2.SessionCard
+G2L["5bb"] = Instance.new("Frame", G2L["5b9"]);
+G2L["5bb"]["BorderSizePixel"] = 0;
+G2L["5bb"]["BackgroundColor3"] = Color3.fromRGB(19, 14, 17);
+G2L["5bb"]["AutomaticSize"] = Enum.AutomaticSize.Y;
+G2L["5bb"]["Size"] = UDim2.new(1, 0, 0, 0);
+G2L["5bb"]["Name"] = [[SessionCard]];
+G2L["5bb"]["LayoutOrder"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col2.SessionCard.UICorner
+G2L["5bc"] = Instance.new("UICorner", G2L["5bb"]);
+
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col2.SessionCard.UIStroke
+G2L["5bd"] = Instance.new("UIStroke", G2L["5bb"]);
+G2L["5bd"]["Thickness"] = 0.8;
+G2L["5bd"]["Color"] = Color3.fromRGB(37, 25, 29);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col2.SessionCard.UIPadding
+G2L["5be"] = Instance.new("UIPadding", G2L["5bb"]);
+G2L["5be"]["PaddingTop"] = UDim.new(0, 11);
+G2L["5be"]["PaddingRight"] = UDim.new(0, 12);
+G2L["5be"]["PaddingLeft"] = UDim.new(0, 12);
+G2L["5be"]["PaddingBottom"] = UDim.new(0, 13);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col2.SessionCard.UIListLayout
+G2L["5bf"] = Instance.new("UIListLayout", G2L["5bb"]);
+G2L["5bf"]["Padding"] = UDim.new(0, 10);
+G2L["5bf"]["SortOrder"] = Enum.SortOrder.LayoutOrder;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col2.SessionCard.Header
+G2L["5c0"] = Instance.new("Frame", G2L["5bb"]);
+G2L["5c0"]["Active"] = true;
+G2L["5c0"]["Size"] = UDim2.new(1, 0, 0, 18);
+G2L["5c0"]["Name"] = [[Header]];
+G2L["5c0"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col2.SessionCard.Header.Title
+G2L["5c1"] = Instance.new("TextLabel", G2L["5c0"]);
+G2L["5c1"]["TextSize"] = 12;
+G2L["5c1"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["5c1"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["5c1"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
+G2L["5c1"]["BackgroundTransparency"] = 1;
+G2L["5c1"]["Size"] = UDim2.new(1, -20, 1, 0);
+G2L["5c1"]["Text"] = [[Session]];
+G2L["5c1"]["Name"] = [[Title]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col2.SessionCard.Header.Chevron
+G2L["5c2"] = Instance.new("TextLabel", G2L["5c0"]);
+G2L["5c2"]["TextSize"] = 14;
+G2L["5c2"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["5c2"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
+G2L["5c2"]["BackgroundTransparency"] = 1;
+G2L["5c2"]["Size"] = UDim2.new(0, 16, 0, 16);
+G2L["5c2"]["Text"] = [[▼]];
+G2L["5c2"]["Name"] = [[Chevron]];
+G2L["5c2"]["Position"] = UDim2.new(1, -22, 0.5, -8);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col2.SessionCard.Info_Uptime
+G2L["5c3"] = Instance.new("Frame", G2L["5bb"]);
+G2L["5c3"]["Size"] = UDim2.new(1, 0, 0, 16);
+G2L["5c3"]["Name"] = [[Info_Uptime]];
+G2L["5c3"]["LayoutOrder"] = 1;
+G2L["5c3"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col2.SessionCard.Info_Uptime.Label
+G2L["5c4"] = Instance.new("TextLabel", G2L["5c3"]);
+G2L["5c4"]["TextSize"] = 10;
+G2L["5c4"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["5c4"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
+G2L["5c4"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
+G2L["5c4"]["BackgroundTransparency"] = 1;
+G2L["5c4"]["Size"] = UDim2.new(0.5, 0, 1, 0);
+G2L["5c4"]["Text"] = [[Uptime]];
+G2L["5c4"]["Name"] = [[Label]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col2.SessionCard.Info_Uptime.Value
+G2L["5c5"] = Instance.new("TextLabel", G2L["5c3"]);
+G2L["5c5"]["TextTruncate"] = Enum.TextTruncate.AtEnd;
+G2L["5c5"]["TextSize"] = 10;
+G2L["5c5"]["TextXAlignment"] = Enum.TextXAlignment.Right;
+G2L["5c5"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["5c5"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
+G2L["5c5"]["BackgroundTransparency"] = 1;
+G2L["5c5"]["Size"] = UDim2.new(0.5, 0, 1, 0);
+G2L["5c5"]["Text"] = [[00:00:00]];
+G2L["5c5"]["Name"] = [[Value]];
+G2L["5c5"]["Position"] = UDim2.new(0.5, 0, 0, 0);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col2.SessionCard.Info_Place ID
+G2L["5c6"] = Instance.new("Frame", G2L["5bb"]);
+G2L["5c6"]["Size"] = UDim2.new(1, 0, 0, 16);
+G2L["5c6"]["Name"] = [[Info_Place ID]];
+G2L["5c6"]["LayoutOrder"] = 2;
+G2L["5c6"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col2.SessionCard.Info_Place ID.Label
+G2L["5c7"] = Instance.new("TextLabel", G2L["5c6"]);
+G2L["5c7"]["TextSize"] = 10;
+G2L["5c7"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["5c7"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
+G2L["5c7"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
+G2L["5c7"]["BackgroundTransparency"] = 1;
+G2L["5c7"]["Size"] = UDim2.new(0.5, 0, 1, 0);
+G2L["5c7"]["Text"] = [[Place ID]];
+G2L["5c7"]["Name"] = [[Label]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col2.SessionCard.Info_Place ID.Value
+G2L["5c8"] = Instance.new("TextLabel", G2L["5c6"]);
+G2L["5c8"]["TextTruncate"] = Enum.TextTruncate.AtEnd;
+G2L["5c8"]["TextSize"] = 10;
+G2L["5c8"]["TextXAlignment"] = Enum.TextXAlignment.Right;
+G2L["5c8"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["5c8"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
+G2L["5c8"]["BackgroundTransparency"] = 1;
+G2L["5c8"]["Size"] = UDim2.new(0.5, 0, 1, 0);
+G2L["5c8"]["Text"] = [[0]];
+G2L["5c8"]["Name"] = [[Value]];
+G2L["5c8"]["Position"] = UDim2.new(0.5, 0, 0, 0);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col2.SessionCard.Info_Job ID
+G2L["5c9"] = Instance.new("Frame", G2L["5bb"]);
+G2L["5c9"]["Size"] = UDim2.new(1, 0, 0, 16);
+G2L["5c9"]["Name"] = [[Info_Job ID]];
+G2L["5c9"]["LayoutOrder"] = 3;
+G2L["5c9"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col2.SessionCard.Info_Job ID.Label
+G2L["5ca"] = Instance.new("TextLabel", G2L["5c9"]);
+G2L["5ca"]["TextSize"] = 10;
+G2L["5ca"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["5ca"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
+G2L["5ca"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
+G2L["5ca"]["BackgroundTransparency"] = 1;
+G2L["5ca"]["Size"] = UDim2.new(0.5, 0, 1, 0);
+G2L["5ca"]["Text"] = [[Job ID]];
+G2L["5ca"]["Name"] = [[Label]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col2.SessionCard.Info_Job ID.Value
+G2L["5cb"] = Instance.new("TextLabel", G2L["5c9"]);
+G2L["5cb"]["TextTruncate"] = Enum.TextTruncate.AtEnd;
+G2L["5cb"]["TextSize"] = 10;
+G2L["5cb"]["TextXAlignment"] = Enum.TextXAlignment.Right;
+G2L["5cb"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["5cb"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
+G2L["5cb"]["BackgroundTransparency"] = 1;
+G2L["5cb"]["Size"] = UDim2.new(0.5, 0, 1, 0);
+G2L["5cb"]["Text"] = [[-]];
+G2L["5cb"]["Name"] = [[Value]];
+G2L["5cb"]["Position"] = UDim2.new(0.5, 0, 0, 0);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col2.CreditsCard
+G2L["5cc"] = Instance.new("Frame", G2L["5b9"]);
+G2L["5cc"]["BorderSizePixel"] = 0;
+G2L["5cc"]["BackgroundColor3"] = Color3.fromRGB(19, 14, 17);
+G2L["5cc"]["AutomaticSize"] = Enum.AutomaticSize.Y;
+G2L["5cc"]["Size"] = UDim2.new(1, 0, 0, 0);
+G2L["5cc"]["Name"] = [[CreditsCard]];
+G2L["5cc"]["LayoutOrder"] = 2;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col2.CreditsCard.UICorner
+G2L["5cd"] = Instance.new("UICorner", G2L["5cc"]);
+
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col2.CreditsCard.UIStroke
+G2L["5ce"] = Instance.new("UIStroke", G2L["5cc"]);
+G2L["5ce"]["Thickness"] = 0.8;
+G2L["5ce"]["Color"] = Color3.fromRGB(37, 25, 29);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col2.CreditsCard.UIPadding
+G2L["5cf"] = Instance.new("UIPadding", G2L["5cc"]);
+G2L["5cf"]["PaddingTop"] = UDim.new(0, 11);
+G2L["5cf"]["PaddingRight"] = UDim.new(0, 12);
+G2L["5cf"]["PaddingLeft"] = UDim.new(0, 12);
+G2L["5cf"]["PaddingBottom"] = UDim.new(0, 13);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col2.CreditsCard.UIListLayout
+G2L["5d0"] = Instance.new("UIListLayout", G2L["5cc"]);
+G2L["5d0"]["Padding"] = UDim.new(0, 10);
+G2L["5d0"]["SortOrder"] = Enum.SortOrder.LayoutOrder;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col2.CreditsCard.Header
+G2L["5d1"] = Instance.new("Frame", G2L["5cc"]);
+G2L["5d1"]["Active"] = true;
+G2L["5d1"]["Size"] = UDim2.new(1, 0, 0, 18);
+G2L["5d1"]["Name"] = [[Header]];
+G2L["5d1"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col2.CreditsCard.Header.Title
+G2L["5d2"] = Instance.new("TextLabel", G2L["5d1"]);
+G2L["5d2"]["TextSize"] = 12;
+G2L["5d2"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["5d2"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["5d2"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
+G2L["5d2"]["BackgroundTransparency"] = 1;
+G2L["5d2"]["Size"] = UDim2.new(1, -20, 1, 0);
+G2L["5d2"]["Text"] = [[Credits]];
+G2L["5d2"]["Name"] = [[Title]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col2.CreditsCard.Header.Chevron
+G2L["5d3"] = Instance.new("TextLabel", G2L["5d1"]);
+G2L["5d3"]["TextSize"] = 14;
+G2L["5d3"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["5d3"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
+G2L["5d3"]["BackgroundTransparency"] = 1;
+G2L["5d3"]["Size"] = UDim2.new(0, 16, 0, 16);
+G2L["5d3"]["Text"] = [[▼]];
+G2L["5d3"]["Name"] = [[Chevron]];
+G2L["5d3"]["Position"] = UDim2.new(1, -22, 0.5, -8);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col2.CreditsCard.Info_Made by
+G2L["5d4"] = Instance.new("Frame", G2L["5cc"]);
+G2L["5d4"]["Size"] = UDim2.new(1, 0, 0, 16);
+G2L["5d4"]["Name"] = [[Info_Made by]];
+G2L["5d4"]["LayoutOrder"] = 1;
+G2L["5d4"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col2.CreditsCard.Info_Made by.Label
+G2L["5d5"] = Instance.new("TextLabel", G2L["5d4"]);
+G2L["5d5"]["TextSize"] = 10;
+G2L["5d5"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["5d5"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
+G2L["5d5"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
+G2L["5d5"]["BackgroundTransparency"] = 1;
+G2L["5d5"]["Size"] = UDim2.new(0.5, 0, 1, 0);
+G2L["5d5"]["Text"] = [[Made by]];
+G2L["5d5"]["Name"] = [[Label]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col2.CreditsCard.Info_Made by.Value
+G2L["5d6"] = Instance.new("TextLabel", G2L["5d4"]);
+G2L["5d6"]["TextTruncate"] = Enum.TextTruncate.AtEnd;
+G2L["5d6"]["TextSize"] = 10;
+G2L["5d6"]["TextXAlignment"] = Enum.TextXAlignment.Right;
+G2L["5d6"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["5d6"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
+G2L["5d6"]["BackgroundTransparency"] = 1;
+G2L["5d6"]["Size"] = UDim2.new(0.5, 0, 1, 0);
+G2L["5d6"]["Text"] = [[juicovss]];
+G2L["5d6"]["Name"] = [[Value]];
+G2L["5d6"]["Position"] = UDim2.new(0.5, 0, 0, 0);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col2.CreditsCard.Info_Roblox
+G2L["5d7"] = Instance.new("Frame", G2L["5cc"]);
+G2L["5d7"]["Size"] = UDim2.new(1, 0, 0, 16);
+G2L["5d7"]["Name"] = [[Info_Roblox]];
+G2L["5d7"]["LayoutOrder"] = 2;
+G2L["5d7"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col2.CreditsCard.Info_Roblox.Label
+G2L["5d8"] = Instance.new("TextLabel", G2L["5d7"]);
+G2L["5d8"]["TextSize"] = 10;
+G2L["5d8"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["5d8"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
+G2L["5d8"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
+G2L["5d8"]["BackgroundTransparency"] = 1;
+G2L["5d8"]["Size"] = UDim2.new(0.5, 0, 1, 0);
+G2L["5d8"]["Text"] = [[Roblox]];
+G2L["5d8"]["Name"] = [[Label]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col2.CreditsCard.Info_Roblox.Value
+G2L["5d9"] = Instance.new("TextLabel", G2L["5d7"]);
+G2L["5d9"]["TextTruncate"] = Enum.TextTruncate.AtEnd;
+G2L["5d9"]["TextSize"] = 10;
+G2L["5d9"]["TextXAlignment"] = Enum.TextXAlignment.Right;
+G2L["5d9"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["5d9"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
+G2L["5d9"]["BackgroundTransparency"] = 1;
+G2L["5d9"]["Size"] = UDim2.new(0.5, 0, 1, 0);
+G2L["5d9"]["Text"] = [[juicovss]];
+G2L["5d9"]["Name"] = [[Value]];
+G2L["5d9"]["Position"] = UDim2.new(0.5, 0, 0, 0);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col2.CreditsCard.Info_TikTok
+G2L["5da"] = Instance.new("Frame", G2L["5cc"]);
+G2L["5da"]["Size"] = UDim2.new(1, 0, 0, 16);
+G2L["5da"]["Name"] = [[Info_TikTok]];
+G2L["5da"]["LayoutOrder"] = 3;
+G2L["5da"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col2.CreditsCard.Info_TikTok.Label
+G2L["5db"] = Instance.new("TextLabel", G2L["5da"]);
+G2L["5db"]["TextSize"] = 10;
+G2L["5db"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["5db"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
+G2L["5db"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
+G2L["5db"]["BackgroundTransparency"] = 1;
+G2L["5db"]["Size"] = UDim2.new(0.5, 0, 1, 0);
+G2L["5db"]["Text"] = [[TikTok]];
+G2L["5db"]["Name"] = [[Label]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AccountPage.Col2.CreditsCard.Info_TikTok.Value
+G2L["5dc"] = Instance.new("TextLabel", G2L["5da"]);
+G2L["5dc"]["TextTruncate"] = Enum.TextTruncate.AtEnd;
+G2L["5dc"]["TextSize"] = 10;
+G2L["5dc"]["TextXAlignment"] = Enum.TextXAlignment.Right;
+G2L["5dc"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["5dc"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
+G2L["5dc"]["BackgroundTransparency"] = 1;
+G2L["5dc"]["Size"] = UDim2.new(0.5, 0, 1, 0);
+G2L["5dc"]["Text"] = [[c00lbr0_t34mzz]];
+G2L["5dc"]["Name"] = [[Value]];
+G2L["5dc"]["Position"] = UDim2.new(0.5, 0, 0, 0);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage
+G2L["5dd"] = Instance.new("Frame", G2L["9d"]);
+G2L["5dd"]["Visible"] = false;
+G2L["5dd"]["Size"] = UDim2.new(1, 0, 1, 0);
+G2L["5dd"]["Name"] = [[SettingsPage]];
+G2L["5dd"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1
+G2L["5de"] = Instance.new("ScrollingFrame", G2L["5dd"]);
+G2L["5de"]["CanvasSize"] = UDim2.new(0, 0, 0, 0);
+G2L["5de"]["Name"] = [[Col1]];
+G2L["5de"]["AutomaticCanvasSize"] = Enum.AutomaticSize.Y;
+G2L["5de"]["Size"] = UDim2.new(0.485, 0, 1, 0);
+G2L["5de"]["ScrollBarThickness"] = 0;
+G2L["5de"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.UIListLayout
+G2L["5df"] = Instance.new("UIListLayout", G2L["5de"]);
+G2L["5df"]["Padding"] = UDim.new(0, 12);
+G2L["5df"]["SortOrder"] = Enum.SortOrder.LayoutOrder;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard
+G2L["5e0"] = Instance.new("Frame", G2L["5de"]);
+G2L["5e0"]["BorderSizePixel"] = 0;
+G2L["5e0"]["BackgroundColor3"] = Color3.fromRGB(19, 14, 17);
+G2L["5e0"]["AutomaticSize"] = Enum.AutomaticSize.Y;
+G2L["5e0"]["Size"] = UDim2.new(1, 0, 0, 0);
+G2L["5e0"]["Name"] = [[InterfaceCard]];
+G2L["5e0"]["LayoutOrder"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.UICorner
+G2L["5e1"] = Instance.new("UICorner", G2L["5e0"]);
+
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.UIStroke
+G2L["5e2"] = Instance.new("UIStroke", G2L["5e0"]);
+G2L["5e2"]["Thickness"] = 0.8;
+G2L["5e2"]["Color"] = Color3.fromRGB(37, 25, 29);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.UIPadding
+G2L["5e3"] = Instance.new("UIPadding", G2L["5e0"]);
+G2L["5e3"]["PaddingTop"] = UDim.new(0, 11);
+G2L["5e3"]["PaddingRight"] = UDim.new(0, 12);
+G2L["5e3"]["PaddingLeft"] = UDim.new(0, 12);
+G2L["5e3"]["PaddingBottom"] = UDim.new(0, 13);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.UIListLayout
+G2L["5e4"] = Instance.new("UIListLayout", G2L["5e0"]);
+G2L["5e4"]["Padding"] = UDim.new(0, 10);
+G2L["5e4"]["SortOrder"] = Enum.SortOrder.LayoutOrder;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Header
+G2L["5e5"] = Instance.new("Frame", G2L["5e0"]);
+G2L["5e5"]["Active"] = true;
+G2L["5e5"]["Size"] = UDim2.new(1, 0, 0, 18);
+G2L["5e5"]["Name"] = [[Header]];
+G2L["5e5"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Header.Title
+G2L["5e6"] = Instance.new("TextLabel", G2L["5e5"]);
+G2L["5e6"]["TextSize"] = 12;
+G2L["5e6"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["5e6"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["5e6"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
+G2L["5e6"]["BackgroundTransparency"] = 1;
+G2L["5e6"]["Size"] = UDim2.new(1, -20, 1, 0);
+G2L["5e6"]["Text"] = [[Interface]];
+G2L["5e6"]["Name"] = [[Title]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Header.Chevron
+G2L["5e7"] = Instance.new("TextLabel", G2L["5e5"]);
+G2L["5e7"]["TextSize"] = 14;
+G2L["5e7"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["5e7"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
+G2L["5e7"]["BackgroundTransparency"] = 1;
+G2L["5e7"]["Size"] = UDim2.new(0, 16, 0, 16);
+G2L["5e7"]["Text"] = [[▼]];
+G2L["5e7"]["Name"] = [[Chevron]];
+G2L["5e7"]["Position"] = UDim2.new(1, -22, 0.5, -8);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Btn_Toggle Key
+G2L["5e8"] = Instance.new("TextButton", G2L["5e0"]);
+G2L["5e8"]["AutoButtonColor"] = false;
+G2L["5e8"]["BackgroundTransparency"] = 1;
+G2L["5e8"]["Size"] = UDim2.new(1, 0, 0, 30);
+G2L["5e8"]["LayoutOrder"] = 1;
+G2L["5e8"]["Text"] = [[]];
+G2L["5e8"]["Name"] = [[Btn_Toggle Key]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Btn_Toggle Key.Title
+G2L["5e9"] = Instance.new("TextLabel", G2L["5e8"]);
+G2L["5e9"]["TextSize"] = 11;
+G2L["5e9"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["5e9"]["TextYAlignment"] = Enum.TextYAlignment.Top;
+G2L["5e9"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
+G2L["5e9"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
+G2L["5e9"]["BackgroundTransparency"] = 1;
+G2L["5e9"]["Size"] = UDim2.new(1, -90, 0, 14);
+G2L["5e9"]["Text"] = [[Toggle Key]];
+G2L["5e9"]["Name"] = [[Title]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Btn_Toggle Key.Desc
+G2L["5ea"] = Instance.new("TextLabel", G2L["5e8"]);
+G2L["5ea"]["TextSize"] = 9;
+G2L["5ea"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["5ea"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["5ea"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
+G2L["5ea"]["BackgroundTransparency"] = 1;
+G2L["5ea"]["Size"] = UDim2.new(1, -90, 0, 12);
+G2L["5ea"]["Text"] = [[Current: RightControl]];
+G2L["5ea"]["Name"] = [[Desc]];
+G2L["5ea"]["Position"] = UDim2.new(0, 0, 0, 15);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Btn_Toggle Key.KeyBadge
+G2L["5eb"] = Instance.new("TextLabel", G2L["5e8"]);
+G2L["5eb"]["TextSize"] = 9;
+G2L["5eb"]["BackgroundColor3"] = Color3.fromRGB(26, 19, 23);
+G2L["5eb"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["5eb"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
+G2L["5eb"]["Size"] = UDim2.new(0, 70, 0, 16);
+G2L["5eb"]["Text"] = [[RightControl]];
+G2L["5eb"]["Name"] = [[KeyBadge]];
+G2L["5eb"]["Position"] = UDim2.new(1, -86, 0.5, -8);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Btn_Toggle Key.KeyBadge.UICorner
+G2L["5ec"] = Instance.new("UICorner", G2L["5eb"]);
+G2L["5ec"]["CornerRadius"] = UDim.new(0, 3);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Btn_Toggle Key.KeyBadge.UIStroke
+G2L["5ed"] = Instance.new("UIStroke", G2L["5eb"]);
+G2L["5ed"]["Thickness"] = 0.8;
+G2L["5ed"]["Color"] = Color3.fromRGB(37, 25, 29);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Btn_Reset UI Position
+G2L["5ee"] = Instance.new("TextButton", G2L["5e0"]);
+G2L["5ee"]["AutoButtonColor"] = false;
+G2L["5ee"]["BackgroundTransparency"] = 1;
+G2L["5ee"]["Size"] = UDim2.new(1, 0, 0, 30);
+G2L["5ee"]["LayoutOrder"] = 2;
+G2L["5ee"]["Text"] = [[]];
+G2L["5ee"]["Name"] = [[Btn_Reset UI Position]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Btn_Reset UI Position.Title
+G2L["5ef"] = Instance.new("TextLabel", G2L["5ee"]);
+G2L["5ef"]["TextSize"] = 11;
+G2L["5ef"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["5ef"]["TextYAlignment"] = Enum.TextYAlignment.Top;
+G2L["5ef"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
+G2L["5ef"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
+G2L["5ef"]["BackgroundTransparency"] = 1;
+G2L["5ef"]["Size"] = UDim2.new(1, -90, 0, 14);
+G2L["5ef"]["Text"] = [[Reset UI Position]];
+G2L["5ef"]["Name"] = [[Title]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Btn_Reset UI Position.Desc
+G2L["5f0"] = Instance.new("TextLabel", G2L["5ee"]);
+G2L["5f0"]["TextSize"] = 9;
+G2L["5f0"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["5f0"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["5f0"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
+G2L["5f0"]["BackgroundTransparency"] = 1;
+G2L["5f0"]["Size"] = UDim2.new(1, -90, 0, 12);
+G2L["5f0"]["Text"] = [[Center the window]];
+G2L["5f0"]["Name"] = [[Desc]];
+G2L["5f0"]["Position"] = UDim2.new(0, 0, 0, 15);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Toggle_Light Mode
+G2L["5f1"] = Instance.new("Frame", G2L["5e0"]);
+G2L["5f1"]["Size"] = UDim2.new(1, 0, 0, 21);
+G2L["5f1"]["Name"] = [[Toggle_Light Mode]];
+G2L["5f1"]["LayoutOrder"] = 10;
+G2L["5f1"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Toggle_Light Mode.AccentBar
+G2L["5f2"] = Instance.new("Frame", G2L["5f1"]);
+G2L["5f2"]["BorderSizePixel"] = 0;
+G2L["5f2"]["BackgroundColor3"] = Color3.fromRGB(247, 93, 83);
+G2L["5f2"]["Size"] = UDim2.new(0, 2, 1, -4);
+G2L["5f2"]["Position"] = UDim2.new(0, -12, 0, 2);
+G2L["5f2"]["Name"] = [[AccentBar]];
+G2L["5f2"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Toggle_Light Mode.AccentBar.UICorner
+G2L["5f3"] = Instance.new("UICorner", G2L["5f2"]);
+G2L["5f3"]["CornerRadius"] = UDim.new(0, 999);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Toggle_Light Mode.TextContainer
+G2L["5f4"] = Instance.new("Frame", G2L["5f1"]);
+G2L["5f4"]["Size"] = UDim2.new(1, -80, 1, 0);
+G2L["5f4"]["Name"] = [[TextContainer]];
+G2L["5f4"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Toggle_Light Mode.TextContainer.Title
+G2L["5f5"] = Instance.new("TextLabel", G2L["5f4"]);
+G2L["5f5"]["TextSize"] = 11;
+G2L["5f5"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["5f5"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
+G2L["5f5"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
+G2L["5f5"]["BackgroundTransparency"] = 1;
+G2L["5f5"]["Size"] = UDim2.new(1, 0, 1, 0);
+G2L["5f5"]["Text"] = [[Light Mode]];
+G2L["5f5"]["Name"] = [[Title]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Toggle_Light Mode.KeyBadge
+G2L["5f6"] = Instance.new("TextButton", G2L["5f1"]);
+G2L["5f6"]["AutoButtonColor"] = false;
+G2L["5f6"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
+G2L["5f6"]["BackgroundColor3"] = Color3.fromRGB(26, 19, 23);
+G2L["5f6"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["5f6"]["Size"] = UDim2.new(0, 24, 0, 14);
+G2L["5f6"]["Text"] = [[]];
+G2L["5f6"]["Name"] = [[KeyBadge]];
+G2L["5f6"]["Position"] = UDim2.new(1, -92, 0.5, -7);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Toggle_Light Mode.KeyBadge.UICorner
+G2L["5f7"] = Instance.new("UICorner", G2L["5f6"]);
+G2L["5f7"]["CornerRadius"] = UDim.new(0, 3);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Toggle_Light Mode.KeyBadge.UIStroke
+G2L["5f8"] = Instance.new("UIStroke", G2L["5f6"]);
+G2L["5f8"]["Thickness"] = 0.8;
+G2L["5f8"]["Color"] = Color3.fromRGB(37, 25, 29);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Toggle_Light Mode.FavBtn
+G2L["5f9"] = Instance.new("TextButton", G2L["5f1"]);
+G2L["5f9"]["TextSize"] = 14;
+G2L["5f9"]["AutoButtonColor"] = false;
+G2L["5f9"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
+G2L["5f9"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["5f9"]["BackgroundTransparency"] = 1;
+G2L["5f9"]["Size"] = UDim2.new(0, 14, 0, 14);
+G2L["5f9"]["Text"] = [[☆]];
+G2L["5f9"]["Name"] = [[FavBtn]];
+G2L["5f9"]["Position"] = UDim2.new(1, -64, 0.5, -7);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Toggle_Light Mode.HelpBtn
+G2L["5fa"] = Instance.new("TextButton", G2L["5f1"]);
+G2L["5fa"]["TextSize"] = 11;
+G2L["5fa"]["AutoButtonColor"] = false;
+G2L["5fa"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
+G2L["5fa"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["5fa"]["BackgroundTransparency"] = 1;
+G2L["5fa"]["Size"] = UDim2.new(0, 14, 0, 14);
+G2L["5fa"]["Text"] = [[?]];
+G2L["5fa"]["Name"] = [[HelpBtn]];
+G2L["5fa"]["Position"] = UDim2.new(1, -46, 0.5, -7);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Toggle_Light Mode.Switch
+G2L["5fb"] = Instance.new("TextButton", G2L["5f1"]);
+G2L["5fb"]["AutoButtonColor"] = false;
+G2L["5fb"]["BackgroundColor3"] = Color3.fromRGB(37, 29, 33);
+G2L["5fb"]["Size"] = UDim2.new(0, 32, 0, 16);
+G2L["5fb"]["Text"] = [[]];
+G2L["5fb"]["Name"] = [[Switch]];
+G2L["5fb"]["Position"] = UDim2.new(1, -16, 0.5, -8);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Toggle_Light Mode.Switch.UICorner
+G2L["5fc"] = Instance.new("UICorner", G2L["5fb"]);
+G2L["5fc"]["CornerRadius"] = UDim.new(0, 999);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Toggle_Light Mode.Switch.Knob
+G2L["5fd"] = Instance.new("Frame", G2L["5fb"]);
+G2L["5fd"]["BorderSizePixel"] = 0;
+G2L["5fd"]["BackgroundColor3"] = Color3.fromRGB(79, 69, 74);
+G2L["5fd"]["Size"] = UDim2.new(0, 12, 0, 12);
+G2L["5fd"]["Position"] = UDim2.new(0, 2, 0.5, -6);
+G2L["5fd"]["Name"] = [[Knob]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Toggle_Light Mode.Switch.Knob.UICorner
+G2L["5fe"] = Instance.new("UICorner", G2L["5fd"]);
+G2L["5fe"]["CornerRadius"] = UDim.new(0, 999);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Toggle_Show GIF
+G2L["5ff"] = Instance.new("Frame", G2L["5e0"]);
+G2L["5ff"]["Size"] = UDim2.new(1, 0, 0, 21);
+G2L["5ff"]["Name"] = [[Toggle_Show GIF]];
+G2L["5ff"]["LayoutOrder"] = 11;
+G2L["5ff"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Toggle_Show GIF.AccentBar
+G2L["600"] = Instance.new("Frame", G2L["5ff"]);
+G2L["600"]["BorderSizePixel"] = 0;
+G2L["600"]["BackgroundColor3"] = Color3.fromRGB(247, 93, 83);
+G2L["600"]["Size"] = UDim2.new(0, 2, 1, -4);
+G2L["600"]["Position"] = UDim2.new(0, -12, 0, 2);
+G2L["600"]["Name"] = [[AccentBar]];
+G2L["600"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Toggle_Show GIF.AccentBar.UICorner
+G2L["601"] = Instance.new("UICorner", G2L["600"]);
+G2L["601"]["CornerRadius"] = UDim.new(0, 999);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Toggle_Show GIF.TextContainer
+G2L["602"] = Instance.new("Frame", G2L["5ff"]);
+G2L["602"]["Size"] = UDim2.new(1, -80, 1, 0);
+G2L["602"]["Name"] = [[TextContainer]];
+G2L["602"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Toggle_Show GIF.TextContainer.Title
+G2L["603"] = Instance.new("TextLabel", G2L["602"]);
+G2L["603"]["TextSize"] = 11;
+G2L["603"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["603"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
+G2L["603"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
+G2L["603"]["BackgroundTransparency"] = 1;
+G2L["603"]["Size"] = UDim2.new(1, 0, 1, 0);
+G2L["603"]["Text"] = [[Show GIF]];
+G2L["603"]["Name"] = [[Title]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Toggle_Show GIF.KeyBadge
+G2L["604"] = Instance.new("TextButton", G2L["5ff"]);
+G2L["604"]["AutoButtonColor"] = false;
+G2L["604"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
+G2L["604"]["BackgroundColor3"] = Color3.fromRGB(26, 19, 23);
+G2L["604"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["604"]["Size"] = UDim2.new(0, 24, 0, 14);
+G2L["604"]["Text"] = [[]];
+G2L["604"]["Name"] = [[KeyBadge]];
+G2L["604"]["Position"] = UDim2.new(1, -92, 0.5, -7);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Toggle_Show GIF.KeyBadge.UICorner
+G2L["605"] = Instance.new("UICorner", G2L["604"]);
+G2L["605"]["CornerRadius"] = UDim.new(0, 3);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Toggle_Show GIF.KeyBadge.UIStroke
+G2L["606"] = Instance.new("UIStroke", G2L["604"]);
+G2L["606"]["Thickness"] = 0.8;
+G2L["606"]["Color"] = Color3.fromRGB(37, 25, 29);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Toggle_Show GIF.FavBtn
+G2L["607"] = Instance.new("TextButton", G2L["5ff"]);
+G2L["607"]["TextSize"] = 14;
+G2L["607"]["AutoButtonColor"] = false;
+G2L["607"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
+G2L["607"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["607"]["BackgroundTransparency"] = 1;
+G2L["607"]["Size"] = UDim2.new(0, 14, 0, 14);
+G2L["607"]["Text"] = [[☆]];
+G2L["607"]["Name"] = [[FavBtn]];
+G2L["607"]["Position"] = UDim2.new(1, -64, 0.5, -7);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Toggle_Show GIF.HelpBtn
+G2L["608"] = Instance.new("TextButton", G2L["5ff"]);
+G2L["608"]["TextSize"] = 11;
+G2L["608"]["AutoButtonColor"] = false;
+G2L["608"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
+G2L["608"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["608"]["BackgroundTransparency"] = 1;
+G2L["608"]["Size"] = UDim2.new(0, 14, 0, 14);
+G2L["608"]["Text"] = [[?]];
+G2L["608"]["Name"] = [[HelpBtn]];
+G2L["608"]["Position"] = UDim2.new(1, -46, 0.5, -7);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Toggle_Show GIF.Switch
+G2L["609"] = Instance.new("TextButton", G2L["5ff"]);
+G2L["609"]["AutoButtonColor"] = false;
+G2L["609"]["BackgroundColor3"] = Color3.fromRGB(37, 29, 33);
+G2L["609"]["Size"] = UDim2.new(0, 32, 0, 16);
+G2L["609"]["Text"] = [[]];
+G2L["609"]["Name"] = [[Switch]];
+G2L["609"]["Position"] = UDim2.new(1, -16, 0.5, -8);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Toggle_Show GIF.Switch.UICorner
+G2L["60a"] = Instance.new("UICorner", G2L["609"]);
+G2L["60a"]["CornerRadius"] = UDim.new(0, 999);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Toggle_Show GIF.Switch.Knob
+G2L["60b"] = Instance.new("Frame", G2L["609"]);
+G2L["60b"]["BorderSizePixel"] = 0;
+G2L["60b"]["BackgroundColor3"] = Color3.fromRGB(79, 69, 74);
+G2L["60b"]["Size"] = UDim2.new(0, 12, 0, 12);
+G2L["60b"]["Position"] = UDim2.new(0, 2, 0.5, -6);
+G2L["60b"]["Name"] = [[Knob]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Toggle_Show GIF.Switch.Knob.UICorner
+G2L["60c"] = Instance.new("UICorner", G2L["60b"]);
+G2L["60c"]["CornerRadius"] = UDim.new(0, 999);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Selector_GIF
+G2L["60d"] = Instance.new("Frame", G2L["5e0"]);
+G2L["60d"]["Size"] = UDim2.new(1, 0, 0, 21);
+G2L["60d"]["Name"] = [[Selector_GIF]];
+G2L["60d"]["LayoutOrder"] = 12;
+G2L["60d"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Selector_GIF.Title
+G2L["60e"] = Instance.new("TextLabel", G2L["60d"]);
+G2L["60e"]["TextSize"] = 11;
+G2L["60e"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["60e"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
+G2L["60e"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
+G2L["60e"]["BackgroundTransparency"] = 1;
+G2L["60e"]["Size"] = UDim2.new(1, -110, 1, 0);
+G2L["60e"]["Text"] = [[GIF]];
+G2L["60e"]["Name"] = [[Title]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Selector_GIF.SelectBtn
+G2L["60f"] = Instance.new("TextButton", G2L["60d"]);
+G2L["60f"]["AutoButtonColor"] = false;
+G2L["60f"]["BackgroundColor3"] = Color3.fromRGB(26, 19, 23);
+G2L["60f"]["Size"] = UDim2.new(0, 100, 0, 17);
+G2L["60f"]["Text"] = [[]];
+G2L["60f"]["Name"] = [[SelectBtn]];
+G2L["60f"]["Position"] = UDim2.new(1, -100, 0.5, -8);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Selector_GIF.SelectBtn.UICorner
+G2L["610"] = Instance.new("UICorner", G2L["60f"]);
+G2L["610"]["CornerRadius"] = UDim.new(0, 4);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Selector_GIF.SelectBtn.UIStroke
+G2L["611"] = Instance.new("UIStroke", G2L["60f"]);
+G2L["611"]["Thickness"] = 0.8;
+G2L["611"]["Color"] = Color3.fromRGB(37, 25, 29);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Selector_GIF.SelectBtn.Label
+G2L["612"] = Instance.new("TextLabel", G2L["60f"]);
+G2L["612"]["TextSize"] = 9;
+G2L["612"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["612"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["612"]["TextColor3"] = Color3.fromRGB(247, 93, 83);
+G2L["612"]["BackgroundTransparency"] = 1;
+G2L["612"]["Size"] = UDim2.new(1, -16, 1, 0);
+G2L["612"]["Text"] = [[GIF 1]];
+G2L["612"]["Name"] = [[Label]];
+G2L["612"]["Position"] = UDim2.new(0, 8, 0, 0);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Slider_GIF Speed
+G2L["613"] = Instance.new("Frame", G2L["5e0"]);
+G2L["613"]["Size"] = UDim2.new(1, 0, 0, 34);
+G2L["613"]["Name"] = [[Slider_GIF Speed]];
+G2L["613"]["LayoutOrder"] = 13;
+G2L["613"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Slider_GIF Speed.Title
+G2L["614"] = Instance.new("TextLabel", G2L["613"]);
+G2L["614"]["TextSize"] = 11;
+G2L["614"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["614"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
+G2L["614"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
+G2L["614"]["BackgroundTransparency"] = 1;
+G2L["614"]["Size"] = UDim2.new(1, -50, 0, 14);
+G2L["614"]["Text"] = [[GIF Speed]];
+G2L["614"]["Name"] = [[Title]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Slider_GIF Speed.ValueLabel
+G2L["615"] = Instance.new("TextLabel", G2L["613"]);
+G2L["615"]["TextSize"] = 10;
+G2L["615"]["TextXAlignment"] = Enum.TextXAlignment.Right;
+G2L["615"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["615"]["TextColor3"] = Color3.fromRGB(247, 93, 83);
+G2L["615"]["BackgroundTransparency"] = 1;
+G2L["615"]["Size"] = UDim2.new(0, 46, 0, 14);
+G2L["615"]["Text"] = [[10]];
+G2L["615"]["Name"] = [[ValueLabel]];
+G2L["615"]["Position"] = UDim2.new(1, -46, 0, 0);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Slider_GIF Speed.Track
+G2L["616"] = Instance.new("Frame", G2L["613"]);
+G2L["616"]["BorderSizePixel"] = 0;
+G2L["616"]["BackgroundColor3"] = Color3.fromRGB(37, 29, 33);
+G2L["616"]["Size"] = UDim2.new(1, 0, 0, 6);
+G2L["616"]["Position"] = UDim2.new(0, 0, 0, 20);
+G2L["616"]["Name"] = [[Track]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Slider_GIF Speed.Track.UICorner
+G2L["617"] = Instance.new("UICorner", G2L["616"]);
+G2L["617"]["CornerRadius"] = UDim.new(0, 999);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Slider_GIF Speed.Track.Fill
+G2L["618"] = Instance.new("Frame", G2L["616"]);
+G2L["618"]["BorderSizePixel"] = 0;
+G2L["618"]["BackgroundColor3"] = Color3.fromRGB(247, 93, 83);
+G2L["618"]["Size"] = UDim2.new(0.28571, 0, 1, 0);
+G2L["618"]["Name"] = [[Fill]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Slider_GIF Speed.Track.Fill.UICorner
+G2L["619"] = Instance.new("UICorner", G2L["618"]);
+G2L["619"]["CornerRadius"] = UDim.new(0, 999);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Slider_GIF Speed.Track.Knob
+G2L["61a"] = Instance.new("Frame", G2L["616"]);
+G2L["61a"]["BorderSizePixel"] = 0;
+G2L["61a"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["61a"]["AnchorPoint"] = Vector2.new(0.5, 0.5);
+G2L["61a"]["Size"] = UDim2.new(0, 14, 0, 14);
+G2L["61a"]["Position"] = UDim2.new(0.28571, 0, 0.5, 0);
+G2L["61a"]["Name"] = [[Knob]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Slider_GIF Speed.Track.Knob.UICorner
+G2L["61b"] = Instance.new("UICorner", G2L["61a"]);
+G2L["61b"]["CornerRadius"] = UDim.new(0, 999);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Slider_UI Scale
+G2L["61c"] = Instance.new("Frame", G2L["5e0"]);
+G2L["61c"]["Size"] = UDim2.new(1, 0, 0, 34);
+G2L["61c"]["Name"] = [[Slider_UI Scale]];
+G2L["61c"]["LayoutOrder"] = 14;
+G2L["61c"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Slider_UI Scale.Title
+G2L["61d"] = Instance.new("TextLabel", G2L["61c"]);
+G2L["61d"]["TextSize"] = 11;
+G2L["61d"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["61d"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
+G2L["61d"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
+G2L["61d"]["BackgroundTransparency"] = 1;
+G2L["61d"]["Size"] = UDim2.new(1, -50, 0, 14);
+G2L["61d"]["Text"] = [[UI Scale]];
+G2L["61d"]["Name"] = [[Title]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Slider_UI Scale.ValueLabel
+G2L["61e"] = Instance.new("TextLabel", G2L["61c"]);
+G2L["61e"]["TextSize"] = 10;
+G2L["61e"]["TextXAlignment"] = Enum.TextXAlignment.Right;
+G2L["61e"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["61e"]["TextColor3"] = Color3.fromRGB(247, 93, 83);
+G2L["61e"]["BackgroundTransparency"] = 1;
+G2L["61e"]["Size"] = UDim2.new(0, 46, 0, 14);
+G2L["61e"]["Text"] = [[]];
+G2L["61e"]["Name"] = [[ValueLabel]];
+G2L["61e"]["Position"] = UDim2.new(1, -46, 0, 0);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Slider_UI Scale.Track
+G2L["61f"] = Instance.new("Frame", G2L["61c"]);
+G2L["61f"]["BorderSizePixel"] = 0;
+G2L["61f"]["BackgroundColor3"] = Color3.fromRGB(37, 29, 33);
+G2L["61f"]["Size"] = UDim2.new(1, 0, 0, 6);
+G2L["61f"]["Position"] = UDim2.new(0, 0, 0, 20);
+G2L["61f"]["Name"] = [[Track]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Slider_UI Scale.Track.UICorner
+G2L["620"] = Instance.new("UICorner", G2L["61f"]);
+G2L["620"]["CornerRadius"] = UDim.new(0, 999);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Slider_UI Scale.Track.Fill
+G2L["621"] = Instance.new("Frame", G2L["61f"]);
+G2L["621"]["BorderSizePixel"] = 0;
+G2L["621"]["BackgroundColor3"] = Color3.fromRGB(247, 93, 83);
+G2L["621"]["Size"] = UDim2.new(0, 0, 1, 0);
+G2L["621"]["Name"] = [[Fill]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Slider_UI Scale.Track.Fill.UICorner
+G2L["622"] = Instance.new("UICorner", G2L["621"]);
+G2L["622"]["CornerRadius"] = UDim.new(0, 999);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Slider_UI Scale.Track.Knob
+G2L["623"] = Instance.new("Frame", G2L["61f"]);
+G2L["623"]["BorderSizePixel"] = 0;
+G2L["623"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["623"]["AnchorPoint"] = Vector2.new(0.5, 0.5);
+G2L["623"]["Size"] = UDim2.new(0, 14, 0, 14);
+G2L["623"]["Position"] = UDim2.new(0, 0, 0.5, 0);
+G2L["623"]["Name"] = [[Knob]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Slider_UI Scale.Track.Knob.UICorner
+G2L["624"] = Instance.new("UICorner", G2L["623"]);
+G2L["624"]["CornerRadius"] = UDim.new(0, 999);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Slider_UI Transparency
+G2L["625"] = Instance.new("Frame", G2L["5e0"]);
+G2L["625"]["Size"] = UDim2.new(1, 0, 0, 34);
+G2L["625"]["Name"] = [[Slider_UI Transparency]];
+G2L["625"]["LayoutOrder"] = 15;
+G2L["625"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Slider_UI Transparency.Title
+G2L["626"] = Instance.new("TextLabel", G2L["625"]);
+G2L["626"]["TextSize"] = 11;
+G2L["626"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["626"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
+G2L["626"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
+G2L["626"]["BackgroundTransparency"] = 1;
+G2L["626"]["Size"] = UDim2.new(1, -50, 0, 14);
+G2L["626"]["Text"] = [[UI Transparency]];
+G2L["626"]["Name"] = [[Title]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Slider_UI Transparency.ValueLabel
+G2L["627"] = Instance.new("TextLabel", G2L["625"]);
+G2L["627"]["TextSize"] = 10;
+G2L["627"]["TextXAlignment"] = Enum.TextXAlignment.Right;
+G2L["627"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["627"]["TextColor3"] = Color3.fromRGB(247, 93, 83);
+G2L["627"]["BackgroundTransparency"] = 1;
+G2L["627"]["Size"] = UDim2.new(0, 46, 0, 14);
+G2L["627"]["Text"] = [[]];
+G2L["627"]["Name"] = [[ValueLabel]];
+G2L["627"]["Position"] = UDim2.new(1, -46, 0, 0);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Slider_UI Transparency.Track
+G2L["628"] = Instance.new("Frame", G2L["625"]);
+G2L["628"]["BorderSizePixel"] = 0;
+G2L["628"]["BackgroundColor3"] = Color3.fromRGB(37, 29, 33);
+G2L["628"]["Size"] = UDim2.new(1, 0, 0, 6);
+G2L["628"]["Position"] = UDim2.new(0, 0, 0, 20);
+G2L["628"]["Name"] = [[Track]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Slider_UI Transparency.Track.UICorner
+G2L["629"] = Instance.new("UICorner", G2L["628"]);
+G2L["629"]["CornerRadius"] = UDim.new(0, 999);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Slider_UI Transparency.Track.Fill
+G2L["62a"] = Instance.new("Frame", G2L["628"]);
+G2L["62a"]["BorderSizePixel"] = 0;
+G2L["62a"]["BackgroundColor3"] = Color3.fromRGB(247, 93, 83);
+G2L["62a"]["Size"] = UDim2.new(0, 0, 1, 0);
+G2L["62a"]["Name"] = [[Fill]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Slider_UI Transparency.Track.Fill.UICorner
+G2L["62b"] = Instance.new("UICorner", G2L["62a"]);
+G2L["62b"]["CornerRadius"] = UDim.new(0, 999);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Slider_UI Transparency.Track.Knob
+G2L["62c"] = Instance.new("Frame", G2L["628"]);
+G2L["62c"]["BorderSizePixel"] = 0;
+G2L["62c"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["62c"]["AnchorPoint"] = Vector2.new(0.5, 0.5);
+G2L["62c"]["Size"] = UDim2.new(0, 14, 0, 14);
+G2L["62c"]["Position"] = UDim2.new(0, 0, 0.5, 0);
+G2L["62c"]["Name"] = [[Knob]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Slider_UI Transparency.Track.Knob.UICorner
+G2L["62d"] = Instance.new("UICorner", G2L["62c"]);
+G2L["62d"]["CornerRadius"] = UDim.new(0, 999);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Slider_Blur Intensity
+G2L["62e"] = Instance.new("Frame", G2L["5e0"]);
+G2L["62e"]["Size"] = UDim2.new(1, 0, 0, 34);
+G2L["62e"]["Name"] = [[Slider_Blur Intensity]];
+G2L["62e"]["LayoutOrder"] = 16;
+G2L["62e"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Slider_Blur Intensity.Title
+G2L["62f"] = Instance.new("TextLabel", G2L["62e"]);
+G2L["62f"]["TextSize"] = 11;
+G2L["62f"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["62f"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
+G2L["62f"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
+G2L["62f"]["BackgroundTransparency"] = 1;
+G2L["62f"]["Size"] = UDim2.new(1, -50, 0, 14);
+G2L["62f"]["Text"] = [[Blur Intensity]];
+G2L["62f"]["Name"] = [[Title]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Slider_Blur Intensity.ValueLabel
+G2L["630"] = Instance.new("TextLabel", G2L["62e"]);
+G2L["630"]["TextSize"] = 10;
+G2L["630"]["TextXAlignment"] = Enum.TextXAlignment.Right;
+G2L["630"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["630"]["TextColor3"] = Color3.fromRGB(247, 93, 83);
+G2L["630"]["BackgroundTransparency"] = 1;
+G2L["630"]["Size"] = UDim2.new(0, 46, 0, 14);
+G2L["630"]["Text"] = [[]];
+G2L["630"]["Name"] = [[ValueLabel]];
+G2L["630"]["Position"] = UDim2.new(1, -46, 0, 0);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Slider_Blur Intensity.Track
+G2L["631"] = Instance.new("Frame", G2L["62e"]);
+G2L["631"]["BorderSizePixel"] = 0;
+G2L["631"]["BackgroundColor3"] = Color3.fromRGB(37, 29, 33);
+G2L["631"]["Size"] = UDim2.new(1, 0, 0, 6);
+G2L["631"]["Position"] = UDim2.new(0, 0, 0, 20);
+G2L["631"]["Name"] = [[Track]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Slider_Blur Intensity.Track.UICorner
+G2L["632"] = Instance.new("UICorner", G2L["631"]);
+G2L["632"]["CornerRadius"] = UDim.new(0, 999);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Slider_Blur Intensity.Track.Fill
+G2L["633"] = Instance.new("Frame", G2L["631"]);
+G2L["633"]["BorderSizePixel"] = 0;
+G2L["633"]["BackgroundColor3"] = Color3.fromRGB(247, 93, 83);
+G2L["633"]["Size"] = UDim2.new(0, 0, 1, 0);
+G2L["633"]["Name"] = [[Fill]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Slider_Blur Intensity.Track.Fill.UICorner
+G2L["634"] = Instance.new("UICorner", G2L["633"]);
+G2L["634"]["CornerRadius"] = UDim.new(0, 999);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Slider_Blur Intensity.Track.Knob
+G2L["635"] = Instance.new("Frame", G2L["631"]);
+G2L["635"]["BorderSizePixel"] = 0;
+G2L["635"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["635"]["AnchorPoint"] = Vector2.new(0.5, 0.5);
+G2L["635"]["Size"] = UDim2.new(0, 14, 0, 14);
+G2L["635"]["Position"] = UDim2.new(0, 0, 0.5, 0);
+G2L["635"]["Name"] = [[Knob]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Slider_Blur Intensity.Track.Knob.UICorner
+G2L["636"] = Instance.new("UICorner", G2L["635"]);
+G2L["636"]["CornerRadius"] = UDim.new(0, 999);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Slider_Animation Speed
+G2L["637"] = Instance.new("Frame", G2L["5e0"]);
+G2L["637"]["Size"] = UDim2.new(1, 0, 0, 34);
+G2L["637"]["Name"] = [[Slider_Animation Speed]];
+G2L["637"]["LayoutOrder"] = 17;
+G2L["637"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Slider_Animation Speed.Title
+G2L["638"] = Instance.new("TextLabel", G2L["637"]);
+G2L["638"]["TextSize"] = 11;
+G2L["638"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["638"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
+G2L["638"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
+G2L["638"]["BackgroundTransparency"] = 1;
+G2L["638"]["Size"] = UDim2.new(1, -50, 0, 14);
+G2L["638"]["Text"] = [[Animation Speed]];
+G2L["638"]["Name"] = [[Title]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Slider_Animation Speed.ValueLabel
+G2L["639"] = Instance.new("TextLabel", G2L["637"]);
+G2L["639"]["TextSize"] = 10;
+G2L["639"]["TextXAlignment"] = Enum.TextXAlignment.Right;
+G2L["639"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["639"]["TextColor3"] = Color3.fromRGB(247, 93, 83);
+G2L["639"]["BackgroundTransparency"] = 1;
+G2L["639"]["Size"] = UDim2.new(0, 46, 0, 14);
+G2L["639"]["Text"] = [[]];
+G2L["639"]["Name"] = [[ValueLabel]];
+G2L["639"]["Position"] = UDim2.new(1, -46, 0, 0);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Slider_Animation Speed.Track
+G2L["63a"] = Instance.new("Frame", G2L["637"]);
+G2L["63a"]["BorderSizePixel"] = 0;
+G2L["63a"]["BackgroundColor3"] = Color3.fromRGB(37, 29, 33);
+G2L["63a"]["Size"] = UDim2.new(1, 0, 0, 6);
+G2L["63a"]["Position"] = UDim2.new(0, 0, 0, 20);
+G2L["63a"]["Name"] = [[Track]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Slider_Animation Speed.Track.UICorner
+G2L["63b"] = Instance.new("UICorner", G2L["63a"]);
+G2L["63b"]["CornerRadius"] = UDim.new(0, 999);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Slider_Animation Speed.Track.Fill
+G2L["63c"] = Instance.new("Frame", G2L["63a"]);
+G2L["63c"]["BorderSizePixel"] = 0;
+G2L["63c"]["BackgroundColor3"] = Color3.fromRGB(247, 93, 83);
+G2L["63c"]["Size"] = UDim2.new(0, 0, 1, 0);
+G2L["63c"]["Name"] = [[Fill]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Slider_Animation Speed.Track.Fill.UICorner
+G2L["63d"] = Instance.new("UICorner", G2L["63c"]);
+G2L["63d"]["CornerRadius"] = UDim.new(0, 999);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Slider_Animation Speed.Track.Knob
+G2L["63e"] = Instance.new("Frame", G2L["63a"]);
+G2L["63e"]["BorderSizePixel"] = 0;
+G2L["63e"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["63e"]["AnchorPoint"] = Vector2.new(0.5, 0.5);
+G2L["63e"]["Size"] = UDim2.new(0, 14, 0, 14);
+G2L["63e"]["Position"] = UDim2.new(0, 0, 0.5, 0);
+G2L["63e"]["Name"] = [[Knob]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Slider_Animation Speed.Track.Knob.UICorner
+G2L["63f"] = Instance.new("UICorner", G2L["63e"]);
+G2L["63f"]["CornerRadius"] = UDim.new(0, 999);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Selector_Font
+G2L["640"] = Instance.new("Frame", G2L["5e0"]);
+G2L["640"]["Size"] = UDim2.new(1, 0, 0, 21);
+G2L["640"]["Name"] = [[Selector_Font]];
+G2L["640"]["LayoutOrder"] = 18;
+G2L["640"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Selector_Font.Title
+G2L["641"] = Instance.new("TextLabel", G2L["640"]);
+G2L["641"]["TextSize"] = 11;
+G2L["641"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["641"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
+G2L["641"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
+G2L["641"]["BackgroundTransparency"] = 1;
+G2L["641"]["Size"] = UDim2.new(1, -110, 1, 0);
+G2L["641"]["Text"] = [[Font]];
+G2L["641"]["Name"] = [[Title]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Selector_Font.SelectBtn
+G2L["642"] = Instance.new("TextButton", G2L["640"]);
+G2L["642"]["AutoButtonColor"] = false;
+G2L["642"]["BackgroundColor3"] = Color3.fromRGB(26, 19, 23);
+G2L["642"]["Size"] = UDim2.new(0, 100, 0, 17);
+G2L["642"]["Text"] = [[]];
+G2L["642"]["Name"] = [[SelectBtn]];
+G2L["642"]["Position"] = UDim2.new(1, -100, 0.5, -8);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Selector_Font.SelectBtn.UICorner
+G2L["643"] = Instance.new("UICorner", G2L["642"]);
+G2L["643"]["CornerRadius"] = UDim.new(0, 4);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Selector_Font.SelectBtn.UIStroke
+G2L["644"] = Instance.new("UIStroke", G2L["642"]);
+G2L["644"]["Thickness"] = 0.8;
+G2L["644"]["Color"] = Color3.fromRGB(37, 25, 29);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Selector_Font.SelectBtn.Label
+G2L["645"] = Instance.new("TextLabel", G2L["642"]);
+G2L["645"]["TextSize"] = 9;
+G2L["645"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["645"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["645"]["TextColor3"] = Color3.fromRGB(247, 93, 83);
+G2L["645"]["BackgroundTransparency"] = 1;
+G2L["645"]["Size"] = UDim2.new(1, -16, 1, 0);
+G2L["645"]["Text"] = [[]];
+G2L["645"]["Name"] = [[Label]];
+G2L["645"]["Position"] = UDim2.new(0, 8, 0, 0);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Toggle_Rainbow Accent
+G2L["646"] = Instance.new("Frame", G2L["5e0"]);
+G2L["646"]["Size"] = UDim2.new(1, 0, 0, 21);
+G2L["646"]["Name"] = [[Toggle_Rainbow Accent]];
+G2L["646"]["LayoutOrder"] = 19;
+G2L["646"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Toggle_Rainbow Accent.AccentBar
+G2L["647"] = Instance.new("Frame", G2L["646"]);
+G2L["647"]["BorderSizePixel"] = 0;
+G2L["647"]["BackgroundColor3"] = Color3.fromRGB(247, 93, 83);
+G2L["647"]["Size"] = UDim2.new(0, 2, 1, -4);
+G2L["647"]["Position"] = UDim2.new(0, -12, 0, 2);
+G2L["647"]["Name"] = [[AccentBar]];
+G2L["647"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Toggle_Rainbow Accent.AccentBar.UICorner
+G2L["648"] = Instance.new("UICorner", G2L["647"]);
+G2L["648"]["CornerRadius"] = UDim.new(0, 999);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Toggle_Rainbow Accent.TextContainer
+G2L["649"] = Instance.new("Frame", G2L["646"]);
+G2L["649"]["Size"] = UDim2.new(1, -80, 1, 0);
+G2L["649"]["Name"] = [[TextContainer]];
+G2L["649"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Toggle_Rainbow Accent.TextContainer.Title
+G2L["64a"] = Instance.new("TextLabel", G2L["649"]);
+G2L["64a"]["TextSize"] = 11;
+G2L["64a"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["64a"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
+G2L["64a"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
+G2L["64a"]["BackgroundTransparency"] = 1;
+G2L["64a"]["Size"] = UDim2.new(1, 0, 1, 0);
+G2L["64a"]["Text"] = [[Rainbow Accent]];
+G2L["64a"]["Name"] = [[Title]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Toggle_Rainbow Accent.KeyBadge
+G2L["64b"] = Instance.new("TextButton", G2L["646"]);
+G2L["64b"]["AutoButtonColor"] = false;
+G2L["64b"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
+G2L["64b"]["BackgroundColor3"] = Color3.fromRGB(26, 19, 23);
+G2L["64b"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["64b"]["Size"] = UDim2.new(0, 24, 0, 14);
+G2L["64b"]["Text"] = [[]];
+G2L["64b"]["Name"] = [[KeyBadge]];
+G2L["64b"]["Position"] = UDim2.new(1, -92, 0.5, -7);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Toggle_Rainbow Accent.KeyBadge.UICorner
+G2L["64c"] = Instance.new("UICorner", G2L["64b"]);
+G2L["64c"]["CornerRadius"] = UDim.new(0, 3);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Toggle_Rainbow Accent.KeyBadge.UIStroke
+G2L["64d"] = Instance.new("UIStroke", G2L["64b"]);
+G2L["64d"]["Thickness"] = 0.8;
+G2L["64d"]["Color"] = Color3.fromRGB(37, 25, 29);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Toggle_Rainbow Accent.FavBtn
+G2L["64e"] = Instance.new("TextButton", G2L["646"]);
+G2L["64e"]["TextSize"] = 14;
+G2L["64e"]["AutoButtonColor"] = false;
+G2L["64e"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
+G2L["64e"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["64e"]["BackgroundTransparency"] = 1;
+G2L["64e"]["Size"] = UDim2.new(0, 14, 0, 14);
+G2L["64e"]["Text"] = [[☆]];
+G2L["64e"]["Name"] = [[FavBtn]];
+G2L["64e"]["Position"] = UDim2.new(1, -64, 0.5, -7);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Toggle_Rainbow Accent.HelpBtn
+G2L["64f"] = Instance.new("TextButton", G2L["646"]);
+G2L["64f"]["TextSize"] = 11;
+G2L["64f"]["AutoButtonColor"] = false;
+G2L["64f"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
+G2L["64f"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["64f"]["BackgroundTransparency"] = 1;
+G2L["64f"]["Size"] = UDim2.new(0, 14, 0, 14);
+G2L["64f"]["Text"] = [[?]];
+G2L["64f"]["Name"] = [[HelpBtn]];
+G2L["64f"]["Position"] = UDim2.new(1, -46, 0.5, -7);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Toggle_Rainbow Accent.Switch
+G2L["650"] = Instance.new("TextButton", G2L["646"]);
+G2L["650"]["AutoButtonColor"] = false;
+G2L["650"]["BackgroundColor3"] = Color3.fromRGB(37, 29, 33);
+G2L["650"]["Size"] = UDim2.new(0, 32, 0, 16);
+G2L["650"]["Text"] = [[]];
+G2L["650"]["Name"] = [[Switch]];
+G2L["650"]["Position"] = UDim2.new(1, -16, 0.5, -8);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Toggle_Rainbow Accent.Switch.UICorner
+G2L["651"] = Instance.new("UICorner", G2L["650"]);
+G2L["651"]["CornerRadius"] = UDim.new(0, 999);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Toggle_Rainbow Accent.Switch.Knob
+G2L["652"] = Instance.new("Frame", G2L["650"]);
+G2L["652"]["BorderSizePixel"] = 0;
+G2L["652"]["BackgroundColor3"] = Color3.fromRGB(79, 69, 74);
+G2L["652"]["Size"] = UDim2.new(0, 12, 0, 12);
+G2L["652"]["Position"] = UDim2.new(0, 2, 0.5, -6);
+G2L["652"]["Name"] = [[Knob]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Toggle_Rainbow Accent.Switch.Knob.UICorner
+G2L["653"] = Instance.new("UICorner", G2L["652"]);
+G2L["653"]["CornerRadius"] = UDim.new(0, 999);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Slider_Rainbow Speed
+G2L["654"] = Instance.new("Frame", G2L["5e0"]);
+G2L["654"]["Size"] = UDim2.new(1, 0, 0, 34);
+G2L["654"]["Name"] = [[Slider_Rainbow Speed]];
+G2L["654"]["LayoutOrder"] = 20;
+G2L["654"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Slider_Rainbow Speed.Title
+G2L["655"] = Instance.new("TextLabel", G2L["654"]);
+G2L["655"]["TextSize"] = 11;
+G2L["655"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["655"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
+G2L["655"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
+G2L["655"]["BackgroundTransparency"] = 1;
+G2L["655"]["Size"] = UDim2.new(1, -50, 0, 14);
+G2L["655"]["Text"] = [[Rainbow Speed]];
+G2L["655"]["Name"] = [[Title]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Slider_Rainbow Speed.ValueLabel
+G2L["656"] = Instance.new("TextLabel", G2L["654"]);
+G2L["656"]["TextSize"] = 10;
+G2L["656"]["TextXAlignment"] = Enum.TextXAlignment.Right;
+G2L["656"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["656"]["TextColor3"] = Color3.fromRGB(247, 93, 83);
+G2L["656"]["BackgroundTransparency"] = 1;
+G2L["656"]["Size"] = UDim2.new(0, 46, 0, 14);
+G2L["656"]["Text"] = [[]];
+G2L["656"]["Name"] = [[ValueLabel]];
+G2L["656"]["Position"] = UDim2.new(1, -46, 0, 0);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Slider_Rainbow Speed.Track
+G2L["657"] = Instance.new("Frame", G2L["654"]);
+G2L["657"]["BorderSizePixel"] = 0;
+G2L["657"]["BackgroundColor3"] = Color3.fromRGB(37, 29, 33);
+G2L["657"]["Size"] = UDim2.new(1, 0, 0, 6);
+G2L["657"]["Position"] = UDim2.new(0, 0, 0, 20);
+G2L["657"]["Name"] = [[Track]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Slider_Rainbow Speed.Track.UICorner
+G2L["658"] = Instance.new("UICorner", G2L["657"]);
+G2L["658"]["CornerRadius"] = UDim.new(0, 999);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Slider_Rainbow Speed.Track.Fill
+G2L["659"] = Instance.new("Frame", G2L["657"]);
+G2L["659"]["BorderSizePixel"] = 0;
+G2L["659"]["BackgroundColor3"] = Color3.fromRGB(247, 93, 83);
+G2L["659"]["Size"] = UDim2.new(0, 0, 1, 0);
+G2L["659"]["Name"] = [[Fill]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Slider_Rainbow Speed.Track.Fill.UICorner
+G2L["65a"] = Instance.new("UICorner", G2L["659"]);
+G2L["65a"]["CornerRadius"] = UDim.new(0, 999);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Slider_Rainbow Speed.Track.Knob
+G2L["65b"] = Instance.new("Frame", G2L["657"]);
+G2L["65b"]["BorderSizePixel"] = 0;
+G2L["65b"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["65b"]["AnchorPoint"] = Vector2.new(0.5, 0.5);
+G2L["65b"]["Size"] = UDim2.new(0, 14, 0, 14);
+G2L["65b"]["Position"] = UDim2.new(0, 0, 0.5, 0);
+G2L["65b"]["Name"] = [[Knob]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.InterfaceCard.Slider_Rainbow Speed.Track.Knob.UICorner
+G2L["65c"] = Instance.new("UICorner", G2L["65b"]);
+G2L["65c"]["CornerRadius"] = UDim.new(0, 999);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.ThemeCard
+G2L["65d"] = Instance.new("Frame", G2L["5de"]);
+G2L["65d"]["BorderSizePixel"] = 0;
+G2L["65d"]["BackgroundColor3"] = Color3.fromRGB(19, 14, 17);
+G2L["65d"]["AutomaticSize"] = Enum.AutomaticSize.Y;
+G2L["65d"]["Size"] = UDim2.new(1, 0, 0, 0);
+G2L["65d"]["Name"] = [[ThemeCard]];
+G2L["65d"]["LayoutOrder"] = 2;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.ThemeCard.UICorner
+G2L["65e"] = Instance.new("UICorner", G2L["65d"]);
+
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.ThemeCard.UIStroke
+G2L["65f"] = Instance.new("UIStroke", G2L["65d"]);
+G2L["65f"]["Thickness"] = 0.8;
+G2L["65f"]["Color"] = Color3.fromRGB(37, 25, 29);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.ThemeCard.UIPadding
+G2L["660"] = Instance.new("UIPadding", G2L["65d"]);
+G2L["660"]["PaddingTop"] = UDim.new(0, 11);
+G2L["660"]["PaddingRight"] = UDim.new(0, 12);
+G2L["660"]["PaddingLeft"] = UDim.new(0, 12);
+G2L["660"]["PaddingBottom"] = UDim.new(0, 13);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.ThemeCard.UIListLayout
+G2L["661"] = Instance.new("UIListLayout", G2L["65d"]);
+G2L["661"]["Padding"] = UDim.new(0, 10);
+G2L["661"]["SortOrder"] = Enum.SortOrder.LayoutOrder;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.ThemeCard.Header
+G2L["662"] = Instance.new("Frame", G2L["65d"]);
+G2L["662"]["Active"] = true;
+G2L["662"]["Size"] = UDim2.new(1, 0, 0, 18);
+G2L["662"]["Name"] = [[Header]];
+G2L["662"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.ThemeCard.Header.Title
+G2L["663"] = Instance.new("TextLabel", G2L["662"]);
+G2L["663"]["TextSize"] = 12;
+G2L["663"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["663"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["663"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
+G2L["663"]["BackgroundTransparency"] = 1;
+G2L["663"]["Size"] = UDim2.new(1, -20, 1, 0);
+G2L["663"]["Text"] = [[Theme]];
+G2L["663"]["Name"] = [[Title]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.ThemeCard.Header.Chevron
+G2L["664"] = Instance.new("TextLabel", G2L["662"]);
+G2L["664"]["TextSize"] = 14;
+G2L["664"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["664"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
+G2L["664"]["BackgroundTransparency"] = 1;
+G2L["664"]["Size"] = UDim2.new(0, 16, 0, 16);
+G2L["664"]["Text"] = [[▼]];
+G2L["664"]["Name"] = [[Chevron]];
+G2L["664"]["Position"] = UDim2.new(1, -22, 0.5, -8);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.ThemeCard.ColorRow
+G2L["665"] = Instance.new("Frame", G2L["65d"]);
+G2L["665"]["Size"] = UDim2.new(1, 0, 0, 24);
+G2L["665"]["Name"] = [[ColorRow]];
+G2L["665"]["LayoutOrder"] = 1;
+G2L["665"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.ThemeCard.ColorRow.UIListLayout
+G2L["666"] = Instance.new("UIListLayout", G2L["665"]);
+G2L["666"]["Padding"] = UDim.new(0, 6);
+G2L["666"]["VerticalAlignment"] = Enum.VerticalAlignment.Center;
+G2L["666"]["SortOrder"] = Enum.SortOrder.LayoutOrder;
+G2L["666"]["FillDirection"] = Enum.FillDirection.Horizontal;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.ThemeCard.ColorRow.Red
+G2L["667"] = Instance.new("TextButton", G2L["665"]);
+G2L["667"]["AutoButtonColor"] = false;
+G2L["667"]["BackgroundColor3"] = Color3.fromRGB(247, 93, 83);
+G2L["667"]["Size"] = UDim2.new(0, 22, 0, 22);
+G2L["667"]["LayoutOrder"] = 1;
+G2L["667"]["Text"] = [[]];
+G2L["667"]["Name"] = [[Red]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.ThemeCard.ColorRow.Red.UICorner
+G2L["668"] = Instance.new("UICorner", G2L["667"]);
+G2L["668"]["CornerRadius"] = UDim.new(0, 999);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.ThemeCard.ColorRow.Red.UIStroke
+G2L["669"] = Instance.new("UIStroke", G2L["667"]);
+G2L["669"]["Thickness"] = 1.5;
+G2L["669"]["Color"] = Color3.fromRGB(28, 43, 54);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.ThemeCard.ColorRow.Blue
+G2L["66a"] = Instance.new("TextButton", G2L["665"]);
+G2L["66a"]["AutoButtonColor"] = false;
+G2L["66a"]["BackgroundColor3"] = Color3.fromRGB(75, 145, 247);
+G2L["66a"]["Size"] = UDim2.new(0, 22, 0, 22);
+G2L["66a"]["LayoutOrder"] = 2;
+G2L["66a"]["Text"] = [[]];
+G2L["66a"]["Name"] = [[Blue]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.ThemeCard.ColorRow.Blue.UICorner
+G2L["66b"] = Instance.new("UICorner", G2L["66a"]);
+G2L["66b"]["CornerRadius"] = UDim.new(0, 999);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.ThemeCard.ColorRow.Blue.UIStroke
+G2L["66c"] = Instance.new("UIStroke", G2L["66a"]);
+G2L["66c"]["Thickness"] = 1.5;
+G2L["66c"]["Color"] = Color3.fromRGB(28, 43, 54);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.ThemeCard.ColorRow.Green
+G2L["66d"] = Instance.new("TextButton", G2L["665"]);
+G2L["66d"]["AutoButtonColor"] = false;
+G2L["66d"]["BackgroundColor3"] = Color3.fromRGB(83, 201, 111);
+G2L["66d"]["Size"] = UDim2.new(0, 22, 0, 22);
+G2L["66d"]["LayoutOrder"] = 3;
+G2L["66d"]["Text"] = [[]];
+G2L["66d"]["Name"] = [[Green]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.ThemeCard.ColorRow.Green.UICorner
+G2L["66e"] = Instance.new("UICorner", G2L["66d"]);
+G2L["66e"]["CornerRadius"] = UDim.new(0, 999);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.ThemeCard.ColorRow.Green.UIStroke
+G2L["66f"] = Instance.new("UIStroke", G2L["66d"]);
+G2L["66f"]["Thickness"] = 1.5;
+G2L["66f"]["Color"] = Color3.fromRGB(28, 43, 54);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.ThemeCard.ColorRow.Purple
+G2L["670"] = Instance.new("TextButton", G2L["665"]);
+G2L["670"]["AutoButtonColor"] = false;
+G2L["670"]["BackgroundColor3"] = Color3.fromRGB(161, 93, 247);
+G2L["670"]["Size"] = UDim2.new(0, 22, 0, 22);
+G2L["670"]["LayoutOrder"] = 4;
+G2L["670"]["Text"] = [[]];
+G2L["670"]["Name"] = [[Purple]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.ThemeCard.ColorRow.Purple.UICorner
+G2L["671"] = Instance.new("UICorner", G2L["670"]);
+G2L["671"]["CornerRadius"] = UDim.new(0, 999);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.ThemeCard.ColorRow.Purple.UIStroke
+G2L["672"] = Instance.new("UIStroke", G2L["670"]);
+G2L["672"]["Thickness"] = 1.5;
+G2L["672"]["Color"] = Color3.fromRGB(28, 43, 54);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.ThemeCard.ColorRow.Pink
+G2L["673"] = Instance.new("TextButton", G2L["665"]);
+G2L["673"]["AutoButtonColor"] = false;
+G2L["673"]["BackgroundColor3"] = Color3.fromRGB(247, 93, 181);
+G2L["673"]["Size"] = UDim2.new(0, 22, 0, 22);
+G2L["673"]["LayoutOrder"] = 5;
+G2L["673"]["Text"] = [[]];
+G2L["673"]["Name"] = [[Pink]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.ThemeCard.ColorRow.Pink.UICorner
+G2L["674"] = Instance.new("UICorner", G2L["673"]);
+G2L["674"]["CornerRadius"] = UDim.new(0, 999);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.ThemeCard.ColorRow.Pink.UIStroke
+G2L["675"] = Instance.new("UIStroke", G2L["673"]);
+G2L["675"]["Thickness"] = 1.5;
+G2L["675"]["Color"] = Color3.fromRGB(28, 43, 54);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.ThemeCard.ColorRow.Orange
+G2L["676"] = Instance.new("TextButton", G2L["665"]);
+G2L["676"]["AutoButtonColor"] = false;
+G2L["676"]["BackgroundColor3"] = Color3.fromRGB(247, 151, 61);
+G2L["676"]["Size"] = UDim2.new(0, 22, 0, 22);
+G2L["676"]["LayoutOrder"] = 6;
+G2L["676"]["Text"] = [[]];
+G2L["676"]["Name"] = [[Orange]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.ThemeCard.ColorRow.Orange.UICorner
+G2L["677"] = Instance.new("UICorner", G2L["676"]);
+G2L["677"]["CornerRadius"] = UDim.new(0, 999);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col1.ThemeCard.ColorRow.Orange.UIStroke
+G2L["678"] = Instance.new("UIStroke", G2L["676"]);
+G2L["678"]["Thickness"] = 1.5;
+G2L["678"]["Color"] = Color3.fromRGB(28, 43, 54);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2
+G2L["679"] = Instance.new("ScrollingFrame", G2L["5dd"]);
+G2L["679"]["CanvasSize"] = UDim2.new(0, 0, 0, 0);
+G2L["679"]["Name"] = [[Col2]];
+G2L["679"]["AutomaticCanvasSize"] = Enum.AutomaticSize.Y;
+G2L["679"]["Size"] = UDim2.new(0.485, 0, 1, 0);
+G2L["679"]["Position"] = UDim2.new(0.515, 0, 0, 0);
+G2L["679"]["ScrollBarThickness"] = 0;
+G2L["679"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.UIListLayout
+G2L["67a"] = Instance.new("UIListLayout", G2L["679"]);
+G2L["67a"]["Padding"] = UDim.new(0, 12);
+G2L["67a"]["SortOrder"] = Enum.SortOrder.LayoutOrder;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.ConfigCard
+G2L["67b"] = Instance.new("Frame", G2L["679"]);
+G2L["67b"]["BorderSizePixel"] = 0;
+G2L["67b"]["BackgroundColor3"] = Color3.fromRGB(19, 14, 17);
+G2L["67b"]["AutomaticSize"] = Enum.AutomaticSize.Y;
+G2L["67b"]["Size"] = UDim2.new(1, 0, 0, 0);
+G2L["67b"]["Name"] = [[ConfigCard]];
+G2L["67b"]["LayoutOrder"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.ConfigCard.UICorner
+G2L["67c"] = Instance.new("UICorner", G2L["67b"]);
+
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.ConfigCard.UIStroke
+G2L["67d"] = Instance.new("UIStroke", G2L["67b"]);
+G2L["67d"]["Thickness"] = 0.8;
+G2L["67d"]["Color"] = Color3.fromRGB(37, 25, 29);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.ConfigCard.UIPadding
+G2L["67e"] = Instance.new("UIPadding", G2L["67b"]);
+G2L["67e"]["PaddingTop"] = UDim.new(0, 11);
+G2L["67e"]["PaddingRight"] = UDim.new(0, 12);
+G2L["67e"]["PaddingLeft"] = UDim.new(0, 12);
+G2L["67e"]["PaddingBottom"] = UDim.new(0, 13);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.ConfigCard.UIListLayout
+G2L["67f"] = Instance.new("UIListLayout", G2L["67b"]);
+G2L["67f"]["Padding"] = UDim.new(0, 10);
+G2L["67f"]["SortOrder"] = Enum.SortOrder.LayoutOrder;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.ConfigCard.Header
+G2L["680"] = Instance.new("Frame", G2L["67b"]);
+G2L["680"]["Active"] = true;
+G2L["680"]["Size"] = UDim2.new(1, 0, 0, 18);
+G2L["680"]["Name"] = [[Header]];
+G2L["680"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.ConfigCard.Header.Title
+G2L["681"] = Instance.new("TextLabel", G2L["680"]);
+G2L["681"]["TextSize"] = 12;
+G2L["681"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["681"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["681"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
+G2L["681"]["BackgroundTransparency"] = 1;
+G2L["681"]["Size"] = UDim2.new(1, -20, 1, 0);
+G2L["681"]["Text"] = [[Config]];
+G2L["681"]["Name"] = [[Title]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.ConfigCard.Header.Chevron
+G2L["682"] = Instance.new("TextLabel", G2L["680"]);
+G2L["682"]["TextSize"] = 14;
+G2L["682"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["682"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
+G2L["682"]["BackgroundTransparency"] = 1;
+G2L["682"]["Size"] = UDim2.new(0, 16, 0, 16);
+G2L["682"]["Text"] = [[▼]];
+G2L["682"]["Name"] = [[Chevron]];
+G2L["682"]["Position"] = UDim2.new(1, -22, 0.5, -8);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.ConfigCard.Btn_Save Config
+G2L["683"] = Instance.new("TextButton", G2L["67b"]);
+G2L["683"]["AutoButtonColor"] = false;
+G2L["683"]["BackgroundTransparency"] = 1;
+G2L["683"]["Size"] = UDim2.new(1, 0, 0, 30);
+G2L["683"]["LayoutOrder"] = 1;
+G2L["683"]["Text"] = [[]];
+G2L["683"]["Name"] = [[Btn_Save Config]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.ConfigCard.Btn_Save Config.Title
+G2L["684"] = Instance.new("TextLabel", G2L["683"]);
+G2L["684"]["TextSize"] = 11;
+G2L["684"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["684"]["TextYAlignment"] = Enum.TextYAlignment.Top;
+G2L["684"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
+G2L["684"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
+G2L["684"]["BackgroundTransparency"] = 1;
+G2L["684"]["Size"] = UDim2.new(1, -90, 0, 14);
+G2L["684"]["Text"] = [[Save Config]];
+G2L["684"]["Name"] = [[Title]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.ConfigCard.Btn_Save Config.Desc
+G2L["685"] = Instance.new("TextLabel", G2L["683"]);
+G2L["685"]["TextSize"] = 9;
+G2L["685"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["685"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["685"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
+G2L["685"]["BackgroundTransparency"] = 1;
+G2L["685"]["Size"] = UDim2.new(1, -90, 0, 12);
+G2L["685"]["Text"] = [[Save current settings]];
+G2L["685"]["Name"] = [[Desc]];
+G2L["685"]["Position"] = UDim2.new(0, 0, 0, 15);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.ConfigCard.Btn_Load Config
+G2L["686"] = Instance.new("TextButton", G2L["67b"]);
+G2L["686"]["AutoButtonColor"] = false;
+G2L["686"]["BackgroundTransparency"] = 1;
+G2L["686"]["Size"] = UDim2.new(1, 0, 0, 30);
+G2L["686"]["LayoutOrder"] = 2;
+G2L["686"]["Text"] = [[]];
+G2L["686"]["Name"] = [[Btn_Load Config]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.ConfigCard.Btn_Load Config.Title
+G2L["687"] = Instance.new("TextLabel", G2L["686"]);
+G2L["687"]["TextSize"] = 11;
+G2L["687"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["687"]["TextYAlignment"] = Enum.TextYAlignment.Top;
+G2L["687"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
+G2L["687"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
+G2L["687"]["BackgroundTransparency"] = 1;
+G2L["687"]["Size"] = UDim2.new(1, -90, 0, 14);
+G2L["687"]["Text"] = [[Load Config]];
+G2L["687"]["Name"] = [[Title]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.ConfigCard.Btn_Load Config.Desc
+G2L["688"] = Instance.new("TextLabel", G2L["686"]);
+G2L["688"]["TextSize"] = 9;
+G2L["688"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["688"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["688"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
+G2L["688"]["BackgroundTransparency"] = 1;
+G2L["688"]["Size"] = UDim2.new(1, -90, 0, 12);
+G2L["688"]["Text"] = [[Apply saved settings]];
+G2L["688"]["Name"] = [[Desc]];
+G2L["688"]["Position"] = UDim2.new(0, 0, 0, 15);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.ConfigCard.Btn_Reset Config
+G2L["689"] = Instance.new("TextButton", G2L["67b"]);
+G2L["689"]["AutoButtonColor"] = false;
+G2L["689"]["BackgroundTransparency"] = 1;
+G2L["689"]["Size"] = UDim2.new(1, 0, 0, 30);
+G2L["689"]["LayoutOrder"] = 3;
+G2L["689"]["Text"] = [[]];
+G2L["689"]["Name"] = [[Btn_Reset Config]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.ConfigCard.Btn_Reset Config.Title
+G2L["68a"] = Instance.new("TextLabel", G2L["689"]);
+G2L["68a"]["TextSize"] = 11;
+G2L["68a"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["68a"]["TextYAlignment"] = Enum.TextYAlignment.Top;
+G2L["68a"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
+G2L["68a"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
+G2L["68a"]["BackgroundTransparency"] = 1;
+G2L["68a"]["Size"] = UDim2.new(1, -90, 0, 14);
+G2L["68a"]["Text"] = [[Reset Config]];
+G2L["68a"]["Name"] = [[Title]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.ConfigCard.Btn_Reset Config.Desc
+G2L["68b"] = Instance.new("TextLabel", G2L["689"]);
+G2L["68b"]["TextSize"] = 9;
+G2L["68b"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["68b"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["68b"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
+G2L["68b"]["BackgroundTransparency"] = 1;
+G2L["68b"]["Size"] = UDim2.new(1, -90, 0, 12);
+G2L["68b"]["Text"] = [[Clear saved config]];
+G2L["68b"]["Name"] = [[Desc]];
+G2L["68b"]["Position"] = UDim2.new(0, 0, 0, 15);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.ConfigCard.ConfigNameRow
+G2L["68c"] = Instance.new("Frame", G2L["67b"]);
+G2L["68c"]["Size"] = UDim2.new(1, 0, 0, 21);
+G2L["68c"]["Name"] = [[ConfigNameRow]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.ConfigCard.ConfigNameRow.Title
+G2L["68d"] = Instance.new("TextLabel", G2L["68c"]);
+G2L["68d"]["TextSize"] = 11;
+G2L["68d"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["68d"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["68d"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
+G2L["68d"]["BackgroundTransparency"] = 1;
+G2L["68d"]["Size"] = UDim2.new(0, 90, 1, 0);
+G2L["68d"]["Text"] = [[Config Name]];
+G2L["68d"]["Name"] = [[Title]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.ConfigCard.ConfigNameRow.NameInput
+G2L["68e"] = Instance.new("TextBox", G2L["68c"]);
+G2L["68e"]["Name"] = [[NameInput]];
+G2L["68e"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["68e"]["PlaceholderColor3"] = Color3.fromRGB(121, 111, 116);
+G2L["68e"]["BorderSizePixel"] = 0;
+G2L["68e"]["TextSize"] = 11;
+G2L["68e"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
+G2L["68e"]["BackgroundColor3"] = Color3.fromRGB(26, 19, 23);
+G2L["68e"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["68e"]["ClearTextOnFocus"] = false;
+G2L["68e"]["ClipsDescendants"] = true;
+G2L["68e"]["PlaceholderText"] = [[My config]];
+G2L["68e"]["Size"] = UDim2.new(0, 120, 0, 19);
+G2L["68e"]["Position"] = UDim2.new(1, -122, 0.5, -9);
+G2L["68e"]["Text"] = [[]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.ConfigCard.ConfigNameRow.NameInput.UICorner
+G2L["68f"] = Instance.new("UICorner", G2L["68e"]);
+G2L["68f"]["CornerRadius"] = UDim.new(0, 6);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.ConfigCard.ConfigNameRow.NameInput.UIPadding
+G2L["690"] = Instance.new("UIPadding", G2L["68e"]);
+G2L["690"]["PaddingLeft"] = UDim.new(0, 8);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.HUDCard
+G2L["691"] = Instance.new("Frame", G2L["679"]);
+G2L["691"]["BorderSizePixel"] = 0;
+G2L["691"]["BackgroundColor3"] = Color3.fromRGB(19, 14, 17);
+G2L["691"]["AutomaticSize"] = Enum.AutomaticSize.Y;
+G2L["691"]["Size"] = UDim2.new(1, 0, 0, 0);
+G2L["691"]["Name"] = [[HUDCard]];
+G2L["691"]["LayoutOrder"] = 2;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.HUDCard.UICorner
+G2L["692"] = Instance.new("UICorner", G2L["691"]);
+
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.HUDCard.UIStroke
+G2L["693"] = Instance.new("UIStroke", G2L["691"]);
+G2L["693"]["Thickness"] = 0.8;
+G2L["693"]["Color"] = Color3.fromRGB(37, 25, 29);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.HUDCard.UIPadding
+G2L["694"] = Instance.new("UIPadding", G2L["691"]);
+G2L["694"]["PaddingTop"] = UDim.new(0, 11);
+G2L["694"]["PaddingRight"] = UDim.new(0, 12);
+G2L["694"]["PaddingLeft"] = UDim.new(0, 12);
+G2L["694"]["PaddingBottom"] = UDim.new(0, 13);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.HUDCard.UIListLayout
+G2L["695"] = Instance.new("UIListLayout", G2L["691"]);
+G2L["695"]["Padding"] = UDim.new(0, 10);
+G2L["695"]["SortOrder"] = Enum.SortOrder.LayoutOrder;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.HUDCard.Header
+G2L["696"] = Instance.new("Frame", G2L["691"]);
+G2L["696"]["Active"] = true;
+G2L["696"]["Size"] = UDim2.new(1, 0, 0, 18);
+G2L["696"]["Name"] = [[Header]];
+G2L["696"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.HUDCard.Header.Title
+G2L["697"] = Instance.new("TextLabel", G2L["696"]);
+G2L["697"]["TextSize"] = 12;
+G2L["697"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["697"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["697"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
+G2L["697"]["BackgroundTransparency"] = 1;
+G2L["697"]["Size"] = UDim2.new(1, -20, 1, 0);
+G2L["697"]["Text"] = [[HUD]];
+G2L["697"]["Name"] = [[Title]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.HUDCard.Header.Chevron
+G2L["698"] = Instance.new("TextLabel", G2L["696"]);
+G2L["698"]["TextSize"] = 14;
+G2L["698"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["698"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
+G2L["698"]["BackgroundTransparency"] = 1;
+G2L["698"]["Size"] = UDim2.new(0, 16, 0, 16);
+G2L["698"]["Text"] = [[▼]];
+G2L["698"]["Name"] = [[Chevron]];
+G2L["698"]["Position"] = UDim2.new(1, -22, 0.5, -8);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.HUDCard.Toggle_HUD Visible
+G2L["699"] = Instance.new("Frame", G2L["691"]);
+G2L["699"]["Size"] = UDim2.new(1, 0, 0, 21);
+G2L["699"]["Name"] = [[Toggle_HUD Visible]];
+G2L["699"]["LayoutOrder"] = 1;
+G2L["699"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.HUDCard.Toggle_HUD Visible.AccentBar
+G2L["69a"] = Instance.new("Frame", G2L["699"]);
+G2L["69a"]["BorderSizePixel"] = 0;
+G2L["69a"]["BackgroundColor3"] = Color3.fromRGB(247, 93, 83);
+G2L["69a"]["Size"] = UDim2.new(0, 2, 1, -4);
+G2L["69a"]["Position"] = UDim2.new(0, -12, 0, 2);
+G2L["69a"]["Name"] = [[AccentBar]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.HUDCard.Toggle_HUD Visible.AccentBar.UICorner
+G2L["69b"] = Instance.new("UICorner", G2L["69a"]);
+G2L["69b"]["CornerRadius"] = UDim.new(0, 999);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.HUDCard.Toggle_HUD Visible.TextContainer
+G2L["69c"] = Instance.new("Frame", G2L["699"]);
+G2L["69c"]["Size"] = UDim2.new(1, -80, 1, 0);
+G2L["69c"]["Name"] = [[TextContainer]];
+G2L["69c"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.HUDCard.Toggle_HUD Visible.TextContainer.Title
+G2L["69d"] = Instance.new("TextLabel", G2L["69c"]);
+G2L["69d"]["TextSize"] = 11;
+G2L["69d"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["69d"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
+G2L["69d"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
+G2L["69d"]["BackgroundTransparency"] = 1;
+G2L["69d"]["Size"] = UDim2.new(1, 0, 1, 0);
+G2L["69d"]["Text"] = [[HUD Visible]];
+G2L["69d"]["Name"] = [[Title]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.HUDCard.Toggle_HUD Visible.KeyBadge
+G2L["69e"] = Instance.new("TextButton", G2L["699"]);
+G2L["69e"]["BorderSizePixel"] = 0;
+G2L["69e"]["AutoButtonColor"] = false;
+G2L["69e"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
+G2L["69e"]["BackgroundColor3"] = Color3.fromRGB(26, 19, 23);
+G2L["69e"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["69e"]["Size"] = UDim2.new(0, 24, 0, 14);
+G2L["69e"]["Text"] = [[]];
+G2L["69e"]["Name"] = [[KeyBadge]];
+G2L["69e"]["Position"] = UDim2.new(1, -92, 0.5, -7);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.HUDCard.Toggle_HUD Visible.KeyBadge.UICorner
+G2L["69f"] = Instance.new("UICorner", G2L["69e"]);
+G2L["69f"]["CornerRadius"] = UDim.new(0, 3);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.HUDCard.Toggle_HUD Visible.KeyBadge.UIStroke
+G2L["6a0"] = Instance.new("UIStroke", G2L["69e"]);
+G2L["6a0"]["Thickness"] = 0.8;
+G2L["6a0"]["Color"] = Color3.fromRGB(37, 25, 29);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.HUDCard.Toggle_HUD Visible.FavBtn
+G2L["6a1"] = Instance.new("TextButton", G2L["699"]);
+G2L["6a1"]["TextSize"] = 14;
+G2L["6a1"]["AutoButtonColor"] = false;
+G2L["6a1"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
+G2L["6a1"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["6a1"]["BackgroundTransparency"] = 1;
+G2L["6a1"]["Size"] = UDim2.new(0, 14, 0, 14);
+G2L["6a1"]["Text"] = [[☆]];
+G2L["6a1"]["Name"] = [[FavBtn]];
+G2L["6a1"]["Position"] = UDim2.new(1, -64, 0.5, -7);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.HUDCard.Toggle_HUD Visible.HelpBtn
+G2L["6a2"] = Instance.new("TextButton", G2L["699"]);
+G2L["6a2"]["TextSize"] = 11;
+G2L["6a2"]["AutoButtonColor"] = false;
+G2L["6a2"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
+G2L["6a2"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["6a2"]["BackgroundTransparency"] = 1;
+G2L["6a2"]["Size"] = UDim2.new(0, 14, 0, 14);
+G2L["6a2"]["Text"] = [[?]];
+G2L["6a2"]["Name"] = [[HelpBtn]];
+G2L["6a2"]["Position"] = UDim2.new(1, -46, 0.5, -7);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.HUDCard.Toggle_HUD Visible.Switch
+G2L["6a3"] = Instance.new("TextButton", G2L["699"]);
+G2L["6a3"]["BorderSizePixel"] = 0;
+G2L["6a3"]["AutoButtonColor"] = false;
+G2L["6a3"]["BackgroundColor3"] = Color3.fromRGB(247, 93, 83);
+G2L["6a3"]["Size"] = UDim2.new(0, 32, 0, 16);
+G2L["6a3"]["Text"] = [[]];
+G2L["6a3"]["Name"] = [[Switch]];
+G2L["6a3"]["Position"] = UDim2.new(1, -16, 0.5, -8);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.HUDCard.Toggle_HUD Visible.Switch.UICorner
+G2L["6a4"] = Instance.new("UICorner", G2L["6a3"]);
+G2L["6a4"]["CornerRadius"] = UDim.new(0, 999);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.HUDCard.Toggle_HUD Visible.Switch.Knob
+G2L["6a5"] = Instance.new("Frame", G2L["6a3"]);
+G2L["6a5"]["BorderSizePixel"] = 0;
+G2L["6a5"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["6a5"]["Size"] = UDim2.new(0, 12, 0, 12);
+G2L["6a5"]["Position"] = UDim2.new(1, -14, 0.5, -6);
+G2L["6a5"]["Name"] = [[Knob]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.HUDCard.Toggle_HUD Visible.Switch.Knob.UICorner
+G2L["6a6"] = Instance.new("UICorner", G2L["6a5"]);
+G2L["6a6"]["CornerRadius"] = UDim.new(0, 999);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.HUDCard.Toggle_Watermark
+G2L["6a7"] = Instance.new("Frame", G2L["691"]);
+G2L["6a7"]["Size"] = UDim2.new(1, 0, 0, 21);
+G2L["6a7"]["Name"] = [[Toggle_Watermark]];
+G2L["6a7"]["LayoutOrder"] = 2;
+G2L["6a7"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.HUDCard.Toggle_Watermark.AccentBar
+G2L["6a8"] = Instance.new("Frame", G2L["6a7"]);
+G2L["6a8"]["BorderSizePixel"] = 0;
+G2L["6a8"]["BackgroundColor3"] = Color3.fromRGB(247, 93, 83);
+G2L["6a8"]["Size"] = UDim2.new(0, 2, 1, -4);
+G2L["6a8"]["Position"] = UDim2.new(0, -12, 0, 2);
+G2L["6a8"]["Name"] = [[AccentBar]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.HUDCard.Toggle_Watermark.AccentBar.UICorner
+G2L["6a9"] = Instance.new("UICorner", G2L["6a8"]);
+G2L["6a9"]["CornerRadius"] = UDim.new(0, 999);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.HUDCard.Toggle_Watermark.TextContainer
+G2L["6aa"] = Instance.new("Frame", G2L["6a7"]);
+G2L["6aa"]["Size"] = UDim2.new(1, -80, 1, 0);
+G2L["6aa"]["Name"] = [[TextContainer]];
+G2L["6aa"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.HUDCard.Toggle_Watermark.TextContainer.Title
+G2L["6ab"] = Instance.new("TextLabel", G2L["6aa"]);
+G2L["6ab"]["TextSize"] = 11;
+G2L["6ab"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["6ab"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
+G2L["6ab"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
+G2L["6ab"]["BackgroundTransparency"] = 1;
+G2L["6ab"]["Size"] = UDim2.new(1, 0, 1, 0);
+G2L["6ab"]["Text"] = [[Watermark]];
+G2L["6ab"]["Name"] = [[Title]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.HUDCard.Toggle_Watermark.KeyBadge
+G2L["6ac"] = Instance.new("TextButton", G2L["6a7"]);
+G2L["6ac"]["BorderSizePixel"] = 0;
+G2L["6ac"]["AutoButtonColor"] = false;
+G2L["6ac"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
+G2L["6ac"]["BackgroundColor3"] = Color3.fromRGB(26, 19, 23);
+G2L["6ac"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["6ac"]["Size"] = UDim2.new(0, 24, 0, 14);
+G2L["6ac"]["Text"] = [[]];
+G2L["6ac"]["Name"] = [[KeyBadge]];
+G2L["6ac"]["Position"] = UDim2.new(1, -92, 0.5, -7);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.HUDCard.Toggle_Watermark.KeyBadge.UICorner
+G2L["6ad"] = Instance.new("UICorner", G2L["6ac"]);
+G2L["6ad"]["CornerRadius"] = UDim.new(0, 3);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.HUDCard.Toggle_Watermark.KeyBadge.UIStroke
+G2L["6ae"] = Instance.new("UIStroke", G2L["6ac"]);
+G2L["6ae"]["Thickness"] = 0.8;
+G2L["6ae"]["Color"] = Color3.fromRGB(37, 25, 29);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.HUDCard.Toggle_Watermark.FavBtn
+G2L["6af"] = Instance.new("TextButton", G2L["6a7"]);
+G2L["6af"]["TextSize"] = 14;
+G2L["6af"]["AutoButtonColor"] = false;
+G2L["6af"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
+G2L["6af"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["6af"]["BackgroundTransparency"] = 1;
+G2L["6af"]["Size"] = UDim2.new(0, 14, 0, 14);
+G2L["6af"]["Text"] = [[☆]];
+G2L["6af"]["Name"] = [[FavBtn]];
+G2L["6af"]["Position"] = UDim2.new(1, -64, 0.5, -7);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.HUDCard.Toggle_Watermark.HelpBtn
+G2L["6b0"] = Instance.new("TextButton", G2L["6a7"]);
+G2L["6b0"]["TextSize"] = 11;
+G2L["6b0"]["AutoButtonColor"] = false;
+G2L["6b0"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
+G2L["6b0"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["6b0"]["BackgroundTransparency"] = 1;
+G2L["6b0"]["Size"] = UDim2.new(0, 14, 0, 14);
+G2L["6b0"]["Text"] = [[?]];
+G2L["6b0"]["Name"] = [[HelpBtn]];
+G2L["6b0"]["Position"] = UDim2.new(1, -46, 0.5, -7);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.HUDCard.Toggle_Watermark.Switch
+G2L["6b1"] = Instance.new("TextButton", G2L["6a7"]);
+G2L["6b1"]["BorderSizePixel"] = 0;
+G2L["6b1"]["AutoButtonColor"] = false;
+G2L["6b1"]["BackgroundColor3"] = Color3.fromRGB(247, 93, 83);
+G2L["6b1"]["Size"] = UDim2.new(0, 32, 0, 16);
+G2L["6b1"]["Text"] = [[]];
+G2L["6b1"]["Name"] = [[Switch]];
+G2L["6b1"]["Position"] = UDim2.new(1, -16, 0.5, -8);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.HUDCard.Toggle_Watermark.Switch.UICorner
+G2L["6b2"] = Instance.new("UICorner", G2L["6b1"]);
+G2L["6b2"]["CornerRadius"] = UDim.new(0, 999);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.HUDCard.Toggle_Watermark.Switch.Knob
+G2L["6b3"] = Instance.new("Frame", G2L["6b1"]);
+G2L["6b3"]["BorderSizePixel"] = 0;
+G2L["6b3"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["6b3"]["Size"] = UDim2.new(0, 12, 0, 12);
+G2L["6b3"]["Position"] = UDim2.new(1, -14, 0.5, -6);
+G2L["6b3"]["Name"] = [[Knob]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.HUDCard.Toggle_Watermark.Switch.Knob.UICorner
+G2L["6b4"] = Instance.new("UICorner", G2L["6b3"]);
+G2L["6b4"]["CornerRadius"] = UDim.new(0, 999);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.MiscCard
+G2L["6b5"] = Instance.new("Frame", G2L["679"]);
+G2L["6b5"]["BorderSizePixel"] = 0;
+G2L["6b5"]["BackgroundColor3"] = Color3.fromRGB(19, 14, 17);
+G2L["6b5"]["AutomaticSize"] = Enum.AutomaticSize.Y;
+G2L["6b5"]["Size"] = UDim2.new(1, 0, 0, 0);
+G2L["6b5"]["Name"] = [[MiscCard]];
+G2L["6b5"]["LayoutOrder"] = 3;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.MiscCard.UICorner
+G2L["6b6"] = Instance.new("UICorner", G2L["6b5"]);
+
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.MiscCard.UIStroke
+G2L["6b7"] = Instance.new("UIStroke", G2L["6b5"]);
+G2L["6b7"]["Thickness"] = 0.8;
+G2L["6b7"]["Color"] = Color3.fromRGB(37, 25, 29);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.MiscCard.UIPadding
+G2L["6b8"] = Instance.new("UIPadding", G2L["6b5"]);
+G2L["6b8"]["PaddingTop"] = UDim.new(0, 11);
+G2L["6b8"]["PaddingRight"] = UDim.new(0, 12);
+G2L["6b8"]["PaddingLeft"] = UDim.new(0, 12);
+G2L["6b8"]["PaddingBottom"] = UDim.new(0, 13);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.MiscCard.UIListLayout
+G2L["6b9"] = Instance.new("UIListLayout", G2L["6b5"]);
+G2L["6b9"]["Padding"] = UDim.new(0, 10);
+G2L["6b9"]["SortOrder"] = Enum.SortOrder.LayoutOrder;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.MiscCard.Header
+G2L["6ba"] = Instance.new("Frame", G2L["6b5"]);
+G2L["6ba"]["Active"] = true;
+G2L["6ba"]["Size"] = UDim2.new(1, 0, 0, 18);
+G2L["6ba"]["Name"] = [[Header]];
+G2L["6ba"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.MiscCard.Header.Title
+G2L["6bb"] = Instance.new("TextLabel", G2L["6ba"]);
+G2L["6bb"]["TextSize"] = 12;
+G2L["6bb"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["6bb"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["6bb"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
+G2L["6bb"]["BackgroundTransparency"] = 1;
+G2L["6bb"]["Size"] = UDim2.new(1, -20, 1, 0);
+G2L["6bb"]["Text"] = [[Misc]];
+G2L["6bb"]["Name"] = [[Title]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.MiscCard.Header.Chevron
+G2L["6bc"] = Instance.new("TextLabel", G2L["6ba"]);
+G2L["6bc"]["TextSize"] = 14;
+G2L["6bc"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["6bc"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
+G2L["6bc"]["BackgroundTransparency"] = 1;
+G2L["6bc"]["Size"] = UDim2.new(0, 16, 0, 16);
+G2L["6bc"]["Text"] = [[▼]];
+G2L["6bc"]["Name"] = [[Chevron]];
+G2L["6bc"]["Position"] = UDim2.new(1, -22, 0.5, -8);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.MiscCard.Btn_Test Notification
+G2L["6bd"] = Instance.new("TextButton", G2L["6b5"]);
+G2L["6bd"]["AutoButtonColor"] = false;
+G2L["6bd"]["BackgroundTransparency"] = 1;
+G2L["6bd"]["Size"] = UDim2.new(1, 0, 0, 30);
+G2L["6bd"]["LayoutOrder"] = 1;
+G2L["6bd"]["Text"] = [[]];
+G2L["6bd"]["Name"] = [[Btn_Test Notification]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.MiscCard.Btn_Test Notification.Title
+G2L["6be"] = Instance.new("TextLabel", G2L["6bd"]);
+G2L["6be"]["TextSize"] = 11;
+G2L["6be"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["6be"]["TextYAlignment"] = Enum.TextYAlignment.Top;
+G2L["6be"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
+G2L["6be"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
+G2L["6be"]["BackgroundTransparency"] = 1;
+G2L["6be"]["Size"] = UDim2.new(1, -90, 0, 14);
+G2L["6be"]["Text"] = [[Test Notification]];
+G2L["6be"]["Name"] = [[Title]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.MiscCard.Btn_Test Notification.Desc
+G2L["6bf"] = Instance.new("TextLabel", G2L["6bd"]);
+G2L["6bf"]["TextSize"] = 9;
+G2L["6bf"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["6bf"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["6bf"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
+G2L["6bf"]["BackgroundTransparency"] = 1;
+G2L["6bf"]["Size"] = UDim2.new(1, -90, 0, 12);
+G2L["6bf"]["Text"] = [[Show a sample notification]];
+G2L["6bf"]["Name"] = [[Desc]];
+G2L["6bf"]["Position"] = UDim2.new(0, 0, 0, 15);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.MiscCard.Btn_Unload UI
+G2L["6c0"] = Instance.new("TextButton", G2L["6b5"]);
+G2L["6c0"]["AutoButtonColor"] = false;
+G2L["6c0"]["BackgroundTransparency"] = 1;
+G2L["6c0"]["Size"] = UDim2.new(1, 0, 0, 30);
+G2L["6c0"]["LayoutOrder"] = 2;
+G2L["6c0"]["Text"] = [[]];
+G2L["6c0"]["Name"] = [[Btn_Unload UI]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.MiscCard.Btn_Unload UI.Title
+G2L["6c1"] = Instance.new("TextLabel", G2L["6c0"]);
+G2L["6c1"]["TextSize"] = 11;
+G2L["6c1"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["6c1"]["TextYAlignment"] = Enum.TextYAlignment.Top;
+G2L["6c1"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
+G2L["6c1"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
+G2L["6c1"]["BackgroundTransparency"] = 1;
+G2L["6c1"]["Size"] = UDim2.new(1, -90, 0, 14);
+G2L["6c1"]["Text"] = [[Unload UI]];
+G2L["6c1"]["Name"] = [[Title]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.MiscCard.Btn_Unload UI.Desc
+G2L["6c2"] = Instance.new("TextLabel", G2L["6c0"]);
+G2L["6c2"]["TextSize"] = 9;
+G2L["6c2"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["6c2"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["6c2"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
+G2L["6c2"]["BackgroundTransparency"] = 1;
+G2L["6c2"]["Size"] = UDim2.new(1, -90, 0, 12);
+G2L["6c2"]["Text"] = [[Removes the GUI completely]];
+G2L["6c2"]["Name"] = [[Desc]];
+G2L["6c2"]["Position"] = UDim2.new(0, 0, 0, 15);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.MiscCard.Info_Version
+G2L["6c3"] = Instance.new("Frame", G2L["6b5"]);
+G2L["6c3"]["Size"] = UDim2.new(1, 0, 0, 16);
+G2L["6c3"]["Name"] = [[Info_Version]];
+G2L["6c3"]["LayoutOrder"] = 3;
+G2L["6c3"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.MiscCard.Info_Version.Label
+G2L["6c4"] = Instance.new("TextLabel", G2L["6c3"]);
+G2L["6c4"]["TextSize"] = 10;
+G2L["6c4"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["6c4"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
+G2L["6c4"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
+G2L["6c4"]["BackgroundTransparency"] = 1;
+G2L["6c4"]["Size"] = UDim2.new(0.5, 0, 1, 0);
+G2L["6c4"]["Text"] = [[Version]];
+G2L["6c4"]["Name"] = [[Label]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.MiscCard.Info_Version.Value
+G2L["6c5"] = Instance.new("TextLabel", G2L["6c3"]);
+G2L["6c5"]["TextTruncate"] = Enum.TextTruncate.AtEnd;
+G2L["6c5"]["TextSize"] = 10;
+G2L["6c5"]["TextXAlignment"] = Enum.TextXAlignment.Right;
+G2L["6c5"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["6c5"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
+G2L["6c5"]["BackgroundTransparency"] = 1;
+G2L["6c5"]["Size"] = UDim2.new(0.5, 0, 1, 0);
+G2L["6c5"]["Text"] = [[nursultan v1.8]];
+G2L["6c5"]["Name"] = [[Value]];
+G2L["6c5"]["Position"] = UDim2.new(0.5, 0, 0, 0);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.MiscCard.Info_Build
+G2L["6c6"] = Instance.new("Frame", G2L["6b5"]);
+G2L["6c6"]["Size"] = UDim2.new(1, 0, 0, 16);
+G2L["6c6"]["Name"] = [[Info_Build]];
+G2L["6c6"]["LayoutOrder"] = 4;
+G2L["6c6"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.MiscCard.Info_Build.Label
+G2L["6c7"] = Instance.new("TextLabel", G2L["6c6"]);
+G2L["6c7"]["TextSize"] = 10;
+G2L["6c7"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["6c7"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
+G2L["6c7"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
+G2L["6c7"]["BackgroundTransparency"] = 1;
+G2L["6c7"]["Size"] = UDim2.new(0.5, 0, 1, 0);
+G2L["6c7"]["Text"] = [[Build]];
+G2L["6c7"]["Name"] = [[Label]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.SettingsPage.Col2.MiscCard.Info_Build.Value
+G2L["6c8"] = Instance.new("TextLabel", G2L["6c6"]);
+G2L["6c8"]["TextTruncate"] = Enum.TextTruncate.AtEnd;
+G2L["6c8"]["TextSize"] = 10;
+G2L["6c8"]["TextXAlignment"] = Enum.TextXAlignment.Right;
+G2L["6c8"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["6c8"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
+G2L["6c8"]["BackgroundTransparency"] = 1;
+G2L["6c8"]["Size"] = UDim2.new(0.5, 0, 1, 0);
+G2L["6c8"]["Text"] = [[stable]];
+G2L["6c8"]["Name"] = [[Value]];
+G2L["6c8"]["Position"] = UDim2.new(0.5, 0, 0, 0);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PresetsPage
+G2L["6c9"] = Instance.new("Frame", G2L["9d"]);
+G2L["6c9"]["Visible"] = false;
+G2L["6c9"]["Size"] = UDim2.new(1, 0, 1, 0);
+G2L["6c9"]["Name"] = [[PresetsPage]];
+G2L["6c9"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PresetsPage.Col1
+G2L["6ca"] = Instance.new("ScrollingFrame", G2L["6c9"]);
+G2L["6ca"]["BorderSizePixel"] = 0;
+G2L["6ca"]["CanvasSize"] = UDim2.new(0, 0, 0, 0);
+G2L["6ca"]["Name"] = [[Col1]];
+G2L["6ca"]["AutomaticCanvasSize"] = Enum.AutomaticSize.Y;
+G2L["6ca"]["Size"] = UDim2.new(0.485, 0, 1, 0);
+G2L["6ca"]["ScrollBarThickness"] = 0;
+G2L["6ca"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PresetsPage.Col1.UIListLayout
+G2L["6cb"] = Instance.new("UIListLayout", G2L["6ca"]);
+G2L["6cb"]["Padding"] = UDim.new(0, 12);
+G2L["6cb"]["SortOrder"] = Enum.SortOrder.LayoutOrder;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PresetsPage.Col1.PresetsCard
+G2L["6cc"] = Instance.new("Frame", G2L["6ca"]);
+G2L["6cc"]["BorderSizePixel"] = 0;
+G2L["6cc"]["BackgroundColor3"] = Color3.fromRGB(19, 14, 17);
+G2L["6cc"]["AutomaticSize"] = Enum.AutomaticSize.Y;
+G2L["6cc"]["Size"] = UDim2.new(1, 0, 0, 0);
+G2L["6cc"]["Name"] = [[PresetsCard]];
+G2L["6cc"]["LayoutOrder"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PresetsPage.Col1.PresetsCard.UICorner
+G2L["6cd"] = Instance.new("UICorner", G2L["6cc"]);
+
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PresetsPage.Col1.PresetsCard.UIStroke
+G2L["6ce"] = Instance.new("UIStroke", G2L["6cc"]);
+G2L["6ce"]["Thickness"] = 0.8;
+G2L["6ce"]["Color"] = Color3.fromRGB(37, 25, 29);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PresetsPage.Col1.PresetsCard.UIPadding
+G2L["6cf"] = Instance.new("UIPadding", G2L["6cc"]);
+G2L["6cf"]["PaddingTop"] = UDim.new(0, 11);
+G2L["6cf"]["PaddingRight"] = UDim.new(0, 12);
+G2L["6cf"]["PaddingLeft"] = UDim.new(0, 12);
+G2L["6cf"]["PaddingBottom"] = UDim.new(0, 13);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PresetsPage.Col1.PresetsCard.UIListLayout
+G2L["6d0"] = Instance.new("UIListLayout", G2L["6cc"]);
+G2L["6d0"]["Padding"] = UDim.new(0, 10);
+G2L["6d0"]["SortOrder"] = Enum.SortOrder.LayoutOrder;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PresetsPage.Col1.PresetsCard.Header
+G2L["6d1"] = Instance.new("Frame", G2L["6cc"]);
+G2L["6d1"]["Active"] = true;
+G2L["6d1"]["Size"] = UDim2.new(1, 0, 0, 18);
+G2L["6d1"]["Name"] = [[Header]];
+G2L["6d1"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PresetsPage.Col1.PresetsCard.Header.Title
+G2L["6d2"] = Instance.new("TextLabel", G2L["6d1"]);
+G2L["6d2"]["TextSize"] = 12;
+G2L["6d2"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["6d2"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["6d2"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
+G2L["6d2"]["BackgroundTransparency"] = 1;
+G2L["6d2"]["Size"] = UDim2.new(1, -20, 1, 0);
+G2L["6d2"]["Text"] = [[Presets]];
+G2L["6d2"]["Name"] = [[Title]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PresetsPage.Col1.PresetsCard.Header.Chevron
+G2L["6d3"] = Instance.new("TextLabel", G2L["6d1"]);
+G2L["6d3"]["TextSize"] = 14;
+G2L["6d3"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["6d3"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
+G2L["6d3"]["BackgroundTransparency"] = 1;
+G2L["6d3"]["Size"] = UDim2.new(0, 16, 0, 16);
+G2L["6d3"]["Text"] = [[▼]];
+G2L["6d3"]["Name"] = [[Chevron]];
+G2L["6d3"]["Position"] = UDim2.new(1, -22, 0.5, -8);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PresetsPage.Col1.PresetsCard.Note
+G2L["6d4"] = Instance.new("TextLabel", G2L["6cc"]);
+G2L["6d4"]["TextSize"] = 10;
+G2L["6d4"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["6d4"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
+G2L["6d4"]["BackgroundTransparency"] = 1;
+G2L["6d4"]["Size"] = UDim2.new(1, 0, 0, 16);
+G2L["6d4"]["Text"] = [[Coming soon]];
+G2L["6d4"]["LayoutOrder"] = 1;
+G2L["6d4"]["Name"] = [[Note]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PresetsPage.Col2
+G2L["6d5"] = Instance.new("ScrollingFrame", G2L["6c9"]);
+G2L["6d5"]["BorderSizePixel"] = 0;
+G2L["6d5"]["CanvasSize"] = UDim2.new(0, 0, 0, 0);
+G2L["6d5"]["Name"] = [[Col2]];
+G2L["6d5"]["AutomaticCanvasSize"] = Enum.AutomaticSize.Y;
+G2L["6d5"]["Size"] = UDim2.new(0.485, 0, 1, 0);
+G2L["6d5"]["Position"] = UDim2.new(0.515, 0, 0, 0);
+G2L["6d5"]["ScrollBarThickness"] = 0;
+G2L["6d5"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.PresetsPage.Col2.UIListLayout
+G2L["6d6"] = Instance.new("UIListLayout", G2L["6d5"]);
+G2L["6d6"]["Padding"] = UDim.new(0, 12);
+G2L["6d6"]["SortOrder"] = Enum.SortOrder.LayoutOrder;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AutoBuyPage
+G2L["6d7"] = Instance.new("Frame", G2L["9d"]);
+G2L["6d7"]["Visible"] = false;
+G2L["6d7"]["Size"] = UDim2.new(1, 0, 1, 0);
+G2L["6d7"]["Name"] = [[AutoBuyPage]];
+G2L["6d7"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AutoBuyPage.Col1
+G2L["6d8"] = Instance.new("ScrollingFrame", G2L["6d7"]);
+G2L["6d8"]["BorderSizePixel"] = 0;
+G2L["6d8"]["CanvasSize"] = UDim2.new(0, 0, 0, 0);
+G2L["6d8"]["Name"] = [[Col1]];
+G2L["6d8"]["AutomaticCanvasSize"] = Enum.AutomaticSize.Y;
+G2L["6d8"]["Size"] = UDim2.new(0.485, 0, 1, 0);
+G2L["6d8"]["ScrollBarThickness"] = 0;
+G2L["6d8"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AutoBuyPage.Col1.UIListLayout
+G2L["6d9"] = Instance.new("UIListLayout", G2L["6d8"]);
+G2L["6d9"]["Padding"] = UDim.new(0, 12);
+G2L["6d9"]["SortOrder"] = Enum.SortOrder.LayoutOrder;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AutoBuyPage.Col1.Auto BuyCard
+G2L["6da"] = Instance.new("Frame", G2L["6d8"]);
+G2L["6da"]["BorderSizePixel"] = 0;
+G2L["6da"]["BackgroundColor3"] = Color3.fromRGB(19, 14, 17);
+G2L["6da"]["AutomaticSize"] = Enum.AutomaticSize.Y;
+G2L["6da"]["Size"] = UDim2.new(1, 0, 0, 0);
+G2L["6da"]["Name"] = [[Auto BuyCard]];
+G2L["6da"]["LayoutOrder"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AutoBuyPage.Col1.Auto BuyCard.UICorner
+G2L["6db"] = Instance.new("UICorner", G2L["6da"]);
+
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AutoBuyPage.Col1.Auto BuyCard.UIStroke
+G2L["6dc"] = Instance.new("UIStroke", G2L["6da"]);
+G2L["6dc"]["Thickness"] = 0.8;
+G2L["6dc"]["Color"] = Color3.fromRGB(37, 25, 29);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AutoBuyPage.Col1.Auto BuyCard.UIPadding
+G2L["6dd"] = Instance.new("UIPadding", G2L["6da"]);
+G2L["6dd"]["PaddingTop"] = UDim.new(0, 11);
+G2L["6dd"]["PaddingRight"] = UDim.new(0, 12);
+G2L["6dd"]["PaddingLeft"] = UDim.new(0, 12);
+G2L["6dd"]["PaddingBottom"] = UDim.new(0, 13);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AutoBuyPage.Col1.Auto BuyCard.UIListLayout
+G2L["6de"] = Instance.new("UIListLayout", G2L["6da"]);
+G2L["6de"]["Padding"] = UDim.new(0, 10);
+G2L["6de"]["SortOrder"] = Enum.SortOrder.LayoutOrder;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AutoBuyPage.Col1.Auto BuyCard.Header
+G2L["6df"] = Instance.new("Frame", G2L["6da"]);
+G2L["6df"]["Active"] = true;
+G2L["6df"]["Size"] = UDim2.new(1, 0, 0, 18);
+G2L["6df"]["Name"] = [[Header]];
+G2L["6df"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AutoBuyPage.Col1.Auto BuyCard.Header.Title
+G2L["6e0"] = Instance.new("TextLabel", G2L["6df"]);
+G2L["6e0"]["TextSize"] = 12;
+G2L["6e0"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["6e0"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["6e0"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
+G2L["6e0"]["BackgroundTransparency"] = 1;
+G2L["6e0"]["Size"] = UDim2.new(1, -20, 1, 0);
+G2L["6e0"]["Text"] = [[Auto Buy]];
+G2L["6e0"]["Name"] = [[Title]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AutoBuyPage.Col1.Auto BuyCard.Header.Chevron
+G2L["6e1"] = Instance.new("TextLabel", G2L["6df"]);
+G2L["6e1"]["TextSize"] = 14;
+G2L["6e1"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["6e1"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
+G2L["6e1"]["BackgroundTransparency"] = 1;
+G2L["6e1"]["Size"] = UDim2.new(0, 16, 0, 16);
+G2L["6e1"]["Text"] = [[▼]];
+G2L["6e1"]["Name"] = [[Chevron]];
+G2L["6e1"]["Position"] = UDim2.new(1, -22, 0.5, -8);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AutoBuyPage.Col1.Auto BuyCard.Note
+G2L["6e2"] = Instance.new("TextLabel", G2L["6da"]);
+G2L["6e2"]["TextSize"] = 10;
+G2L["6e2"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["6e2"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
+G2L["6e2"]["BackgroundTransparency"] = 1;
+G2L["6e2"]["Size"] = UDim2.new(1, 0, 0, 16);
+G2L["6e2"]["Text"] = [[Coming soon]];
+G2L["6e2"]["LayoutOrder"] = 1;
+G2L["6e2"]["Name"] = [[Note]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AutoBuyPage.Col2
+G2L["6e3"] = Instance.new("ScrollingFrame", G2L["6d7"]);
+G2L["6e3"]["BorderSizePixel"] = 0;
+G2L["6e3"]["CanvasSize"] = UDim2.new(0, 0, 0, 0);
+G2L["6e3"]["Name"] = [[Col2]];
+G2L["6e3"]["AutomaticCanvasSize"] = Enum.AutomaticSize.Y;
+G2L["6e3"]["Size"] = UDim2.new(0.485, 0, 1, 0);
+G2L["6e3"]["Position"] = UDim2.new(0.515, 0, 0, 0);
+G2L["6e3"]["ScrollBarThickness"] = 0;
+G2L["6e3"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.ContentArea.AutoBuyPage.Col2.UIListLayout
+G2L["6e4"] = Instance.new("UIListLayout", G2L["6e3"]);
+G2L["6e4"]["Padding"] = UDim.new(0, 12);
+G2L["6e4"]["SortOrder"] = Enum.SortOrder.LayoutOrder;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.Footer
+G2L["6e5"] = Instance.new("Frame", G2L["59"]);
+G2L["6e5"]["Size"] = UDim2.new(0, 170, 0, 34);
+G2L["6e5"]["Position"] = UDim2.new(0, 16, 1, -46);
+G2L["6e5"]["Name"] = [[Footer]];
+G2L["6e5"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.Footer.AvatarHolder
+G2L["6e6"] = Instance.new("Frame", G2L["6e5"]);
+G2L["6e6"]["BorderSizePixel"] = 0;
+G2L["6e6"]["BackgroundColor3"] = Color3.fromRGB(17, 13, 15);
+G2L["6e6"]["Size"] = UDim2.new(0, 26, 0, 26);
+G2L["6e6"]["Position"] = UDim2.new(0, 0, 0.5, -13);
+G2L["6e6"]["Name"] = [[AvatarHolder]];
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.Footer.AvatarHolder.UICorner
+G2L["6e7"] = Instance.new("UICorner", G2L["6e6"]);
+G2L["6e7"]["CornerRadius"] = UDim.new(0, 999);
+
+
 -- StarterGui.PastaCompleteUI.MainFrame.Footer.AvatarHolder.UIStroke
-G2L["4b5"] = Instance.new("UIStroke", G2L["4b3"]);
-G2L["4b5"]["Color"] = Color3.fromRGB(37, 25, 29);
+G2L["6e8"] = Instance.new("UIStroke", G2L["6e6"]);
+G2L["6e8"]["Color"] = Color3.fromRGB(37, 25, 29);
 
 
 -- StarterGui.PastaCompleteUI.MainFrame.Footer.AvatarHolder.Avatar
-G2L["4b6"] = Instance.new("ImageLabel", G2L["4b3"]);
-G2L["4b6"]["ScaleType"] = Enum.ScaleType.Crop;
-G2L["4b6"]["Size"] = UDim2.new(1, -2, 1, -2);
-G2L["4b6"]["BackgroundTransparency"] = 1;
-G2L["4b6"]["Name"] = [[Avatar]];
-G2L["4b6"]["Position"] = UDim2.new(0, 1, 0, 1);
+G2L["6e9"] = Instance.new("ImageLabel", G2L["6e6"]);
+G2L["6e9"]["ScaleType"] = Enum.ScaleType.Crop;
+G2L["6e9"]["Size"] = UDim2.new(1, -2, 1, -2);
+G2L["6e9"]["BackgroundTransparency"] = 1;
+G2L["6e9"]["Name"] = [[Avatar]];
+G2L["6e9"]["Position"] = UDim2.new(0, 1, 0, 1);
 
 
 -- StarterGui.PastaCompleteUI.MainFrame.Footer.AvatarHolder.Avatar.UICorner
-G2L["4b7"] = Instance.new("UICorner", G2L["4b6"]);
-G2L["4b7"]["CornerRadius"] = UDim.new(0, 999);
+G2L["6ea"] = Instance.new("UICorner", G2L["6e9"]);
+G2L["6ea"]["CornerRadius"] = UDim.new(0, 999);
 
 
 -- StarterGui.PastaCompleteUI.MainFrame.Footer.UserLabel
-G2L["4b8"] = Instance.new("TextLabel", G2L["4b2"]);
-G2L["4b8"]["TextSize"] = 10;
-G2L["4b8"]["TextXAlignment"] = Enum.TextXAlignment.Left;
-G2L["4b8"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["4b8"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
-G2L["4b8"]["BackgroundTransparency"] = 1;
-G2L["4b8"]["Size"] = UDim2.new(1, -34, 0, 14);
-G2L["4b8"]["Text"] = [[user]];
-G2L["4b8"]["Name"] = [[UserLabel]];
-G2L["4b8"]["Position"] = UDim2.new(0, 34, 0, 3);
+G2L["6eb"] = Instance.new("TextLabel", G2L["6e5"]);
+G2L["6eb"]["TextSize"] = 10;
+G2L["6eb"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["6eb"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["6eb"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
+G2L["6eb"]["BackgroundTransparency"] = 1;
+G2L["6eb"]["Size"] = UDim2.new(1, -34, 0, 14);
+G2L["6eb"]["Text"] = [[user]];
+G2L["6eb"]["Name"] = [[UserLabel]];
+G2L["6eb"]["Position"] = UDim2.new(0, 34, 0, 3);
 
 
 -- StarterGui.PastaCompleteUI.MainFrame.Footer.SubLabel
-G2L["4b9"] = Instance.new("TextLabel", G2L["4b2"]);
-G2L["4b9"]["TextXAlignment"] = Enum.TextXAlignment.Left;
-G2L["4b9"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
-G2L["4b9"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
-G2L["4b9"]["BackgroundTransparency"] = 1;
-G2L["4b9"]["Size"] = UDim2.new(1, -34, 0, 11);
-G2L["4b9"]["Text"] = [[nursultan ui]];
-G2L["4b9"]["Name"] = [[SubLabel]];
-G2L["4b9"]["Position"] = UDim2.new(0, 34, 0, 17);
+G2L["6ec"] = Instance.new("TextLabel", G2L["6e5"]);
+G2L["6ec"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["6ec"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["6ec"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
+G2L["6ec"]["BackgroundTransparency"] = 1;
+G2L["6ec"]["Size"] = UDim2.new(1, -34, 0, 11);
+G2L["6ec"]["Text"] = [[nursultan ui]];
+G2L["6ec"]["Name"] = [[SubLabel]];
+G2L["6ec"]["Position"] = UDim2.new(0, 34, 0, 17);
 
 
 -- StarterGui.PastaCompleteUI.MainFrame.LocalScript
-G2L["4ba"] = Instance.new("LocalScript", G2L["59"]);
+G2L["6ed"] = Instance.new("LocalScript", G2L["59"]);
 -- [ERROR] cannot convert Capabilities, please report to "https://github.com/uniquadev/GuiToLuaConverter/issues"
-G2L["4ba"]["Sandboxed"] = true;
+G2L["6ed"]["Sandboxed"] = true;
 
 
 -- StarterGui.PastaCompleteUI.MainFrame.gif
-G2L["4bb"] = Instance.new("ImageLabel", G2L["59"]);
-G2L["4bb"]["ZIndex"] = 50;
-G2L["4bb"]["BorderSizePixel"] = 0;
-G2L["4bb"]["BackgroundColor3"] = Color3.fromRGB(0, 0, 0);
-G2L["4bb"]["Size"] = UDim2.new(0, 124, 0, 123);
-G2L["4bb"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
-G2L["4bb"]["BackgroundTransparency"] = 0.95;
-G2L["4bb"]["Name"] = [[gif]];
-G2L["4bb"]["Position"] = UDim2.new(0.80219, 0, -0.2398, 0);
+G2L["6ee"] = Instance.new("ImageLabel", G2L["59"]);
+G2L["6ee"]["ZIndex"] = 50;
+G2L["6ee"]["BorderSizePixel"] = 0;
+G2L["6ee"]["BackgroundColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["6ee"]["Size"] = UDim2.new(0, 129, 0, 127);
+G2L["6ee"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["6ee"]["BackgroundTransparency"] = 0.95;
+G2L["6ee"]["Name"] = [[gif]];
+G2L["6ee"]["Position"] = UDim2.new(0.79586, 0, -0.2602, 0);
 
 
 -- StarterGui.PastaCompleteUI.MainFrame.gif.LocalScript
-G2L["4bc"] = Instance.new("LocalScript", G2L["4bb"]);
+G2L["6ef"] = Instance.new("LocalScript", G2L["6ee"]);
 
 
 
 -- StarterGui.PastaCompleteUI.MainFrame.gif2
-G2L["4bd"] = Instance.new("ImageLabel", G2L["59"]);
-G2L["4bd"]["ZIndex"] = 50;
-G2L["4bd"]["BorderSizePixel"] = 0;
-G2L["4bd"]["BackgroundColor3"] = Color3.fromRGB(0, 0, 0);
-G2L["4bd"]["Size"] = UDim2.new(0, 132, 0, 142);
-G2L["4bd"]["Visible"] = false;
-G2L["4bd"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
-G2L["4bd"]["BackgroundTransparency"] = 0.95;
-G2L["4bd"]["Name"] = [[gif2]];
-G2L["4bd"]["Position"] = UDim2.new(0.7843, 0, -0.29068, 0);
+G2L["6f0"] = Instance.new("ImageLabel", G2L["59"]);
+G2L["6f0"]["ZIndex"] = 50;
+G2L["6f0"]["BorderSizePixel"] = 0;
+G2L["6f0"]["BackgroundColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["6f0"]["Size"] = UDim2.new(0, 177, 0, 124);
+G2L["6f0"]["Visible"] = false;
+G2L["6f0"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["6f0"]["BackgroundTransparency"] = 0.95;
+G2L["6f0"]["Name"] = [[gif2]];
+G2L["6f0"]["Position"] = UDim2.new(0.70961, 0, -0.2551, 0);
 
 
 -- StarterGui.PastaCompleteUI.MainFrame.gif2.LocalScript
-G2L["4be"] = Instance.new("LocalScript", G2L["4bd"]);
+G2L["6f1"] = Instance.new("LocalScript", G2L["6f0"]);
+
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.gif3
+G2L["6f2"] = Instance.new("ImageLabel", G2L["59"]);
+G2L["6f2"]["ZIndex"] = 50;
+G2L["6f2"]["BorderSizePixel"] = 0;
+G2L["6f2"]["BackgroundColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["6f2"]["Size"] = UDim2.new(0, 126, 0, 193);
+G2L["6f2"]["Visible"] = false;
+G2L["6f2"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["6f2"]["BackgroundTransparency"] = 0.95;
+G2L["6f2"]["Name"] = [[gif3]];
+G2L["6f2"]["Position"] = UDim2.new(0.77417, 0, -0.39592, 0);
+
+
+-- StarterGui.PastaCompleteUI.MainFrame.gif3.LocalScript
+G2L["6f3"] = Instance.new("LocalScript", G2L["6f2"]);
 
 
 
 -- StarterGui.PastaCompleteUI.LoadingScreen
-G2L["4bf"] = Instance.new("Frame", G2L["1"]);
-G2L["4bf"]["ZIndex"] = 500;
-G2L["4bf"]["BorderSizePixel"] = 0;
-G2L["4bf"]["BackgroundColor3"] = Color3.fromRGB(13, 10, 12);
-G2L["4bf"]["Size"] = UDim2.new(1, 0, 1, 0);
-G2L["4bf"]["Name"] = [[LoadingScreen]];
-G2L["4bf"]["BackgroundTransparency"] = 1;
+G2L["6f4"] = Instance.new("Frame", G2L["1"]);
+G2L["6f4"]["ZIndex"] = 500;
+G2L["6f4"]["BorderSizePixel"] = 0;
+G2L["6f4"]["BackgroundColor3"] = Color3.fromRGB(13, 10, 12);
+G2L["6f4"]["Size"] = UDim2.new(1, 0, 1, 0);
+G2L["6f4"]["Name"] = [[LoadingScreen]];
+G2L["6f4"]["BackgroundTransparency"] = 1;
 
 
 -- StarterGui.PastaCompleteUI.LoadingScreen.LoadingBg
-G2L["4c0"] = Instance.new("Frame", G2L["4bf"]);
-G2L["4c0"]["ZIndex"] = 501;
-G2L["4c0"]["BorderSizePixel"] = 0;
-G2L["4c0"]["BackgroundColor3"] = Color3.fromRGB(13, 10, 12);
-G2L["4c0"]["Size"] = UDim2.new(1, 0, 1, 0);
-G2L["4c0"]["Name"] = [[LoadingBg]];
-G2L["4c0"]["BackgroundTransparency"] = 0.25;
+G2L["6f5"] = Instance.new("Frame", G2L["6f4"]);
+G2L["6f5"]["ZIndex"] = 501;
+G2L["6f5"]["BorderSizePixel"] = 0;
+G2L["6f5"]["BackgroundColor3"] = Color3.fromRGB(13, 10, 12);
+G2L["6f5"]["Size"] = UDim2.new(1, 0, 1, 0);
+G2L["6f5"]["Name"] = [[LoadingBg]];
+G2L["6f5"]["BackgroundTransparency"] = 0.25;
 
 
 -- StarterGui.PastaCompleteUI.LoadingScreen.LoadingCenter
-G2L["4c1"] = Instance.new("Frame", G2L["4bf"]);
-G2L["4c1"]["ZIndex"] = 502;
-G2L["4c1"]["AnchorPoint"] = Vector2.new(0.5, 0.5);
-G2L["4c1"]["Size"] = UDim2.new(0, 400, 0, 160);
-G2L["4c1"]["Position"] = UDim2.new(0.5, 0, 0.5, 0);
-G2L["4c1"]["Name"] = [[LoadingCenter]];
-G2L["4c1"]["BackgroundTransparency"] = 1;
+G2L["6f6"] = Instance.new("Frame", G2L["6f4"]);
+G2L["6f6"]["ZIndex"] = 502;
+G2L["6f6"]["AnchorPoint"] = Vector2.new(0.5, 0.5);
+G2L["6f6"]["Size"] = UDim2.new(0, 400, 0, 160);
+G2L["6f6"]["Position"] = UDim2.new(0.5, 0, 0.5, 0);
+G2L["6f6"]["Name"] = [[LoadingCenter]];
+G2L["6f6"]["BackgroundTransparency"] = 1;
 
 
 -- StarterGui.PastaCompleteUI.LoadingScreen.LoadingCenter.LoadingTitle
-G2L["4c2"] = Instance.new("TextLabel", G2L["4c1"]);
-G2L["4c2"]["ZIndex"] = 503;
-G2L["4c2"]["TextSize"] = 26;
-G2L["4c2"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["4c2"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
-G2L["4c2"]["BackgroundTransparency"] = 1;
-G2L["4c2"]["Size"] = UDim2.new(1, 0, 0, 36);
-G2L["4c2"]["Text"] = [[Loading.]];
-G2L["4c2"]["Name"] = [[LoadingTitle]];
+G2L["6f7"] = Instance.new("TextLabel", G2L["6f6"]);
+G2L["6f7"]["ZIndex"] = 503;
+G2L["6f7"]["TextSize"] = 26;
+G2L["6f7"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["6f7"]["TextColor3"] = Color3.fromRGB(236, 236, 236);
+G2L["6f7"]["BackgroundTransparency"] = 1;
+G2L["6f7"]["Size"] = UDim2.new(1, 0, 0, 36);
+G2L["6f7"]["Text"] = [[Loading.]];
+G2L["6f7"]["Name"] = [[LoadingTitle]];
 
 
 -- StarterGui.PastaCompleteUI.LoadingScreen.LoadingCenter.LoadingTitle.UIGradient
-G2L["4c3"] = Instance.new("UIGradient", G2L["4c2"]);
-G2L["4c3"]["Color"] = ColorSequence.new{ColorSequenceKeypoint.new(0.000, Color3.fromRGB(255, 166, 156)),ColorSequenceKeypoint.new(0.500, Color3.fromRGB(247, 93, 83)),ColorSequenceKeypoint.new(1.000, Color3.fromRGB(255, 166, 156))};
+G2L["6f8"] = Instance.new("UIGradient", G2L["6f7"]);
+G2L["6f8"]["Color"] = ColorSequence.new{ColorSequenceKeypoint.new(0.000, Color3.fromRGB(255, 166, 156)),ColorSequenceKeypoint.new(0.500, Color3.fromRGB(247, 93, 83)),ColorSequenceKeypoint.new(1.000, Color3.fromRGB(255, 166, 156))};
 
 
 -- StarterGui.PastaCompleteUI.LoadingScreen.LoadingCenter.LoadingBarBg
-G2L["4c4"] = Instance.new("Frame", G2L["4c1"]);
-G2L["4c4"]["ZIndex"] = 503;
-G2L["4c4"]["BorderSizePixel"] = 0;
-G2L["4c4"]["BackgroundColor3"] = Color3.fromRGB(37, 29, 33);
-G2L["4c4"]["Size"] = UDim2.new(1, -40, 0, 6);
-G2L["4c4"]["Position"] = UDim2.new(0, 20, 0, 60);
-G2L["4c4"]["Name"] = [[LoadingBarBg]];
+G2L["6f9"] = Instance.new("Frame", G2L["6f6"]);
+G2L["6f9"]["ZIndex"] = 503;
+G2L["6f9"]["BorderSizePixel"] = 0;
+G2L["6f9"]["BackgroundColor3"] = Color3.fromRGB(37, 29, 33);
+G2L["6f9"]["Size"] = UDim2.new(1, -40, 0, 6);
+G2L["6f9"]["Position"] = UDim2.new(0, 20, 0, 60);
+G2L["6f9"]["Name"] = [[LoadingBarBg]];
 
 
 -- StarterGui.PastaCompleteUI.LoadingScreen.LoadingCenter.LoadingBarBg.UICorner
-G2L["4c5"] = Instance.new("UICorner", G2L["4c4"]);
-G2L["4c5"]["CornerRadius"] = UDim.new(1, 0);
+G2L["6fa"] = Instance.new("UICorner", G2L["6f9"]);
+G2L["6fa"]["CornerRadius"] = UDim.new(1, 0);
 
 
 -- StarterGui.PastaCompleteUI.LoadingScreen.LoadingCenter.LoadingBarBg.LoadingBarFill
-G2L["4c6"] = Instance.new("Frame", G2L["4c4"]);
-G2L["4c6"]["ZIndex"] = 504;
-G2L["4c6"]["BorderSizePixel"] = 0;
-G2L["4c6"]["BackgroundColor3"] = Color3.fromRGB(247, 93, 83);
-G2L["4c6"]["Size"] = UDim2.new(0, 0, 1, 0);
-G2L["4c6"]["Name"] = [[LoadingBarFill]];
+G2L["6fb"] = Instance.new("Frame", G2L["6f9"]);
+G2L["6fb"]["ZIndex"] = 504;
+G2L["6fb"]["BorderSizePixel"] = 0;
+G2L["6fb"]["BackgroundColor3"] = Color3.fromRGB(247, 93, 83);
+G2L["6fb"]["Size"] = UDim2.new(0, 0, 1, 0);
+G2L["6fb"]["Name"] = [[LoadingBarFill]];
 
 
 -- StarterGui.PastaCompleteUI.LoadingScreen.LoadingCenter.LoadingBarBg.LoadingBarFill.UICorner
-G2L["4c7"] = Instance.new("UICorner", G2L["4c6"]);
-G2L["4c7"]["CornerRadius"] = UDim.new(1, 0);
+G2L["6fc"] = Instance.new("UICorner", G2L["6fb"]);
+G2L["6fc"]["CornerRadius"] = UDim.new(1, 0);
 
 
 -- StarterGui.PastaCompleteUI.LoadingScreen.LoadingCenter.LoadingBarBg.LoadingBarFill.FillGradient
-G2L["4c8"] = Instance.new("UIGradient", G2L["4c6"]);
-G2L["4c8"]["Name"] = [[FillGradient]];
-G2L["4c8"]["Color"] = ColorSequence.new{ColorSequenceKeypoint.new(0.000, Color3.fromRGB(255, 166, 156)),ColorSequenceKeypoint.new(1.000, Color3.fromRGB(247, 93, 83))};
+G2L["6fd"] = Instance.new("UIGradient", G2L["6fb"]);
+G2L["6fd"]["Name"] = [[FillGradient]];
+G2L["6fd"]["Color"] = ColorSequence.new{ColorSequenceKeypoint.new(0.000, Color3.fromRGB(255, 166, 156)),ColorSequenceKeypoint.new(1.000, Color3.fromRGB(247, 93, 83))};
 
 
 -- StarterGui.PastaCompleteUI.LoadingScreen.LoadingCenter.LoadingPercent
-G2L["4c9"] = Instance.new("TextLabel", G2L["4c1"]);
-G2L["4c9"]["ZIndex"] = 503;
-G2L["4c9"]["TextSize"] = 11;
-G2L["4c9"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
-G2L["4c9"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
-G2L["4c9"]["BackgroundTransparency"] = 1;
-G2L["4c9"]["Size"] = UDim2.new(1, 0, 0, 14);
-G2L["4c9"]["Text"] = [[0%]];
-G2L["4c9"]["Name"] = [[LoadingPercent]];
-G2L["4c9"]["Position"] = UDim2.new(0, 0, 0, 74);
+G2L["6fe"] = Instance.new("TextLabel", G2L["6f6"]);
+G2L["6fe"]["ZIndex"] = 503;
+G2L["6fe"]["TextSize"] = 11;
+G2L["6fe"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
+G2L["6fe"]["TextColor3"] = Color3.fromRGB(121, 111, 116);
+G2L["6fe"]["BackgroundTransparency"] = 1;
+G2L["6fe"]["Size"] = UDim2.new(1, 0, 0, 14);
+G2L["6fe"]["Text"] = [[0%]];
+G2L["6fe"]["Name"] = [[LoadingPercent]];
+G2L["6fe"]["Position"] = UDim2.new(0, 0, 0, 74);
 
 
 -- StarterGui.PastaCompleteUI.LoadingScreen.LoadingCenter.LoadingTip
-G2L["4ca"] = Instance.new("TextLabel", G2L["4c1"]);
-G2L["4ca"]["ZIndex"] = 503;
-G2L["4ca"]["TextSize"] = 10;
-G2L["4ca"]["TextTransparency"] = 1;
-G2L["4ca"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
-G2L["4ca"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
-G2L["4ca"]["BackgroundTransparency"] = 1;
-G2L["4ca"]["Size"] = UDim2.new(1, -20, 0, 14);
-G2L["4ca"]["Text"] = [[]];
-G2L["4ca"]["Name"] = [[LoadingTip]];
-G2L["4ca"]["Position"] = UDim2.new(0, 10, 0, 96);
+G2L["6ff"] = Instance.new("TextLabel", G2L["6f6"]);
+G2L["6ff"]["ZIndex"] = 503;
+G2L["6ff"]["TextSize"] = 10;
+G2L["6ff"]["TextTransparency"] = 1;
+G2L["6ff"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Medium, Enum.FontStyle.Normal);
+G2L["6ff"]["TextColor3"] = Color3.fromRGB(73, 65, 69);
+G2L["6ff"]["BackgroundTransparency"] = 1;
+G2L["6ff"]["Size"] = UDim2.new(1, -20, 0, 14);
+G2L["6ff"]["Text"] = [[]];
+G2L["6ff"]["Name"] = [[LoadingTip]];
+G2L["6ff"]["Position"] = UDim2.new(0, 10, 0, 96);
 
 
 -- StarterGui.PastaCompleteUI.LoadingScreen.LogoReveal
-G2L["4cb"] = Instance.new("Frame", G2L["4bf"]);
-G2L["4cb"]["Visible"] = false;
-G2L["4cb"]["ZIndex"] = 510;
-G2L["4cb"]["AnchorPoint"] = Vector2.new(0.5, 0.5);
-G2L["4cb"]["Size"] = UDim2.new(0, 500, 0, 160);
-G2L["4cb"]["Position"] = UDim2.new(0.5, 0, 0.5, 0);
-G2L["4cb"]["Name"] = [[LogoReveal]];
-G2L["4cb"]["BackgroundTransparency"] = 1;
+G2L["700"] = Instance.new("Frame", G2L["6f4"]);
+G2L["700"]["Visible"] = false;
+G2L["700"]["ZIndex"] = 510;
+G2L["700"]["AnchorPoint"] = Vector2.new(0.5, 0.5);
+G2L["700"]["Size"] = UDim2.new(0, 500, 0, 160);
+G2L["700"]["Position"] = UDim2.new(0.5, 0, 0.5, 0);
+G2L["700"]["Name"] = [[LogoReveal]];
+G2L["700"]["BackgroundTransparency"] = 1;
 
 
 -- StarterGui.PastaCompleteUI.LoadingScreen.LogoReveal.LogoN
-G2L["4cc"] = Instance.new("ImageLabel", G2L["4cb"]);
-G2L["4cc"]["ZIndex"] = 512;
-G2L["4cc"]["ScaleType"] = Enum.ScaleType.Fit;
-G2L["4cc"]["ImageTransparency"] = 1;
-G2L["4cc"]["AnchorPoint"] = Vector2.new(0.5, 0.5);
-G2L["4cc"]["Image"] = [[rbxassetid://139568612294283]];
-G2L["4cc"]["Size"] = UDim2.new(0, 140, 0, 140);
-G2L["4cc"]["BackgroundTransparency"] = 1;
-G2L["4cc"]["Name"] = [[LogoN]];
-G2L["4cc"]["Position"] = UDim2.new(0.5, 0, 0.5, 0);
+G2L["701"] = Instance.new("ImageLabel", G2L["700"]);
+G2L["701"]["ZIndex"] = 512;
+G2L["701"]["ScaleType"] = Enum.ScaleType.Fit;
+G2L["701"]["ImageTransparency"] = 1;
+G2L["701"]["AnchorPoint"] = Vector2.new(0.5, 0.5);
+G2L["701"]["Image"] = [[rbxassetid://139568612294283]];
+G2L["701"]["Size"] = UDim2.new(0, 140, 0, 140);
+G2L["701"]["BackgroundTransparency"] = 1;
+G2L["701"]["Name"] = [[LogoN]];
+G2L["701"]["Position"] = UDim2.new(0.5, 0, 0.5, 0);
 
 
 -- StarterGui.PastaCompleteUI.LoadingScreen.LogoReveal.LogoN.LogoGradient
-G2L["4cd"] = Instance.new("UIGradient", G2L["4cc"]);
-G2L["4cd"]["Rotation"] = -35;
-G2L["4cd"]["Name"] = [[LogoGradient]];
-G2L["4cd"]["Color"] = ColorSequence.new{ColorSequenceKeypoint.new(0.000, Color3.fromRGB(255, 176, 166)),ColorSequenceKeypoint.new(0.450, Color3.fromRGB(247, 93, 83)),ColorSequenceKeypoint.new(1.000, Color3.fromRGB(166, 33, 43))};
+G2L["702"] = Instance.new("UIGradient", G2L["701"]);
+G2L["702"]["Rotation"] = -35;
+G2L["702"]["Name"] = [[LogoGradient]];
+G2L["702"]["Color"] = ColorSequence.new{ColorSequenceKeypoint.new(0.000, Color3.fromRGB(255, 176, 166)),ColorSequenceKeypoint.new(0.450, Color3.fromRGB(247, 93, 83)),ColorSequenceKeypoint.new(1.000, Color3.fromRGB(166, 33, 43))};
 
 
 -- StarterGui.PastaCompleteUI.LoadingScreen.LogoReveal.LettersHolder
-G2L["4ce"] = Instance.new("Frame", G2L["4cb"]);
-G2L["4ce"]["ZIndex"] = 511;
-G2L["4ce"]["AnchorPoint"] = Vector2.new(0, 0.5);
-G2L["4ce"]["Size"] = UDim2.new(0, 250, 0, 100);
-G2L["4ce"]["Position"] = UDim2.new(0.5, -135, 0.5, 0);
-G2L["4ce"]["Name"] = [[LettersHolder]];
-G2L["4ce"]["BackgroundTransparency"] = 1;
+G2L["703"] = Instance.new("Frame", G2L["700"]);
+G2L["703"]["ZIndex"] = 511;
+G2L["703"]["AnchorPoint"] = Vector2.new(0, 0.5);
+G2L["703"]["Size"] = UDim2.new(0, 250, 0, 100);
+G2L["703"]["Position"] = UDim2.new(0.5, -135, 0.5, 0);
+G2L["703"]["Name"] = [[LettersHolder]];
+G2L["703"]["BackgroundTransparency"] = 1;
 
 
 -- StarterGui.PastaCompleteUI.LoadingScreen.LogoReveal.LettersHolder.UIListLayout
-G2L["4cf"] = Instance.new("UIListLayout", G2L["4ce"]);
-G2L["4cf"]["Padding"] = UDim.new(0, 1);
-G2L["4cf"]["VerticalAlignment"] = Enum.VerticalAlignment.Center;
-G2L["4cf"]["SortOrder"] = Enum.SortOrder.LayoutOrder;
-G2L["4cf"]["FillDirection"] = Enum.FillDirection.Horizontal;
+G2L["704"] = Instance.new("UIListLayout", G2L["703"]);
+G2L["704"]["Padding"] = UDim.new(0, 1);
+G2L["704"]["VerticalAlignment"] = Enum.VerticalAlignment.Center;
+G2L["704"]["SortOrder"] = Enum.SortOrder.LayoutOrder;
+G2L["704"]["FillDirection"] = Enum.FillDirection.Horizontal;
 
 
 -- StarterGui.PastaCompleteUI.LoadingScreen.LogoReveal.LettersHolder.Letter1
-G2L["4d0"] = Instance.new("TextLabel", G2L["4ce"]);
-G2L["4d0"]["ZIndex"] = 512;
-G2L["4d0"]["TextSize"] = 62;
-G2L["4d0"]["TextXAlignment"] = Enum.TextXAlignment.Left;
-G2L["4d0"]["TextTransparency"] = 1;
-G2L["4d0"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["4d0"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
-G2L["4d0"]["BackgroundTransparency"] = 1;
-G2L["4d0"]["Size"] = UDim2.new(0, 0, 1, 0);
-G2L["4d0"]["Text"] = [[U]];
-G2L["4d0"]["LayoutOrder"] = 1;
-G2L["4d0"]["AutomaticSize"] = Enum.AutomaticSize.X;
-G2L["4d0"]["Name"] = [[Letter1]];
+G2L["705"] = Instance.new("TextLabel", G2L["703"]);
+G2L["705"]["ZIndex"] = 512;
+G2L["705"]["TextSize"] = 62;
+G2L["705"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["705"]["TextTransparency"] = 1;
+G2L["705"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["705"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["705"]["BackgroundTransparency"] = 1;
+G2L["705"]["Size"] = UDim2.new(0, 0, 1, 0);
+G2L["705"]["Text"] = [[U]];
+G2L["705"]["LayoutOrder"] = 1;
+G2L["705"]["AutomaticSize"] = Enum.AutomaticSize.X;
+G2L["705"]["Name"] = [[Letter1]];
 
 
 -- StarterGui.PastaCompleteUI.LoadingScreen.LogoReveal.LettersHolder.Letter1.UIGradient
-G2L["4d1"] = Instance.new("UIGradient", G2L["4d0"]);
-G2L["4d1"]["Color"] = ColorSequence.new{ColorSequenceKeypoint.new(0.000, Color3.fromRGB(255, 166, 156)),ColorSequenceKeypoint.new(0.500, Color3.fromRGB(247, 93, 83)),ColorSequenceKeypoint.new(1.000, Color3.fromRGB(131, 41, 43))};
+G2L["706"] = Instance.new("UIGradient", G2L["705"]);
+G2L["706"]["Color"] = ColorSequence.new{ColorSequenceKeypoint.new(0.000, Color3.fromRGB(255, 166, 156)),ColorSequenceKeypoint.new(0.500, Color3.fromRGB(247, 93, 83)),ColorSequenceKeypoint.new(1.000, Color3.fromRGB(131, 41, 43))};
 
 
 -- StarterGui.PastaCompleteUI.LoadingScreen.LogoReveal.LettersHolder.Letter2
-G2L["4d2"] = Instance.new("TextLabel", G2L["4ce"]);
-G2L["4d2"]["ZIndex"] = 512;
-G2L["4d2"]["TextSize"] = 62;
-G2L["4d2"]["TextXAlignment"] = Enum.TextXAlignment.Left;
-G2L["4d2"]["TextTransparency"] = 1;
-G2L["4d2"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["4d2"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
-G2L["4d2"]["BackgroundTransparency"] = 1;
-G2L["4d2"]["Size"] = UDim2.new(0, 0, 1, 0);
-G2L["4d2"]["Text"] = [[R]];
-G2L["4d2"]["LayoutOrder"] = 2;
-G2L["4d2"]["AutomaticSize"] = Enum.AutomaticSize.X;
-G2L["4d2"]["Name"] = [[Letter2]];
+G2L["707"] = Instance.new("TextLabel", G2L["703"]);
+G2L["707"]["ZIndex"] = 512;
+G2L["707"]["TextSize"] = 62;
+G2L["707"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["707"]["TextTransparency"] = 1;
+G2L["707"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["707"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["707"]["BackgroundTransparency"] = 1;
+G2L["707"]["Size"] = UDim2.new(0, 0, 1, 0);
+G2L["707"]["Text"] = [[R]];
+G2L["707"]["LayoutOrder"] = 2;
+G2L["707"]["AutomaticSize"] = Enum.AutomaticSize.X;
+G2L["707"]["Name"] = [[Letter2]];
 
 
 -- StarterGui.PastaCompleteUI.LoadingScreen.LogoReveal.LettersHolder.Letter2.UIGradient
-G2L["4d3"] = Instance.new("UIGradient", G2L["4d2"]);
-G2L["4d3"]["Color"] = ColorSequence.new{ColorSequenceKeypoint.new(0.000, Color3.fromRGB(255, 166, 156)),ColorSequenceKeypoint.new(0.500, Color3.fromRGB(247, 93, 83)),ColorSequenceKeypoint.new(1.000, Color3.fromRGB(131, 41, 43))};
+G2L["708"] = Instance.new("UIGradient", G2L["707"]);
+G2L["708"]["Color"] = ColorSequence.new{ColorSequenceKeypoint.new(0.000, Color3.fromRGB(255, 166, 156)),ColorSequenceKeypoint.new(0.500, Color3.fromRGB(247, 93, 83)),ColorSequenceKeypoint.new(1.000, Color3.fromRGB(131, 41, 43))};
 
 
 -- StarterGui.PastaCompleteUI.LoadingScreen.LogoReveal.LettersHolder.Letter3
-G2L["4d4"] = Instance.new("TextLabel", G2L["4ce"]);
-G2L["4d4"]["ZIndex"] = 512;
-G2L["4d4"]["TextSize"] = 62;
-G2L["4d4"]["TextXAlignment"] = Enum.TextXAlignment.Left;
-G2L["4d4"]["TextTransparency"] = 1;
-G2L["4d4"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["4d4"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
-G2L["4d4"]["BackgroundTransparency"] = 1;
-G2L["4d4"]["Size"] = UDim2.new(0, 0, 1, 0);
-G2L["4d4"]["Text"] = [[S]];
-G2L["4d4"]["LayoutOrder"] = 3;
-G2L["4d4"]["AutomaticSize"] = Enum.AutomaticSize.X;
-G2L["4d4"]["Name"] = [[Letter3]];
+G2L["709"] = Instance.new("TextLabel", G2L["703"]);
+G2L["709"]["ZIndex"] = 512;
+G2L["709"]["TextSize"] = 62;
+G2L["709"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["709"]["TextTransparency"] = 1;
+G2L["709"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["709"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["709"]["BackgroundTransparency"] = 1;
+G2L["709"]["Size"] = UDim2.new(0, 0, 1, 0);
+G2L["709"]["Text"] = [[S]];
+G2L["709"]["LayoutOrder"] = 3;
+G2L["709"]["AutomaticSize"] = Enum.AutomaticSize.X;
+G2L["709"]["Name"] = [[Letter3]];
 
 
 -- StarterGui.PastaCompleteUI.LoadingScreen.LogoReveal.LettersHolder.Letter3.UIGradient
-G2L["4d5"] = Instance.new("UIGradient", G2L["4d4"]);
-G2L["4d5"]["Color"] = ColorSequence.new{ColorSequenceKeypoint.new(0.000, Color3.fromRGB(255, 166, 156)),ColorSequenceKeypoint.new(0.500, Color3.fromRGB(247, 93, 83)),ColorSequenceKeypoint.new(1.000, Color3.fromRGB(131, 41, 43))};
+G2L["70a"] = Instance.new("UIGradient", G2L["709"]);
+G2L["70a"]["Color"] = ColorSequence.new{ColorSequenceKeypoint.new(0.000, Color3.fromRGB(255, 166, 156)),ColorSequenceKeypoint.new(0.500, Color3.fromRGB(247, 93, 83)),ColorSequenceKeypoint.new(1.000, Color3.fromRGB(131, 41, 43))};
 
 
 -- StarterGui.PastaCompleteUI.LoadingScreen.LogoReveal.LettersHolder.Letter4
-G2L["4d6"] = Instance.new("TextLabel", G2L["4ce"]);
-G2L["4d6"]["ZIndex"] = 512;
-G2L["4d6"]["TextSize"] = 62;
-G2L["4d6"]["TextXAlignment"] = Enum.TextXAlignment.Left;
-G2L["4d6"]["TextTransparency"] = 1;
-G2L["4d6"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["4d6"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
-G2L["4d6"]["BackgroundTransparency"] = 1;
-G2L["4d6"]["Size"] = UDim2.new(0, 0, 1, 0);
-G2L["4d6"]["Text"] = [[U]];
-G2L["4d6"]["LayoutOrder"] = 4;
-G2L["4d6"]["AutomaticSize"] = Enum.AutomaticSize.X;
-G2L["4d6"]["Name"] = [[Letter4]];
+G2L["70b"] = Instance.new("TextLabel", G2L["703"]);
+G2L["70b"]["ZIndex"] = 512;
+G2L["70b"]["TextSize"] = 62;
+G2L["70b"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["70b"]["TextTransparency"] = 1;
+G2L["70b"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["70b"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["70b"]["BackgroundTransparency"] = 1;
+G2L["70b"]["Size"] = UDim2.new(0, 0, 1, 0);
+G2L["70b"]["Text"] = [[U]];
+G2L["70b"]["LayoutOrder"] = 4;
+G2L["70b"]["AutomaticSize"] = Enum.AutomaticSize.X;
+G2L["70b"]["Name"] = [[Letter4]];
 
 
 -- StarterGui.PastaCompleteUI.LoadingScreen.LogoReveal.LettersHolder.Letter4.UIGradient
-G2L["4d7"] = Instance.new("UIGradient", G2L["4d6"]);
-G2L["4d7"]["Color"] = ColorSequence.new{ColorSequenceKeypoint.new(0.000, Color3.fromRGB(255, 166, 156)),ColorSequenceKeypoint.new(0.500, Color3.fromRGB(247, 93, 83)),ColorSequenceKeypoint.new(1.000, Color3.fromRGB(131, 41, 43))};
+G2L["70c"] = Instance.new("UIGradient", G2L["70b"]);
+G2L["70c"]["Color"] = ColorSequence.new{ColorSequenceKeypoint.new(0.000, Color3.fromRGB(255, 166, 156)),ColorSequenceKeypoint.new(0.500, Color3.fromRGB(247, 93, 83)),ColorSequenceKeypoint.new(1.000, Color3.fromRGB(131, 41, 43))};
 
 
 -- StarterGui.PastaCompleteUI.LoadingScreen.LogoReveal.LettersHolder.Letter5
-G2L["4d8"] = Instance.new("TextLabel", G2L["4ce"]);
-G2L["4d8"]["ZIndex"] = 512;
-G2L["4d8"]["TextSize"] = 62;
-G2L["4d8"]["TextXAlignment"] = Enum.TextXAlignment.Left;
-G2L["4d8"]["TextTransparency"] = 1;
-G2L["4d8"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["4d8"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
-G2L["4d8"]["BackgroundTransparency"] = 1;
-G2L["4d8"]["Size"] = UDim2.new(0, 0, 1, 0);
-G2L["4d8"]["Text"] = [[L]];
-G2L["4d8"]["LayoutOrder"] = 5;
-G2L["4d8"]["AutomaticSize"] = Enum.AutomaticSize.X;
-G2L["4d8"]["Name"] = [[Letter5]];
+G2L["70d"] = Instance.new("TextLabel", G2L["703"]);
+G2L["70d"]["ZIndex"] = 512;
+G2L["70d"]["TextSize"] = 62;
+G2L["70d"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["70d"]["TextTransparency"] = 1;
+G2L["70d"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["70d"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["70d"]["BackgroundTransparency"] = 1;
+G2L["70d"]["Size"] = UDim2.new(0, 0, 1, 0);
+G2L["70d"]["Text"] = [[L]];
+G2L["70d"]["LayoutOrder"] = 5;
+G2L["70d"]["AutomaticSize"] = Enum.AutomaticSize.X;
+G2L["70d"]["Name"] = [[Letter5]];
 
 
 -- StarterGui.PastaCompleteUI.LoadingScreen.LogoReveal.LettersHolder.Letter5.UIGradient
-G2L["4d9"] = Instance.new("UIGradient", G2L["4d8"]);
-G2L["4d9"]["Color"] = ColorSequence.new{ColorSequenceKeypoint.new(0.000, Color3.fromRGB(255, 166, 156)),ColorSequenceKeypoint.new(0.500, Color3.fromRGB(247, 93, 83)),ColorSequenceKeypoint.new(1.000, Color3.fromRGB(131, 41, 43))};
+G2L["70e"] = Instance.new("UIGradient", G2L["70d"]);
+G2L["70e"]["Color"] = ColorSequence.new{ColorSequenceKeypoint.new(0.000, Color3.fromRGB(255, 166, 156)),ColorSequenceKeypoint.new(0.500, Color3.fromRGB(247, 93, 83)),ColorSequenceKeypoint.new(1.000, Color3.fromRGB(131, 41, 43))};
 
 
 -- StarterGui.PastaCompleteUI.LoadingScreen.LogoReveal.LettersHolder.Letter6
-G2L["4da"] = Instance.new("TextLabel", G2L["4ce"]);
-G2L["4da"]["ZIndex"] = 512;
-G2L["4da"]["TextSize"] = 62;
-G2L["4da"]["TextXAlignment"] = Enum.TextXAlignment.Left;
-G2L["4da"]["TextTransparency"] = 1;
-G2L["4da"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["4da"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
-G2L["4da"]["BackgroundTransparency"] = 1;
-G2L["4da"]["Size"] = UDim2.new(0, 0, 1, 0);
-G2L["4da"]["Text"] = [[T]];
-G2L["4da"]["LayoutOrder"] = 6;
-G2L["4da"]["AutomaticSize"] = Enum.AutomaticSize.X;
-G2L["4da"]["Name"] = [[Letter6]];
+G2L["70f"] = Instance.new("TextLabel", G2L["703"]);
+G2L["70f"]["ZIndex"] = 512;
+G2L["70f"]["TextSize"] = 62;
+G2L["70f"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["70f"]["TextTransparency"] = 1;
+G2L["70f"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["70f"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["70f"]["BackgroundTransparency"] = 1;
+G2L["70f"]["Size"] = UDim2.new(0, 0, 1, 0);
+G2L["70f"]["Text"] = [[T]];
+G2L["70f"]["LayoutOrder"] = 6;
+G2L["70f"]["AutomaticSize"] = Enum.AutomaticSize.X;
+G2L["70f"]["Name"] = [[Letter6]];
 
 
 -- StarterGui.PastaCompleteUI.LoadingScreen.LogoReveal.LettersHolder.Letter6.UIGradient
-G2L["4db"] = Instance.new("UIGradient", G2L["4da"]);
-G2L["4db"]["Color"] = ColorSequence.new{ColorSequenceKeypoint.new(0.000, Color3.fromRGB(255, 166, 156)),ColorSequenceKeypoint.new(0.500, Color3.fromRGB(247, 93, 83)),ColorSequenceKeypoint.new(1.000, Color3.fromRGB(131, 41, 43))};
+G2L["710"] = Instance.new("UIGradient", G2L["70f"]);
+G2L["710"]["Color"] = ColorSequence.new{ColorSequenceKeypoint.new(0.000, Color3.fromRGB(255, 166, 156)),ColorSequenceKeypoint.new(0.500, Color3.fromRGB(247, 93, 83)),ColorSequenceKeypoint.new(1.000, Color3.fromRGB(131, 41, 43))};
 
 
 -- StarterGui.PastaCompleteUI.LoadingScreen.LogoReveal.LettersHolder.Letter7
-G2L["4dc"] = Instance.new("TextLabel", G2L["4ce"]);
-G2L["4dc"]["ZIndex"] = 512;
-G2L["4dc"]["TextSize"] = 62;
-G2L["4dc"]["TextXAlignment"] = Enum.TextXAlignment.Left;
-G2L["4dc"]["TextTransparency"] = 1;
-G2L["4dc"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["4dc"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
-G2L["4dc"]["BackgroundTransparency"] = 1;
-G2L["4dc"]["Size"] = UDim2.new(0, 0, 1, 0);
-G2L["4dc"]["Text"] = [[A]];
-G2L["4dc"]["LayoutOrder"] = 7;
-G2L["4dc"]["AutomaticSize"] = Enum.AutomaticSize.X;
-G2L["4dc"]["Name"] = [[Letter7]];
+G2L["711"] = Instance.new("TextLabel", G2L["703"]);
+G2L["711"]["ZIndex"] = 512;
+G2L["711"]["TextSize"] = 62;
+G2L["711"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["711"]["TextTransparency"] = 1;
+G2L["711"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["711"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["711"]["BackgroundTransparency"] = 1;
+G2L["711"]["Size"] = UDim2.new(0, 0, 1, 0);
+G2L["711"]["Text"] = [[A]];
+G2L["711"]["LayoutOrder"] = 7;
+G2L["711"]["AutomaticSize"] = Enum.AutomaticSize.X;
+G2L["711"]["Name"] = [[Letter7]];
 
 
 -- StarterGui.PastaCompleteUI.LoadingScreen.LogoReveal.LettersHolder.Letter7.UIGradient
-G2L["4dd"] = Instance.new("UIGradient", G2L["4dc"]);
-G2L["4dd"]["Color"] = ColorSequence.new{ColorSequenceKeypoint.new(0.000, Color3.fromRGB(255, 166, 156)),ColorSequenceKeypoint.new(0.500, Color3.fromRGB(247, 93, 83)),ColorSequenceKeypoint.new(1.000, Color3.fromRGB(131, 41, 43))};
+G2L["712"] = Instance.new("UIGradient", G2L["711"]);
+G2L["712"]["Color"] = ColorSequence.new{ColorSequenceKeypoint.new(0.000, Color3.fromRGB(255, 166, 156)),ColorSequenceKeypoint.new(0.500, Color3.fromRGB(247, 93, 83)),ColorSequenceKeypoint.new(1.000, Color3.fromRGB(131, 41, 43))};
 
 
 -- StarterGui.PastaCompleteUI.LoadingScreen.LogoReveal.LettersHolder.Letter8
-G2L["4de"] = Instance.new("TextLabel", G2L["4ce"]);
-G2L["4de"]["ZIndex"] = 512;
-G2L["4de"]["TextSize"] = 62;
-G2L["4de"]["TextXAlignment"] = Enum.TextXAlignment.Left;
-G2L["4de"]["TextTransparency"] = 1;
-G2L["4de"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["4de"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
-G2L["4de"]["BackgroundTransparency"] = 1;
-G2L["4de"]["Size"] = UDim2.new(0, 0, 1, 0);
-G2L["4de"]["Text"] = [[N]];
-G2L["4de"]["LayoutOrder"] = 8;
-G2L["4de"]["AutomaticSize"] = Enum.AutomaticSize.X;
-G2L["4de"]["Name"] = [[Letter8]];
+G2L["713"] = Instance.new("TextLabel", G2L["703"]);
+G2L["713"]["ZIndex"] = 512;
+G2L["713"]["TextSize"] = 62;
+G2L["713"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["713"]["TextTransparency"] = 1;
+G2L["713"]["FontFace"] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["713"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["713"]["BackgroundTransparency"] = 1;
+G2L["713"]["Size"] = UDim2.new(0, 0, 1, 0);
+G2L["713"]["Text"] = [[N]];
+G2L["713"]["LayoutOrder"] = 8;
+G2L["713"]["AutomaticSize"] = Enum.AutomaticSize.X;
+G2L["713"]["Name"] = [[Letter8]];
 
 
 -- StarterGui.PastaCompleteUI.LoadingScreen.LogoReveal.LettersHolder.Letter8.UIGradient
-G2L["4df"] = Instance.new("UIGradient", G2L["4de"]);
-G2L["4df"]["Color"] = ColorSequence.new{ColorSequenceKeypoint.new(0.000, Color3.fromRGB(255, 166, 156)),ColorSequenceKeypoint.new(0.500, Color3.fromRGB(247, 93, 83)),ColorSequenceKeypoint.new(1.000, Color3.fromRGB(131, 41, 43))};
+G2L["714"] = Instance.new("UIGradient", G2L["713"]);
+G2L["714"]["Color"] = ColorSequence.new{ColorSequenceKeypoint.new(0.000, Color3.fromRGB(255, 166, 156)),ColorSequenceKeypoint.new(0.500, Color3.fromRGB(247, 93, 83)),ColorSequenceKeypoint.new(1.000, Color3.fromRGB(131, 41, 43))};
 
 
 -- StarterGui.PastaCompleteUI.LoadingScreen.LogoReveal.LettersHolder.LettersGradient
-G2L["4e0"] = Instance.new("UIGradient", G2L["4ce"]);
-G2L["4e0"]["Name"] = [[LettersGradient]];
-G2L["4e0"]["Color"] = ColorSequence.new{ColorSequenceKeypoint.new(0.000, Color3.fromRGB(255, 166, 156)),ColorSequenceKeypoint.new(0.500, Color3.fromRGB(247, 93, 83)),ColorSequenceKeypoint.new(1.000, Color3.fromRGB(131, 41, 43))};
+G2L["715"] = Instance.new("UIGradient", G2L["703"]);
+G2L["715"]["Name"] = [[LettersGradient]];
+G2L["715"]["Color"] = ColorSequence.new{ColorSequenceKeypoint.new(0.000, Color3.fromRGB(255, 166, 156)),ColorSequenceKeypoint.new(0.500, Color3.fromRGB(247, 93, 83)),ColorSequenceKeypoint.new(1.000, Color3.fromRGB(131, 41, 43))};
 
 
 -- StarterGui.PastaCompleteUI.Controller
-G2L["4e1"] = Instance.new("LocalScript", G2L["1"]);
-G2L["4e1"]["Name"] = [[Controller]];
+G2L["716"] = Instance.new("LocalScript", G2L["1"]);
+G2L["716"]["Name"] = [[Controller]];
 
 
 -- StarterGui.PastaCompleteUI.MainFrame.LocalScript
-local function C_4ba()
-local script = G2L["4ba"];
+local function C_6ed()
+local script = G2L["6ed"];
 	local UserInputService = game:GetService("UserInputService")
 	
 	local gui = script.Parent
@@ -10828,10 +15572,10 @@ local script = G2L["4ba"];
 		end
 	end)
 end;
-task.spawn(C_4ba);
+task.spawn(C_6ed);
 -- StarterGui.PastaCompleteUI.MainFrame.gif.LocalScript
-local function C_4bc()
-local script = G2L["4bc"];
+local function C_6ef()
+local script = G2L["6ef"];
 	local imageLabel = script.Parent
 	local mainFrame = imageLabel:FindFirstAncestor("MainFrame")
 	
@@ -10853,7 +15597,7 @@ local script = G2L["4bc"];
 	}
 	
 	-- предзагрузка кадров, чтобы анимация не дёргалась
-	 task.spawn(function()
+	task.spawn(function()
 		local ContentProvider = game:GetService("ContentProvider")
 		local assets = {}
 		for _, id in ipairs(frameIds) do
@@ -10889,66 +15633,37 @@ local script = G2L["4bc"];
 		else
 			accumulated = 0
 		end
-	end local imageLabel = script.Parent
-	
-	local frameIds = {
-		140327826675217,
-		115712120233042,
-		116407252921734,
-		75126281916766,
-		86523403710457,
-		95933157946796,
-		99558602328476,
-		110499435571127,
-		76813999931501,
-		135434375165509,
-		137008697094588,
-		100898250944072,
-		121191318874625,
-		105030633364276,
-	}
-	
-	local fps = 10
-	local currentFrame = 1
-	imageLabel.Image = "rbxassetid://" .. frameIds[currentFrame]
-	while true do
-		task.wait(1 / fps)
-		currentFrame = currentFrame + 1
-		if currentFrame > #frameIds then
-			currentFrame = 1
-		end
-		imageLabel.Image = "rbxassetid://" .. frameIds[currentFrame]
 	end
 end;
-task.spawn(C_4bc);
+task.spawn(C_6ef);
 -- StarterGui.PastaCompleteUI.MainFrame.gif2.LocalScript
-local function C_4be()
-local script = G2L["4be"];
+local function C_6f1()
+local script = G2L["6f1"];
 	local imageLabel = script.Parent
 	local mainFrame = imageLabel:FindFirstAncestor("MainFrame")
 	
 	local frameIds = {
-		126120722294984,
-		122523115169342,
-		83295530415687,
-		106382989170004,
-		114044908335331,
-		78710165282968,
-		82172740407056,
-		83240358504309,
-		138237863914938,
-		98348794997277,
-		116949224990458,
-		81513109449331,
-		92252700120018,
-		89405981561216,
-		110042014024517,
-		106348212044712,
-		128850702392298,
-		76404087901818,
-		114390161421541,
-		109503567409903,
-		95832848935409,
+		73907748912942,
+		136454794697308,
+		75332434634014,
+		99920125144402,
+		127872129128939,
+		82445955164093,
+		134589317668426,
+		98855553420548,
+		106124747976354,
+		136936805368111,
+		77270344325560,
+		103855007824677,
+		93558703333369,
+		84819462555533,
+		126664259653483,
+		126240751021989,
+		126248157891013,
+		127668110135964,
+		132300769880340,
+		129483098279554,
+		85944138327054,
 	}
 	
 	-- предзагрузка кадров, чтобы анимация не дёргалась
@@ -10983,53 +15698,82 @@ local script = G2L["4be"];
 				if currentFrame > #frameIds then
 					currentFrame = 1
 				end
-				imageLabel.Image = "rbxassetid://" .. frameIds[currentFrame]
+			imageLabel.Image = "rbxassetid://" .. frameIds[currentFrame]
 			end
 		else
 			accumulated = 0
 		end
-	end local imageLabel = script.Parent
-	
-	local frameIds = {
-		126120722294984,
-		122523115169342,
-		83295530415687,
-		106382989170004,
-		114044908335331,
-		78710165282968,
-		82172740407056,
-		83240358504309,
-		138237863914938,
-		98348794997277,
-		116949224990458,
-		81513109449331,
-		92252700120018,
-		89405981561216,
-		110042014024517,
-		106348212044712,
-		128850702392298,
-		76404087901818,
-		114390161421541,
-		109503567409903,
-		95832848935409,
-	}
-	
-	local fps = 10
-	local currentFrame = 1
-	imageLabel.Image = "rbxassetid://" .. frameIds[currentFrame]
-	while true do
-		task.wait(1 / fps)
-		currentFrame = currentFrame + 1
-		if currentFrame > #frameIds then
-			currentFrame = 1
-		end
-		imageLabel.Image = "rbxassetid://" .. frameIds[currentFrame]
 	end
 end;
-task.spawn(C_4be);
+task.spawn(C_6f1);
+-- StarterGui.PastaCompleteUI.MainFrame.gif3.LocalScript
+local function C_6f3()
+local script = G2L["6f3"];
+	local imageLabel = script.Parent
+	local mainFrame = imageLabel:FindFirstAncestor("MainFrame")
+	
+	local frameIds = {
+		71347188898373,
+		97161590506646,
+		89727794539391,
+		101617379351199,
+		125970203739813,
+		75696553827692,
+		88687538584084,
+		86722846566547,
+		121589463393065,
+		124659917799608,
+		131954008632921,
+		82568758637659,
+		107211502907722,
+		124168034870907,
+		119427205790703,
+		119011689259491,
+	}
+	
+	-- предзагрузка кадров, чтобы анимация не дёргалась
+	 task.spawn(function()
+		local ContentProvider = game:GetService("ContentProvider")
+		local assets = {}
+		for _, id in ipairs(frameIds) do
+			table.insert(assets, "rbxassetid://" .. id)
+		end
+		pcall(function() ContentProvider:PreloadAsync(assets) end)
+	end)
+	
+	local BASE_FPS = 10
+	local currentFrame = 1
+	imageLabel.Image = "rbxassetid://" .. frameIds[currentFrame]
+	
+	-- анимация идёт только пока GIF виден; скорость берётся из атрибута MainFrame
+	local accumulated = 0
+	while true do
+		local dt = task.wait()
+		if imageLabel.Visible then
+			local speed = 1
+			if mainFrame then
+				speed = mainFrame:GetAttribute("GifSpeed") or 1
+			end
+			local fps = BASE_FPS * math.clamp(speed, 0.25, 4)
+			accumulated += dt
+			local frameTime = 1 / fps
+			while accumulated >= frameTime do
+				accumulated -= frameTime
+				currentFrame += 1
+				if currentFrame > #frameIds then
+					currentFrame = 1
+				end
+			imageLabel.Image = "rbxassetid://" .. frameIds[currentFrame]
+			end
+		else
+			accumulated = 0
+		end
+	end
+end;
+task.spawn(C_6f3);
 -- StarterGui.PastaCompleteUI.Controller
-local function C_4e1()
-local script = G2L["4e1"];
+local function C_716()
+local script = G2L["716"];
 	--!nocheck
 	-- PastaCompleteUI Controller
 	-- Полная логика интерфейса: загрузка, вкладки, тумблеры, слайдеры,
@@ -11110,6 +15854,7 @@ local script = G2L["4e1"];
 		["Click Aim"] = false,
 		["Stealth Mode"] = false,
 		["Noname"] = false,
+		["NoSkin"] = false,
 		["HUD Visible"] = true,
 		["Watermark"] = true,
 		["Light Mode"] = false,
@@ -11129,6 +15874,20 @@ local script = G2L["4e1"];
 		["Auto Fire"] = false,
 		["Infinite Jump"] = false,
 		["Fly"] = false,
+		["Aim Lock"] = false,
+		["Silent Aim"] = false,
+		["Aim Rage"] = false,
+		["Trigger Bot"] = false,
+		["Animated Nametag"] = false,
+		["Skeleton ESP"] = false,
+		["Backtrack"] = false,
+		["Crosshair"] = false,
+		["Hitmarker"] = false,
+		["Damage Indicator"] = false,
+		["Bullet Tracer"] = false,
+		["Remove Textures"] = false,
+		["Sprint"] = false,
+		["Rainbow Accent"] = false,
 	}
 	
 	local sliderRanges = {
@@ -11144,6 +15903,20 @@ local script = G2L["4e1"];
 		["Fly Speed"] = {10, 200, 1, 60, "%d"},
 		["Walk Speed"] = {16, 500, 1, 16, "%d"},
 		["Jump Power"] = {20, 300, 1, 50, "%d"},
+		["Trigger FOV"] = {5, 200, 5, 30, "%d"},
+		["Trigger Delay"] = {0, 1, 0.05, 0.15, "%.2f"},
+		["Backtrack Trails"] = {1, 10, 1, 5, "%d"},
+		["Backtrack Delay"] = {0.05, 1, 0.05, 0.25, "%.2f"},
+		["Crosshair Size"] = {4, 30, 1, 10, "%d"},
+		["Crosshair Transparency"] = {0, 1, 0.05, 0.15, "%.2f"},
+		["Tracer Thickness"] = {1, 5, 1, 2, "%d"},
+		["Tracer Fade Time"] = {0.1, 3, 0.1, 1, "%.1f"},
+		["Time of Day"] = {0, 24, 0.5, 14, "%.1f"},
+		["UI Scale"] = {0.5, 2, 0.05, 1, "%.2f"},
+		["UI Transparency"] = {0, 0.9, 0.05, 0, "%.2f"},
+		["Blur Intensity"] = {0, 40, 1, 0, "%d"},
+		["Animation Speed"] = {0.25, 3, 0.05, 1, "%.2f"},
+		["Rainbow Speed"] = {0.1, 5, 0.1, 1, "%.1f"},
 	}
 	local sliderValues = {
 		["Smoothness"] = 0.25,
@@ -11158,17 +15931,39 @@ local script = G2L["4e1"];
 		["Fly Speed"] = 60,
 		["Walk Speed"] = 16,
 		["Jump Power"] = 50,
+		["Trigger FOV"] = 30,
+		["Trigger Delay"] = 0.15,
+		["Backtrack Trails"] = 5,
+		["Backtrack Delay"] = 0.25,
+		["Crosshair Size"] = 10,
+		["Crosshair Transparency"] = 0.15,
+		["Tracer Thickness"] = 2,
+		["Tracer Fade Time"] = 1,
+		["Time of Day"] = 14,
+		["UI Scale"] = 1,
+		["UI Transparency"] = 0,
+		["Blur Intensity"] = 0,
+		["Animation Speed"] = 1,
+		["Rainbow Speed"] = 1,
 	}
 	
 	local selectorOptions = {
 		["Target Part"] = {"Head", "Torso", "Left Arm", "Right Arm", "Left Leg", "Right Leg", "Closest"},
 		["Team Check"] = {"Enemy", "All", "Ignore"},
-		["GIF"] = {"GIF 1", "GIF 2"},
+		["GIF"] = {"GIF 1", "GIF 2", "GIF 3"},
+		["Skybox"] = {"Default", "Night", "Sunset", "Space"},
+		["Crosshair Style"] = {"Cross", "Dot", "Circle"},
+		["Hitmarker Sound"] = {"Hit 1", "Hit 2", "Hit 3", "Hit 4"},
+		["Font"] = {"Gotham", "Montserrat", "Roboto", "SourceSans"},
 	}
 	local selectorValues = {
 		["Target Part"] = "Head",
 		["Team Check"] = "Enemy",
 		["GIF"] = "GIF 1",
+		["Skybox"] = "Default",
+		["Crosshair Style"] = "Cross",
+		["Hitmarker Sound"] = "Hit 1",
+		["Font"] = "Gotham",
 	}
 	
 	local descriptions = {
@@ -11190,6 +15985,7 @@ local script = G2L["4e1"];
 		["ESP Max Distance"] = "Players farther than this distance are not highlighted",
 		["Stealth Mode"] = "Hides the entire UI, leaving only a small stealth icon",
 		["Noname"] = "Hides player names above their characters",
+		["NoSkin"] = "Replaces your character with an empty gray rig and swaps the avatars in the Account tab and footer (persists after respawn)",
 		["HUD Visible"] = "Show the info HUD (fps, ping, position)",
 		["Watermark"] = "Show the brand watermark in the HUD",
 		["Light Mode"] = "Switch the whole UI to a light (white) theme",
@@ -11216,6 +16012,42 @@ local script = G2L["4e1"];
 		["Fly Speed"] = "Movement speed while flying",
 		["Walk Speed"] = "Your character's walking speed",
 		["Jump Power"] = "Your character's jump power",
+		["Aim Lock"] = "Locks the camera onto one target while the left mouse button is held; releasing the button stops aiming",
+		["Silent Aim"] = "Shots snap to the target without visibly moving your camera",
+		["Aim Rage"] = "Instantly snaps to the nearest target every frame, ignoring the FOV circle",
+		["Trigger Bot"] = "Automatically fires when your cursor is hovering over a target",
+		["Animated Nametag"] = "Shows an animated nametag above your character and replaces your nickname everywhere (does not conflict with Noname)",
+		["Skeleton ESP"] = "Draw skeleton lines between the body parts of players",
+		["Backtrack"] = "Show ghost highlights of players' past positions",
+		["Backtrack Trails"] = "How many ghost trails are shown per player",
+		["Backtrack Delay"] = "Time in seconds between each recorded trail",
+		["Crosshair"] = "Replace the default crosshair with a custom one",
+		["Crosshair Style"] = "Shape of the custom crosshair",
+		["Crosshair Size"] = "Size of the custom crosshair in pixels",
+		["Crosshair Transparency"] = "Transparency of the custom crosshair",
+		["Hitmarker"] = "Flash and sound when you hit a player",
+		["Hitmarker Sound"] = "Which sound plays on a successful hit",
+		["Damage Indicator"] = "Show floating damage numbers when you hit a player",
+		["Bullet Tracer"] = "Draw a glowing line from your weapon to the hit point",
+		["Tracer Thickness"] = "Thickness of the bullet tracer line",
+		["Tracer Fade Time"] = "How long the tracer line takes to fade away",
+		["Skybox"] = "Change the sky and lighting to a preset (Night, Sunset, Space)",
+		["Ambient"] = "Color of the ambient lighting",
+		["Outdoor Ambient"] = "Color of the outdoor ambient lighting",
+		["Time of Day"] = "Set the time of day (0-24 hours)",
+		["Remove Textures"] = "Remove all textures and decals from the map for an FPS boost",
+		["Server Hop"] = "Teleport to a different server of this game",
+		["Rejoin"] = "Reconnect to the current server",
+		["Sprint"] = "Hold Left Shift to sprint (1.8x walk speed)",
+		["UI Scale"] = "Scale the whole menu up or down",
+		["UI Transparency"] = "Transparency of the menu background",
+		["Blur Intensity"] = "Background blur strength while the menu is open",
+		["Animation Speed"] = "Speed of all UI animations (open/close, toggles)",
+		["Font"] = "Font used across the whole interface",
+		["Rainbow Accent"] = "The accent color smoothly cycles through the rainbow",
+		["Rainbow Speed"] = "How fast the rainbow accent cycles",
+		["Trigger FOV"] = "Trigger Bot: cursor radius in which targets are detected",
+		["Trigger Delay"] = "Trigger Bot: delay between automatic shots in seconds",
 	}
 	
 	local keybinds = {}      -- feature -> Enum.KeyCode
@@ -11242,6 +16074,11 @@ local script = G2L["4e1"];
 	-- Утилиты
 	----------------------------------------------------------------
 	local function tween(inst, time, props, style, dir)
+		-- Animation Speed: ускоряет/замедляет все анимации интерфейса
+		local animSpeed = sliderValues and sliderValues["Animation Speed"] or 1
+		if animSpeed and animSpeed > 0.05 then
+			time = time / animSpeed
+		end
 		local t = TweenService:Create(inst, TweenInfo.new(time, style or Enum.EasingStyle.Quad, dir or Enum.EasingDirection.Out), props)
 		t:Play()
 		return t
@@ -11521,10 +16358,14 @@ local script = G2L["4e1"];
 	
 	local COL_SIDEBAR_ACTIVE = Color3.fromRGB(36, 28, 32)
 	
+	local rollNoSkinAvatar -- forward declaration (NoSkin: реролл аватарки при открытии GUI/вкладки)
+	
 	local function setActiveTab(tabName)
 		if not sidebar or not contentArea then return end
 		activeTabName = tabName
 		refreshActiveTab = function() setActiveTab(tabName) end
+		-- NoSkin: при каждом открытии вкладки Account аватарка рероллится
+		if tabName == "Account" and rollNoSkinAvatar then rollNoSkinAvatar() end
 		for name, pageName in pairs(tabPages) do
 			local btn = sidebar:FindFirstChild("Tab_" .. name)
 			local page = contentArea:FindFirstChild(pageName)
@@ -11708,17 +16549,17 @@ local script = G2L["4e1"];
 			local ddWidth = math.max(as.X, 100)
 			local ddHeight = #options * 24 + 8
 			dd.Size = UDim2.new(0, ddWidth, 0, ddHeight)
-			local originX, originY = 0, 0
-			if not gui.IgnoreGuiInset then
-				local inset = getInset()
-				originX, originY = inset.X, inset.Y
-			end
+			-- экранные координаты (пространство GetMouseLocation):
+			-- AbsolutePosition у ScreenGui с IgnoreGuiInset=true равен (0,-inset),
+			-- поэтому экранная позиция = AbsolutePosition - gui.AbsolutePosition
+			local guiOffset = gui.AbsolutePosition
+			local sx, sy = ap.X - guiOffset.X, ap.Y - guiOffset.Y
 			local guiSize = gui.AbsoluteSize
-			local x = ap.X - originX + as.X - ddWidth
+			local x = sx + as.X - ddWidth
 			x = math.clamp(x, 4, math.max(4, guiSize.X - ddWidth - 4))
-			local y = ap.Y - originY + as.Y + 6
+			local y = sy + as.Y + 6
 			if y + ddHeight > guiSize.Y - 4 then
-				y = ap.Y - originY - ddHeight - 6
+				y = sy - ddHeight - 6
 			end
 			y = math.max(4, y)
 			dd.Position = UDim2.fromOffset(x, y)
@@ -12166,18 +17007,21 @@ local script = G2L["4e1"];
 	-- Noname: скрывает ник вопросиками во всех GUI игры (в первую очередь Nursultan GUI)
 	-- и прячет имена над головами персонажей
 	local nonameSaved = {}
+	local NAMETAG_MASK_TEXT = "NURSULTAN" -- текст, заменяющий ник при включённом Animated Nametag
 	
 	local function esc(s)
 		return (string.gsub(s, "%W", "%%%1"))
 	end
 	
-	local function maskNicknameTexts()
+	-- replacement: если задан, ник заменяется этим текстом (Animated Nametag),
+	-- иначе — вопросиками (Noname)
+	local function maskNicknameTexts(replacement)
 		local playerGui = LocalPlayer:FindFirstChildOfClass("PlayerGui")
 		if not playerGui then return end
 		local nick = LocalPlayer.Name
 		local disp = LocalPlayer.DisplayName
-		local nickMask = string.rep("?", math.max(3, #nick))
-		local dispMask = string.rep("?", math.max(3, #disp))
+		local nickMask = replacement or string.rep("?", math.max(3, #nick))
+		local dispMask = replacement or string.rep("?", math.max(3, #disp))
 		for _, d in ipairs(playerGui:GetDescendants()) do
 			if d:IsA("TextLabel") or d:IsA("TextButton") or d:IsA("TextBox") then
 				local t = d.Text
@@ -12193,7 +17037,7 @@ local script = G2L["4e1"];
 						local newT = t
 						if disp ~= nick then newT = string.gsub(newT, esc(disp), dispMask) end
 						newT = string.gsub(newT, esc(nick), nickMask)
-						newT = string.gsub(newT, esc(uid), string.rep("?", math.max(3, #uid)))
+						newT = string.gsub(newT, esc(uid), replacement or string.rep("?", math.max(3, #uid)))
 						if newT ~= t then d.Text = newT end
 					end
 				end
@@ -12210,6 +17054,20 @@ local script = G2L["4e1"];
 		nonameSaved = {}
 	end
 	
+	-- единая точка маскировки ника: Animated Nametag имеет приоритет над Noname
+	-- (ник в любом случае скрывается, но при неймтеге показывается его текст)
+	local function refreshNickMasking()
+		if settings["Animated Nametag"] then
+			restoreNicknameTexts()
+			maskNicknameTexts(NAMETAG_MASK_TEXT)
+		elseif settings["Noname"] then
+			restoreNicknameTexts()
+			maskNicknameTexts()
+		else
+			restoreNicknameTexts()
+		end
+	end
+	
 	local function applyNoname()
 		local on = settings["Noname"] == true
 		-- имена над головами (включая NPC)
@@ -12222,11 +17080,7 @@ local script = G2L["4e1"];
 			end
 		end
 		-- маскировка ника во всех GUI
-		if on then
-			maskNicknameTexts()
-		else
-			restoreNicknameTexts()
-		end
+		refreshNickMasking()
 	end
 	
 	featureCallbacks["Noname"] = applyNoname
@@ -12234,8 +17088,8 @@ local script = G2L["4e1"];
 	-- периодически маскируем ник (ловим новые/обновлённые тексты, чат и т.д.)
 	task.spawn(function()
 		while gui.Parent do
-			if settings["Noname"] then
-				maskNicknameTexts()
+			if settings["Noname"] or settings["Animated Nametag"] then
+				refreshNickMasking()
 			end
 			task.wait(0.25)
 		end
@@ -12262,9 +17116,11 @@ local script = G2L["4e1"];
 	local function applyGifVisibility()
 		local gif = mainFrame:FindFirstChild("gif")
 		local gif2 = mainFrame:FindFirstChild("gif2")
+		local gif3 = mainFrame:FindFirstChild("gif3")
 		local selection = selectorValues["GIF"] or "GIF 1"
 		if gif then gif.Visible = settings["Show GIF"] and selection == "GIF 1" end
 		if gif2 then gif2.Visible = settings["Show GIF"] and selection == "GIF 2" end
+		if gif3 then gif3.Visible = settings["Show GIF"] and selection == "GIF 3" end
 	end
 	featureCallbacks["Show GIF"] = applyGifVisibility
 	selectorCallbacks["GIF"] = applyGifVisibility
@@ -12688,6 +17544,408 @@ local script = G2L["4e1"];
 	end)
 	
 	----------------------------------------------------------------
+	-- Aim Lock / Silent Aim / Aim Rage / Trigger Bot
+	----------------------------------------------------------------
+	-- поиск ближайшей валидной цели (maxDist — радиус поиска от курсора,
+	-- nil = использовать слайдер FOV; 0/отрицательное = без ограничения)
+	local function findAimTarget(maxDist)
+		local cam = workspace.CurrentCamera
+		if not cam then return nil, nil end
+		local center = getCursorGuiPos()
+		local fov = maxDist or (sliderValues["FOV"] or 150)
+		local unlimited = maxDist ~= nil and maxDist <= 0
+		local bestChar, bestPart, bestDist = nil, nil, math.huge
+		local candidates = {}
+		for _, plr in ipairs(Players:GetPlayers()) do
+			if isValidTarget(plr) and plr.Character then
+				table.insert(candidates, plr.Character)
+			end
+		end
+		if not settings["Aim Ignore NPC"] then
+			for _, m in ipairs(getNpcCharacters()) do
+				if isNpcTargetable(m) then table.insert(candidates, m) end
+			end
+		end
+		local rayParams = RaycastParams.new()
+		rayParams.FilterType = Enum.RaycastFilterType.Exclude
+		local myChar = LocalPlayer.Character
+		rayParams.FilterDescendantsInstances = myChar and {myChar} or {}
+		for _, char in ipairs(candidates) do
+			local part = getTargetPart(char)
+			if part then
+				local screenPos, onScreen = cam:WorldToViewportPoint(part.Position)
+				if onScreen then
+					local d = (Vector2.new(screenPos.X, screenPos.Y) - center).Magnitude
+					if (unlimited or d <= fov) and d < bestDist then
+						local visible = true
+						if settings["Wall Check"] then
+							local hit = workspace:Raycast(cam.CFrame.Position, part.Position - cam.CFrame.Position, rayParams)
+							visible = hit == nil or hit.Instance:IsDescendantOf(char)
+						end
+						if visible then
+							bestDist = d
+							bestChar = char
+							bestPart = part
+						end
+					end
+				end
+			end
+		end
+		return bestChar, bestPart
+	end
+	
+	-- Aim Lock: держим одну цель, пока она жива и видна
+	local lockedTarget = nil
+	RunService.RenderStepped:Connect(function()
+		if stealthMode or not settings["Aim Lock"] then
+			lockedTarget = nil
+			return
+		end
+		-- аимимся только пока зажата ЛКМ: отпустил кнопку — перестал аимиться
+		if not UserInputService:IsMouseButtonPressed(Enum.UserInputType.MouseButton1) then
+			return
+		end
+		local cam = workspace.CurrentCamera
+		if not cam then return end
+		local part = nil
+		if lockedTarget and lockedTarget.Parent then
+			local hum = lockedTarget:FindFirstChildOfClass("Humanoid")
+			if hum and hum.Health > 0 then
+				part = getTargetPart(lockedTarget)
+			end
+		end
+		if not part then
+			lockedTarget = nil
+			local char = findAimTarget(nil)
+			if char then
+				lockedTarget = char
+				part = getTargetPart(char)
+			end
+		end
+		if lockedTarget and part then
+			local smooth = sliderValues["Smoothness"] or 0.25
+			local aimPos = part.Position
+			if settings["Prediction"] then
+				aimPos = aimPos + part.AssemblyLinearVelocity * (sliderValues["Prediction Amount"] or 0.5)
+			end
+			local goal = CFrame.lookAt(cam.CFrame.Position, aimPos)
+			cam.CFrame = cam.CFrame:Lerp(goal, math.clamp(1 - smooth, 0.02, 1))
+		end
+	end)
+	
+	-- Aim Rage: мгновенное наведение на ближайшую цель без ограничения FOV
+	RunService.RenderStepped:Connect(function()
+		if stealthMode or not settings["Aim Rage"] then return end
+		local cam = workspace.CurrentCamera
+		if not cam then return end
+		local char, part = findAimTarget(0)
+		if char and part then
+			local aimPos = part.Position
+			if settings["Prediction"] then
+				aimPos = aimPos + part.AssemblyLinearVelocity * (sliderValues["Prediction Amount"] or 0.5)
+			end
+			cam.CFrame = CFrame.lookAt(cam.CFrame.Position, aimPos)
+		end
+	end)
+	
+	-- Silent Aim: в момент выстрела камера на долю кадра наведена на цель
+	UserInputService.InputBegan:Connect(function(input, gameProcessed)
+		if gameProcessed then return end
+		if input.UserInputType ~= Enum.UserInputType.MouseButton1 then return end
+		if stealthMode or not settings["Silent Aim"] then return end
+		local cam = workspace.CurrentCamera
+		if not cam then return end
+		local char, part = findAimTarget(nil)
+		if char and part then
+			local saved = cam.CFrame
+			cam.CFrame = CFrame.lookAt(cam.CFrame.Position, part.Position)
+			-- возвращаем камеру на следующем кадре, чтобы выстрел «ушёл» в цель
+			local restoreConn
+			restoreConn = RunService.RenderStepped:Connect(function()
+				if restoreConn then restoreConn:Disconnect() end
+				if cam.Parent and settings["Silent Aim"] then
+					cam.CFrame = saved
+				end
+			end)
+		end
+	end)
+	
+	-- Trigger Bot: авто-выстрел, когда курсор наведён на цель
+	local lastTriggerFire = 0
+	RunService.RenderStepped:Connect(function()
+		if stealthMode or not settings["Trigger Bot"] then return end
+		local triggerFov = sliderValues["Trigger FOV"] or 30
+		local char, part = findAimTarget(triggerFov)
+		if char and part then
+			local now = os.clock()
+			local fireDelay = sliderValues["Trigger Delay"] or 0.15
+			if now - lastTriggerFire >= fireDelay then
+				lastTriggerFire = now
+				VirtualUser:CaptureController()
+				VirtualUser:Button1Down()
+				task.delay(0.03, function()
+					VirtualUser:Button1Up()
+				end)
+			end
+		end
+	end)
+	
+	----------------------------------------------------------------
+	-- Animated Nametag (анимированный ник над головой)
+	----------------------------------------------------------------
+	local nametagGui = nil
+	local NAMETAG_SEQUENCE = {
+		"[NURSULTAN]", "[nu]", "[nur]", "[nurs]", "[nursu]", "[nursul]", "[nursult]", "[nursulta]",
+		"[!nursultan!]", "[nursultan]", "[!nursultan!]", "[nursultan]", "[!nursultan!]",
+	}
+	
+	local function removeNametag()
+		if nametagGui then
+			nametagGui:Destroy()
+			nametagGui = nil
+		end
+		local char = LocalPlayer.Character
+		local hum = char and char:FindFirstChildOfClass("Humanoid")
+		-- не раскрываем имя, если активен Noname
+		if hum and not settings["Noname"] then
+			hum.DisplayDistanceType = Enum.HumanoidDisplayDistanceType.Viewer
+		end
+	end
+	
+	local function ensureNametag()
+		local char = LocalPlayer.Character
+		local head = char and char:FindFirstChild("Head")
+		if not head then return end
+		if nametagGui and nametagGui.Parent == char then return end
+		if nametagGui then nametagGui:Destroy() end
+		nametagGui = Instance.new("BillboardGui")
+		nametagGui.Name = "AnimatedNametag"
+		nametagGui.Adornee = head
+		nametagGui.Size = UDim2.new(0, 200, 0, 40)
+		nametagGui.StudsOffset = Vector3.new(0, 2.2, 0)
+		nametagGui.AlwaysOnTop = true
+		nametagGui.ResetOnSpawn = false
+		local label = Instance.new("TextLabel")
+		label.Name = "Label"
+		label.Size = UDim2.new(1, 0, 1, 0)
+		label.BackgroundTransparency = 1
+		label.Font = Enum.Font.GothamBold
+		label.TextSize = 16
+		label.TextColor3 = Color3.fromRGB(255, 255, 255)
+		label.TextStrokeTransparency = 0.6
+		label.Text = "NURSULTAN"
+		label.Parent = nametagGui
+		nametagGui.Parent = char
+		-- прячем стандартное имя над головой
+		local hum = char:FindFirstChildOfClass("Humanoid")
+		if hum then hum.DisplayDistanceType = Enum.HumanoidDisplayDistanceType.None end
+	end
+	
+	featureCallbacks["Animated Nametag"] = function(on)
+		if on then
+			ensureNametag()
+		else
+			removeNametag()
+		end
+		-- заменяем ник во всех GUI на текст неймтега (ник скрывается)
+		refreshNickMasking()
+	end
+	
+	LocalPlayer.CharacterAdded:Connect(function()
+		task.wait(0.3)
+		if settings["Animated Nametag"] then ensureNametag() end
+	end)
+	
+	-- цикл анимации ника
+	task.spawn(function()
+		while gui.Parent do
+			if settings["Animated Nametag"] then
+				ensureNametag()
+				local label = nametagGui and nametagGui:FindFirstChild("Label")
+				if label then
+					for _, text in ipairs(NAMETAG_SEQUENCE) do
+						if not settings["Animated Nametag"] or not gui.Parent then break end
+						label.Text = text
+						task.wait(0.45)
+					end
+				else
+					task.wait(0.2)
+				end
+			else
+				task.wait(0.3)
+			end
+		end
+	end)
+	
+	----------------------------------------------------------------
+	-- NoSkin: пустой серый риг + маскировка аватарок в GUI
+	----------------------------------------------------------------
+	local NOSKIN_GRAY = Color3.fromRGB(163, 162, 165)
+	local NOSKIN_AVATARS = {
+		"rbxassetid://118766214417582",
+		"rbxassetid://121126663226450",
+	}
+	local currentNoSkinAvatar = NOSKIN_AVATARS[1]
+	local noskinSaved = {}   -- char -> {removed = {{inst,parent}}, colors = {[part] = {color, material}}}
+	local noskinThumbs = {}  -- avatar ImageLabel -> настоящий thumbnail
+	
+	local function noskinData(char)
+		local data = noskinSaved[char]
+		if not data then
+			data = {removed = {}, colors = {}}
+			noskinSaved[char] = data
+		end
+		return data
+	end
+	
+	local function noskinRemove(inst, data)
+		if inst.Parent then
+			table.insert(data.removed, {inst = inst, parent = inst.Parent})
+			inst.Parent = nil
+		end
+	end
+	
+	-- применяем «пустой серый риг»: без одежды, аксессуаров и лица; все части серые
+	local function noskinCleanChar(char)
+		if not char or not char.Parent then return end
+		local data = noskinData(char)
+		for _, c in ipairs(char:GetChildren()) do
+			if c:IsA("Accessory") or c:IsA("Shirt") or c:IsA("Pants")
+				or c:IsA("ShirtGraphic") or c:IsA("BodyColors") then
+				noskinRemove(c, data)
+			end
+		end
+		for _, d in ipairs(char:GetDescendants()) do
+			if d:IsA("BasePart") then
+				if data.colors[d] == nil then
+					data.colors[d] = {color = d.Color, material = d.Material}
+				end
+				d.Color = NOSKIN_GRAY
+				d.Material = Enum.Material.Plastic
+				for _, dec in ipairs(d:GetChildren()) do
+					if dec:IsA("Decal") or dec:IsA("Texture") then
+						noskinRemove(dec, data)
+					end
+				end
+			end
+		end
+	end
+	
+	-- возвращаем исходный вид персонажа
+	local function noskinRestoreChar(char)
+		local data = noskinSaved[char]
+		if not data then return end
+		for _, entry in ipairs(data.removed) do
+			if entry.inst and entry.parent and entry.parent.Parent then
+				pcall(function() entry.inst.Parent = entry.parent end)
+			end
+		end
+		for part, orig in pairs(data.colors) do
+			if part.Parent then
+				pcall(function()
+					part.Color = orig.color
+					part.Material = orig.material
+				end)
+			end
+		end
+		noskinSaved[char] = nil
+	end
+	
+	local function applyNoSkinChar()
+		local char = LocalPlayer.Character
+		if not char then return end
+		if settings["NoSkin"] then
+			noskinCleanChar(char)
+		else
+			noskinRestoreChar(char)
+		end
+	end
+	
+	-- аватарки: футер (низ GUI) + вкладка Account
+	local function getAvatarTargets()
+		local targets = {}
+		if footer then
+			local holder = footer:FindFirstChild("AvatarHolder")
+			local avatar = holder and holder:FindFirstChild("Avatar")
+			if avatar then table.insert(targets, avatar) end
+		end
+		if contentArea then
+			local accountPage = contentArea:FindFirstChild("AccountPage")
+			local col1 = accountPage and accountPage:FindFirstChild("Col1")
+			local infoCard = col1 and col1:FindFirstChild("Account InfoCard")
+			local wrap = infoCard and infoCard:FindFirstChild("AvatarWrap")
+			local holder = wrap and wrap:FindFirstChild("AvatarHolder")
+			local avatar = holder and holder:FindFirstChild("Avatar")
+			if avatar then table.insert(targets, avatar) end
+		end
+		return targets
+	end
+	
+	local function applyNoSkinAvatars()
+		local on = settings["NoSkin"] == true
+		for _, avatar in ipairs(getAvatarTargets()) do
+			if on then
+				-- запоминаем настоящий аватар один раз
+				if noskinThumbs[avatar] == nil then
+					local img = avatar.Image
+					if img ~= "" and not table.find(NOSKIN_AVATARS, img) then
+						noskinThumbs[avatar] = img
+					else
+						local ok, thumb = pcall(function()
+							return Players:GetUserThumbnailAsync(LocalPlayer.UserId, Enum.ThumbnailType.HeadShot, Enum.ThumbnailSize.Size420x420)
+						end)
+						if ok and thumb then noskinThumbs[avatar] = thumb end
+					end
+				end
+				avatar.Image = currentNoSkinAvatar
+			elseif noskinThumbs[avatar] then
+				avatar.Image = noskinThumbs[avatar]
+			end
+		end
+	end
+	
+	-- реролл аватарки (вызывается при открытии GUI и вкладки Account)
+	rollNoSkinAvatar = function()
+		currentNoSkinAvatar = NOSKIN_AVATARS[math.random(#NOSKIN_AVATARS)]
+		applyNoSkinAvatars()
+	end
+	
+	featureCallbacks["NoSkin"] = function(on)
+		applyNoSkinChar()
+		applyNoSkinAvatars()
+	end
+	
+	-- сохраняется при респавне
+	LocalPlayer.CharacterAdded:Connect(function(char)
+		task.wait(0.5)
+		if settings["NoSkin"] then noskinCleanChar(char) end
+	end)
+	
+	-- новая одежда/аксессуары/части сразу прячем, пока NoSkin активен
+	workspace.DescendantAdded:Connect(function(d)
+		if not settings["NoSkin"] then return end
+		local char = LocalPlayer.Character
+		if not char or not d:IsDescendantOf(char) then return end
+		local data = noskinData(char)
+		if d:IsA("Accessory") or d:IsA("Shirt") or d:IsA("Pants")
+			or d:IsA("ShirtGraphic") or d:IsA("BodyColors")
+			or d:IsA("Decal") or d:IsA("Texture") then
+			noskinRemove(d, data)
+		elseif d:IsA("BasePart") then
+			task.defer(function()
+				if d.Parent and settings["NoSkin"] then
+					local dd = noskinData(char)
+					if dd.colors[d] == nil then
+						dd.colors[d] = {color = d.Color, material = d.Material}
+					end
+					d.Color = NOSKIN_GRAY
+					d.Material = Enum.Material.Plastic
+				end
+				end)
+		end
+	end)
+	
+	----------------------------------------------------------------
 	-- ESP (Box / Name / Distance / Health / Tracers / Chams)
 	----------------------------------------------------------------
 	local espColors = {
@@ -13103,6 +18361,8 @@ local script = G2L["4e1"];
 		if uiAnimating then return end
 		uiAnimating = true
 		mainFrame.Visible = true
+		-- NoSkin: при каждом открытии GUI аватарка рероллится
+		if rollNoSkinAvatar then rollNoSkinAvatar() end
 		mainFrame.ClipsDescendants = true
 		mainFrame.Size = mainHiddenSize
 		mainFrame.BackgroundTransparency = 1
@@ -13151,6 +18411,10 @@ local script = G2L["4e1"];
 		"Click a key badge to rebind a feature",
 		"Use Search to quickly find features",
 		"Change the accent color in Settings",
+		"Who are reading tis shi?💀",
+		"I need more touch grass btw",
+		"Join the community server for updates",
+		
 	}
 	
 	local function runLoadingSequence()
@@ -13522,19 +18786,800 @@ local script = G2L["4e1"];
 	UserInputService.InputBegan:Connect(function(input)
 		if input.UserInputType == Enum.UserInputType.MouseButton1 and openDropdown then
 			-- закрываем дропдаун только если клик был ВНЕ его границ,
-			-- иначе клик по опции уничтожает список до регистрации нажатия
+			-- иначе клик по опции уничтожает список до регистрации нажатия.
+			-- GetMouseLocation в экранных координатах, AbsolutePosition — в пространстве
+			-- gui (смещённом на gui.AbsolutePosition), приводим к одному пространству
 			local m = UserInputService:GetMouseLocation()
-			if not gui.IgnoreGuiInset then
-				local inset = getInset()
-				m = Vector2.new(m.X - inset.X, m.Y - inset.Y)
-			end
-			local dp = openDropdown.AbsolutePosition
+			local guiOffset = gui.AbsolutePosition
+			local dp = openDropdown.AbsolutePosition - guiOffset
 			local ds = openDropdown.AbsoluteSize
 			local inside = m.X >= dp.X and m.X <= dp.X + ds.X
 				and m.Y >= dp.Y and m.Y <= dp.Y + ds.Y
 			if not inside then closeDropdown() end
 		end
 	end)
+	
+	----------------------------------------------------------------
+	-- НОВЫЕ ФУНКЦИИ: Skeleton ESP, Backtrack, Crosshair, Hitmarker,
+	-- Damage Indicator, Bullet Tracer, World, Server Hop / Rejoin,
+	-- Player List, Sprint, настройки интерфейса, Rainbow Accent
+	----------------------------------------------------------------
+	local HttpService = game:GetService("HttpService")
+	local TeleportService = game:GetService("TeleportService")
+	
+	-- палитра образцов цвета (Swatches)
+	local SWATCH_COLORS = {
+		White = Color3.fromRGB(255, 255, 255),
+		Red = Color3.fromRGB(246, 92, 82),
+		Orange = Color3.fromRGB(255, 152, 66),
+		Yellow = Color3.fromRGB(255, 214, 64),
+		Green = Color3.fromRGB(96, 214, 128),
+		Cyan = Color3.fromRGB(64, 224, 208),
+		Blue = Color3.fromRGB(88, 148, 255),
+		Pink = Color3.fromRGB(255, 120, 190),
+	}
+	
+	-- цвета новых функций (меняются через ColorRow)
+	local featureColors = {
+		["Crosshair"] = Color3.fromRGB(255, 255, 255),
+		["Hitmarker"] = Color3.fromRGB(255, 255, 255),
+		["Tracer Color"] = Color3.fromRGB(246, 92, 82),
+		["Ambient"] = Lighting.Ambient,
+		["Outdoor Ambient"] = Lighting.OutdoorAmbient,
+	}
+	local colorCallbacks = {}
+	
+	-- проводка ColorRow: клик по образцу меняет цвет функции
+	do
+		local function wireColorRow(row)
+			local key = row.Name:sub(9)
+			local swatches = row:FindFirstChild("Swatches")
+			if not swatches then return end
+			for _, sw in ipairs(swatches:GetChildren()) do
+				if sw:IsA("TextButton") or sw:IsA("Frame") then
+					local sel = sw:FindFirstChild("SelStroke")
+					if sel then sel.Transparency = 1 end
+					sw.MouseButton1Click:Connect(function()
+						local color = SWATCH_COLORS[sw.Name]
+						if not color then return end
+						featureColors[key] = color
+						if espColors[key] then espColors[key] = color end
+						for _, other in ipairs(swatches:GetChildren()) do
+							local st = other:FindFirstChild("SelStroke")
+							if st then st.Transparency = (other == sw) and 0 or 1 end
+						end
+						local ccb = colorCallbacks[key]
+						if ccb then ccb(color) end
+						notify(key .. " Color", sw.Name)
+					end)
+				end
+			end
+		end
+		if contentArea then
+			for _, d in ipairs(contentArea:GetDescendants()) do
+				if d:IsA("Frame") and d.Name:match("^ColorRow_") then
+					wireColorRow(d)
+			end
+		end
+		end
+	end
+	
+	----------------------------------------------------------------
+	-- Skeleton ESP: линии между частями тела
+	----------------------------------------------------------------
+	local skeletonObjects = {} -- char -> {beams, attachments}
+	local SKELETON_PAIRS_R15 = {
+		{"Head", "UpperTorso"},
+		{"UpperTorso", "LowerTorso"},
+		{"UpperTorso", "LeftUpperArm"}, {"LeftUpperArm", "LeftLowerArm"}, {"LeftLowerArm", "LeftHand"},
+		{"UpperTorso", "RightUpperArm"}, {"RightUpperArm", "RightLowerArm"}, {"RightLowerArm", "RightHand"},
+		{"LowerTorso", "LeftUpperLeg"}, {"LeftUpperLeg", "LeftLowerLeg"}, {"LeftLowerLeg", "LeftFoot"},
+		{"LowerTorso", "RightUpperLeg"}, {"RightUpperLeg", "RightLowerLeg"}, {"RightLowerLeg", "RightFoot"},
+	}
+	local SKELETON_PAIRS_R6 = {
+		{"Head", "Torso"},
+		{"Torso", "Left Arm"}, {"Torso", "Right Arm"},
+		{"Torso", "Left Leg"}, {"Torso", "Right Leg"},
+	}
+	
+	local function removeSkeleton(char)
+		local objs = skeletonObjects[char]
+		if objs then
+			for _, b in ipairs(objs.beams) do if b.Parent then b:Destroy() end end
+			for _, a in ipairs(objs.attachments) do if a.Parent then a:Destroy() end end
+			skeletonObjects[char] = nil
+		end
+	end
+	
+	local function ensureSkeleton(char)
+		if skeletonObjects[char] then return end
+		local pairsList = char:FindFirstChild("UpperTorso") and SKELETON_PAIRS_R15 or SKELETON_PAIRS_R6
+		local objs = {beams = {}, attachments = {}}
+		for _, pairNames in ipairs(pairsList) do
+			local p0 = char:FindFirstChild(pairNames[1])
+			local p1 = char:FindFirstChild(pairNames[2])
+			if p0 and p1 and p0:IsA("BasePart") and p1:IsA("BasePart") then
+				local a0 = Instance.new("Attachment")
+				a0.Parent = p0
+				local a1 = Instance.new("Attachment")
+				a1.Parent = p1
+				local beam = Instance.new("Beam")
+				beam.Attachment0 = a0
+				beam.Attachment1 = a1
+				beam.Width0 = 0.15
+				beam.Width1 = 0.15
+				beam.Color = ColorSequence.new(espColors.Outline)
+				beam.Transparency = NumberSequence.new(0.2)
+				beam.FaceCamera = true
+				beam.Parent = char
+				table.insert(objs.beams, beam)
+				table.insert(objs.attachments, a0)
+				table.insert(objs.attachments, a1)
+			end
+		end
+		if #objs.beams > 0 then
+			skeletonObjects[char] = objs
+		else
+			for _, a in ipairs(objs.attachments) do a:Destroy() end
+		end
+	end
+	
+	----------------------------------------------------------------
+	-- Backtrack: подсветка старых позиций игроков
+	----------------------------------------------------------------
+	local backtrackData = {} -- plr -> {positions = {}, ghosts = {}}
+	local function clearBacktrack(plr)
+		local data = backtrackData[plr]
+		if data then
+			for _, g in ipairs(data.ghosts) do if g.Parent then g:Destroy() end end
+			backtrackData[plr] = nil
+		end
+	end
+	
+	----------------------------------------------------------------
+	-- Общий цикл обслуживания Skeleton ESP и Backtrack
+	----------------------------------------------------------------
+	task.spawn(function()
+		while gui.Parent do
+			task.wait(0.25)
+			-- Skeleton ESP
+			if settings["Skeleton ESP"] and settings["ESP"] and not stealthMode then
+				for _, plr in ipairs(Players:GetPlayers()) do
+					if plr ~= LocalPlayer and plr.Character and plr.Character.Parent then
+						ensureSkeleton(plr.Character)
+					end
+				end
+			else
+				for char in pairs(skeletonObjects) do removeSkeleton(char) end
+			end
+			for char in pairs(skeletonObjects) do
+				if not char.Parent then removeSkeleton(char) end
+			end
+			-- Backtrack
+			if settings["Backtrack"] and not stealthMode then
+				for _, plr in ipairs(Players:GetPlayers()) do
+					local char = plr.Character
+					local hrp = char and char:FindFirstChild("HumanoidRootPart")
+					if plr ~= LocalPlayer and hrp then
+						local data = backtrackData[plr]
+						if not data then
+							data = {positions = {}, ghosts = {}}
+							backtrackData[plr] = data
+						end
+						table.insert(data.positions, 1, hrp.CFrame)
+						local delaySteps = math.max(1, math.floor((sliderValues["Backtrack Delay"] or 0.25) / 0.25 + 0.5))
+						local maxTrails = math.floor(sliderValues["Backtrack Trails"] or 5)
+						local maxPos = maxTrails * delaySteps + 1
+						while #data.positions > maxPos do table.remove(data.positions) end
+						while #data.ghosts < maxTrails do
+							local g = Instance.new("Part")
+							g.Name = "BacktrackGhost"
+							g.Anchored = true
+							g.CanCollide = false
+							g.CanQuery = false
+							g.CanTouch = false
+							g.Material = Enum.Material.Neon
+							g.Color = espColors.Outline
+							g.Transparency = 0.75
+							g.Size = Vector3.new(2, 5, 1)
+							g.Parent = workspace
+							table.insert(data.ghosts, g)
+						end
+						while #data.ghosts > maxTrails do
+							local g = table.remove(data.ghosts)
+							if g then g:Destroy() end
+						end
+						for i, g in ipairs(data.ghosts) do
+							local cf = data.positions[(i - 1) * delaySteps + 1]
+							if cf and g then
+								g.CFrame = cf
+								g.Transparency = 0.55 + (i - 1) * (0.35 / maxTrails)
+							end
+						end
+					else
+						clearBacktrack(plr)
+					end
+				end
+			else
+				for plr in pairs(backtrackData) do clearBacktrack(plr) end
+			end
+		end
+	end)
+	Players.PlayerRemoving:Connect(function(plr)
+		clearBacktrack(plr)
+	end)
+	
+	----------------------------------------------------------------
+	-- Crosshair Customizer
+	----------------------------------------------------------------
+	local crosshairGui = nil
+	local function destroyCrosshair()
+		if crosshairGui then crosshairGui:Destroy() crosshairGui = nil end
+	end
+	local function buildCrosshair()
+		destroyCrosshair()
+		local style = selectorValues["Crosshair Style"] or "Cross"
+		local size = sliderValues["Crosshair Size"] or 10
+		local color = featureColors["Crosshair"]
+		local transparency = sliderValues["Crosshair Transparency"] or 0.15
+		crosshairGui = Instance.new("ScreenGui")
+		crosshairGui.Name = "CrosshairGui"
+		crosshairGui.IgnoreGuiInset = true
+		crosshairGui.ResetOnSpawn = false
+		crosshairGui.DisplayOrder = 50
+		crosshairGui.Parent = gui.Parent
+		local function line(x, y, w, h)
+			local f = Instance.new("Frame")
+			f.AnchorPoint = Vector2.new(0.5, 0.5)
+			f.Position = UDim2.new(0.5, x, 0.5, y)
+			f.Size = UDim2.new(0, w, 0, h)
+			f.BackgroundColor3 = color
+			f.BackgroundTransparency = transparency
+			f.BorderSizePixel = 0
+			f.Parent = crosshairGui
+			return f
+		end
+		if style == "Dot" then
+			line(0, 0, math.max(3, size * 0.3), math.max(3, size * 0.3))
+		elseif style == "Circle" then
+			local f = line(0, 0, size, size)
+			f.BackgroundTransparency = 1
+			local corner = Instance.new("UICorner")
+			corner.CornerRadius = UDim.new(1, 0)
+			corner.Parent = f
+			local stroke = Instance.new("UIStroke")
+			stroke.Color = color
+			stroke.Transparency = transparency
+			stroke.Thickness = 2
+			stroke.Parent = f
+		else -- Cross
+			local t = math.max(2, size * 0.15)
+			local gap = size * 0.25
+			line(0, -gap - size / 2, t, size)
+			line(0, gap + size / 2, t, size)
+			line(-gap - size / 2, 0, size, t)
+			line(gap + size / 2, 0, size, t)
+		end
+	end
+	featureCallbacks["Crosshair"] = function(on)
+		if on then buildCrosshair() else destroyCrosshair() end
+	end
+	selectorCallbacks["Crosshair Style"] = function()
+		if settings["Crosshair"] then buildCrosshair() end
+	end
+	sliderCallbacks["Crosshair Size"] = function()
+		if settings["Crosshair"] then buildCrosshair() end
+	end
+	sliderCallbacks["Crosshair Transparency"] = function()
+		if settings["Crosshair"] then buildCrosshair() end
+	end
+	
+	----------------------------------------------------------------
+	-- Hitmarker / Damage Indicator / Bullet Tracer
+	----------------------------------------------------------------
+	local hitmarkerGui = nil
+	local HIT_SOUNDS = {
+		["Hit 1"] = "rbxasset://sounds/electronicpingshort.wav",
+		["Hit 2"] = "rbxasset://sounds/snap.mp3",
+		["Hit 3"] = "rbxasset://sounds/swoosh.wav",
+		["Hit 4"] = "rbxasset://sounds/button.wav",
+	}
+	local lastShotTime = 0
+	
+	UserInputService.InputBegan:Connect(function(input, gameProcessed)
+		if gameProcessed then return end
+		if input.UserInputType == Enum.UserInputType.MouseButton1 then
+			local char = LocalPlayer.Character
+			if char and char:FindFirstChildOfClass("Tool") then
+				lastShotTime = os.clock()
+				if settings["Bullet Tracer"] then fireBulletTracer() end
+			end
+		end
+	end)
+	
+	local function showHitmarker()
+		if not hitmarkerGui or not hitmarkerGui.Parent then
+			hitmarkerGui = Instance.new("ScreenGui")
+			hitmarkerGui.Name = "HitmarkerGui"
+				hitmarkerGui.IgnoreGuiInset = true
+				hitmarkerGui.ResetOnSpawn = false
+				hitmarkerGui.DisplayOrder = 60
+				hitmarkerGui.Parent = gui.Parent
+		end
+		local color = featureColors["Hitmarker"]
+		local container = Instance.new("Frame")
+		container.AnchorPoint = Vector2.new(0.5, 0.5)
+		container.Position = UDim2.new(0.5, 0, 0.5, 0)
+		container.Size = UDim2.new(0, 0, 0, 0)
+		container.BackgroundTransparency = 1
+		container.Parent = hitmarkerGui
+		local offs, len = 14, 10
+		local dirs = {{-1, -1}, {1, -1}, {-1, 1}, {1, 1}}
+		for _, d in ipairs(dirs) do
+			local l = Instance.new("Frame")
+			l.AnchorPoint = Vector2.new(0.5, 0.5)
+			l.Position = UDim2.new(0.5, d[1] * offs, 0.5, d[2] * offs)
+			l.Size = UDim2.new(0, len, 0, 2)
+			l.Rotation = (d[1] * d[2] > 0) and 45 or -45
+			l.BackgroundColor3 = color
+			l.BorderSizePixel = 0
+			l.Parent = container
+		end
+		local snd = Instance.new("Sound")
+		snd.SoundId = HIT_SOUNDS[selectorValues["Hitmarker Sound"]] or HIT_SOUNDS["Hit 1"]
+		snd.Volume = 0.6
+		snd.Parent = hitmarkerGui
+		snd:Play()
+		task.delay(2, function() if snd.Parent then snd:Destroy() end end)
+		task.delay(0.2, function()
+			for _, c in ipairs(container:GetChildren()) do
+				if c:IsA("Frame") then tween(c, 0.3, {BackgroundTransparency = 1}) end
+			end
+		end)
+		task.delay(0.6, function() if container.Parent then container:Destroy() end end)
+	end
+	
+	local function showDamageNumber(victimChar, damage)
+		local head = victimChar and victimChar:FindFirstChild("Head")
+		if not head then return end
+		local bb = Instance.new("BillboardGui")
+		bb.Name = "DamageNumber"
+		bb.Adornee = head
+		bb.AlwaysOnTop = true
+		bb.Size = UDim2.new(0, 100, 0, 30)
+		bb.StudsOffset = Vector3.new(math.random(-10, 10) / 10, 3, 0)
+		bb.Parent = head
+		local lbl = Instance.new("TextLabel")
+		lbl.Size = UDim2.new(1, 0, 1, 0)
+		lbl.BackgroundTransparency = 1
+		lbl.Font = Enum.Font.GothamBold
+		lbl.TextSize = 16
+		lbl.TextColor3 = Color3.fromRGB(255, 92, 92)
+		lbl.TextStrokeTransparency = 0.5
+		lbl.Text = "-" .. math.floor(damage + 0.5)
+		lbl.Parent = bb
+		tween(bb, 0.8, {StudsOffset = bb.StudsOffset + Vector3.new(0, 1.5, 0)})
+		tween(lbl, 0.8, {TextTransparency = 1, TextStrokeTransparency = 1})
+		task.delay(0.9, function() if bb.Parent then bb:Destroy() end end)
+	end
+	
+	-- наблюдение за здоровьем других игроков
+	local hookedHumanoids = {}
+	local lastHealth = {}
+	local function watchHumanoid(hum, char)
+		if not hum or hookedHumanoids[hum] then return end
+		hookedHumanoids[hum] = true
+		lastHealth[hum] = hum.Health
+		hum.HealthChanged:Connect(function(hp)
+			local prev = lastHealth[hum] or hp
+			lastHealth[hum] = hp
+			local delta = prev - hp
+			if delta > 0 and os.clock() - lastShotTime < 1 then
+				if settings["Hitmarker"] then showHitmarker() end
+				if settings["Damage Indicator"] then showDamageNumber(char, delta) end
+			end
+		end)
+		hum.Destroying:Connect(function()
+			hookedHumanoids[hum] = nil
+			lastHealth[hum] = nil
+		end)
+	end
+	local function watchPlayer(plr)
+		if plr == LocalPlayer then return end
+		local function hookChar(char)
+			local hum = char:FindFirstChildOfClass("Humanoid")
+			if hum then watchHumanoid(hum, char) end
+			char.ChildAdded:Connect(function(c)
+				if c:IsA("Humanoid") then watchHumanoid(c, char) end
+			end)
+		end
+		if plr.Character then hookChar(plr.Character) end
+		plr.CharacterAdded:Connect(hookChar)
+	end
+	for _, plr in ipairs(Players:GetPlayers()) do watchPlayer(plr) end
+	Players.PlayerAdded:Connect(watchPlayer)
+	
+	----------------------------------------------------------------
+	-- Bullet Tracer: линия от оружия до точки попадания
+	----------------------------------------------------------------
+	function fireBulletTracer()
+		local char = LocalPlayer.Character
+		if not char then return end
+		local tool = char:FindFirstChildOfClass("Tool")
+		if not tool then return end
+		local handle = tool:FindFirstChild("Handle") or tool:FindFirstChildWhichIsA("BasePart")
+		local origin = handle and handle.Position
+		if not origin then
+			local head = char:FindFirstChild("Head")
+			origin = head and head.Position
+		end
+		if not origin then return end
+		local cam = workspace.CurrentCamera
+		if not cam then return end
+		local m = UserInputService:GetMouseLocation()
+		local ray = cam:ViewportPointToRay(m.X, m.Y)
+		local params = RaycastParams.new()
+		params.FilterType = Enum.RaycastFilterType.Exclude
+		params.FilterDescendantsInstances = {char}
+		local result = workspace:Raycast(ray.Origin, ray.Direction * 1000, params)
+		local target = result and result.Position or (ray.Origin + ray.Direction * 500)
+		local dist = (target - origin).Magnitude
+		if dist < 1 then return end
+		local th = (sliderValues["Tracer Thickness"] or 2) * 0.15
+		local part = Instance.new("Part")
+		part.Name = "BulletTracer"
+		part.Anchored = true
+		part.CanCollide = false
+		part.CanQuery = false
+		part.CanTouch = false
+		part.Material = Enum.Material.Neon
+		part.Color = featureColors["Tracer Color"]
+		part.Transparency = 0.2
+		part.Size = Vector3.new(th, th, dist)
+		part.CFrame = CFrame.lookAt(origin, target) * CFrame.new(0, 0, -dist / 2)
+		part.Parent = workspace
+		local fadeTime = sliderValues["Tracer Fade Time"] or 1
+		tween(part, fadeTime, {Transparency = 1})
+		task.delay(fadeTime + 0.05, function() if part.Parent then part:Destroy() end end)
+	end
+	
+	----------------------------------------------------------------
+	-- World: скайбокс, ambient, время суток, удаление текстур
+	----------------------------------------------------------------
+	local WORLD_DEFAULTS = {
+		ClockTime = Lighting.ClockTime,
+		Ambient = Lighting.Ambient,
+		OutdoorAmbient = Lighting.OutdoorAmbient,
+		Brightness = Lighting.Brightness,
+		FogColor = Lighting.FogColor,
+		FogEnd = Lighting.FogEnd,
+	}
+	local SKY_PRESETS = {
+		["Night"] = {ClockTime = 0, Ambient = Color3.fromRGB(40, 40, 60), OutdoorAmbient = Color3.fromRGB(35, 35, 55), Brightness = 1, Stars = true},
+		["Sunset"] = {ClockTime = 17.5, Ambient = Color3.fromRGB(120, 80, 70), OutdoorAmbient = Color3.fromRGB(160, 100, 80), Brightness = 2, Stars = false},
+		["Space"] = {ClockTime = 0, Ambient = Color3.fromRGB(10, 10, 15), OutdoorAmbient = Color3.fromRGB(5, 5, 10), Brightness = 0.5, Stars = true},
+	}
+	local function applySkybox(name)
+		local preset = SKY_PRESETS[name]
+		if not preset then
+			-- Default: вернуть исходные значения
+			Lighting.ClockTime = WORLD_DEFAULTS.ClockTime
+			Lighting.Ambient = featureColors["Ambient"]
+			Lighting.OutdoorAmbient = featureColors["Outdoor Ambient"]
+			Lighting.Brightness = WORLD_DEFAULTS.Brightness
+			return
+		end
+		Lighting.ClockTime = preset.ClockTime
+		Lighting.Ambient = preset.Ambient
+		Lighting.OutdoorAmbient = preset.OutdoorAmbient
+		Lighting.Brightness = preset.Brightness
+		local sky = Lighting:FindFirstChildOfClass("Sky")
+		if not sky then
+			sky = Instance.new("Sky")
+			sky.Parent = Lighting
+		end
+		sky.StarCount = preset.Stars and 3000 or 0
+	end
+	selectorCallbacks["Skybox"] = function(name)
+		applySkybox(name)
+	end
+	sliderCallbacks["Time of Day"] = function(v)
+		Lighting.ClockTime = v
+	end
+	colorCallbacks["Ambient"] = function(c)
+		Lighting.Ambient = c
+	end
+	colorCallbacks["Outdoor Ambient"] = function(c)
+		Lighting.OutdoorAmbient = c
+	end
+	
+	-- Remove Textures: убрать текстуры на карте (FPS boost)
+	local savedTextures = {}
+	featureCallbacks["Remove Textures"] = function(on)
+		if on then
+			for _, d in ipairs(workspace:GetDescendants()) do
+				if d:IsA("Texture") or d:IsA("Decal") then
+					savedTextures[d] = d.Transparency
+					d.Transparency = 1
+				end
+			end
+		else
+			for inst, tr in pairs(savedTextures) do
+				if inst.Parent then inst.Transparency = tr end
+				savedTextures[inst] = nil
+			end
+		end
+	end
+	workspace.DescendantAdded:Connect(function(d)
+		if settings["Remove Textures"] and (d:IsA("Texture") or d:IsA("Decal")) then
+			savedTextures[d] = d.Transparency
+			d.Transparency = 1
+		end
+	end)
+	
+	----------------------------------------------------------------
+	-- Server Hop / Rejoin
+	----------------------------------------------------------------
+	do
+		local miscPage = contentArea and contentArea:FindFirstChild("MiscPage")
+		local col1 = miscPage and miscPage:FindFirstChild("Col1")
+		local serverCard = col1 and col1:FindFirstChild("ServerCard")
+		if serverCard then
+			local hopBtn = serverCard:FindFirstChild("Btn_Server Hop")
+			if hopBtn then
+				hopBtn.MouseButton1Click:Connect(function()
+					ripple(hopBtn)
+					notify("Server Hop", "Looking for a server...")
+					task.spawn(function()
+						local ok, err = pcall(function()
+							local url = string.format(
+								"https://games.roblox.com/v1/games/%d/servers/Public?sortOrder=Asc&limit=100",
+								game.PlaceId)
+							local response = HttpService:JSONDecode(HttpService:GetAsync(url))
+							local candidates = {}
+							for _, s in ipairs(response.data) do
+								if s.id ~= game.JobId and s.playing < s.maxPlayers then
+									table.insert(candidates, s)
+												end
+							end
+							if #candidates == 0 then error("No available servers") end
+							table.sort(candidates, function(a, b) return a.playing < b.playing end)
+							TeleportService:TeleportToPlaceInstance(game.PlaceId, candidates[1].id, LocalPlayer)
+						end)
+						if not ok then
+							notify("Server Hop", "Failed: " .. tostring(err))
+					end
+					end)
+				end)
+			end
+			local rejoinBtn = serverCard:FindFirstChild("Btn_Rejoin")
+			if rejoinBtn then
+				rejoinBtn.MouseButton1Click:Connect(function()
+					ripple(rejoinBtn)
+					notify("Rejoin", "Reconnecting...")
+					TeleportService:Teleport(game.PlaceId, LocalPlayer)
+				end)
+			end
+		end
+	end
+	
+	----------------------------------------------------------------
+	-- Player List: список игроков (Spectate / Teleport)
+	----------------------------------------------------------------
+	do
+		local visualsPage = contentArea and contentArea:FindFirstChild("VisualsPage")
+		local col1 = visualsPage and visualsPage:FindFirstChild("Col1")
+		local playersCard = col1 and col1:FindFirstChild("PlayersCard")
+		local listFrame = playersCard and playersCard:FindFirstChild("PlayerList")
+		if listFrame then
+			local spectating = nil
+			local function buildRow(plr)
+				local row = Instance.new("Frame")
+				row.Name = "Player_" .. plr.Name
+				row.Size = UDim2.new(1, 0, 0, 26)
+				row.BackgroundColor3 = lightMode and L_BG2 or COL_BG2
+				row.BorderSizePixel = 0
+				local corner = Instance.new("UICorner")
+				corner.CornerRadius = UDim.new(0, 4)
+				corner.Parent = row
+				local name = Instance.new("TextLabel")
+				name.Size = UDim2.new(0.45, 0, 1, 0)
+				name.Position = UDim2.new(0, 8, 0, 0)
+				name.BackgroundTransparency = 1
+				name.Font = Enum.Font.Gotham
+				name.TextSize = 11
+				name.TextTruncate = Enum.TextTruncate.AtEnd
+				name.TextColor3 = lightMode and L_TEXT or COL_TEXT
+				name.Text = plr.Name .. ((plr.UserId == LocalPlayer.UserId) and " (you)" or "")
+				name.TextXAlignment = Enum.TextXAlignment.Left
+				name.Parent = row
+				local function mkBtn(text, order)
+					local b = Instance.new("TextButton")
+					b.Size = UDim2.new(0, 62, 1, -8)
+					b.Position = UDim2.new(1, -70 - (order - 1) * 68, 0, 4)
+					b.BackgroundColor3 = ACCENT
+					b.BackgroundTransparency = 0.15
+					b.Font = Enum.Font.GothamBold
+					b.TextSize = 10
+					b.TextColor3 = Color3.fromRGB(255, 255, 255)
+					b.Text = text
+					b.Parent = row
+					local c = Instance.new("UICorner")
+					c.CornerRadius = UDim.new(0, 4)
+					c.Parent = b
+					return b
+				end
+				local specBtn = mkBtn("Spectate", 1)
+				local tpBtn = mkBtn("Teleport", 2)
+				specBtn.MouseButton1Click:Connect(function()
+					ripple(specBtn)
+					local cam = workspace.CurrentCamera
+					if not cam then return end
+					if spectating == plr then
+						spectating = nil
+						local myChar = LocalPlayer.Character
+						local myHum = myChar and myChar:FindFirstChildOfClass("Humanoid")
+						if myHum then cam.CameraSubject = myHum end
+						notify("Spectate", "Stopped")
+				else
+					local char = plr.Character
+					local hum = char and char:FindFirstChildOfClass("Humanoid")
+					if hum then
+						spectating = plr
+						cam.CameraSubject = hum
+						notify("Spectate", "Watching " .. plr.Name)
+					end
+				end
+				end)
+				tpBtn.MouseButton1Click:Connect(function()
+					ripple(tpBtn)
+					local myChar = LocalPlayer.Character
+					local target = plr.Character
+					local hrp = target and target:FindFirstChild("HumanoidRootPart")
+					if myChar and hrp then
+						myChar:PivotTo(hrp.CFrame * CFrame.new(0, 0, 4))
+						notify("Teleport", "Teleported to " .. plr.Name)
+					end
+				end)
+				return row
+			end
+			local function rebuild()
+				for _, c in ipairs(listFrame:GetChildren()) do
+					if c:IsA("Frame") then c:Destroy() end
+				end
+				for i, plr in ipairs(Players:GetPlayers()) do
+					local row = buildRow(plr)
+					row.LayoutOrder = i
+					row.Parent = listFrame
+				end
+			end
+			Players.PlayerAdded:Connect(function() task.defer(rebuild) end)
+			Players.PlayerRemoving:Connect(function() task.defer(rebuild) end)
+			rebuild()
+		end
+	end
+	
+	----------------------------------------------------------------
+	-- Sprint Toggle: удержание Shift ускоряет бег
+	----------------------------------------------------------------
+	local sprintHeld = false
+	local function applySprint()
+		local char = LocalPlayer.Character
+		local hum = char and char:FindFirstChildOfClass("Humanoid")
+		if not hum then return end
+		local base = sliderValues["Walk Speed"] or 16
+		if settings["Sprint"] and sprintHeld then
+			hum.WalkSpeed = base * 1.8
+		else
+			hum.WalkSpeed = base
+		end
+	end
+	UserInputService.InputBegan:Connect(function(input, gameProcessed)
+		if gameProcessed then return end
+		if input.KeyCode == Enum.KeyCode.LeftShift then
+			sprintHeld = true
+			applySprint()
+		end
+	end)
+	UserInputService.InputEnded:Connect(function(input)
+		if input.KeyCode == Enum.KeyCode.LeftShift then
+			sprintHeld = false
+			applySprint()
+		end
+	end)
+	featureCallbacks["Sprint"] = function() applySprint() end
+	
+	----------------------------------------------------------------
+	-- Настройки интерфейса: Scale / Transparency / Blur / Font
+	----------------------------------------------------------------
+	do
+		local uiScale = mainFrame:FindFirstChild("UIScale")
+		if not uiScale then
+			uiScale = Instance.new("UIScale")
+			uiScale.Name = "UIScale"
+			uiScale.Parent = mainFrame
+		end
+		uiScale.Scale = sliderValues["UI Scale"] or 1
+		sliderCallbacks["UI Scale"] = function(v)
+			uiScale.Scale = v
+		end
+		sliderCallbacks["UI Transparency"] = function(v)
+			mainFrame.BackgroundTransparency = math.clamp(v, 0, 0.95)
+		end
+		-- Blur при открытом меню
+		local menuBlur = Instance.new("BlurEffect")
+		menuBlur.Name = "MenuBlur"
+		menuBlur.Size = 0
+		menuBlur.Parent = Lighting
+		task.spawn(function()
+			while gui.Parent do
+				task.wait(0.2)
+				local target = mainFrame.Visible and (sliderValues["Blur Intensity"] or 0) or 0
+				if math.abs(menuBlur.Size - target) > 0.5 then
+					tween(menuBlur, 0.3, {Size = target})
+				end
+			end
+			if menuBlur.Parent then menuBlur:Destroy() end
+		end)
+		-- Custom Font
+		local FONT_MAP = {
+			Gotham = Enum.Font.Gotham,
+			Montserrat = Enum.Font.Montserrat,
+			Roboto = Enum.Font.Roboto,
+			SourceSans = Enum.Font.SourceSans,
+		}
+		selectorCallbacks["Font"] = function(name)
+			local font = FONT_MAP[name] or Enum.Font.Gotham
+			for _, d in ipairs(gui:GetDescendants()) do
+				if d:IsA("TextLabel") or d:IsA("TextButton") or d:IsA("TextBox") then
+					d.Font = font
+				end
+			end
+		end
+	end
+	
+	----------------------------------------------------------------
+	-- Rainbow Accent
+	----------------------------------------------------------------
+	do
+		local rainbowHue = 0
+		local lastRainbowColor = nil
+		task.spawn(function()
+			while gui.Parent do
+				local dt = RunService.Heartbeat:Wait()
+				if settings["Rainbow Accent"] then
+					rainbowHue = (rainbowHue + dt * (sliderValues["Rainbow Speed"] or 1) * 0.25) % 1
+					local color = Color3.fromHSV(rainbowHue, 0.65, 1)
+					local prevColor = lastRainbowColor or ACCENT
+					lastRainbowColor = color
+					ACCENT = color
+					for _, entry in ipairs(accentElements) do
+						local inst = entry.inst
+						if inst.Parent then
+							pcall(function()
+								if entry.prop == "Gradient" then
+									local kp = inst.Color.Keypoints
+									local newKp = {}
+									for _, k in ipairs(kp) do
+											table.insert(newKp, ColorSequenceKeypoint.new(k.Time, colorClose(k.Value, prevColor) and color or k.Value))
+										end
+									inst.Color = ColorSequence.new(newKp)
+								else
+									inst[entry.prop] = color
+								end
+							end)
+						end
+					end
+					for feature, row in pairs(toggleRows) do
+						if settings[feature] then setSwitchVisual(row, true) end
+					end
+					if refreshActiveTab then refreshActiveTab() end
+				else
+					lastRainbowColor = nil
+				end
+			end
+			end)
+	end
 	
 	----------------------------------------------------------------
 	-- Инициализация: сбор карточек и строк
@@ -13772,7 +19817,7 @@ local script = G2L["4e1"];
 					if v then v.Text = text end
 				end
 			end
-			setVal("Version", "1.2.1")
+			setVal("Version", "1.12.3")
 			setVal("Build", "Stable")
 		end
 	end
@@ -13780,6 +19825,6 @@ local script = G2L["4e1"];
 	runLoadingSequence()
 	
 end;
-task.spawn(C_4e1);
+task.spawn(C_716);
 
 return G2L["1"], require;
